@@ -263,7 +263,7 @@ export function settingsView({ data }) {
       <section>
         <h2>Học tập</h2>
         ${select('quizLength', 'Số câu mỗi lượt trắc nghiệm / nhập từ', [[5, '5'], [10, '10'], [20, '20'], [0, 'Tất cả']], 10)}
-        ${select('autoSpeak', 'Tự đọc từ Phần Lan khi hiện ra', [[1, 'Bật'], [0, 'Tắt']], 1)}
+        ${select('autoSpeak', 'Tự đọc từ (giọng Phần Lan và Việt) khi hiện ra và khi lật thẻ', [[1, 'Bật'], [0, 'Tắt']], 1)}
         ${select('autoNext', 'Tự chuyển câu sau khi báo đúng/sai (trắc nghiệm, nhập từ)', [[1, 'Bật'], [0, 'Tắt']], 1)}
         ${select('newPerSession', 'Số từ mới tối đa mỗi lượt ôn tập', [[5, '5'], [10, '10'], [20, '20'], [30, '30']], 10)}
       </section>

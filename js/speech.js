@@ -6,10 +6,15 @@ export function isSpeechSupported() {
   return typeof window !== 'undefined' && 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
 }
 
-function findFinnishVoice() {
+const LANGS = { fi: 'fi-FI', vi: 'vi-VN' };
+
+function findVoice(prefix) {
   if (!isSpeechSupported()) return null;
   const voices = window.speechSynthesis.getVoices() || [];
-  return voices.find((v) => v.lang.replace('_', '-').toLowerCase().startsWith('fi')) || null;
+  return voices.find((v) => v.lang.replace('_', '-').toLowerCase().startsWith(prefix)) || null;
+}
+function findFinnishVoice() {
+  return findVoice('fi');
 }
 
 /** true nếu thiết bị có giọng tiếng Phần Lan (danh sách giọng có thể nạp muộn). */
@@ -17,17 +22,27 @@ export function hasFinnishVoice() {
   return findFinnishVoice() !== null;
 }
 
-/** Đọc một đoạn văn bản tiếng Phần Lan. Trả về true nếu đã gửi yêu cầu phát. */
-export function speak(text) {
-  if (!isSpeechSupported() || !text) return false;
+function makeUtterance(text, lang) {
+  const utter = new window.SpeechSynthesisUtterance(text);
+  utter.lang = LANGS[lang] || LANG;
+  utter.rate = 0.9;
+  const voice = findVoice(lang);
+  if (voice) utter.voice = voice;
+  return utter;
+}
+
+/** Đọc một đoạn văn bản (mặc định tiếng Phần Lan; lang = 'fi' hoặc 'vi'). Trả về true nếu đã gửi yêu cầu phát. */
+export function speak(text, lang = 'fi') {
+  return speakSeq([{ text, lang }]);
+}
+
+/** Đọc lần lượt nhiều đoạn, mỗi đoạn một giọng: speakSeq([{text:'vesi',lang:'fi'},{text:'nước',lang:'vi'}]). */
+export function speakSeq(parts) {
+  const list = parts.filter((p) => p && p.text);
+  if (!isSpeechSupported() || !list.length) return false;
   const synth = window.speechSynthesis;
   synth.cancel();
-  const utter = new window.SpeechSynthesisUtterance(text);
-  utter.lang = LANG;
-  utter.rate = 0.9;
-  const voice = findFinnishVoice();
-  if (voice) utter.voice = voice;
-  synth.speak(utter);
+  for (const p of list) synth.speak(makeUtterance(p.text, p.lang));
   return true;
 }
 

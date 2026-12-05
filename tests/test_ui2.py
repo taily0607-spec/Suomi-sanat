@@ -71,8 +71,10 @@ with sync_playwright() as p:
     # --- Phím tắt
     page.keyboard.press("ArrowRight")
     check("Phím → sang thẻ 2", "Thẻ 2 / 5" in page.locator("#study-area").inner_text())
+    page.evaluate("window.__spoken = []")
     page.keyboard.press("ArrowUp")
     check("Phím ↑ lật thẻ", page.locator(".fc-answer").count() == 1)
+    check("Lật thẻ: đọc cả từ Phần Lan và nghĩa Việt", page.evaluate("window.__spoken.map(x => x.lang)") == ["fi-FI", "vi-VN"])
     page.keyboard.press("ArrowLeft")
     check("Phím ← về thẻ 1", "Thẻ 1 / 5" in page.locator("#study-area").inner_text())
 

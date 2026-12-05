@@ -2,7 +2,7 @@
  * Khối GENERATED do `python3 tools/release.py` tạo; ĐỪNG sửa tay. Mỗi lần sửa mã nguồn, chạy lại lệnh đó. */
 
 // BEGIN-GENERATED
-const VERSION = 'fv-62d329553d';
+const VERSION = 'fv-45ba6f3b11';
 const CORE = [
   'index.html',
   'manifest.webmanifest',

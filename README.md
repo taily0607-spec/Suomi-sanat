@@ -2,7 +2,7 @@
 
 Ứng dụng web học từ vựng tiếng Phần Lan cho người Việt, trình độ A1–C2. Chạy hoàn toàn trên trình duyệt, không cần máy chủ trả phí, không dùng AI khi học.
 
-Trạng thái: **v0.22.0**, đủ 15 chức năng, PWA + offline. **Hướng dẫn đưa lên điện thoại: xem `HUONG_DAN_CAI_DAT.md`.** Chi tiết kỹ thuật: `PROJECT_STATE.md`.
+Trạng thái: **v0.23.0**, đủ 15 chức năng, PWA + offline. **Hướng dẫn đưa lên điện thoại: xem `HUONG_DAN_CAI_DAT.md`.** Chi tiết kỹ thuật: `PROJECT_STATE.md`.
 
 ## Chạy thử trên máy tính
 Trình duyệt chặn đọc dữ liệu khi mở trực tiếp `index.html`, nên cần một máy chủ web đơn giản.

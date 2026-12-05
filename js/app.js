@@ -4,7 +4,7 @@ import { loadData, applyUserWords } from './data.js';
 import { createRouter } from './router.js';
 import { applyTheme, setThemePref, watchSystemTheme } from './theme.js';
 import { esc } from './ui.js';
-import { speak } from './speech.js';
+import { speak, speakSeq } from './speech.js';
 import { store } from './store.js';
 import { searchView, searchResultsHtml } from './search.js';
 import { parseVocabFile, wordsToCsv, wordsToPackJson } from './io.js';
@@ -188,6 +188,10 @@ async function start() {
   };
 
   // Tự đọc từ Phần Lan khi xuất hiện và tự chuyển câu sau khi báo đúng/sai (có thể tắt trong Cài đặt).
+  const speakFront = (w, dir) => (dir === 'vi-fi' ? speak(w.vi, 'vi') : speak(w.fi, 'fi'));
+  // Đọc cả hai giọng: mặt hỏi trước, đáp án sau (mặc định: Phần Lan rồi Việt).
+  const speakBoth = (w, dir = 'fi-vi') =>
+    speakSeq(dir === 'vi-fi' ? [{ text: w.vi, lang: 'vi' }, { text: w.fi, lang: 'fi' }] : [{ text: w.fi, lang: 'fi' }, { text: w.vi, lang: 'vi' }]);
   let autoTimer = null;
   const autoSpeakOn = () => store.getSetting('autoSpeak', 1) === 1;
   const autoNextOn = () => store.getSetting('autoNext', 1) === 1;
@@ -198,30 +202,34 @@ async function start() {
       if (!s || s.state === 'done') return;
       const item = s.items[s.i];
       if (s.state === 'asking') {
-        if (autoSpeakOn() && item.dir === 'fi-vi') speak(item.word.fi);
+        if (autoSpeakOn()) speakFront(item.word, item.dir);
       } else {
-        if (autoSpeakOn() && item.dir === 'vi-fi') speak(item.word.fi);
+        if (autoSpeakOn()) speakBoth(item.word);
         if (autoNextOn()) {
           autoTimer = setTimeout(() => {
             if (practiceAction('next')) refreshPractice();
-          }, s.last.correct ? 1500 : 3500);
+          }, s.last.correct ? 2800 : 4000);
         }
       }
     } else if (root.querySelector('#placement-area')) {
       const s = _placementSession();
       if (!s || s.done) return;
       if (s.state === 'asking') {
-        if (autoSpeakOn()) speak(s.items[s.i].word.fi);
-      } else if (autoNextOn()) {
-        autoTimer = setTimeout(() => {
-          if (placementAction('pl-next')) refreshPlacement();
-        }, s.last.correct ? 1200 : 3000);
+        if (autoSpeakOn()) speak(s.items[s.i].word.fi, 'fi');
+      } else {
+        if (autoSpeakOn()) speakBoth(s.items[s.i].word);
+        if (autoNextOn()) {
+          autoTimer = setTimeout(() => {
+            if (placementAction('pl-next')) refreshPlacement();
+          }, s.last.correct ? 2800 : 3800);
+        }
       }
     } else if (root.querySelector('#study-area')) {
       const s = _studySession();
       if (!s || s.done || !autoSpeakOn()) return;
-      const frontFi = s.dirs[s.i] === 'fi-vi';
-      if (s.flipped !== frontFi) speak(s.deck[s.i].fi);
+      const w = s.deck[s.i];
+      if (!s.flipped) speakFront(w, s.dirs[s.i]);
+      else speakBoth(w, s.dirs[s.i]);
     }
   }
 
