@@ -1,0 +1,277 @@
+@pack b1-2
+@prefix b1b
+@desc Lô B1–B2 số 2 (văn hóa Phần Lan, dịch vụ và nhà ở, quan hệ, công sở, khoa học và công nghệ). Do AI soạn, cần rà soát.
+@topic finland|Phần Lan & văn hóa|🇫🇮
+@topic services|Dịch vụ & nhà ở|🏢
+@topic relationships|Quan hệ giữa người với người|🤝
+@topic science|Khoa học & công nghệ|🔬
+#finland
+jokamiehenoikeus|quyền tự do đi lại trong thiên nhiên|n|B2
+sisu|nghị lực kiên cường kiểu Phần Lan|n|B2
+kahvitauko|giờ nghỉ uống cà phê|n|A2
+saunominen|việc xông hơi sauna|n|A2
+löyly|hơi nước nóng trong sauna|n|B1
+lauteet|bậc ngồi trong sauna|n|B1
+avanto|lỗ khoét trên băng để ngâm mình|n|B1
+lakritsi|kẹo cam thảo|n|A2
+ruisleipä|bánh mì lúa mạch đen|n|A2
+karjalanpiirakka|bánh Karelia (bánh gạo nhân)|n|A2
+kaurapuuro|cháo yến mạch|n|A2
+glögi|rượu vang nóng gia vị|n|A2
+joulupukki|ông già Noel|n|A1
+joulukuusi|cây thông Noel|n|A2
+kinkku|giăm bông|n|A2
+pulla|bánh bột men ngọt|n|A1
+voileipä|bánh mì kẹp|n|A1
+poronliha|thịt tuần lộc|n|B1
+lohikeitto|súp cá hồi|n|A2
+mustikka|quả việt quất|n|A1
+puolukka|quả nam việt quất đỏ (lingonberry)|n|A2
+lakka|quả dâu mây (cloudberry)|n|B1
+sieni|cây nấm|n|A1
+kantarelli|nấm chanterelle|n|B1
+revontulet|cực quang|n|A2
+yötön yö|đêm trắng|p|B1
+kaamos|đêm cực (mùa tối ở vùng cực)|n|B2
+Lappi|vùng Lapland|x|A1
+Helsinki|thủ đô Helsinki|x|A1
+pohjoinen|phía bắc|n|A2
+etelä|phía nam|n|A2
+itä|phía đông|n|A2
+länsi|phía tây|n|A2
+pohjoismaat|các nước Bắc Âu|n|B1
+Ruotsi|Thụy Điển|x|A1
+Venäjä|Nga|x|A1
+Viro|Estonia|x|A1
+Saksa|Đức|x|A1
+Englanti|nước Anh|x|A1
+Ranska|Pháp|x|A1
+Kiina|Trung Quốc|x|A1
+Japani|Nhật Bản|x|A1
+Yhdysvallat|Hoa Kỳ|x|A2
+Euroopan unioni|Liên minh châu Âu|x|A2
+suomen kieli|tiếng Phần Lan|p|A1
+ruotsin kieli|tiếng Thụy Điển|p|A1
+englannin kieli|tiếng Anh|p|A1
+vietnamin kieli|tiếng Việt|p|A1
+itsenäisyys|nền độc lập|n|B1
+kansallislaulu|quốc ca|n|B1
+peruskoulu|trường phổ thông cơ sở|n|A2
+ylioppilas|học sinh đỗ kỳ thi tú tài|n|B1
+vapaa-aika|thời gian rảnh|n|A2
+kesämökki|nhà gỗ nghỉ mùa hè|n|A2
+polttopuu|củi đốt|n|B1
+#services
+kirjastokortti|thẻ thư viện|n|A2
+pankkitunnus|mã định danh ngân hàng|n|B1
+verkkopankki|ngân hàng trực tuyến|n|A2
+tunnistautuminen|việc xác thực danh tính|n|B2
+asiointi|việc giao dịch, làm thủ tục|n|B1
+jono|hàng chờ|n|A2
+vuoronumero|số thứ tự chờ|n|B1
+aukioloaika|giờ mở cửa|n|A2
+suljettu|đã đóng cửa|a|A2
+auki|đang mở|d|A1
+osoitteenmuutos|việc thông báo đổi địa chỉ|n|B1
+väestörekisteri|hệ thống đăng ký dân cư|n|B2
+veronpalautus|hoàn thuế|n|B1
+veroilmoitus|tờ khai thuế|n|B1
+eläkevakuutus|bảo hiểm hưu trí|n|B2
+työttömyyskassa|quỹ bảo hiểm thất nghiệp|n|B2
+kotivakuutus|bảo hiểm nhà ở|n|B1
+matkavakuutus|bảo hiểm du lịch|n|B1
+vahinko|thiệt hại|n|B1
+korvaus|khoản bồi thường|n|B1
+takaus|sự bảo lãnh|n|B2
+vakuus|tài sản đảm bảo|n|B2
+omavastuu|mức tự chi trả|n|B2
+kuntoutus|phục hồi chức năng|n|B2
+koulukuljetus|xe đưa đón học sinh|n|B1
+kerho|câu lạc bộ nhỏ|n|A2
+leiri|trại, trại hè|n|B1
+vanhempainloma|nghỉ phép nuôi con|n|B1
+äitiysloma|nghỉ thai sản|n|B1
+isyysloma|nghỉ phép làm cha|n|B1
+hoitovapaa|nghỉ chăm con nhỏ|n|B1
+lastenhoito|việc chăm sóc trẻ|n|B1
+palvelutalo|nhà dưỡng lão có hỗ trợ|n|B2
+kotihoito|chăm sóc tại nhà|n|B1
+jätehuolto|việc thu gom rác|n|B1
+pantti|tiền đặt cọc vỏ chai|n|A2
+pullonpalautus|trả vỏ chai|n|B1
+kierrätyspiste|điểm tái chế|n|B1
+vesimaksu|phí nước|n|B1
+sähkölasku|hóa đơn điện|n|A2
+vuokrasopimus|hợp đồng thuê nhà|n|B1
+vuokravakuus|tiền đặt cọc thuê nhà|n|B1
+irtisanomisaika|thời hạn báo trước|n|B2
+kiinteistö|bất động sản|n|B2
+taloyhtiö|công ty chung cư (ban quản lý)|n|B1
+yhtiökokous|đại hội cư dân chung cư|n|B2
+vastike|phí quản lý chung cư|n|B2
+omakotitalo|nhà riêng|n|A2
+rivitalo|nhà liền kề|n|A2
+kerrostalo|chung cư cao tầng|n|A2
+asuntolaina|khoản vay mua nhà|n|B1
+asuinalue|khu dân cư|n|B1
+rakennus|tòa nhà|n|A2
+lämpöpumppu|bơm nhiệt|n|B2
+kaukolämpö|hệ thống sưởi khu vực|n|B2
+vesijohto|đường ống nước|n|B2
+#relationships
+suhde|mối quan hệ|n|B1
+ystävyys|tình bạn|n|B1
+tapailla|hẹn hò, gặp gỡ thường xuyên|v|B1
+seurustella|hẹn hò, yêu đương|v|B1
+kihlata|đính hôn|v|B2
+mennä naimisiin|kết hôn|p|A2
+häät|đám cưới|n|A2
+hääpari|cô dâu chú rể|n|B1
+puoliso|vợ/chồng, bạn đời|n|B1
+avopuoliso|bạn đời sống chung không kết hôn|n|B2
+eroaminen|việc ly thân, chia tay|n|B2
+riita|cuộc cãi vã|n|B1
+riidellä|cãi nhau|v|B1
+anteeksianto|sự tha thứ|n|B2
+kiitollinen|biết ơn|a|B1
+kiitollisuus|lòng biết ơn|n|B2
+kaipaus|nỗi khao khát, nhớ mong|n|B2
+yksinäisyys|sự cô đơn|n|B1
+läheinen|thân thiết; người thân|a|B1
+kannustaa|khuyến khích|v|B1
+rohkaista|động viên|v|B2
+lohduttaa|an ủi|v|B2
+halata|ôm|v|A2
+suudella|hôn|v|A2
+tervehtiä|chào hỏi|v|B1
+esitellä|giới thiệu|v|B1
+kutsua|mời; gọi|v|A2
+vierailla|đi thăm, ghé thăm|v|B1
+vierailu|chuyến thăm|n|B1
+jäähyväiset|lời từ biệt|n|B2
+salaisuus|điều bí mật|n|B1
+juoruta|buôn chuyện|v|B2
+kehua|khen ngợi|v|B1
+moittia|chê trách|v|B2
+arvostella|phê bình, đánh giá|v|B2
+kiusata|bắt nạt, trêu chọc|v|B1
+kiusaaminen|việc bắt nạt|n|B1
+uhkailla|đe dọa|v|B2
+suojata|che chở, bảo vệ|v|B1
+turvata|bảo đảm, giữ an toàn|v|B2
+kasvattaa|nuôi dạy; trồng|v|B1
+kasvatus|việc nuôi dạy|n|B2
+#work
+työyhteisö|tập thể nơi làm việc|n|B2
+työilmapiiri|bầu không khí làm việc|n|B2
+työolot|điều kiện làm việc|n|B2
+työturvallisuus|an toàn lao động|n|B2
+työtapaturma|tai nạn lao động|n|B2
+työterveys|y tế lao động|n|B2
+työnjako|sự phân công lao động|n|B2
+työehtosopimus|thỏa ước lao động tập thể|n|B2
+joustava|linh hoạt|a|B1
+kehityskeskustelu|buổi trao đổi phát triển cá nhân|n|B2
+palaute|phản hồi|n|B1
+osaaminen|năng lực, chuyên môn|n|B2
+taito|kỹ năng|n|B1
+pätevyys|trình độ, tư cách chuyên môn|n|B2
+pätevä|có năng lực, đủ tư cách|a|B2
+ammattitaito|tay nghề|n|B1
+perehdytys|hướng dẫn nhân viên mới|n|B2
+täydennyskoulutus|đào tạo bổ sung|n|B2
+urakehitys|sự phát triển sự nghiệp|n|B2
+vastuualue|lĩnh vực phụ trách|n|B2
+kiire|sự gấp rút, vội vàng|n|A2
+kuormitus|áp lực, gánh nặng|n|B2
+työuupumus|kiệt sức vì công việc|n|B2
+lomautus|việc cho nghỉ việc tạm thời|n|B2
+irtisanominen|việc sa thải, chấm dứt hợp đồng|n|B2
+eroraha|trợ cấp thôi việc|n|B2
+palkkatodistus|giấy chứng nhận lương|n|B2
+verokortti|thẻ thuế|n|B1
+palkkalaskelma|bảng lương|n|B2
+bruttopalkka|lương gộp|n|B2
+nettopalkka|lương thực lĩnh|n|B2
+tuntipalkka|lương theo giờ|n|B1
+kuukausipalkka|lương tháng|n|B1
+työsuhde|quan hệ lao động|n|B2
+itsenäinen|độc lập, tự chủ|a|B1
+yhteistyö|sự hợp tác|n|B1
+yhteistyökumppani|đối tác hợp tác|n|B2
+sopeutua|thích nghi|v|B2
+neuvotella|đàm phán|v|B2
+neuvottelu|cuộc đàm phán|n|B2
+ratkaista|giải quyết|v|B1
+ongelmanratkaisu|việc giải quyết vấn đề|n|B2
+johtaminen|việc lãnh đạo, quản lý|n|B2
+organisaatio|tổ chức|n|B1
+osasto|phòng ban, khoa|n|B1
+yksikkö|đơn vị|n|B1
+henkilöstö|nhân sự (tập thể)|n|B2
+henkilökunta|đội ngũ nhân viên|n|B1
+vastuuhenkilö|người phụ trách|n|B2
+edustaja|người đại diện|n|B1
+edustaa|đại diện cho|v|B2
+tehokas|hiệu quả|a|B1
+tehokkuus|tính hiệu quả|n|B2
+laadukas|chất lượng cao|a|B1
+onnistunut|thành công|a|B1
+#science
+tiede|khoa học|n|B1
+teknologia|công nghệ|n|B1
+tekniikka|kỹ thuật|n|B1
+kone|cỗ máy|n|A2
+laite|thiết bị|n|B1
+väline|dụng cụ, phương tiện|n|B1
+työkalu|công cụ|n|B1
+keksintö|phát minh|n|B1
+keksiä|phát minh, nghĩ ra|v|B1
+löytö|phát hiện|n|B2
+kokeilu|sự thử nghiệm|n|B2
+tilasto|thống kê|n|B1
+prosentti|phần trăm|n|A2
+keskiarvo|giá trị trung bình|n|B1
+suhde|tỷ lệ; mối quan hệ|n|B1
+kasvu|sự tăng trưởng|n|B1
+tekoäly|trí tuệ nhân tạo|n|B1
+robotti|rô-bốt|n|A2
+älypuhelin|điện thoại thông minh|n|A2
+langaton|không dây|a|B1
+ohjelmisto|phần mềm|n|B1
+laitteisto|phần cứng|n|B2
+päivitys|bản cập nhật|n|B1
+päivittää|cập nhật|v|B1
+asentaa|cài đặt, lắp đặt|v|B1
+käynnistää|khởi động|v|B1
+sammuttaa|tắt, dập tắt|v|B1
+kirjautua|đăng nhập|v|B1
+rekisteröityä|đăng ký tài khoản|v|B2
+varmuuskopio|bản sao lưu|n|B2
+virus|vi-rút|n|B1
+haittaohjelma|phần mềm độc hại|n|B2
+tietomurto|vụ xâm nhập dữ liệu|n|B2
+kyberturvallisuus|an ninh mạng|n|B2
+avaruus|vũ trụ|n|B1
+planeetta|hành tinh|n|B1
+maapallo|trái đất|n|B1
+atomi|nguyên tử|n|B2
+molekyyli|phân tử|n|B2
+kemia|hóa học|n|B1
+fysiikka|vật lý|n|B1
+biologia|sinh học|n|B1
+matematiikka|toán học|n|A2
+lääketiede|y học|n|B1
+geeni|gen|n|B2
+solu|tế bào|n|B2
+bakteeri|vi khuẩn|n|B1
+teoria|lý thuyết|n|B1
+hypoteesi|giả thuyết|n|B2
+menetelmä|phương pháp|n|B1
+aineisto|tư liệu, dữ liệu|n|B2
+havainto|sự quan sát, nhận xét|n|B2
+tulkita|diễn giải|v|B2
+päätellä|suy luận|v|B2
+analysoida|phân tích|v|B2
+analyysi|bản phân tích|n|B2
+tutkia|nghiên cứu, khảo sát|v|B1

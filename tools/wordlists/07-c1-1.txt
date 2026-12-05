@@ -1,0 +1,435 @@
+@pack c1-1
+@prefix c1a
+@desc Lô C1 số 1 (trừu tượng, chính trị, kinh tế, pháp luật, tính từ, động từ, từ nối trang trọng). Do AI soạn, cần rà soát.
+#abstract
+lähtökohta|điểm xuất phát|n|C1
+perusteet|cơ sở, nền tảng|n|C1
+periaate|nguyên tắc|n|B2
+kriteeri|tiêu chí|n|C1
+normi|chuẩn mực|n|C1
+ihanne|lý tưởng|n|C1
+arvomaailma|thế giới giá trị|n|C1
+maailmankatsomus|thế giới quan|n|C1
+käsitys|quan niệm, hiểu biết|n|B2
+näkemys|quan điểm, cách nhìn|n|B2
+kanta|lập trường, gốc|n|B2
+kannanotto|tuyên bố lập trường|n|C1
+kannattaja|người ủng hộ|n|C1
+vastustaja|người phản đối, đối thủ|n|C1
+jännite|sự căng thẳng, điện áp|n|C1
+konflikti|xung đột|n|B2
+selkkaus|vụ xung đột, rắc rối|n|C1
+kriisi|cuộc khủng hoảng|n|B2
+romahdus|sự sụp đổ|n|C1
+murros|bước ngoặt, sự chuyển đổi lớn|n|C1
+käänne|bước ngoặt, khúc quanh|n|C1
+käännekohta|điểm ngoặt|n|C1
+kehityskulku|tiến trình phát triển|n|C1
+prosessi|quá trình|n|B2
+vaihe|giai đoạn|n|B1
+vaihtoehto|lựa chọn thay thế|n|B1
+valinta|sự lựa chọn|n|B1
+päätelmä|điều suy ra, kết luận|n|C1
+todiste|bằng chứng|n|B2
+näyttö|bằng chứng, màn hình|n|B2
+todistusaineisto|chứng cứ|n|C1
+epäilys|sự nghi ngờ|n|B2
+varmuus|sự chắc chắn|n|B2
+epävarmuus|sự bất định|n|B2
+kohtuullinen|vừa phải, hợp lý|a|B2
+liiallinen|quá mức|a|C1
+liioittelu|sự cường điệu|n|C1
+liioitella|cường điệu|v|C1
+vähätellä|xem nhẹ, coi nhẹ|v|C1
+väheksyä|coi thường|v|C1
+vähäinen|nhỏ nhoi, ít ỏi|a|C1
+vähäpätöinen|không đáng kể|a|C1
+ohimenevä|thoáng qua|a|C1
+pitkäaikainen|lâu dài|a|B2
+pitkäjänteinen|có tầm nhìn dài hạn|a|C1
+lyhytnäköinen|thiển cận|a|C1
+kaukonäköinen|có tầm nhìn xa|a|C1
+ennakoiva|chủ động, mang tính phòng ngừa|a|C1
+ennakoida|dự liệu trước|v|C1
+ennakkotieto|thông tin sơ bộ|n|C1
+ennakkotapaus|tiền lệ|n|C1
+seurannaisvaikutus|tác động dây chuyền|n|C1
+rinnastaa|so sánh ngang hàng, đặt ngang nhau|v|C1
+vastakohta|mặt đối lập|n|C1
+vastakkainen|đối lập|a|C1
+vastakkainasettelu|sự đối đầu|n|C1
+yhteensopiva|tương thích|a|C1
+yhteensopimaton|không tương thích|a|C1
+yhdenmukainen|thống nhất, nhất quán|a|C1
+yhdenmukaistaa|làm cho thống nhất|v|C1
+yhtenäinen|đồng nhất, thống nhất|a|B2
+hajanainen|rời rạc, phân tán|a|C1
+hajautettu|phi tập trung|a|C1
+keskitetty|được tập trung hóa|a|C1
+kokonaisvaltainen|toàn diện|a|C1
+kokonaiskuva|bức tranh toàn cảnh|n|C1
+tasapainottaa|cân bằng lại|v|C1
+tasapainoinen|cân bằng, điềm đạm|a|C1
+epätasapaino|sự mất cân bằng|n|C1
+#law
+hallinto|bộ máy hành chính|n|C1
+hallinnollinen|thuộc hành chính|a|C1
+byrokratia|bộ máy quan liêu|n|C1
+lainsäädäntö|hệ thống pháp luật|n|C1
+lainsäätäjä|nhà lập pháp|n|C1
+lakiesitys|dự luật|n|C1
+lakimuutos|sự sửa đổi luật|n|C1
+oikeusvaltio|nhà nước pháp quyền|n|C1
+perustuslaki|hiến pháp|n|C1
+perusoikeus|quyền cơ bản|n|C1
+ihmisoikeudet|nhân quyền|n|B2
+sananvapaus|tự do ngôn luận|n|B2
+kokoontumisvapaus|tự do hội họp|n|C1
+yksityisyys|sự riêng tư|n|B2
+kansalaisyhteiskunta|xã hội dân sự|n|C1
+mielenosoitus|cuộc biểu tình|n|B2
+lakko|cuộc đình công|n|B2
+boikotti|sự tẩy chay|n|C1
+kampanja|chiến dịch|n|B2
+vaikuttaminen|việc gây ảnh hưởng|n|C1
+edunvalvonta|việc bảo vệ quyền lợi|n|C1
+päätöksentekijä|người ra quyết định|n|C1
+valta|quyền lực|n|B2
+vallankäyttö|việc sử dụng quyền lực|n|C1
+vallankumous|cuộc cách mạng|n|B2
+uudistus|sự cải cách|n|B2
+uudistaa|cải cách, đổi mới|v|B2
+uudistua|được đổi mới|v|C1
+kansanäänestys|cuộc trưng cầu dân ý|n|C1
+vaalikampanja|chiến dịch tranh cử|n|C1
+vaalitulos|kết quả bầu cử|n|B2
+enemmistöpäätös|quyết định theo đa số|n|C1
+koalitio|liên minh|n|C1
+oppositio|phe đối lập|n|C1
+hallituspuolue|đảng cầm quyền|n|C1
+talousarvio|ngân sách nhà nước|n|C1
+veronkorotus|việc tăng thuế|n|C1
+veronkierto|việc trốn thuế|n|C1
+korruptio|tham nhũng|n|C1
+lahjonta|hối lộ|n|C1
+väärinkäyttö|sự lạm dụng|n|C1
+väärinkäyttää|lạm dụng|v|C1
+vastuuvelvollisuus|trách nhiệm giải trình|n|C1
+läpinäkyvyys|sự minh bạch|n|C1
+avoimuus|sự cởi mở, minh bạch|n|C1
+julkisuus|tính công khai, báo chí đại chúng|n|C1
+salassapito|sự giữ bí mật|n|C1
+valvonta|sự giám sát|n|B2
+valvoa|giám sát, canh chừng|v|B2
+seuranta|sự theo dõi|n|B2
+tarkkailla|quan sát kỹ|v|B2
+ulkopolitiikka|chính sách đối ngoại|n|B2
+sisäpolitiikka|chính sách đối nội|n|B2
+diplomatia|ngoại giao|n|C1
+pakote|biện pháp trừng phạt|n|C1
+sanktio|chế tài, lệnh trừng phạt|n|C1
+rauhanneuvottelu|cuộc đàm phán hòa bình|n|C1
+asevoimat|lực lượng vũ trang|n|C1
+puolustus|quốc phòng; sự bảo vệ|n|B2
+puolustusvoimat|lực lượng phòng vệ|n|B2
+varusmies|lính nghĩa vụ|n|B2
+asevelvollisuus|nghĩa vụ quân sự|n|B2
+siviilipalvelus|nghĩa vụ dân sự thay thế|n|C1
+terrorismi|chủ nghĩa khủng bố|n|C1
+turvallisuuspolitiikka|chính sách an ninh|n|C1
+kriisinhallinta|quản lý khủng hoảng|n|C1
+pakolaiskriisi|khủng hoảng tị nạn|n|C1
+kehitysapu|viện trợ phát triển|n|C1
+kehitysmaa|nước đang phát triển|n|B2
+teollisuusmaa|nước công nghiệp|n|C1
+globalisaatio|toàn cầu hóa|n|C1
+kauppasopimus|hiệp định thương mại|n|C1
+protektionismi|chủ nghĩa bảo hộ|n|C1
+lainvastainen|trái pháp luật|a|C1
+laiton|bất hợp pháp|a|B2
+laillinen|hợp pháp|a|B2
+laillisuus|tính hợp pháp|n|C1
+oikeusjärjestelmä|hệ thống pháp lý|n|C1
+hovioikeus|tòa phúc thẩm|n|C1
+käräjäoikeus|tòa sơ thẩm|n|C1
+hallinto-oikeus|tòa hành chính|n|C1
+valitusoikeus|quyền kháng cáo|n|C1
+oikeusapu|trợ giúp pháp lý|n|C1
+syyte|cáo trạng|n|C1
+syyllinen|có tội|a|B2
+syytön|vô tội|a|B2
+syyllisyys|tội lỗi, cảm giác có lỗi|n|C1
+epäilty|nghi phạm, bị nghi ngờ|n|B2
+esitutkinta|điều tra sơ bộ|n|C1
+pidätys|sự bắt giữ|n|B2
+pidättää|bắt giữ|v|B2
+ehdollinen tuomio|án treo|p|C1
+sovittelu|sự hòa giải|n|C1
+välimiesmenettely|thủ tục trọng tài|n|C1
+vahingonkorvaus|bồi thường thiệt hại|n|C1
+vanhentua|hết thời hiệu, lỗi thời|v|C1
+sopimusrikkomus|vi phạm hợp đồng|n|C1
+sopimusehto|điều khoản hợp đồng|n|C1
+purkaa|hủy bỏ, tháo dỡ|v|B2
+mitätön|vô hiệu, vô giá trị|a|C1
+voimassa|có hiệu lực|d|B2
+voimaantulo|sự có hiệu lực|n|C1
+määräys|quy định, mệnh lệnh|n|B2
+pykälä|điều khoản|n|C1
+liite|phụ lục, tệp đính kèm|n|B2
+tulkinta|sự diễn giải|n|C1
+ennakkopäätös|án lệ|n|C1
+oikeuskäytäntö|thực tiễn xét xử|n|C1
+oikeusperiaate|nguyên tắc pháp lý|n|C1
+kohtuuton|bất hợp lý, quá đáng|a|C1
+vilpillinen|gian dối|a|C1
+vilpitön|chân thành|a|C1
+petos|vụ lừa đảo|n|C1
+huijaus|trò lừa bịp|n|B2
+huijari|kẻ lừa đảo|n|B2
+kavallus|tội tham ô|n|C1
+väärennös|hàng giả, bản giả mạo|n|C1
+väärentää|làm giả|v|C1
+identiteettivarkaus|trộm cắp danh tính|n|C1
+pahoinpitely|hành hung|n|B2
+ryöstö|vụ cướp|n|B2
+kunnianloukkaus|tội phỉ báng|n|C1
+vainoaminen|việc rình rập, theo dõi|n|C1
+häirintä|sự quấy rối|n|B2
+ahdistelu|quấy rối tình dục|n|C1
+väkivalta|bạo lực|n|B2
+perheväkivalta|bạo lực gia đình|n|B2
+lähestymiskielto|lệnh cấm tiếp cận|n|C1
+#economy
+taloustiede|kinh tế học|n|C1
+talouspolitiikka|chính sách kinh tế|n|C1
+taantuma|suy thoái kinh tế|n|C1
+nousukausi|thời kỳ hưng thịnh|n|C1
+lama|cuộc đại suy thoái|n|C1
+velkaantuminen|tình trạng nợ nần chồng chất|n|C1
+velkaantunut|đang mắc nợ|a|C1
+maksukyky|khả năng thanh toán|n|C1
+maksukyvyttömyys|tình trạng mất khả năng thanh toán|n|C1
+konkurssi|phá sản|n|B2
+yritysjärjestely|tái cơ cấu doanh nghiệp|n|C1
+fuusio|sự sáp nhập|n|C1
+yritysosto|vụ thâu tóm doanh nghiệp|n|C1
+osinko|cổ tức|n|C1
+pörssi|sàn chứng khoán|n|B2
+pääoma|vốn|n|C1
+riskipääoma|vốn mạo hiểm|n|C1
+kannattavuus|khả năng sinh lời|n|C1
+kannattava|có lãi|a|B2
+tappiollinen|thua lỗ|a|C1
+liikevaihto|doanh thu|n|C1
+liikevoitto|lợi nhuận hoạt động|n|C1
+kate|biên lợi nhuận; lớp phủ|n|C1
+kulu|chi phí, khoản chi|n|B2
+säästötoimenpide|biện pháp thắt lưng buộc bụng|n|C1
+rahapolitiikka|chính sách tiền tệ|n|C1
+keskuspankki|ngân hàng trung ương|n|B2
+ohjauskorko|lãi suất điều hành|n|C1
+valuutta|tiền tệ, ngoại tệ|n|B2
+valuuttakurssi|tỷ giá hối đoái|n|C1
+vaihtotase|cán cân vãng lai|n|C1
+kauppatase|cán cân thương mại|n|C1
+bruttokansantuote|tổng sản phẩm quốc nội (GDP)|n|C1
+tuloero|chênh lệch thu nhập|n|C1
+verotulot|nguồn thu từ thuế|n|C1
+arvonlisävero|thuế giá trị gia tăng|n|B2
+progressiivinen|lũy tiến, tiến bộ|a|C1
+kulutuskysyntä|cầu tiêu dùng|n|C1
+ostovoima|sức mua|n|C1
+hintataso|mặt bằng giá|n|C1
+hintakilpailu|cạnh tranh về giá|n|C1
+monopoli|độc quyền|n|C1
+kartelli|cartel|n|C1
+alihankinta|gia công phụ, thuê ngoài|n|C1
+ulkoistaa|thuê ngoài|v|C1
+ulkoistus|việc thuê ngoài|n|C1
+automatisoida|tự động hóa|v|C1
+automaatio|sự tự động hóa|n|C1
+digitalisaatio|quá trình số hóa|n|C1
+alusta|nền tảng; bục|n|B2
+alustatalous|kinh tế nền tảng|n|C1
+jakamistalous|kinh tế chia sẻ|n|C1
+kiertotalous|kinh tế tuần hoàn|n|C1
+vastuullisuus|tính có trách nhiệm (với xã hội, môi trường)|n|C1
+hiilijalanjälki|dấu chân carbon|n|C1
+hiilineutraali|trung hòa carbon|a|C1
+päästökauppa|thương mại phát thải|n|C1
+#adjectives
+arvokas|quý giá|a|B1
+arvoton|vô giá trị|a|C1
+kunnianhimoinen|đầy tham vọng|a|C1
+tunnollinen|tận tâm|a|C1
+ahkera|siêng năng|a|B1
+laiska|lười biếng|a|B1
+kekseliäs|sáng tạo, nhiều sáng kiến|a|C1
+nokkela|lanh lợi, thông minh|a|C1
+tyly|phũ phàng, lạnh lùng|a|C1
+hienotunteinen|tế nhị|a|C1
+tahditon|thiếu tế nhị|a|C1
+suora|thẳng thắn; thẳng|a|B1
+kiertelevä|vòng vo|a|C1
+avomielinen|cởi mở|a|C1
+umpimielinen|cứng đầu, đóng kín|a|C1
+joustamaton|cứng nhắc|a|C1
+jäykkä|cứng, cứng nhắc|a|B2
+ennakkoluuloinen|có định kiến|a|C1
+suvaitsevainen|khoan dung|a|C1
+suvaitsematon|không khoan dung|a|C1
+empaattinen|biết đồng cảm|a|C1
+välinpitämätön|thờ ơ|a|C1
+vastuuton|vô trách nhiệm|a|C1
+nuhteeton|không tì vết, đáng kính|a|C1
+kiistämätön|không thể phủ nhận|a|C1
+hauras|mong manh, dễ vỡ|a|C1
+vakaa|vững chắc, ổn định|a|B2
+horjuva|lung lay|a|C1
+epävakaa|bất ổn|a|C1
+uhkaava|đe dọa|a|C1
+haavoittuva|dễ bị tổn thương|a|C1
+turvaton|không an toàn|a|C1
+suojaton|không được bảo vệ|a|C1
+avuton|bất lực, không nơi nương tựa|a|C1
+voimaton|bất lực, kiệt sức|a|C1
+toivoton|vô vọng|a|B2
+toiveikas|đầy hy vọng|a|C1
+innokas|hăng hái|a|B2
+haluton|không sẵn lòng|a|C1
+vastahakoinen|miễn cưỡng|a|C1
+velvollinen|có nghĩa vụ|a|C1
+oikeutettu|có quyền, chính đáng|a|C1
+kelvollinen|đủ tiêu chuẩn|a|C1
+sopiva|phù hợp|a|A2
+sopimaton|không phù hợp|a|B2
+soveltuva|thích hợp|a|C1
+asiaton|không đúng chỗ, lạc đề|a|C1
+asiallinen|nghiêm túc, đúng mực|a|C1
+perusteeton|vô căn cứ|a|C1
+perusteltu|có căn cứ|a|C1
+ansaittu|xứng đáng đạt được|a|C1
+kunniallinen|đáng kính|a|C1
+häpeällinen|đáng xấu hổ|a|C1
+säälittävä|đáng thương hại|a|C1
+surkea|thảm hại|a|C1
+kurja|khốn khổ|a|C1
+onneton|bất hạnh|a|B2
+onnekas|may mắn|a|B2
+epäonninen|xui xẻo|a|C1
+tuhoisa|tàn phá, tai hại|a|C1
+katastrofaalinen|thảm khốc|a|C1
+dramaattinen|kịch tính, mạnh mẽ|a|C1
+radikaali|triệt để, cấp tiến|a|C1
+maltillinen|ôn hòa|a|C1
+äärimmäinen|cực độ|a|C1
+ylivoimainen|áp đảo|a|C1
+ylimääräinen|dư thừa, thêm|a|B2
+#verbs
+painottaa|nhấn mạnh|v|C1
+painotus|sự nhấn mạnh|n|C1
+alleviivata|gạch chân, nhấn mạnh|v|C1
+tähdentää|nhấn mạnh, lưu ý|v|C1
+huomauttaa|lưu ý, nhắc|v|B2
+huomautus|lời lưu ý, cảnh cáo|n|B2
+arvostaa|trân trọng, đánh giá cao|v|B2
+arvostus|sự trân trọng|n|B2
+aliarvioida|đánh giá thấp|v|C1
+yliarvioida|đánh giá quá cao|v|C1
+alittaa|thấp hơn, không đạt tới|v|C1
+sivuuttaa|bỏ qua, lờ đi|v|C1
+jättää huomiotta|bỏ qua, không để ý|p|C1
+ottaa huomioon|xem xét, tính đến|p|B2
+kiinnittää huomiota|chú ý đến|p|B2
+vedota|viện dẫn, kêu gọi|v|C1
+nojata|dựa vào, tựa vào|v|B2
+nojautua|dựa trên|v|C1
+puolustautua|tự bào chữa, tự vệ|v|C1
+kantaa vastuuta|chịu trách nhiệm|p|B2
+vierittää|đẩy, lăn; đổ (trách nhiệm)|v|C1
+syyllistyä|phạm (tội, lỗi)|v|C1
+syyllistää|làm cho cảm thấy có lỗi|v|C1
+osallistaa|cho tham gia, huy động|v|C1
+kuulla|nghe; hỏi ý kiến|v|B2
+kuuleminen|việc lấy ý kiến, phiên điều trần|n|C1
+ottaa selvää|tìm hiểu|p|B2
+selvitys|báo cáo, bản giải trình|n|B2
+selvitellä|làm sáng tỏ|v|C1
+ratkoa|giải quyết dần|v|C1
+ratkaisematon|chưa giải quyết được|a|C1
+soveltaa|áp dụng|v|B2
+käyttöönotto|việc đưa vào sử dụng|n|C1
+ottaa käyttöön|đưa vào sử dụng|p|B2
+toteutus|sự thực hiện|n|B2
+toteutua|được thực hiện, trở thành hiện thực|v|B2
+toteutumaton|không thực hiện được|a|C1
+saavutus|thành tựu|n|B2
+aikaansaada|tạo ra, đạt được|v|C1
+aikaansaannos|thành quả|n|C1
+hyödyntää|tận dụng|v|B2
+hyödyntäminen|việc tận dụng|n|C1
+hyödyntämätön|chưa được khai thác|a|C1
+kiihdyttää|thúc đẩy nhanh, gia tốc|v|C1
+kiihtyä|tăng tốc, trở nên kích động|v|C1
+kärjistyä|leo thang, trở nên gay gắt|v|C1
+kärjistää|làm leo thang|v|C1
+eskaloitua|leo thang|v|C1
+lieventää|làm dịu, giảm nhẹ|v|C1
+lieventyä|dịu đi|v|C1
+hillitä|kiềm chế|v|C1
+hillitty|điềm tĩnh, kín đáo|a|C1
+tukahduttaa|đàn áp, dập tắt|v|C1
+ahdistaa|làm lo âu, chèn ép|v|C1
+kuormittaa|gây gánh nặng|v|B2
+kuormittua|bị quá tải|v|C1
+uuvuttaa|làm kiệt sức|v|C1
+uupua|kiệt sức|v|C1
+palautua|phục hồi, trở lại|v|C1
+elpyä|hồi phục|v|C1
+toipua|bình phục|v|B2
+toipuminen|sự bình phục|n|B2
+#grammar
+näin ollen|do đó|p|C1
+tämän vuoksi|vì lý do này|p|B2
+tästä syystä|vì lý do đó|p|B2
+sen sijaan|thay vào đó|p|B1
+sitä vastoin|ngược lại|p|C1
+toisin kuin|không giống như|p|B2
+päinvastoin|ngược lại|d|B1
+joka tapauksessa|dù sao đi nữa|p|B1
+kaikesta huolimatta|bất chấp tất cả|p|C1
+siitä huolimatta|bất chấp điều đó|p|B2
+huolimatta|bất chấp|d|B2
+mikäli|nếu như|d|B2
+edellyttäen että|với điều kiện là|p|C1
+sillä aikaa|trong khi đó|p|B2
+samalla|đồng thời, nhân tiện|d|B1
+samanaikaisesti|cùng một lúc|d|C1
+vähitellen|dần dần|d|B1
+asteittain|từng bước|d|C1
+äkillisesti|một cách đột ngột|d|C1
+äkkiä|bỗng nhiên|d|B1
+välittömästi|ngay lập tức|d|B2
+viipymättä|không chậm trễ|d|C1
+mahdollisimman nopeasti|nhanh nhất có thể|p|B1
+korkeintaan|nhiều nhất là|d|B2
+vähintään|ít nhất là|d|B1
+enintään|tối đa|d|B2
+pelkästään|chỉ riêng|d|B2
+kaiketi|hẳn là|d|C1
+kenties|có lẽ|d|C1
+tuskin|hầu như không|d|B2
+sinänsä|tự nó, về bản chất|d|C1
+nimittäin|cụ thể là, vì|d|B2
+toisin sanoen|nói cách khác|p|B2
+eli|tức là, hoặc|d|B1
+muun muassa|trong số những điều khác|p|B1
+tässä yhteydessä|trong bối cảnh này|p|B2
+yleisesti|nói chung|d|B2
+yleisesti ottaen|nhìn chung|p|C1
+pääsääntöisesti|theo nguyên tắc chung|d|C1
+poikkeuksetta|không có ngoại lệ|d|C1
+tapauskohtaisesti|tùy từng trường hợp|d|C1
+tarvittaessa|khi cần thiết|d|B2
+mahdollisuuksien mukaan|trong chừng mực có thể|p|C1

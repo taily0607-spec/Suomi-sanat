@@ -1,0 +1,3398 @@
+{
+ "pack": "c1-1",
+ "description": "Lô C1 số 1 (trừu tượng, chính trị, kinh tế, pháp luật, tính từ, động từ, từ nối trang trọng). Do AI soạn, cần rà soát.",
+ "words": [
+  {
+   "id": "c1a-001",
+   "fi": "lähtökohta",
+   "vi": "điểm xuất phát",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-002",
+   "fi": "perusteet",
+   "vi": "cơ sở, nền tảng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-003",
+   "fi": "periaate",
+   "vi": "nguyên tắc",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-004",
+   "fi": "kriteeri",
+   "vi": "tiêu chí",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-005",
+   "fi": "normi",
+   "vi": "chuẩn mực",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-006",
+   "fi": "ihanne",
+   "vi": "lý tưởng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-007",
+   "fi": "arvomaailma",
+   "vi": "thế giới giá trị",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-008",
+   "fi": "maailmankatsomus",
+   "vi": "thế giới quan",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-009",
+   "fi": "käsitys",
+   "vi": "quan niệm, hiểu biết",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-010",
+   "fi": "näkemys",
+   "vi": "quan điểm, cách nhìn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-011",
+   "fi": "kanta",
+   "vi": "lập trường, gốc",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-012",
+   "fi": "kannanotto",
+   "vi": "tuyên bố lập trường",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-013",
+   "fi": "kannattaja",
+   "vi": "người ủng hộ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-014",
+   "fi": "vastustaja",
+   "vi": "người phản đối, đối thủ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-015",
+   "fi": "jännite",
+   "vi": "sự căng thẳng, điện áp",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-016",
+   "fi": "konflikti",
+   "vi": "xung đột",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-017",
+   "fi": "selkkaus",
+   "vi": "vụ xung đột, rắc rối",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-018",
+   "fi": "kriisi",
+   "vi": "cuộc khủng hoảng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-019",
+   "fi": "romahdus",
+   "vi": "sự sụp đổ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-020",
+   "fi": "murros",
+   "vi": "bước ngoặt, sự chuyển đổi lớn",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-021",
+   "fi": "käänne",
+   "vi": "bước ngoặt, khúc quanh",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-022",
+   "fi": "käännekohta",
+   "vi": "điểm ngoặt",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-023",
+   "fi": "kehityskulku",
+   "vi": "tiến trình phát triển",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-024",
+   "fi": "prosessi",
+   "vi": "quá trình",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-025",
+   "fi": "vaihe",
+   "vi": "giai đoạn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-026",
+   "fi": "vaihtoehto",
+   "vi": "lựa chọn thay thế",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-027",
+   "fi": "valinta",
+   "vi": "sự lựa chọn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-028",
+   "fi": "päätelmä",
+   "vi": "điều suy ra, kết luận",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-029",
+   "fi": "todiste",
+   "vi": "bằng chứng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-031",
+   "fi": "todistusaineisto",
+   "vi": "chứng cứ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-032",
+   "fi": "epäilys",
+   "vi": "sự nghi ngờ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-033",
+   "fi": "varmuus",
+   "vi": "sự chắc chắn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-034",
+   "fi": "epävarmuus",
+   "vi": "sự bất định",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-035",
+   "fi": "kohtuullinen",
+   "vi": "vừa phải, hợp lý",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-036",
+   "fi": "liiallinen",
+   "vi": "quá mức",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-037",
+   "fi": "liioittelu",
+   "vi": "sự cường điệu",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-038",
+   "fi": "liioitella",
+   "vi": "cường điệu",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-039",
+   "fi": "vähätellä",
+   "vi": "xem nhẹ, coi nhẹ",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-040",
+   "fi": "väheksyä",
+   "vi": "coi thường",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-041",
+   "fi": "vähäinen",
+   "vi": "nhỏ nhoi, ít ỏi",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-042",
+   "fi": "vähäpätöinen",
+   "vi": "không đáng kể",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-043",
+   "fi": "ohimenevä",
+   "vi": "thoáng qua",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-044",
+   "fi": "pitkäaikainen",
+   "vi": "lâu dài",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-045",
+   "fi": "pitkäjänteinen",
+   "vi": "có tầm nhìn dài hạn",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-046",
+   "fi": "lyhytnäköinen",
+   "vi": "thiển cận",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-047",
+   "fi": "kaukonäköinen",
+   "vi": "có tầm nhìn xa",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-048",
+   "fi": "ennakoiva",
+   "vi": "chủ động, mang tính phòng ngừa",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-049",
+   "fi": "ennakoida",
+   "vi": "dự liệu trước",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-050",
+   "fi": "ennakkotieto",
+   "vi": "thông tin sơ bộ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-051",
+   "fi": "ennakkotapaus",
+   "vi": "tiền lệ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-052",
+   "fi": "seurannaisvaikutus",
+   "vi": "tác động dây chuyền",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-053",
+   "fi": "rinnastaa",
+   "vi": "so sánh ngang hàng, đặt ngang nhau",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-054",
+   "fi": "vastakohta",
+   "vi": "mặt đối lập",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-055",
+   "fi": "vastakkainen",
+   "vi": "đối lập",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-056",
+   "fi": "vastakkainasettelu",
+   "vi": "sự đối đầu",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-057",
+   "fi": "yhteensopiva",
+   "vi": "tương thích",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-058",
+   "fi": "yhteensopimaton",
+   "vi": "không tương thích",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-059",
+   "fi": "yhdenmukainen",
+   "vi": "thống nhất, nhất quán",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-060",
+   "fi": "yhdenmukaistaa",
+   "vi": "làm cho thống nhất",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-061",
+   "fi": "yhtenäinen",
+   "vi": "đồng nhất, thống nhất",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-062",
+   "fi": "hajanainen",
+   "vi": "rời rạc, phân tán",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-063",
+   "fi": "hajautettu",
+   "vi": "phi tập trung",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-064",
+   "fi": "keskitetty",
+   "vi": "được tập trung hóa",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-065",
+   "fi": "kokonaisvaltainen",
+   "vi": "toàn diện",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-066",
+   "fi": "kokonaiskuva",
+   "vi": "bức tranh toàn cảnh",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-067",
+   "fi": "tasapainottaa",
+   "vi": "cân bằng lại",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-068",
+   "fi": "tasapainoinen",
+   "vi": "cân bằng, điềm đạm",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-069",
+   "fi": "epätasapaino",
+   "vi": "sự mất cân bằng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "abstract"
+  },
+  {
+   "id": "c1a-070",
+   "fi": "hallinto",
+   "vi": "bộ máy hành chính",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-071",
+   "fi": "hallinnollinen",
+   "vi": "thuộc hành chính",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-072",
+   "fi": "byrokratia",
+   "vi": "bộ máy quan liêu",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-073",
+   "fi": "lainsäädäntö",
+   "vi": "hệ thống pháp luật",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-074",
+   "fi": "lainsäätäjä",
+   "vi": "nhà lập pháp",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-075",
+   "fi": "lakiesitys",
+   "vi": "dự luật",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-076",
+   "fi": "lakimuutos",
+   "vi": "sự sửa đổi luật",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-077",
+   "fi": "oikeusvaltio",
+   "vi": "nhà nước pháp quyền",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-078",
+   "fi": "perustuslaki",
+   "vi": "hiến pháp",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-079",
+   "fi": "perusoikeus",
+   "vi": "quyền cơ bản",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-080",
+   "fi": "ihmisoikeudet",
+   "vi": "nhân quyền",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-081",
+   "fi": "sananvapaus",
+   "vi": "tự do ngôn luận",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-082",
+   "fi": "kokoontumisvapaus",
+   "vi": "tự do hội họp",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-083",
+   "fi": "yksityisyys",
+   "vi": "sự riêng tư",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-084",
+   "fi": "kansalaisyhteiskunta",
+   "vi": "xã hội dân sự",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-085",
+   "fi": "mielenosoitus",
+   "vi": "cuộc biểu tình",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-086",
+   "fi": "lakko",
+   "vi": "cuộc đình công",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-087",
+   "fi": "boikotti",
+   "vi": "sự tẩy chay",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-088",
+   "fi": "kampanja",
+   "vi": "chiến dịch",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-089",
+   "fi": "vaikuttaminen",
+   "vi": "việc gây ảnh hưởng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-090",
+   "fi": "edunvalvonta",
+   "vi": "việc bảo vệ quyền lợi",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-091",
+   "fi": "päätöksentekijä",
+   "vi": "người ra quyết định",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-092",
+   "fi": "valta",
+   "vi": "quyền lực",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-093",
+   "fi": "vallankäyttö",
+   "vi": "việc sử dụng quyền lực",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-094",
+   "fi": "vallankumous",
+   "vi": "cuộc cách mạng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-095",
+   "fi": "uudistus",
+   "vi": "sự cải cách",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-096",
+   "fi": "uudistaa",
+   "vi": "cải cách, đổi mới",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-097",
+   "fi": "uudistua",
+   "vi": "được đổi mới",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-098",
+   "fi": "kansanäänestys",
+   "vi": "cuộc trưng cầu dân ý",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-099",
+   "fi": "vaalikampanja",
+   "vi": "chiến dịch tranh cử",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-100",
+   "fi": "vaalitulos",
+   "vi": "kết quả bầu cử",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-101",
+   "fi": "enemmistöpäätös",
+   "vi": "quyết định theo đa số",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-102",
+   "fi": "koalitio",
+   "vi": "liên minh",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-103",
+   "fi": "oppositio",
+   "vi": "phe đối lập",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-104",
+   "fi": "hallituspuolue",
+   "vi": "đảng cầm quyền",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-105",
+   "fi": "talousarvio",
+   "vi": "ngân sách nhà nước",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-106",
+   "fi": "veronkorotus",
+   "vi": "việc tăng thuế",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-107",
+   "fi": "veronkierto",
+   "vi": "việc trốn thuế",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-108",
+   "fi": "korruptio",
+   "vi": "tham nhũng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-109",
+   "fi": "lahjonta",
+   "vi": "hối lộ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-110",
+   "fi": "väärinkäyttö",
+   "vi": "sự lạm dụng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-111",
+   "fi": "väärinkäyttää",
+   "vi": "lạm dụng",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-112",
+   "fi": "vastuuvelvollisuus",
+   "vi": "trách nhiệm giải trình",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-113",
+   "fi": "läpinäkyvyys",
+   "vi": "sự minh bạch",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-114",
+   "fi": "avoimuus",
+   "vi": "sự cởi mở, minh bạch",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-115",
+   "fi": "julkisuus",
+   "vi": "tính công khai, báo chí đại chúng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-116",
+   "fi": "salassapito",
+   "vi": "sự giữ bí mật",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-117",
+   "fi": "valvonta",
+   "vi": "sự giám sát",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-118",
+   "fi": "valvoa",
+   "vi": "giám sát, canh chừng",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-119",
+   "fi": "seuranta",
+   "vi": "sự theo dõi",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-120",
+   "fi": "tarkkailla",
+   "vi": "quan sát kỹ",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-121",
+   "fi": "ulkopolitiikka",
+   "vi": "chính sách đối ngoại",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-122",
+   "fi": "sisäpolitiikka",
+   "vi": "chính sách đối nội",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-123",
+   "fi": "diplomatia",
+   "vi": "ngoại giao",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-124",
+   "fi": "pakote",
+   "vi": "biện pháp trừng phạt",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-125",
+   "fi": "sanktio",
+   "vi": "chế tài, lệnh trừng phạt",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-126",
+   "fi": "rauhanneuvottelu",
+   "vi": "cuộc đàm phán hòa bình",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-127",
+   "fi": "asevoimat",
+   "vi": "lực lượng vũ trang",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-128",
+   "fi": "puolustus",
+   "vi": "quốc phòng; sự bảo vệ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-129",
+   "fi": "puolustusvoimat",
+   "vi": "lực lượng phòng vệ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-130",
+   "fi": "varusmies",
+   "vi": "lính nghĩa vụ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-131",
+   "fi": "asevelvollisuus",
+   "vi": "nghĩa vụ quân sự",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-132",
+   "fi": "siviilipalvelus",
+   "vi": "nghĩa vụ dân sự thay thế",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-133",
+   "fi": "terrorismi",
+   "vi": "chủ nghĩa khủng bố",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-134",
+   "fi": "turvallisuuspolitiikka",
+   "vi": "chính sách an ninh",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-135",
+   "fi": "kriisinhallinta",
+   "vi": "quản lý khủng hoảng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-136",
+   "fi": "pakolaiskriisi",
+   "vi": "khủng hoảng tị nạn",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-137",
+   "fi": "kehitysapu",
+   "vi": "viện trợ phát triển",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-138",
+   "fi": "kehitysmaa",
+   "vi": "nước đang phát triển",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-139",
+   "fi": "teollisuusmaa",
+   "vi": "nước công nghiệp",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-140",
+   "fi": "globalisaatio",
+   "vi": "toàn cầu hóa",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-141",
+   "fi": "kauppasopimus",
+   "vi": "hiệp định thương mại",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-142",
+   "fi": "protektionismi",
+   "vi": "chủ nghĩa bảo hộ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-143",
+   "fi": "lainvastainen",
+   "vi": "trái pháp luật",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-144",
+   "fi": "laiton",
+   "vi": "bất hợp pháp",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-145",
+   "fi": "laillinen",
+   "vi": "hợp pháp",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-146",
+   "fi": "laillisuus",
+   "vi": "tính hợp pháp",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-147",
+   "fi": "oikeusjärjestelmä",
+   "vi": "hệ thống pháp lý",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-148",
+   "fi": "hovioikeus",
+   "vi": "tòa phúc thẩm",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-149",
+   "fi": "käräjäoikeus",
+   "vi": "tòa sơ thẩm",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-150",
+   "fi": "hallinto-oikeus",
+   "vi": "tòa hành chính",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-151",
+   "fi": "valitusoikeus",
+   "vi": "quyền kháng cáo",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-152",
+   "fi": "oikeusapu",
+   "vi": "trợ giúp pháp lý",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-153",
+   "fi": "syyte",
+   "vi": "cáo trạng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-154",
+   "fi": "syyllinen",
+   "vi": "có tội",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-155",
+   "fi": "syytön",
+   "vi": "vô tội",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-156",
+   "fi": "syyllisyys",
+   "vi": "tội lỗi, cảm giác có lỗi",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-157",
+   "fi": "epäilty",
+   "vi": "nghi phạm, bị nghi ngờ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-158",
+   "fi": "esitutkinta",
+   "vi": "điều tra sơ bộ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-159",
+   "fi": "pidätys",
+   "vi": "sự bắt giữ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-160",
+   "fi": "pidättää",
+   "vi": "bắt giữ",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-161",
+   "fi": "ehdollinen tuomio",
+   "vi": "án treo",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-162",
+   "fi": "sovittelu",
+   "vi": "sự hòa giải",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-163",
+   "fi": "välimiesmenettely",
+   "vi": "thủ tục trọng tài",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-164",
+   "fi": "vahingonkorvaus",
+   "vi": "bồi thường thiệt hại",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-165",
+   "fi": "vanhentua",
+   "vi": "hết thời hiệu, lỗi thời",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-166",
+   "fi": "sopimusrikkomus",
+   "vi": "vi phạm hợp đồng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-167",
+   "fi": "sopimusehto",
+   "vi": "điều khoản hợp đồng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-168",
+   "fi": "purkaa",
+   "vi": "hủy bỏ, tháo dỡ",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-169",
+   "fi": "mitätön",
+   "vi": "vô hiệu, vô giá trị",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-170",
+   "fi": "voimassa",
+   "vi": "có hiệu lực",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-171",
+   "fi": "voimaantulo",
+   "vi": "sự có hiệu lực",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-172",
+   "fi": "määräys",
+   "vi": "quy định, mệnh lệnh",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-173",
+   "fi": "pykälä",
+   "vi": "điều khoản",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-174",
+   "fi": "liite",
+   "vi": "phụ lục, tệp đính kèm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-175",
+   "fi": "tulkinta",
+   "vi": "sự diễn giải",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-176",
+   "fi": "ennakkopäätös",
+   "vi": "án lệ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-177",
+   "fi": "oikeuskäytäntö",
+   "vi": "thực tiễn xét xử",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-178",
+   "fi": "oikeusperiaate",
+   "vi": "nguyên tắc pháp lý",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-179",
+   "fi": "kohtuuton",
+   "vi": "bất hợp lý, quá đáng",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-180",
+   "fi": "vilpillinen",
+   "vi": "gian dối",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-181",
+   "fi": "vilpitön",
+   "vi": "chân thành",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-182",
+   "fi": "petos",
+   "vi": "vụ lừa đảo",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-183",
+   "fi": "huijaus",
+   "vi": "trò lừa bịp",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-184",
+   "fi": "huijari",
+   "vi": "kẻ lừa đảo",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-185",
+   "fi": "kavallus",
+   "vi": "tội tham ô",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-186",
+   "fi": "väärennös",
+   "vi": "hàng giả, bản giả mạo",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-187",
+   "fi": "väärentää",
+   "vi": "làm giả",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-188",
+   "fi": "identiteettivarkaus",
+   "vi": "trộm cắp danh tính",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-189",
+   "fi": "pahoinpitely",
+   "vi": "hành hung",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-190",
+   "fi": "ryöstö",
+   "vi": "vụ cướp",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-191",
+   "fi": "kunnianloukkaus",
+   "vi": "tội phỉ báng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-192",
+   "fi": "vainoaminen",
+   "vi": "việc rình rập, theo dõi",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-193",
+   "fi": "häirintä",
+   "vi": "sự quấy rối",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-194",
+   "fi": "ahdistelu",
+   "vi": "quấy rối tình dục",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-195",
+   "fi": "väkivalta",
+   "vi": "bạo lực",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-196",
+   "fi": "perheväkivalta",
+   "vi": "bạo lực gia đình",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-197",
+   "fi": "lähestymiskielto",
+   "vi": "lệnh cấm tiếp cận",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "c1a-198",
+   "fi": "taloustiede",
+   "vi": "kinh tế học",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-199",
+   "fi": "talouspolitiikka",
+   "vi": "chính sách kinh tế",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-200",
+   "fi": "taantuma",
+   "vi": "suy thoái kinh tế",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-201",
+   "fi": "nousukausi",
+   "vi": "thời kỳ hưng thịnh",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-202",
+   "fi": "lama",
+   "vi": "cuộc đại suy thoái",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-203",
+   "fi": "velkaantuminen",
+   "vi": "tình trạng nợ nần chồng chất",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-204",
+   "fi": "velkaantunut",
+   "vi": "đang mắc nợ",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-205",
+   "fi": "maksukyky",
+   "vi": "khả năng thanh toán",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-206",
+   "fi": "maksukyvyttömyys",
+   "vi": "tình trạng mất khả năng thanh toán",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-207",
+   "fi": "konkurssi",
+   "vi": "phá sản",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-208",
+   "fi": "yritysjärjestely",
+   "vi": "tái cơ cấu doanh nghiệp",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-209",
+   "fi": "fuusio",
+   "vi": "sự sáp nhập",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-210",
+   "fi": "yritysosto",
+   "vi": "vụ thâu tóm doanh nghiệp",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-211",
+   "fi": "osinko",
+   "vi": "cổ tức",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-212",
+   "fi": "pörssi",
+   "vi": "sàn chứng khoán",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-213",
+   "fi": "pääoma",
+   "vi": "vốn",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-214",
+   "fi": "riskipääoma",
+   "vi": "vốn mạo hiểm",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-215",
+   "fi": "kannattavuus",
+   "vi": "khả năng sinh lời",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-216",
+   "fi": "kannattava",
+   "vi": "có lãi",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-217",
+   "fi": "tappiollinen",
+   "vi": "thua lỗ",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-218",
+   "fi": "liikevaihto",
+   "vi": "doanh thu",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-219",
+   "fi": "liikevoitto",
+   "vi": "lợi nhuận hoạt động",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-220",
+   "fi": "kate",
+   "vi": "biên lợi nhuận; lớp phủ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-221",
+   "fi": "kulu",
+   "vi": "chi phí, khoản chi",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-222",
+   "fi": "säästötoimenpide",
+   "vi": "biện pháp thắt lưng buộc bụng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-223",
+   "fi": "rahapolitiikka",
+   "vi": "chính sách tiền tệ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-224",
+   "fi": "keskuspankki",
+   "vi": "ngân hàng trung ương",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-225",
+   "fi": "ohjauskorko",
+   "vi": "lãi suất điều hành",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-226",
+   "fi": "valuutta",
+   "vi": "tiền tệ, ngoại tệ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-227",
+   "fi": "valuuttakurssi",
+   "vi": "tỷ giá hối đoái",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-228",
+   "fi": "vaihtotase",
+   "vi": "cán cân vãng lai",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-229",
+   "fi": "kauppatase",
+   "vi": "cán cân thương mại",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-230",
+   "fi": "bruttokansantuote",
+   "vi": "tổng sản phẩm quốc nội (GDP)",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-231",
+   "fi": "tuloero",
+   "vi": "chênh lệch thu nhập",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-232",
+   "fi": "verotulot",
+   "vi": "nguồn thu từ thuế",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-233",
+   "fi": "arvonlisävero",
+   "vi": "thuế giá trị gia tăng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-234",
+   "fi": "progressiivinen",
+   "vi": "lũy tiến, tiến bộ",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-235",
+   "fi": "kulutuskysyntä",
+   "vi": "cầu tiêu dùng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-236",
+   "fi": "ostovoima",
+   "vi": "sức mua",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-237",
+   "fi": "hintataso",
+   "vi": "mặt bằng giá",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-238",
+   "fi": "hintakilpailu",
+   "vi": "cạnh tranh về giá",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-239",
+   "fi": "monopoli",
+   "vi": "độc quyền",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-240",
+   "fi": "kartelli",
+   "vi": "cartel",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-241",
+   "fi": "alihankinta",
+   "vi": "gia công phụ, thuê ngoài",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-242",
+   "fi": "ulkoistaa",
+   "vi": "thuê ngoài",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-243",
+   "fi": "ulkoistus",
+   "vi": "việc thuê ngoài",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-244",
+   "fi": "automatisoida",
+   "vi": "tự động hóa",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-245",
+   "fi": "automaatio",
+   "vi": "sự tự động hóa",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-246",
+   "fi": "digitalisaatio",
+   "vi": "quá trình số hóa",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-247",
+   "fi": "alusta",
+   "vi": "nền tảng; bục",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-248",
+   "fi": "alustatalous",
+   "vi": "kinh tế nền tảng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-249",
+   "fi": "jakamistalous",
+   "vi": "kinh tế chia sẻ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-250",
+   "fi": "kiertotalous",
+   "vi": "kinh tế tuần hoàn",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-251",
+   "fi": "vastuullisuus",
+   "vi": "tính có trách nhiệm (với xã hội, môi trường)",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-252",
+   "fi": "hiilijalanjälki",
+   "vi": "dấu chân carbon",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-253",
+   "fi": "hiilineutraali",
+   "vi": "trung hòa carbon",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-254",
+   "fi": "päästökauppa",
+   "vi": "thương mại phát thải",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "c1a-255",
+   "fi": "arvokas",
+   "vi": "quý giá",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-256",
+   "fi": "arvoton",
+   "vi": "vô giá trị",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-257",
+   "fi": "kunnianhimoinen",
+   "vi": "đầy tham vọng",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-258",
+   "fi": "tunnollinen",
+   "vi": "tận tâm",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-259",
+   "fi": "ahkera",
+   "vi": "siêng năng",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-260",
+   "fi": "laiska",
+   "vi": "lười biếng",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-261",
+   "fi": "kekseliäs",
+   "vi": "sáng tạo, nhiều sáng kiến",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-262",
+   "fi": "nokkela",
+   "vi": "lanh lợi, thông minh",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-263",
+   "fi": "tyly",
+   "vi": "phũ phàng, lạnh lùng",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-264",
+   "fi": "hienotunteinen",
+   "vi": "tế nhị",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-265",
+   "fi": "tahditon",
+   "vi": "thiếu tế nhị",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-266",
+   "fi": "suora",
+   "vi": "thẳng thắn; thẳng",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-267",
+   "fi": "kiertelevä",
+   "vi": "vòng vo",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-268",
+   "fi": "avomielinen",
+   "vi": "cởi mở",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-269",
+   "fi": "umpimielinen",
+   "vi": "cứng đầu, đóng kín",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-270",
+   "fi": "joustamaton",
+   "vi": "cứng nhắc",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-271",
+   "fi": "jäykkä",
+   "vi": "cứng, cứng nhắc",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-272",
+   "fi": "ennakkoluuloinen",
+   "vi": "có định kiến",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-273",
+   "fi": "suvaitsevainen",
+   "vi": "khoan dung",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-274",
+   "fi": "suvaitsematon",
+   "vi": "không khoan dung",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-275",
+   "fi": "empaattinen",
+   "vi": "biết đồng cảm",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-276",
+   "fi": "välinpitämätön",
+   "vi": "thờ ơ",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-277",
+   "fi": "vastuuton",
+   "vi": "vô trách nhiệm",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-278",
+   "fi": "nuhteeton",
+   "vi": "không tì vết, đáng kính",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-279",
+   "fi": "kiistämätön",
+   "vi": "không thể phủ nhận",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-280",
+   "fi": "hauras",
+   "vi": "mong manh, dễ vỡ",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-281",
+   "fi": "vakaa",
+   "vi": "vững chắc, ổn định",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-282",
+   "fi": "horjuva",
+   "vi": "lung lay",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-283",
+   "fi": "epävakaa",
+   "vi": "bất ổn",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-284",
+   "fi": "uhkaava",
+   "vi": "đe dọa",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-285",
+   "fi": "haavoittuva",
+   "vi": "dễ bị tổn thương",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-286",
+   "fi": "turvaton",
+   "vi": "không an toàn",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-287",
+   "fi": "suojaton",
+   "vi": "không được bảo vệ",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-288",
+   "fi": "avuton",
+   "vi": "bất lực, không nơi nương tựa",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-289",
+   "fi": "voimaton",
+   "vi": "bất lực, kiệt sức",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-290",
+   "fi": "toivoton",
+   "vi": "vô vọng",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-291",
+   "fi": "toiveikas",
+   "vi": "đầy hy vọng",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-292",
+   "fi": "innokas",
+   "vi": "hăng hái",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-293",
+   "fi": "haluton",
+   "vi": "không sẵn lòng",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-294",
+   "fi": "vastahakoinen",
+   "vi": "miễn cưỡng",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-295",
+   "fi": "velvollinen",
+   "vi": "có nghĩa vụ",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-296",
+   "fi": "oikeutettu",
+   "vi": "có quyền, chính đáng",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-297",
+   "fi": "kelvollinen",
+   "vi": "đủ tiêu chuẩn",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-298",
+   "fi": "sopiva",
+   "vi": "phù hợp",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-299",
+   "fi": "sopimaton",
+   "vi": "không phù hợp",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-300",
+   "fi": "soveltuva",
+   "vi": "thích hợp",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-301",
+   "fi": "asiaton",
+   "vi": "không đúng chỗ, lạc đề",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-302",
+   "fi": "asiallinen",
+   "vi": "nghiêm túc, đúng mực",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-303",
+   "fi": "perusteeton",
+   "vi": "vô căn cứ",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-304",
+   "fi": "perusteltu",
+   "vi": "có căn cứ",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-305",
+   "fi": "ansaittu",
+   "vi": "xứng đáng đạt được",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-306",
+   "fi": "kunniallinen",
+   "vi": "đáng kính",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-307",
+   "fi": "häpeällinen",
+   "vi": "đáng xấu hổ",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-308",
+   "fi": "säälittävä",
+   "vi": "đáng thương hại",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-309",
+   "fi": "surkea",
+   "vi": "thảm hại",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-310",
+   "fi": "kurja",
+   "vi": "khốn khổ",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-311",
+   "fi": "onneton",
+   "vi": "bất hạnh",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-312",
+   "fi": "onnekas",
+   "vi": "may mắn",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-313",
+   "fi": "epäonninen",
+   "vi": "xui xẻo",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-314",
+   "fi": "tuhoisa",
+   "vi": "tàn phá, tai hại",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-315",
+   "fi": "katastrofaalinen",
+   "vi": "thảm khốc",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-316",
+   "fi": "dramaattinen",
+   "vi": "kịch tính, mạnh mẽ",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-317",
+   "fi": "radikaali",
+   "vi": "triệt để, cấp tiến",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-318",
+   "fi": "maltillinen",
+   "vi": "ôn hòa",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-319",
+   "fi": "äärimmäinen",
+   "vi": "cực độ",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-320",
+   "fi": "ylivoimainen",
+   "vi": "áp đảo",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-321",
+   "fi": "ylimääräinen",
+   "vi": "dư thừa, thêm",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "c1a-322",
+   "fi": "painottaa",
+   "vi": "nhấn mạnh",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-323",
+   "fi": "painotus",
+   "vi": "sự nhấn mạnh",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-324",
+   "fi": "alleviivata",
+   "vi": "gạch chân, nhấn mạnh",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-325",
+   "fi": "tähdentää",
+   "vi": "nhấn mạnh, lưu ý",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-326",
+   "fi": "huomauttaa",
+   "vi": "lưu ý, nhắc",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-327",
+   "fi": "huomautus",
+   "vi": "lời lưu ý, cảnh cáo",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-328",
+   "fi": "arvostaa",
+   "vi": "trân trọng, đánh giá cao",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-329",
+   "fi": "arvostus",
+   "vi": "sự trân trọng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-330",
+   "fi": "aliarvioida",
+   "vi": "đánh giá thấp",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-331",
+   "fi": "yliarvioida",
+   "vi": "đánh giá quá cao",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-332",
+   "fi": "alittaa",
+   "vi": "thấp hơn, không đạt tới",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-333",
+   "fi": "sivuuttaa",
+   "vi": "bỏ qua, lờ đi",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-334",
+   "fi": "jättää huomiotta",
+   "vi": "bỏ qua, không để ý",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-335",
+   "fi": "ottaa huomioon",
+   "vi": "xem xét, tính đến",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-336",
+   "fi": "kiinnittää huomiota",
+   "vi": "chú ý đến",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-337",
+   "fi": "vedota",
+   "vi": "viện dẫn, kêu gọi",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-338",
+   "fi": "nojata",
+   "vi": "dựa vào, tựa vào",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-339",
+   "fi": "nojautua",
+   "vi": "dựa trên",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-340",
+   "fi": "puolustautua",
+   "vi": "tự bào chữa, tự vệ",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-341",
+   "fi": "kantaa vastuuta",
+   "vi": "chịu trách nhiệm",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-342",
+   "fi": "vierittää",
+   "vi": "đẩy, lăn; đổ (trách nhiệm)",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-343",
+   "fi": "syyllistyä",
+   "vi": "phạm (tội, lỗi)",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-344",
+   "fi": "syyllistää",
+   "vi": "làm cho cảm thấy có lỗi",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-345",
+   "fi": "osallistaa",
+   "vi": "cho tham gia, huy động",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-347",
+   "fi": "kuuleminen",
+   "vi": "việc lấy ý kiến, phiên điều trần",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-348",
+   "fi": "ottaa selvää",
+   "vi": "tìm hiểu",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-349",
+   "fi": "selvitys",
+   "vi": "báo cáo, bản giải trình",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-350",
+   "fi": "selvitellä",
+   "vi": "làm sáng tỏ",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-351",
+   "fi": "ratkoa",
+   "vi": "giải quyết dần",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-352",
+   "fi": "ratkaisematon",
+   "vi": "chưa giải quyết được",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-353",
+   "fi": "soveltaa",
+   "vi": "áp dụng",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-354",
+   "fi": "käyttöönotto",
+   "vi": "việc đưa vào sử dụng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-355",
+   "fi": "ottaa käyttöön",
+   "vi": "đưa vào sử dụng",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-356",
+   "fi": "toteutus",
+   "vi": "sự thực hiện",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-357",
+   "fi": "toteutua",
+   "vi": "được thực hiện, trở thành hiện thực",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-358",
+   "fi": "toteutumaton",
+   "vi": "không thực hiện được",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-359",
+   "fi": "saavutus",
+   "vi": "thành tựu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-360",
+   "fi": "aikaansaada",
+   "vi": "tạo ra, đạt được",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-361",
+   "fi": "aikaansaannos",
+   "vi": "thành quả",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-362",
+   "fi": "hyödyntää",
+   "vi": "tận dụng",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-363",
+   "fi": "hyödyntäminen",
+   "vi": "việc tận dụng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-364",
+   "fi": "hyödyntämätön",
+   "vi": "chưa được khai thác",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-365",
+   "fi": "kiihdyttää",
+   "vi": "thúc đẩy nhanh, gia tốc",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-366",
+   "fi": "kiihtyä",
+   "vi": "tăng tốc, trở nên kích động",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-367",
+   "fi": "kärjistyä",
+   "vi": "leo thang, trở nên gay gắt",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-368",
+   "fi": "kärjistää",
+   "vi": "làm leo thang",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-369",
+   "fi": "eskaloitua",
+   "vi": "leo thang",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-370",
+   "fi": "lieventää",
+   "vi": "làm dịu, giảm nhẹ",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-371",
+   "fi": "lieventyä",
+   "vi": "dịu đi",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-372",
+   "fi": "hillitä",
+   "vi": "kiềm chế",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-373",
+   "fi": "hillitty",
+   "vi": "điềm tĩnh, kín đáo",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-374",
+   "fi": "tukahduttaa",
+   "vi": "đàn áp, dập tắt",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-375",
+   "fi": "ahdistaa",
+   "vi": "làm lo âu, chèn ép",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-376",
+   "fi": "kuormittaa",
+   "vi": "gây gánh nặng",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-377",
+   "fi": "kuormittua",
+   "vi": "bị quá tải",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-378",
+   "fi": "uuvuttaa",
+   "vi": "làm kiệt sức",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-379",
+   "fi": "uupua",
+   "vi": "kiệt sức",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-380",
+   "fi": "palautua",
+   "vi": "phục hồi, trở lại",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-381",
+   "fi": "elpyä",
+   "vi": "hồi phục",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-382",
+   "fi": "toipua",
+   "vi": "bình phục",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-383",
+   "fi": "toipuminen",
+   "vi": "sự bình phục",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "c1a-384",
+   "fi": "näin ollen",
+   "vi": "do đó",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-385",
+   "fi": "tämän vuoksi",
+   "vi": "vì lý do này",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-386",
+   "fi": "tästä syystä",
+   "vi": "vì lý do đó",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-387",
+   "fi": "sen sijaan",
+   "vi": "thay vào đó",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-388",
+   "fi": "sitä vastoin",
+   "vi": "ngược lại",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-389",
+   "fi": "toisin kuin",
+   "vi": "không giống như",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-390",
+   "fi": "päinvastoin",
+   "vi": "ngược lại",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-391",
+   "fi": "joka tapauksessa",
+   "vi": "dù sao đi nữa",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-392",
+   "fi": "kaikesta huolimatta",
+   "vi": "bất chấp tất cả",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-393",
+   "fi": "siitä huolimatta",
+   "vi": "bất chấp điều đó",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-394",
+   "fi": "huolimatta",
+   "vi": "bất chấp",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-395",
+   "fi": "mikäli",
+   "vi": "nếu như",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-396",
+   "fi": "edellyttäen että",
+   "vi": "với điều kiện là",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-397",
+   "fi": "sillä aikaa",
+   "vi": "trong khi đó",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-398",
+   "fi": "samalla",
+   "vi": "đồng thời, nhân tiện",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-399",
+   "fi": "samanaikaisesti",
+   "vi": "cùng một lúc",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-400",
+   "fi": "vähitellen",
+   "vi": "dần dần",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-401",
+   "fi": "asteittain",
+   "vi": "từng bước",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-402",
+   "fi": "äkillisesti",
+   "vi": "một cách đột ngột",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-403",
+   "fi": "äkkiä",
+   "vi": "bỗng nhiên",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-404",
+   "fi": "välittömästi",
+   "vi": "ngay lập tức",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-405",
+   "fi": "viipymättä",
+   "vi": "không chậm trễ",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-406",
+   "fi": "mahdollisimman nopeasti",
+   "vi": "nhanh nhất có thể",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-407",
+   "fi": "korkeintaan",
+   "vi": "nhiều nhất là",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-408",
+   "fi": "vähintään",
+   "vi": "ít nhất là",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-409",
+   "fi": "enintään",
+   "vi": "tối đa",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-410",
+   "fi": "pelkästään",
+   "vi": "chỉ riêng",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-411",
+   "fi": "kaiketi",
+   "vi": "hẳn là",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-412",
+   "fi": "kenties",
+   "vi": "có lẽ",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-413",
+   "fi": "tuskin",
+   "vi": "hầu như không",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-414",
+   "fi": "sinänsä",
+   "vi": "tự nó, về bản chất",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-415",
+   "fi": "nimittäin",
+   "vi": "cụ thể là, vì",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-416",
+   "fi": "toisin sanoen",
+   "vi": "nói cách khác",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-417",
+   "fi": "eli",
+   "vi": "tức là, hoặc",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-418",
+   "fi": "muun muassa",
+   "vi": "trong số những điều khác",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-419",
+   "fi": "tässä yhteydessä",
+   "vi": "trong bối cảnh này",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-420",
+   "fi": "yleisesti",
+   "vi": "nói chung",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-421",
+   "fi": "yleisesti ottaen",
+   "vi": "nhìn chung",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-422",
+   "fi": "pääsääntöisesti",
+   "vi": "theo nguyên tắc chung",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-423",
+   "fi": "poikkeuksetta",
+   "vi": "không có ngoại lệ",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-424",
+   "fi": "tapauskohtaisesti",
+   "vi": "tùy từng trường hợp",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-425",
+   "fi": "tarvittaessa",
+   "vi": "khi cần thiết",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "c1a-426",
+   "fi": "mahdollisuuksien mukaan",
+   "vi": "trong chừng mực có thể",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "grammar"
+  }
+ ]
+}

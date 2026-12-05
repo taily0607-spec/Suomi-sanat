@@ -1,0 +1,172 @@
+// Bài kiểm tra trình độ nhanh: ước lượng cấp độ, gợi ý lộ trình, loại bỏ từ đã biết khỏi hàng đợi học.
+// Phần logic thuần (buildPlacement, scorePlacement, planFrom) tách khỏi phần vẽ để dễ kiểm thử.
+
+import { LEVELS, LEVEL_INFO } from './data.js';
+import { esc } from './ui.js';
+import { shuffle } from './flashcard.js';
+import { makeQuestion } from './practice.js';
+import { store } from './store.js';
+import { isMastered } from './srs.js';
+
+export const PER_LEVEL = 6;
+export const PASS_RATE = 0.6;
+
+/** Chọn PER_LEVEL từ chưa học cho mỗi cấp và tạo câu trắc nghiệm (Phần Lan → Việt). */
+export function buildPlacement(words, progress, perLevel = PER_LEVEL, rnd = Math.random) {
+  const items = [];
+  for (const lv of LEVELS) {
+    const pool = words.filter((w) => w.level === lv && !(progress.get(w.id)?.seen > 0));
+    for (const w of shuffle(pool, rnd).slice(0, perLevel)) {
+      items.push({ word: w, level: lv, q: makeQuestion(w, words, 'fi-vi', rnd) });
+    }
+  }
+  return items;
+}
+
+/** answers: [{ level, correct }]. Trả về điểm từng cấp, cấp ước lượng và cấp nên bắt đầu. */
+export function scorePlacement(answers) {
+  const per = {};
+  for (const lv of LEVELS) per[lv] = { asked: 0, correct: 0, pct: 0 };
+  for (const a of answers) {
+    if (!per[a.level]) continue;
+    per[a.level].asked++;
+    if (a.correct) per[a.level].correct++;
+  }
+  let reached = -1;
+  for (let i = 0; i < LEVELS.length; i++) {
+    const p = per[LEVELS[i]];
+    p.pct = p.asked ? p.correct / p.asked : 0;
+    if (p.asked && p.pct >= PASS_RATE && reached === i - 1) reached = i;
+  }
+  const passed = LEVELS.slice(0, reached + 1);
+  const startLevel = LEVELS[Math.min(reached + 1, LEVELS.length - 1)];
+  return { per, reached: reached >= 0 ? LEVELS[reached] : null, passed, startLevel };
+}
+
+/** Lộ trình gợi ý: số từ còn lại ở cấp bắt đầu và số ngày ước tính. */
+export function planFrom(words, progress, result, perDay) {
+  const left = words.filter((w) => w.level === result.startLevel && !progress.get(w.id)?.seen);
+  const days = perDay > 0 ? Math.ceil(left.length / perDay) : 0;
+  const skippable = words.filter((w) => result.passed.includes(w.level) && !progress.get(w.id)?.seen);
+  return { left: left.length, days, skippable };
+}
+
+// ---------- Phiên làm bài ----------
+let session = null;
+
+export function startPlacement(words) {
+  session = { items: buildPlacement(words, store.progress), i: 0, answers: [], state: 'asking', last: null, result: null, words, done: false, applied: '' };
+  if (!session.items.length) session.done = true, session.result = scorePlacement([]);
+}
+
+export function _placementSession() {
+  return session;
+}
+
+export function placementAction(action, payload) {
+  const s = session;
+  if (!s) return false;
+  if (action === 'pl-choose' && s.state === 'asking') {
+    const item = s.items[s.i];
+    const idx = Number(payload);
+    const correct = idx === item.q.correctIndex;
+    s.answers.push({ id: item.word.id, level: item.level, correct });
+    s.last = { chosen: idx, correct };
+    s.state = 'answered';
+    return true;
+  }
+  if (action === 'pl-unknown' && s.state === 'asking') {
+    s.answers.push({ id: s.items[s.i].word.id, level: s.items[s.i].level, correct: false });
+    s.last = { chosen: -1, correct: false };
+    s.state = 'answered';
+    return true;
+  }
+  if (action === 'pl-next' && s.state === 'answered') {
+    s.i++;
+    s.state = 'asking';
+    if (s.i >= s.items.length) {
+      s.done = true;
+      s.result = scorePlacement(s.answers);
+    }
+    return true;
+  }
+  if (action === 'pl-mark-correct' && s.done) {
+    const ids = s.answers.filter((a) => a.correct).map((a) => a.id);
+    store.markKnown(ids);
+    s.applied = `Đã loại ${ids.length} từ bạn trả lời đúng khỏi danh sách học mới.`;
+    return true;
+  }
+  if (action === 'pl-mark-levels' && s.done) {
+    const plan = planFrom(s.words, store.progress, s.result, 0);
+    if (!plan.skippable.length) return true;
+    if (!confirm(`Coi ${plan.skippable.length} từ ở cấp ${s.result.passed.join(', ')} là đã biết? Bạn có thể hoàn tác trong Cài đặt.`)) return false;
+    store.markKnown(plan.skippable.map((w) => w.id));
+    s.applied = `Đã loại ${plan.skippable.length} từ ở cấp ${s.result.passed.join(', ')} khỏi danh sách học mới.`;
+    return true;
+  }
+  return false;
+}
+
+export function placementAreaHtml() {
+  const s = session;
+  if (!s) return '';
+  if (s.done) return resultHtml(s);
+  const item = s.items[s.i];
+  const answered = s.state === 'answered';
+  const opts = item.q.options
+    .map((o, idx) => {
+      let cls = 'option';
+      if (answered && idx === item.q.correctIndex) cls += ' correct';
+      else if (answered && idx === s.last.chosen) cls += ' wrong';
+      return `<button type="button" class="${cls}" data-action="pl-choose" data-payload="${idx}" ${answered ? 'disabled' : ''}>
+        <span class="opt-key">${idx + 1}</span><span>${esc(o)}</span></button>`;
+    })
+    .join('');
+  const foot = answered
+    ? `<p class="muted center">${s.last.correct ? '✅ Đúng' : `Đáp án: ${esc(item.q.answer)}`}</p>
+       <button type="button" class="btn" id="pl-next" data-action="pl-next">${s.i + 1 >= s.items.length ? 'Xem kết quả' : 'Câu tiếp'}</button>`
+    : '<button type="button" class="btn btn-ghost" data-action="pl-unknown">Mình chưa biết từ này</button>';
+  return `<p class="muted center" aria-live="polite">Câu ${s.i + 1} / ${s.items.length}</p>
+    <div class="prompt-card"><span class="fc-label">Chọn nghĩa tiếng Việt</span><span class="fc-text" lang="fi">${esc(item.word.fi)}</span></div>
+    <div class="options">${opts}</div><p>${foot}</p>`;
+}
+
+function resultHtml(s) {
+  const r = s.result;
+  const perDay = store.getSetting('newPerSession', 10);
+  const plan = planFrom(s.words, store.progress, r, perDay);
+  const rows = LEVELS.map((lv) => {
+    const p = r.per[lv];
+    return `<tr><td><strong>${lv}</strong></td><td>${p.correct}/${p.asked}</td><td>${Math.round(p.pct * 100)}%</td></tr>`;
+  }).join('');
+  const verdict = r.reached
+    ? `Bạn đã nắm vững khoảng <strong>${r.reached}</strong> (${esc(LEVEL_INFO[r.reached])}).`
+    : 'Bạn nên bắt đầu từ đầu, cấp <strong>A1</strong>.';
+  const skipBtn = plan.skippable.length
+    ? `<button type="button" class="btn btn-ghost" data-action="pl-mark-levels">Loại ${plan.skippable.length} từ ở cấp ${r.passed.join(', ')} (coi như đã biết)</button>`
+    : '';
+  return `<div class="card"><h2>Kết quả</h2><p>${verdict}</p>
+    <table class="table"><thead><tr><th>Cấp</th><th>Đúng</th><th>Tỉ lệ</th></tr></thead><tbody>${rows}</tbody></table>
+    <p class="muted">Đây là ước lượng nhanh (mỗi cấp ${PER_LEVEL} câu, đoán mò có thể đúng 25%), không phải chứng chỉ.</p></div>
+    <div class="card"><h2>Lộ trình gợi ý</h2>
+    <p>Bắt đầu học từ cấp <strong>${r.startLevel}</strong> (${esc(LEVEL_INFO[r.startLevel])}): còn <strong>${plan.left}</strong> từ chưa học.
+    Với ${perDay} từ mới mỗi buổi, khoảng <strong>${plan.days}</strong> buổi học.</p>
+    <p><a class="btn" href="#/study/level-${r.startLevel}/mix">Học cấp ${r.startLevel}</a></p></div>
+    <div class="card"><h2>Loại từ đã biết</h2>
+    <p class="muted">Từ được loại sẽ không còn hiện ở "từ mới", nhưng vẫn được ôn lại sau vài tuần.</p>
+    <p><button type="button" class="btn" data-action="pl-mark-correct">Loại các từ mình trả lời đúng</button></p>
+    <p>${skipBtn}</p>
+    ${s.applied ? `<p role="status">✅ ${esc(s.applied)}</p>` : ''}</div>`;
+}
+
+export function placementView({ data }) {
+  startPlacement(data.words);
+  return {
+    title: 'Kiểm tra trình độ',
+    html: `<a class="back" href="#/levels">‹ Cấp độ</a><h1>Kiểm tra trình độ nhanh</h1>
+      <p class="muted">36 câu, khoảng 3 phút. Chọn nghĩa đúng, hoặc bấm "chưa biết" thay vì đoán.</p>
+      <div id="placement-area">${placementAreaHtml()}</div>`,
+  };
+}
+
+export { isMastered };

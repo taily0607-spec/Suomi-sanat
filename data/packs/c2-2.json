@@ -1,0 +1,2030 @@
+{
+ "pack": "c2-2",
+ "description": "Lô B2–C2 số 2 (ngôn ngữ học và ngữ pháp, y học nâng cao, nghệ thuật và âm nhạc, vấn đề xã hội và hội nhập). Do AI soạn, cần rà soát.",
+ "words": [
+  {
+   "id": "c2b-001",
+   "fi": "kielitiede",
+   "vi": "ngôn ngữ học",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-002",
+   "fi": "kielenkäyttö",
+   "vi": "cách sử dụng ngôn ngữ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-003",
+   "fi": "murre",
+   "vi": "phương ngữ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-004",
+   "fi": "slangi",
+   "vi": "tiếng lóng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-005",
+   "fi": "sanonta",
+   "vi": "thành ngữ, cách diễn đạt",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-006",
+   "fi": "sananlasku",
+   "vi": "tục ngữ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-007",
+   "fi": "vertauskuva",
+   "vi": "phép ẩn dụ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-008",
+   "fi": "vertaus",
+   "vi": "phép so sánh, ví von",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-009",
+   "fi": "kielikuva",
+   "vi": "hình ảnh tu từ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-010",
+   "fi": "tyyli",
+   "vi": "phong cách",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-011",
+   "fi": "sävy",
+   "vi": "sắc thái, âm điệu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-012",
+   "fi": "vivahde",
+   "vi": "sắc thái tinh tế",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-013",
+   "fi": "vivahteikas",
+   "vi": "giàu sắc thái",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-014",
+   "fi": "kieliopillinen",
+   "vi": "thuộc ngữ pháp",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-015",
+   "fi": "taivutus",
+   "vi": "sự biến cách, chia từ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-016",
+   "fi": "taivuttaa",
+   "vi": "chia (từ), uốn cong",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-017",
+   "fi": "sijamuoto",
+   "vi": "cách (ngữ pháp)",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-019",
+   "fi": "monikko",
+   "vi": "số nhiều",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-020",
+   "fi": "verbi",
+   "vi": "động từ (ngữ pháp)",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-021",
+   "fi": "substantiivi",
+   "vi": "danh từ (ngữ pháp)",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-022",
+   "fi": "adjektiivi",
+   "vi": "tính từ (ngữ pháp)",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-023",
+   "fi": "adverbi",
+   "vi": "trạng từ (ngữ pháp)",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-024",
+   "fi": "pronomini",
+   "vi": "đại từ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-025",
+   "fi": "partikkeli",
+   "vi": "tiểu từ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-027",
+   "fi": "johdin",
+   "vi": "hậu tố phái sinh",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-028",
+   "fi": "yhdyssana",
+   "vi": "từ ghép",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-029",
+   "fi": "lyhenne",
+   "vi": "từ viết tắt",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-030",
+   "fi": "lyhentää",
+   "vi": "rút ngắn",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-031",
+   "fi": "virke",
+   "vi": "câu (trong văn bản)",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-032",
+   "fi": "lausuma",
+   "vi": "lời phát biểu",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-033",
+   "fi": "kappale",
+   "vi": "đoạn văn; bản nhạc; cái",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-034",
+   "fi": "luku",
+   "vi": "chương; con số",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-035",
+   "fi": "sivu",
+   "vi": "trang; bên",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-036",
+   "fi": "rivi",
+   "vi": "dòng, hàng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-037",
+   "fi": "sarake",
+   "vi": "cột",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-038",
+   "fi": "välimerkki",
+   "vi": "dấu câu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-039",
+   "fi": "pilkku",
+   "vi": "dấu phẩy",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-040",
+   "fi": "piste",
+   "vi": "dấu chấm; điểm",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-041",
+   "fi": "kaksoispiste",
+   "vi": "dấu hai chấm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-042",
+   "fi": "lainausmerkit",
+   "vi": "dấu ngoặc kép",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-043",
+   "fi": "sulut",
+   "vi": "dấu ngoặc đơn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-044",
+   "fi": "kysymysmerkki",
+   "vi": "dấu hỏi",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-045",
+   "fi": "huutomerkki",
+   "vi": "dấu chấm than",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-046",
+   "fi": "oikeinkirjoitus",
+   "vi": "chính tả",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-047",
+   "fi": "kirjoitusvirhe",
+   "vi": "lỗi chính tả",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-048",
+   "fi": "kielenhuolto",
+   "vi": "việc chuẩn hóa ngôn ngữ",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-049",
+   "fi": "yleiskieli",
+   "vi": "ngôn ngữ chuẩn",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-050",
+   "fi": "puhekieli",
+   "vi": "khẩu ngữ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-051",
+   "fi": "kirjakieli",
+   "vi": "ngôn ngữ viết",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-052",
+   "fi": "murteellinen",
+   "vi": "thuộc phương ngữ",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-053",
+   "fi": "äidinkielinen",
+   "vi": "có tiếng mẹ đẻ là; bản ngữ",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-054",
+   "fi": "kaksikielinen",
+   "vi": "song ngữ",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-055",
+   "fi": "monikielinen",
+   "vi": "đa ngôn ngữ",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-056",
+   "fi": "kielikylpy",
+   "vi": "phương pháp nhúng ngôn ngữ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-057",
+   "fi": "kielikurssi",
+   "vi": "khóa học ngôn ngữ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-058",
+   "fi": "kielikoe",
+   "vi": "bài thi ngôn ngữ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-059",
+   "fi": "ääntää",
+   "vi": "phát âm",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-060",
+   "fi": "rytmi",
+   "vi": "nhịp điệu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-061",
+   "fi": "intonaatio",
+   "vi": "ngữ điệu",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-062",
+   "fi": "sointi",
+   "vi": "âm sắc",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-063",
+   "fi": "vokaali",
+   "vi": "nguyên âm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-064",
+   "fi": "konsonantti",
+   "vi": "phụ âm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-065",
+   "fi": "äänne",
+   "vi": "âm vị, âm tố",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-066",
+   "fi": "astevaihtelu",
+   "vi": "sự luân phiên phụ âm (Phần Lan)",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-067",
+   "fi": "vokaalisointu",
+   "vi": "hòa âm nguyên âm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-068",
+   "fi": "pääte",
+   "vi": "đuôi, hậu tố cuối từ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-069",
+   "fi": "vartalo",
+   "vi": "thân từ; thân hình",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-070",
+   "fi": "kantasana",
+   "vi": "từ gốc",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "linguistics"
+  },
+  {
+   "id": "c2b-071",
+   "fi": "diagnoosi",
+   "vi": "chẩn đoán",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-072",
+   "fi": "diagnosoida",
+   "vi": "chẩn đoán",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-073",
+   "fi": "oireyhtymä",
+   "vi": "hội chứng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-074",
+   "fi": "krooninen",
+   "vi": "mãn tính",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-075",
+   "fi": "akuutti",
+   "vi": "cấp tính",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-076",
+   "fi": "tarttuva",
+   "vi": "lây nhiễm",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-077",
+   "fi": "tartunta",
+   "vi": "sự lây nhiễm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-078",
+   "fi": "epidemia",
+   "vi": "dịch bệnh",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-079",
+   "fi": "pandemia",
+   "vi": "đại dịch",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-080",
+   "fi": "eristys",
+   "vi": "sự cách ly; cách nhiệt",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-081",
+   "fi": "karanteeni",
+   "vi": "kiểm dịch",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-082",
+   "fi": "immuunijärjestelmä",
+   "vi": "hệ miễn dịch",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-083",
+   "fi": "vastustuskyky",
+   "vi": "sức đề kháng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-084",
+   "fi": "vasta-aine",
+   "vi": "kháng thể",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-085",
+   "fi": "antibiootti",
+   "vi": "kháng sinh",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-086",
+   "fi": "kipulääke",
+   "vi": "thuốc giảm đau",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-087",
+   "fi": "lääkitys",
+   "vi": "việc dùng thuốc, thuốc men",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-088",
+   "fi": "annos",
+   "vi": "liều; phần ăn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-089",
+   "fi": "haittavaikutus",
+   "vi": "tác dụng phụ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-090",
+   "fi": "vasta-aihe",
+   "vi": "chống chỉ định",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-091",
+   "fi": "yliherkkyys",
+   "vi": "sự quá mẫn",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-092",
+   "fi": "ihottuma",
+   "vi": "phát ban",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-093",
+   "fi": "kutina",
+   "vi": "sự ngứa",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-094",
+   "fi": "turvotus",
+   "vi": "chỗ sưng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-095",
+   "fi": "tulehtua",
+   "vi": "bị viêm",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-096",
+   "fi": "parantua",
+   "vi": "lành lại, khỏi bệnh",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-097",
+   "fi": "paraneminen",
+   "vi": "sự lành bệnh",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-098",
+   "fi": "toipumisaika",
+   "vi": "thời gian hồi phục",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-099",
+   "fi": "kuntoutua",
+   "vi": "phục hồi chức năng",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-100",
+   "fi": "fysioterapeutti",
+   "vi": "nhà vật lý trị liệu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-101",
+   "fi": "fysioterapia",
+   "vi": "vật lý trị liệu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-102",
+   "fi": "röntgen",
+   "vi": "chụp X-quang",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-103",
+   "fi": "ultraääni",
+   "vi": "siêu âm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-104",
+   "fi": "verikoe",
+   "vi": "xét nghiệm máu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-105",
+   "fi": "verenkierto",
+   "vi": "tuần hoàn máu",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-106",
+   "fi": "valtimo",
+   "vi": "động mạch",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-107",
+   "fi": "laskimo",
+   "vi": "tĩnh mạch",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-108",
+   "fi": "sydänkohtaus",
+   "vi": "cơn nhồi máu cơ tim",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-109",
+   "fi": "aivohalvaus",
+   "vi": "đột quỵ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-110",
+   "fi": "aivot",
+   "vi": "bộ não",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-111",
+   "fi": "keuhkot",
+   "vi": "phổi",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-112",
+   "fi": "maksa",
+   "vi": "gan",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-113",
+   "fi": "munuainen",
+   "vi": "thận",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-114",
+   "fi": "haima",
+   "vi": "tuyến tụy",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-115",
+   "fi": "suolisto",
+   "vi": "ruột",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-116",
+   "fi": "mahalaukku",
+   "vi": "dạ dày",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-117",
+   "fi": "nivel",
+   "vi": "khớp",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-118",
+   "fi": "lihas",
+   "vi": "cơ bắp",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-119",
+   "fi": "jänne",
+   "vi": "gân",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-120",
+   "fi": "nikama",
+   "vi": "đốt sống",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-121",
+   "fi": "selkäranka",
+   "vi": "cột sống",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-122",
+   "fi": "kallo",
+   "vi": "hộp sọ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-123",
+   "fi": "kylkiluu",
+   "vi": "xương sườn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-124",
+   "fi": "hermo",
+   "vi": "dây thần kinh",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-125",
+   "fi": "hermosto",
+   "vi": "hệ thần kinh",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-126",
+   "fi": "aistit",
+   "vi": "các giác quan",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-127",
+   "fi": "näkö",
+   "vi": "thị giác",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-128",
+   "fi": "kuulo",
+   "vi": "thính giác",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-129",
+   "fi": "hajuaisti",
+   "vi": "khứu giác",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-130",
+   "fi": "makuaisti",
+   "vi": "vị giác",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-131",
+   "fi": "tuntoaisti",
+   "vi": "xúc giác",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-132",
+   "fi": "kuuro",
+   "vi": "điếc",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-133",
+   "fi": "sokea",
+   "vi": "mù",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-134",
+   "fi": "vammainen",
+   "vi": "khuyết tật",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-135",
+   "fi": "vamma",
+   "vi": "khuyết tật; thương tích",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-136",
+   "fi": "esteetön",
+   "vi": "không có rào cản",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-137",
+   "fi": "apuväline",
+   "vi": "dụng cụ hỗ trợ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-138",
+   "fi": "pyörätuoli",
+   "vi": "xe lăn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-139",
+   "fi": "kävelykeppi",
+   "vi": "gậy đi bộ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-140",
+   "fi": "hoivata",
+   "vi": "chăm nom",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-141",
+   "fi": "hoiva",
+   "vi": "sự chăm nom",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-142",
+   "fi": "omaishoitaja",
+   "vi": "người chăm sóc người thân",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-143",
+   "fi": "saattohoito",
+   "vi": "chăm sóc cuối đời",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-144",
+   "fi": "elvytys",
+   "vi": "việc hồi sức",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-145",
+   "fi": "hengitys",
+   "vi": "hơi thở",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-146",
+   "fi": "hengittää",
+   "vi": "thở",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-147",
+   "fi": "pulssi",
+   "vi": "mạch đập",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-148",
+   "fi": "ruumiinlämpö",
+   "vi": "thân nhiệt",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-149",
+   "fi": "ruumiillinen",
+   "vi": "thuộc cơ thể",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "c2b-150",
+   "fi": "säveltäjä",
+   "vi": "nhà soạn nhạc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-151",
+   "fi": "säveltää",
+   "vi": "sáng tác nhạc",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-152",
+   "fi": "sävel",
+   "vi": "giai điệu, nốt nhạc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-153",
+   "fi": "sanoitus",
+   "vi": "lời bài hát",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-154",
+   "fi": "sanoittaja",
+   "vi": "người viết lời",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-155",
+   "fi": "orkesteri",
+   "vi": "dàn nhạc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-156",
+   "fi": "kuoro",
+   "vi": "ca đoàn, hợp xướng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-157",
+   "fi": "laulaja",
+   "vi": "ca sĩ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-159",
+   "fi": "soitin",
+   "vi": "nhạc cụ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-160",
+   "fi": "kitara",
+   "vi": "đàn guitar",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-161",
+   "fi": "piano",
+   "vi": "đàn piano",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-162",
+   "fi": "viulu",
+   "vi": "đàn vĩ cầm",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-163",
+   "fi": "rumpu",
+   "vi": "cái trống",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-164",
+   "fi": "huilu",
+   "vi": "cây sáo",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-165",
+   "fi": "harmonikka",
+   "vi": "đàn accordion",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-166",
+   "fi": "kantele",
+   "vi": "đàn kantele",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-167",
+   "fi": "urut",
+   "vi": "đàn organ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-168",
+   "fi": "musiikkikappale",
+   "vi": "bản nhạc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-169",
+   "fi": "levy",
+   "vi": "đĩa nhạc; tấm",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-170",
+   "fi": "albumi",
+   "vi": "album",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-171",
+   "fi": "esiintyjä",
+   "vi": "người biểu diễn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-172",
+   "fi": "yleisö",
+   "vi": "khán giả, công chúng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-173",
+   "fi": "lava",
+   "vi": "sân khấu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-174",
+   "fi": "verho",
+   "vi": "tấm màn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-175",
+   "fi": "ohjaaja",
+   "vi": "đạo diễn, người hướng dẫn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-176",
+   "fi": "käsikirjoittaja",
+   "vi": "biên kịch",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-177",
+   "fi": "tuottaja",
+   "vi": "nhà sản xuất",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-178",
+   "fi": "elokuvafestivaali",
+   "vi": "liên hoan phim",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-179",
+   "fi": "dokumentti",
+   "vi": "phim tài liệu, hồ sơ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-180",
+   "fi": "animaatio",
+   "vi": "phim hoạt hình",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-181",
+   "fi": "komedia",
+   "vi": "hài kịch",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-182",
+   "fi": "tragedia",
+   "vi": "bi kịch",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-183",
+   "fi": "jännitys",
+   "vi": "sự hồi hộp, căng thẳng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-184",
+   "fi": "trilleri",
+   "vi": "phim ly kỳ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-185",
+   "fi": "kauhu",
+   "vi": "nỗi kinh hoàng; kinh dị",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-186",
+   "fi": "rakkaustarina",
+   "vi": "chuyện tình",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-187",
+   "fi": "päähenkilö",
+   "vi": "nhân vật chính",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-188",
+   "fi": "sivuhenkilö",
+   "vi": "nhân vật phụ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-189",
+   "fi": "juoni",
+   "vi": "cốt truyện",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-190",
+   "fi": "kertoja",
+   "vi": "người kể chuyện",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-191",
+   "fi": "kerronta",
+   "vi": "lối kể chuyện",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-192",
+   "fi": "tunnelma",
+   "vi": "bầu không khí",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-193",
+   "fi": "teema",
+   "vi": "chủ đề (của tác phẩm)",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-194",
+   "fi": "symboli",
+   "vi": "biểu tượng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-195",
+   "fi": "kirjallisuuskritiikki",
+   "vi": "phê bình văn học",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-196",
+   "fi": "kriitikko",
+   "vi": "nhà phê bình",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-197",
+   "fi": "arvostelu",
+   "vi": "bài phê bình, việc chấm điểm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-198",
+   "fi": "kuvataide",
+   "vi": "mỹ thuật",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-199",
+   "fi": "maalaus",
+   "vi": "bức tranh",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-200",
+   "fi": "maalata",
+   "vi": "vẽ tranh, sơn",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-201",
+   "fi": "piirros",
+   "vi": "bức vẽ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-202",
+   "fi": "piirtää",
+   "vi": "vẽ (nét)",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-203",
+   "fi": "veistos",
+   "vi": "tác phẩm điêu khắc",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-204",
+   "fi": "taidemuseo",
+   "vi": "bảo tàng nghệ thuật",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-205",
+   "fi": "galleria",
+   "vi": "phòng tranh",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-206",
+   "fi": "valokuvaaja",
+   "vi": "nhiếp ảnh gia",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-207",
+   "fi": "valokuvata",
+   "vi": "chụp ảnh",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-208",
+   "fi": "arkkitehti",
+   "vi": "kiến trúc sư",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-209",
+   "fi": "arkkitehtuuri",
+   "vi": "kiến trúc",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-210",
+   "fi": "muotoilu",
+   "vi": "thiết kế (tạo hình)",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-211",
+   "fi": "muotoilija",
+   "vi": "nhà thiết kế",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-212",
+   "fi": "käsityö",
+   "vi": "đồ thủ công, nghề thủ công",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-213",
+   "fi": "käsityöläinen",
+   "vi": "thợ thủ công",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-214",
+   "fi": "perinnekäsityö",
+   "vi": "thủ công truyền thống",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "arts"
+  },
+  {
+   "id": "c2b-215",
+   "fi": "köyhyysraja",
+   "vi": "ngưỡng nghèo",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-216",
+   "fi": "syrjäytyminen",
+   "vi": "sự bị gạt ra lề xã hội",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-217",
+   "fi": "syrjäytyä",
+   "vi": "bị gạt ra lề xã hội",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-218",
+   "fi": "syrjäytynyt",
+   "vi": "bị gạt ra lề xã hội",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-219",
+   "fi": "päihdeongelma",
+   "vi": "vấn đề nghiện chất",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-220",
+   "fi": "huumeet",
+   "vi": "ma túy",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-221",
+   "fi": "huumeriippuvuus",
+   "vi": "nghiện ma túy",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-222",
+   "fi": "peliriippuvuus",
+   "vi": "nghiện cờ bạc",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-223",
+   "fi": "uhkapeli",
+   "vi": "cờ bạc",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-224",
+   "fi": "kodittomuus",
+   "vi": "tình trạng vô gia cư",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-225",
+   "fi": "asunnoton",
+   "vi": "không có nhà ở; người vô gia cư",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-226",
+   "fi": "mielenterveysongelma",
+   "vi": "vấn đề sức khỏe tâm thần",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-227",
+   "fi": "ikäsyrjintä",
+   "vi": "phân biệt đối xử theo tuổi",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-228",
+   "fi": "sukupuolten tasa-arvo",
+   "vi": "bình đẳng giới",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-229",
+   "fi": "tasa-arvoinen",
+   "vi": "bình đẳng",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-230",
+   "fi": "palkkaero",
+   "vi": "chênh lệch lương",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-231",
+   "fi": "vanhemmuus",
+   "vi": "vai trò làm cha mẹ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-232",
+   "fi": "perhevapaa",
+   "vi": "nghỉ phép gia đình",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-233",
+   "fi": "huoltajuus",
+   "vi": "quyền giám hộ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-234",
+   "fi": "lastensuojelu",
+   "vi": "bảo vệ trẻ em",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-235",
+   "fi": "sijaishuolto",
+   "vi": "chăm sóc thay thế (nuôi dưỡng)",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-236",
+   "fi": "huostaanotto",
+   "vi": "việc nhà nước nhận chăm sóc trẻ",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-237",
+   "fi": "adoptio",
+   "vi": "việc nhận con nuôi",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-238",
+   "fi": "adoptoida",
+   "vi": "nhận nuôi",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-239",
+   "fi": "hedelmöityshoito",
+   "vi": "điều trị hiếm muộn",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-240",
+   "fi": "perhesuunnittelu",
+   "vi": "kế hoạch hóa gia đình",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-241",
+   "fi": "ehkäisy",
+   "vi": "việc phòng ngừa, tránh thai",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-242",
+   "fi": "abortti",
+   "vi": "phá thai",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-243",
+   "fi": "syntyvyys",
+   "vi": "tỷ lệ sinh",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-244",
+   "fi": "kuolleisuus",
+   "vi": "tỷ lệ tử vong",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-245",
+   "fi": "elinikä",
+   "vi": "tuổi thọ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-246",
+   "fi": "huoltosuhde",
+   "vi": "tỷ lệ phụ thuộc",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-247",
+   "fi": "väestönkasvu",
+   "vi": "sự tăng dân số",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-248",
+   "fi": "kaupungistuminen",
+   "vi": "quá trình đô thị hóa",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-249",
+   "fi": "maaltamuutto",
+   "vi": "việc di cư từ nông thôn ra thành thị",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-250",
+   "fi": "muuttoliike",
+   "vi": "làn sóng di cư",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-251",
+   "fi": "työperäinen maahanmuutto",
+   "vi": "nhập cư vì lao động",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-252",
+   "fi": "perheenyhdistäminen",
+   "vi": "đoàn tụ gia đình",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-253",
+   "fi": "kotouttaminen",
+   "vi": "việc hỗ trợ hội nhập",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-254",
+   "fi": "kotoutumiskoulutus",
+   "vi": "khóa đào tạo hội nhập",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-255",
+   "fi": "kansalaisuushakemus",
+   "vi": "đơn xin quốc tịch",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "c2b-256",
+   "fi": "kaksoiskansalaisuus",
+   "vi": "song tịch",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  }
+ ]
+}

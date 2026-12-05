@@ -1,0 +1,2094 @@
+{
+ "pack": "yki-trung-cap",
+ "description": "Từ vựng theo các tình huống đời sống thường gặp trong YKI mức trung cấp. Do AI soạn, không phải danh sách chính thức; cần rà soát.",
+ "words": [
+  {
+   "id": "yki-001",
+   "fi": "lääkäri",
+   "vi": "bác sĩ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "health"
+  },
+  {
+   "id": "yki-002",
+   "fi": "sairaala",
+   "vi": "bệnh viện",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "health"
+  },
+  {
+   "id": "yki-003",
+   "fi": "terveyskeskus",
+   "vi": "trạm y tế",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "health"
+  },
+  {
+   "id": "yki-004",
+   "fi": "apteekki",
+   "vi": "hiệu thuốc",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "health"
+  },
+  {
+   "id": "yki-005",
+   "fi": "hammaslääkäri",
+   "vi": "nha sĩ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "health"
+  },
+  {
+   "id": "yki-006",
+   "fi": "lääke",
+   "vi": "thuốc",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "health"
+  },
+  {
+   "id": "yki-007",
+   "fi": "resepti",
+   "vi": "đơn thuốc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "yki-008",
+   "fi": "kipu",
+   "vi": "cơn đau",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "yki-009",
+   "fi": "kuume",
+   "vi": "sốt",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "health"
+  },
+  {
+   "id": "yki-010",
+   "fi": "yskä",
+   "vi": "ho",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "yki-011",
+   "fi": "flunssa",
+   "vi": "cảm cúm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "yki-012",
+   "fi": "päänsärky",
+   "vi": "đau đầu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "yki-013",
+   "fi": "vatsakipu",
+   "vi": "đau bụng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "yki-014",
+   "fi": "allergia",
+   "vi": "dị ứng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "yki-015",
+   "fi": "sairas",
+   "vi": "ốm, bệnh",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "health"
+  },
+  {
+   "id": "yki-016",
+   "fi": "terve",
+   "vi": "khỏe mạnh",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "health"
+  },
+  {
+   "id": "yki-017",
+   "fi": "ajanvaraus",
+   "vi": "việc đặt lịch hẹn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "yki-018",
+   "fi": "sairausloma",
+   "vi": "nghỉ ốm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "yki-019",
+   "fi": "oire",
+   "vi": "triệu chứng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "yki-020",
+   "fi": "hoito",
+   "vi": "điều trị, chăm sóc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "yki-021",
+   "fi": "vakuutus",
+   "vi": "bảo hiểm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "yki-022",
+   "fi": "ensiapu",
+   "vi": "sơ cứu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "yki-023",
+   "fi": "päivystys",
+   "vi": "cấp cứu, trực",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "yki-024",
+   "fi": "rokote",
+   "vi": "vắc-xin",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "yki-025",
+   "fi": "virasto",
+   "vi": "cơ quan, văn phòng nhà nước",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-026",
+   "fi": "lomake",
+   "vi": "mẫu đơn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-027",
+   "fi": "hakemus",
+   "vi": "đơn xin",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-028",
+   "fi": "hakea",
+   "vi": "nộp đơn, xin",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-029",
+   "fi": "päätös",
+   "vi": "quyết định (của cơ quan)",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-030",
+   "fi": "lupa",
+   "vi": "giấy phép",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-031",
+   "fi": "oleskelulupa",
+   "vi": "giấy phép cư trú",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-032",
+   "fi": "kansalaisuus",
+   "vi": "quốc tịch",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-033",
+   "fi": "Kela",
+   "vi": "Cơ quan Bảo hiểm Xã hội Phần Lan",
+   "pos": "danh từ riêng",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-034",
+   "fi": "vero",
+   "vi": "thuế",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-035",
+   "fi": "henkilötunnus",
+   "vi": "mã số cá nhân",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-036",
+   "fi": "osoite",
+   "vi": "địa chỉ",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-037",
+   "fi": "puhelinnumero",
+   "vi": "số điện thoại",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-038",
+   "fi": "allekirjoitus",
+   "vi": "chữ ký",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-039",
+   "fi": "allekirjoittaa",
+   "vi": "ký tên",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-040",
+   "fi": "todistus",
+   "vi": "giấy chứng nhận",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-041",
+   "fi": "työttömyys",
+   "vi": "thất nghiệp",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-042",
+   "fi": "tuki",
+   "vi": "trợ cấp, sự hỗ trợ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-043",
+   "fi": "maksu",
+   "vi": "khoản thanh toán",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-044",
+   "fi": "lasku",
+   "vi": "hóa đơn",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-045",
+   "fi": "neuvonta",
+   "vi": "tư vấn, hướng dẫn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-046",
+   "fi": "palvelu",
+   "vi": "dịch vụ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-047",
+   "fi": "asiakas",
+   "vi": "khách hàng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-048",
+   "fi": "virkailija",
+   "vi": "nhân viên cơ quan",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "authorities"
+  },
+  {
+   "id": "yki-049",
+   "fi": "työpaikka",
+   "vi": "nơi làm việc",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "work"
+  },
+  {
+   "id": "yki-050",
+   "fi": "työntekijä",
+   "vi": "người lao động",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "yki-051",
+   "fi": "työnantaja",
+   "vi": "người sử dụng lao động",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "yki-052",
+   "fi": "palkka",
+   "vi": "tiền lương",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "work"
+  },
+  {
+   "id": "yki-053",
+   "fi": "työsopimus",
+   "vi": "hợp đồng lao động",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "yki-054",
+   "fi": "haastattelu",
+   "vi": "buổi phỏng vấn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "yki-055",
+   "fi": "ammatti",
+   "vi": "nghề nghiệp",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "work"
+  },
+  {
+   "id": "yki-056",
+   "fi": "vuoro",
+   "vi": "ca làm việc, lượt",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "yki-057",
+   "fi": "loma",
+   "vi": "kỳ nghỉ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "work"
+  },
+  {
+   "id": "yki-058",
+   "fi": "kokous",
+   "vi": "cuộc họp",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "yki-059",
+   "fi": "esimies",
+   "vi": "cấp trên, quản lý",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "yki-060",
+   "fi": "työkaveri",
+   "vi": "đồng nghiệp",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "work"
+  },
+  {
+   "id": "yki-061",
+   "fi": "tehtävä",
+   "vi": "nhiệm vụ, bài tập",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "yki-062",
+   "fi": "työskennellä",
+   "vi": "làm việc",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "yki-063",
+   "fi": "ansaita",
+   "vi": "kiếm được",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "yki-064",
+   "fi": "irtisanoa",
+   "vi": "chấm dứt hợp đồng, cho nghỉ việc",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "yki-065",
+   "fi": "osa-aikainen",
+   "vi": "bán thời gian",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "yki-066",
+   "fi": "kokopäiväinen",
+   "vi": "toàn thời gian",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "yki-067",
+   "fi": "harjoittelu",
+   "vi": "thực tập",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "yki-068",
+   "fi": "asunto",
+   "vi": "căn hộ, chỗ ở",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "yki-069",
+   "fi": "vuokra",
+   "vi": "tiền thuê nhà",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "yki-070",
+   "fi": "vuokranantaja",
+   "vi": "chủ nhà",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "home"
+  },
+  {
+   "id": "yki-071",
+   "fi": "vuokralainen",
+   "vi": "người thuê nhà",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "home"
+  },
+  {
+   "id": "yki-072",
+   "fi": "naapuri",
+   "vi": "hàng xóm",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "yki-073",
+   "fi": "huone",
+   "vi": "phòng",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "home"
+  },
+  {
+   "id": "yki-074",
+   "fi": "keittiö",
+   "vi": "nhà bếp",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "home"
+  },
+  {
+   "id": "yki-075",
+   "fi": "kylpyhuone",
+   "vi": "phòng tắm",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "yki-076",
+   "fi": "sähkö",
+   "vi": "điện",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "yki-077",
+   "fi": "lämmitys",
+   "vi": "sưởi ấm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "home"
+  },
+  {
+   "id": "yki-078",
+   "fi": "muuttaa",
+   "vi": "chuyển nhà; thay đổi",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "home"
+  },
+  {
+   "id": "yki-079",
+   "fi": "avain",
+   "vi": "chìa khóa",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "yki-080",
+   "fi": "kerros",
+   "vi": "tầng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "yki-081",
+   "fi": "hissi",
+   "vi": "thang máy",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "home"
+  },
+  {
+   "id": "yki-082",
+   "fi": "pyykki",
+   "vi": "đồ giặt",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "home"
+  },
+  {
+   "id": "yki-083",
+   "fi": "siivota",
+   "vi": "dọn dẹp",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "yki-084",
+   "fi": "remontti",
+   "vi": "việc sửa chữa nhà",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "home"
+  },
+  {
+   "id": "yki-085",
+   "fi": "isännöitsijä",
+   "vi": "người quản lý tòa nhà",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "home"
+  },
+  {
+   "id": "yki-086",
+   "fi": "hinta",
+   "vi": "giá",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "shopping"
+  },
+  {
+   "id": "yki-087",
+   "fi": "halpa",
+   "vi": "rẻ",
+   "pos": "tính từ",
+   "level": "A1",
+   "topic": "shopping"
+  },
+  {
+   "id": "yki-088",
+   "fi": "kallis",
+   "vi": "đắt",
+   "pos": "tính từ",
+   "level": "A1",
+   "topic": "shopping"
+  },
+  {
+   "id": "yki-089",
+   "fi": "alennus",
+   "vi": "giảm giá",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "shopping"
+  },
+  {
+   "id": "yki-090",
+   "fi": "kuitti",
+   "vi": "biên lai",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "shopping"
+  },
+  {
+   "id": "yki-091",
+   "fi": "maksaa",
+   "vi": "trả tiền; có giá",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "shopping"
+  },
+  {
+   "id": "yki-092",
+   "fi": "käteinen",
+   "vi": "tiền mặt",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "shopping"
+  },
+  {
+   "id": "yki-093",
+   "fi": "pankkikortti",
+   "vi": "thẻ ngân hàng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "shopping"
+  },
+  {
+   "id": "yki-094",
+   "fi": "palauttaa",
+   "vi": "trả lại",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "shopping"
+  },
+  {
+   "id": "yki-095",
+   "fi": "tuote",
+   "vi": "sản phẩm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "shopping"
+  },
+  {
+   "id": "yki-096",
+   "fi": "tarjous",
+   "vi": "ưu đãi",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "shopping"
+  },
+  {
+   "id": "yki-097",
+   "fi": "kassa",
+   "vi": "quầy thu ngân",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "shopping"
+  },
+  {
+   "id": "yki-098",
+   "fi": "koko",
+   "vi": "kích cỡ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "shopping"
+  },
+  {
+   "id": "yki-099",
+   "fi": "ostaa",
+   "vi": "mua",
+   "pos": "động từ",
+   "level": "A1",
+   "topic": "shopping"
+  },
+  {
+   "id": "yki-100",
+   "fi": "myydä",
+   "vi": "bán",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "shopping"
+  },
+  {
+   "id": "yki-101",
+   "fi": "pankki",
+   "vi": "ngân hàng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "shopping"
+  },
+  {
+   "id": "yki-102",
+   "fi": "tili",
+   "vi": "tài khoản",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "shopping"
+  },
+  {
+   "id": "yki-103",
+   "fi": "laina",
+   "vi": "khoản vay",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "shopping"
+  },
+  {
+   "id": "yki-104",
+   "fi": "säästää",
+   "vi": "tiết kiệm",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "shopping"
+  },
+  {
+   "id": "yki-105",
+   "fi": "bussi",
+   "vi": "xe buýt",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "transport"
+  },
+  {
+   "id": "yki-106",
+   "fi": "juna",
+   "vi": "tàu hỏa",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "transport"
+  },
+  {
+   "id": "yki-107",
+   "fi": "pysäkki",
+   "vi": "trạm dừng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "transport"
+  },
+  {
+   "id": "yki-108",
+   "fi": "lippu",
+   "vi": "vé",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "transport"
+  },
+  {
+   "id": "yki-109",
+   "fi": "aikataulu",
+   "vi": "lịch trình, thời gian biểu",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "transport"
+  },
+  {
+   "id": "yki-110",
+   "fi": "asema",
+   "vi": "nhà ga",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "transport"
+  },
+  {
+   "id": "yki-111",
+   "fi": "lentokenttä",
+   "vi": "sân bay",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "transport"
+  },
+  {
+   "id": "yki-112",
+   "fi": "myöhässä",
+   "vi": "bị trễ",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "transport"
+  },
+  {
+   "id": "yki-113",
+   "fi": "lähteä",
+   "vi": "rời đi, xuất phát",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "transport"
+  },
+  {
+   "id": "yki-114",
+   "fi": "saapua",
+   "vi": "đến nơi",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "transport"
+  },
+  {
+   "id": "yki-115",
+   "fi": "vaihtaa",
+   "vi": "đổi, chuyển",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "transport"
+  },
+  {
+   "id": "yki-116",
+   "fi": "liikenne",
+   "vi": "giao thông",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "transport"
+  },
+  {
+   "id": "yki-117",
+   "fi": "pyörä",
+   "vi": "xe đạp",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "transport"
+  },
+  {
+   "id": "yki-118",
+   "fi": "auto",
+   "vi": "ô tô",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "transport"
+  },
+  {
+   "id": "yki-119",
+   "fi": "ajokortti",
+   "vi": "bằng lái xe",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "transport"
+  },
+  {
+   "id": "yki-120",
+   "fi": "risteys",
+   "vi": "ngã tư",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "transport"
+  },
+  {
+   "id": "yki-121",
+   "fi": "kartta",
+   "vi": "bản đồ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "transport"
+  },
+  {
+   "id": "yki-122",
+   "fi": "tie",
+   "vi": "con đường",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "transport"
+  },
+  {
+   "id": "yki-123",
+   "fi": "reitti",
+   "vi": "tuyến đường",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "transport"
+  },
+  {
+   "id": "yki-124",
+   "fi": "oppia",
+   "vi": "học được",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "yki-125",
+   "fi": "opiskella",
+   "vi": "học, theo học",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "yki-126",
+   "fi": "kurssi",
+   "vi": "khóa học",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "yki-127",
+   "fi": "opettaja",
+   "vi": "giáo viên",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "education"
+  },
+  {
+   "id": "yki-128",
+   "fi": "oppilas",
+   "vi": "học sinh",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "yki-129",
+   "fi": "tentti",
+   "vi": "bài thi",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "yki-130",
+   "fi": "koe",
+   "vi": "bài kiểm tra",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "yki-131",
+   "fi": "kieli",
+   "vi": "ngôn ngữ",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "education"
+  },
+  {
+   "id": "yki-132",
+   "fi": "sana",
+   "vi": "từ",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "education"
+  },
+  {
+   "id": "yki-133",
+   "fi": "lause",
+   "vi": "câu",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "yki-134",
+   "fi": "kirjoittaa",
+   "vi": "viết",
+   "pos": "động từ",
+   "level": "A1",
+   "topic": "education"
+  },
+  {
+   "id": "yki-135",
+   "fi": "lukea",
+   "vi": "đọc",
+   "pos": "động từ",
+   "level": "A1",
+   "topic": "education"
+  },
+  {
+   "id": "yki-136",
+   "fi": "kuunnella",
+   "vi": "nghe",
+   "pos": "động từ",
+   "level": "A1",
+   "topic": "education"
+  },
+  {
+   "id": "yki-137",
+   "fi": "puhua",
+   "vi": "nói",
+   "pos": "động từ",
+   "level": "A1",
+   "topic": "education"
+  },
+  {
+   "id": "yki-138",
+   "fi": "ymmärtää",
+   "vi": "hiểu",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "yki-139",
+   "fi": "harjoitella",
+   "vi": "luyện tập",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "yki-140",
+   "fi": "virhe",
+   "vi": "lỗi",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "yki-141",
+   "fi": "oikein",
+   "vi": "đúng",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "yki-142",
+   "fi": "väärin",
+   "vi": "sai",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "yki-143",
+   "fi": "tutkinto",
+   "vi": "bằng cấp",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "yki-144",
+   "fi": "yliopisto",
+   "vi": "đại học",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "yki-145",
+   "fi": "koulutus",
+   "vi": "giáo dục, đào tạo",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "yki-146",
+   "fi": "ruoka",
+   "vi": "thức ăn",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "food"
+  },
+  {
+   "id": "yki-147",
+   "fi": "ateria",
+   "vi": "bữa ăn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "food"
+  },
+  {
+   "id": "yki-148",
+   "fi": "kala",
+   "vi": "cá",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "food"
+  },
+  {
+   "id": "yki-149",
+   "fi": "liha",
+   "vi": "thịt",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "food"
+  },
+  {
+   "id": "yki-150",
+   "fi": "maito",
+   "vi": "sữa",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "food"
+  },
+  {
+   "id": "yki-151",
+   "fi": "leipä",
+   "vi": "bánh mì",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "food"
+  },
+  {
+   "id": "yki-152",
+   "fi": "kahvi",
+   "vi": "cà phê",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "food"
+  },
+  {
+   "id": "yki-153",
+   "fi": "juusto",
+   "vi": "phô mai",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "food"
+  },
+  {
+   "id": "yki-154",
+   "fi": "omena",
+   "vi": "quả táo",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "food"
+  },
+  {
+   "id": "yki-155",
+   "fi": "kasvis",
+   "vi": "rau củ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "yki-156",
+   "fi": "ravintola",
+   "vi": "nhà hàng",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "food"
+  },
+  {
+   "id": "yki-157",
+   "fi": "tilata",
+   "vi": "gọi món, đặt hàng",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "yki-158",
+   "fi": "nälkä",
+   "vi": "cơn đói",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "yki-159",
+   "fi": "harrastus",
+   "vi": "sở thích",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "yki-160",
+   "fi": "liikunta",
+   "vi": "thể dục thể thao",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "yki-161",
+   "fi": "elokuva",
+   "vi": "phim",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "freetime"
+  },
+  {
+   "id": "yki-162",
+   "fi": "musiikki",
+   "vi": "âm nhạc",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "freetime"
+  },
+  {
+   "id": "yki-163",
+   "fi": "kirjasto",
+   "vi": "thư viện",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "yki-164",
+   "fi": "juhla",
+   "vi": "bữa tiệc, lễ hội",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "yki-165",
+   "fi": "tapahtuma",
+   "vi": "sự kiện",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "yki-166",
+   "fi": "matkustaa",
+   "vi": "đi du lịch",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "yki-167",
+   "fi": "retki",
+   "vi": "chuyến đi chơi",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "yki-168",
+   "fi": "uida",
+   "vi": "bơi",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "yki-169",
+   "fi": "hiihtää",
+   "vi": "trượt tuyết",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "yki-170",
+   "fi": "sauna",
+   "vi": "phòng xông hơi",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "freetime"
+  },
+  {
+   "id": "yki-171",
+   "fi": "kutsu",
+   "vi": "lời mời",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "yki-172",
+   "fi": "tavata",
+   "vi": "gặp",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "yki-173",
+   "fi": "viikko",
+   "vi": "tuần",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "time"
+  },
+  {
+   "id": "yki-174",
+   "fi": "kuukausi",
+   "vi": "tháng",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "time"
+  },
+  {
+   "id": "yki-175",
+   "fi": "vuosi",
+   "vi": "năm",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "time"
+  },
+  {
+   "id": "yki-176",
+   "fi": "päivä",
+   "vi": "ngày",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "time"
+  },
+  {
+   "id": "yki-177",
+   "fi": "tunti",
+   "vi": "giờ",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "time"
+  },
+  {
+   "id": "yki-178",
+   "fi": "minuutti",
+   "vi": "phút",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "time"
+  },
+  {
+   "id": "yki-179",
+   "fi": "viikonloppu",
+   "vi": "cuối tuần",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "time"
+  },
+  {
+   "id": "yki-180",
+   "fi": "huomenna",
+   "vi": "ngày mai",
+   "pos": "trạng từ",
+   "level": "A1",
+   "topic": "time"
+  },
+  {
+   "id": "yki-181",
+   "fi": "eilen",
+   "vi": "hôm qua",
+   "pos": "trạng từ",
+   "level": "A1",
+   "topic": "time"
+  },
+  {
+   "id": "yki-182",
+   "fi": "tänään",
+   "vi": "hôm nay",
+   "pos": "trạng từ",
+   "level": "A1",
+   "topic": "time"
+  },
+  {
+   "id": "yki-183",
+   "fi": "aamu",
+   "vi": "buổi sáng",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "time"
+  },
+  {
+   "id": "yki-184",
+   "fi": "ilta",
+   "vi": "buổi tối",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "time"
+  },
+  {
+   "id": "yki-185",
+   "fi": "aina",
+   "vi": "luôn luôn",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "time"
+  },
+  {
+   "id": "yki-186",
+   "fi": "usein",
+   "vi": "thường xuyên",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "time"
+  },
+  {
+   "id": "yki-187",
+   "fi": "joskus",
+   "vi": "đôi khi",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "time"
+  },
+  {
+   "id": "yki-188",
+   "fi": "harvoin",
+   "vi": "hiếm khi",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "time"
+  },
+  {
+   "id": "yki-189",
+   "fi": "ennen",
+   "vi": "trước, trước khi",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "time"
+  },
+  {
+   "id": "yki-190",
+   "fi": "jälkeen",
+   "vi": "sau, sau khi",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "time"
+  },
+  {
+   "id": "yki-191",
+   "fi": "heti",
+   "vi": "ngay lập tức",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "time"
+  },
+  {
+   "id": "yki-192",
+   "fi": "vielä",
+   "vi": "vẫn, còn",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "time"
+  },
+  {
+   "id": "yki-193",
+   "fi": "pian",
+   "vi": "sớm, chẳng bao lâu nữa",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "time"
+  },
+  {
+   "id": "yki-194",
+   "fi": "määräaika",
+   "vi": "thời hạn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "time"
+  },
+  {
+   "id": "yki-195",
+   "fi": "sopia",
+   "vi": "thỏa thuận, hẹn",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "time"
+  },
+  {
+   "id": "yki-196",
+   "fi": "perhe",
+   "vi": "gia đình",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "people"
+  },
+  {
+   "id": "yki-197",
+   "fi": "lapsi",
+   "vi": "đứa trẻ",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "people"
+  },
+  {
+   "id": "yki-198",
+   "fi": "vanhemmat",
+   "vi": "bố mẹ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "people"
+  },
+  {
+   "id": "yki-199",
+   "fi": "aviomies",
+   "vi": "chồng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "people"
+  },
+  {
+   "id": "yki-200",
+   "fi": "vaimo",
+   "vi": "vợ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "people"
+  },
+  {
+   "id": "yki-201",
+   "fi": "sisarus",
+   "vi": "anh chị em ruột",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "yki-202",
+   "fi": "nuori",
+   "vi": "trẻ, người trẻ",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "people"
+  },
+  {
+   "id": "yki-203",
+   "fi": "vanha",
+   "vi": "già, cũ",
+   "pos": "tính từ",
+   "level": "A1",
+   "topic": "people"
+  },
+  {
+   "id": "yki-204",
+   "fi": "henkilö",
+   "vi": "người, cá nhân",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "yki-205",
+   "fi": "ihminen",
+   "vi": "con người",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "people"
+  },
+  {
+   "id": "yki-206",
+   "fi": "suomalainen",
+   "vi": "người Phần Lan",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "people"
+  },
+  {
+   "id": "yki-207",
+   "fi": "ulkomaalainen",
+   "vi": "người nước ngoài",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "yki-208",
+   "fi": "äidinkieli",
+   "vi": "tiếng mẹ đẻ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "yki-209",
+   "fi": "sade",
+   "vi": "mưa",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "nature"
+  },
+  {
+   "id": "yki-210",
+   "fi": "lumi",
+   "vi": "tuyết",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "nature"
+  },
+  {
+   "id": "yki-211",
+   "fi": "tuuli",
+   "vi": "gió",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "nature"
+  },
+  {
+   "id": "yki-212",
+   "fi": "pakkanen",
+   "vi": "giá rét",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "nature"
+  },
+  {
+   "id": "yki-213",
+   "fi": "aurinko",
+   "vi": "mặt trời",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "nature"
+  },
+  {
+   "id": "yki-214",
+   "fi": "pilvinen",
+   "vi": "có mây",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "nature"
+  },
+  {
+   "id": "yki-215",
+   "fi": "lämmin",
+   "vi": "ấm",
+   "pos": "tính từ",
+   "level": "A1",
+   "topic": "nature"
+  },
+  {
+   "id": "yki-216",
+   "fi": "kylmä",
+   "vi": "lạnh",
+   "pos": "tính từ",
+   "level": "A1",
+   "topic": "nature"
+  },
+  {
+   "id": "yki-217",
+   "fi": "sääennuste",
+   "vi": "dự báo thời tiết",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "nature"
+  },
+  {
+   "id": "yki-218",
+   "fi": "liukas",
+   "vi": "trơn trượt",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "nature"
+  },
+  {
+   "id": "yki-219",
+   "fi": "metsä",
+   "vi": "rừng",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "nature"
+  },
+  {
+   "id": "yki-220",
+   "fi": "mielestäni",
+   "vi": "theo tôi",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-221",
+   "fi": "samaa mieltä",
+   "vi": "đồng ý",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-222",
+   "fi": "eri mieltä",
+   "vi": "không đồng ý",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-223",
+   "fi": "ongelma",
+   "vi": "vấn đề",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "society"
+  },
+  {
+   "id": "yki-224",
+   "fi": "ratkaisu",
+   "vi": "giải pháp",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-225",
+   "fi": "syy",
+   "vi": "nguyên nhân, lý do",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-226",
+   "fi": "seuraus",
+   "vi": "hậu quả, kết quả",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "yki-227",
+   "fi": "etu",
+   "vi": "ưu điểm, lợi ích",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-228",
+   "fi": "haitta",
+   "vi": "bất lợi, tác hại",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "yki-229",
+   "fi": "tärkeä",
+   "vi": "quan trọng",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "society"
+  },
+  {
+   "id": "yki-230",
+   "fi": "mahdollinen",
+   "vi": "có thể xảy ra",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-231",
+   "fi": "mahdoton",
+   "vi": "không thể",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-232",
+   "fi": "ehdottaa",
+   "vi": "đề xuất",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-233",
+   "fi": "valittaa",
+   "vi": "phàn nàn",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-234",
+   "fi": "kiittää",
+   "vi": "cảm ơn",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "society"
+  },
+  {
+   "id": "yki-235",
+   "fi": "pyytää",
+   "vi": "yêu cầu, xin",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "society"
+  },
+  {
+   "id": "yki-236",
+   "fi": "anteeksi",
+   "vi": "xin lỗi",
+   "pos": "trạng từ",
+   "level": "A1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-237",
+   "fi": "toivoa",
+   "vi": "mong, hy vọng",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "society"
+  },
+  {
+   "id": "yki-238",
+   "fi": "suositella",
+   "vi": "giới thiệu, khuyên dùng",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-239",
+   "fi": "kertoa",
+   "vi": "kể, cho biết",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "society"
+  },
+  {
+   "id": "yki-240",
+   "fi": "selittää",
+   "vi": "giải thích",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-241",
+   "fi": "ilmoittaa",
+   "vi": "thông báo, báo",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-242",
+   "fi": "ilmoittautua",
+   "vi": "đăng ký tham gia",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-243",
+   "fi": "peruuttaa",
+   "vi": "hủy",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-244",
+   "fi": "varata",
+   "vi": "đặt trước",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-245",
+   "fi": "muistaa",
+   "vi": "nhớ",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "society"
+  },
+  {
+   "id": "yki-246",
+   "fi": "unohtaa",
+   "vi": "quên",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "society"
+  },
+  {
+   "id": "yki-247",
+   "fi": "kierrätys",
+   "vi": "tái chế",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-248",
+   "fi": "verkkosivu",
+   "vi": "trang web",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-249",
+   "fi": "sähköposti",
+   "vi": "thư điện tử",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "society"
+  },
+  {
+   "id": "yki-250",
+   "fi": "viesti",
+   "vi": "tin nhắn",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "society"
+  },
+  {
+   "id": "yki-251",
+   "fi": "soittaa",
+   "vi": "gọi điện",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "society"
+  },
+  {
+   "id": "yki-252",
+   "fi": "tietokone",
+   "vi": "máy tính",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-253",
+   "fi": "asia",
+   "vi": "việc, vấn đề",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "society"
+  },
+  {
+   "id": "yki-254",
+   "fi": "tilanne",
+   "vi": "tình huống",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-255",
+   "fi": "mahdollisuus",
+   "vi": "cơ hội, khả năng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "yki-256",
+   "fi": "vastuu",
+   "vi": "trách nhiệm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "yki-257",
+   "fi": "velvollisuus",
+   "vi": "nghĩa vụ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "yki-258",
+   "fi": "oikeus",
+   "vi": "quyền; tòa án",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "yki-259",
+   "fi": "tasa-arvo",
+   "vi": "bình đẳng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "yki-260",
+   "fi": "maahanmuuttaja",
+   "vi": "người nhập cư",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "yki-261",
+   "fi": "kotoutuminen",
+   "vi": "sự hội nhập",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  }
+ ]
+}

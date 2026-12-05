@@ -1,0 +1,422 @@
+@pack b1-1
+@prefix b1a
+@desc Lô B1 số 1 (truyền thông, môi trường, kinh tế, pháp luật, xã hội, từ trừu tượng, động từ, tính từ, từ nối). Do AI soạn, cần rà soát.
+@topic media|Truyền thông & văn hóa|📰
+@topic environment|Môi trường|🌍
+@topic economy|Kinh tế|📈
+@topic law|Pháp luật & chính trị|⚖️
+#media
+sanomalehti|tờ báo|n|A2
+mainos|quảng cáo|n|B1
+artikkeli|bài báo|n|B1
+sarja|loạt phim, chuỗi|n|B1
+elokuvateatteri|rạp chiếu phim|n|A2
+esitys|buổi biểu diễn, bài trình bày|n|B1
+näytelmä|vở kịch|n|B1
+konsertti|buổi hòa nhạc|n|A2
+näyttely|buổi triển lãm|n|B1
+taide|nghệ thuật|n|A2
+kirjallisuus|văn học|n|B1
+runo|bài thơ|n|B1
+romaani|tiểu thuyết|n|B1
+sosiaalinen media|mạng xã hội|p|B1
+käyttäjä|người dùng|n|B1
+julkaista|đăng tải, xuất bản|v|B1
+jakaa|chia sẻ, chia|v|B1
+ladata|tải xuống; sạc|v|B1
+tallentaa|lưu lại|v|B1
+poistaa|xóa, loại bỏ|v|B1
+lähettää|gửi|v|A2
+vastaanottaa|tiếp nhận, nhận|v|B1
+yhteys|sự kết nối, mối liên hệ|n|B1
+verkko|mạng lưới|n|B1
+tietokanta|cơ sở dữ liệu|n|B2
+tietoturva|an ninh thông tin|n|B2
+tietosuoja|bảo vệ dữ liệu cá nhân|n|B2
+tekstiviesti|tin nhắn SMS|n|A2
+puhelu|cuộc gọi|n|A2
+keskustelu|cuộc trò chuyện|n|B1
+väittely|cuộc tranh luận|n|B2
+kommentti|lời bình luận|n|B1
+kommentoida|bình luận|v|B1
+tiedote|thông cáo|n|B2
+lähde|nguồn; suối|n|B1
+totuus|sự thật|n|B1
+valhe|lời nói dối|n|B1
+huhu|lời đồn|n|B2
+väite|lời khẳng định|n|B2
+perustella|lập luận, biện minh|v|B2
+todistaa|chứng minh|v|B1
+epäillä|nghi ngờ|v|B1
+myöntää|thừa nhận|v|B1
+kieltää|cấm; phủ nhận|v|B1
+kiistää|phủ nhận, tranh cãi|v|B2
+mainita|đề cập|v|B1
+viitata|tham chiếu, ám chỉ|v|B2
+korostaa|nhấn mạnh|v|B1
+tiivistää|tóm tắt|v|B2
+tiivistelmä|bản tóm tắt|n|B2
+yhteenveto|bản tổng kết|n|B1
+johtopäätös|kết luận|n|B1
+vertailla|so sánh|v|B1
+vertailu|sự so sánh|n|B1
+arvioida|đánh giá, ước tính|v|B1
+arvio|bản đánh giá, ước tính|n|B1
+#environment
+ilmasto|khí hậu|n|B1
+ilmastonmuutos|biến đổi khí hậu|n|B1
+saaste|chất gây ô nhiễm|n|B1
+päästöt|khí thải|n|B1
+energia|năng lượng|n|B1
+uusiutuva|có thể tái tạo|a|B2
+aurinkoenergia|năng lượng mặt trời|n|B1
+tuulivoima|điện gió|n|B1
+ydinvoima|điện hạt nhân|n|B1
+jäte|rác thải|n|B1
+jätteet|chất thải|n|B1
+lajittelu|việc phân loại|n|B1
+kierrättää|tái chế|v|B1
+kompostoida|ủ phân hữu cơ|v|B2
+muovi|nhựa|n|A2
+metalli|kim loại|n|B1
+ilma|không khí; thời tiết|n|A2
+ilmanlaatu|chất lượng không khí|n|B1
+luonnonsuojelu|bảo vệ thiên nhiên|n|B1
+kansallispuisto|vườn quốc gia|n|A2
+eläinlaji|loài động vật|n|B1
+uhanalainen|có nguy cơ tuyệt chủng|a|B2
+kasvi|thực vật|n|A2
+viljely|việc trồng trọt|n|B1
+maatalous|nông nghiệp|n|B1
+metsätalous|lâm nghiệp|n|B2
+hakkuu|việc đốn rừng|n|B2
+tulva|lũ lụt|n|B1
+kuivuus|hạn hán|n|B2
+lämpötila|nhiệt độ|n|A2
+aste|độ; bậc|n|A2
+helle|đợt nóng|n|B1
+sääilmiö|hiện tượng thời tiết|n|B2
+ympäristöystävällinen|thân thiện với môi trường|a|B1
+suojella|bảo vệ|v|B1
+kuluttaa|tiêu thụ, tiêu hao|v|B1
+vähentää|giảm bớt|v|B1
+lisätä|tăng thêm, thêm vào|v|A2
+parantaa|cải thiện, chữa lành|v|B1
+pilata|làm hỏng|v|B2
+saastuttaa|gây ô nhiễm|v|B2
+#economy
+talous|nền kinh tế, tài chính|n|B1
+talouskasvu|tăng trưởng kinh tế|n|B2
+inflaatio|lạm phát|n|B2
+työllisyys|tình trạng có việc làm|n|B2
+työttömyysaste|tỷ lệ thất nghiệp|n|B2
+verotus|việc đánh thuế|n|B2
+palkankorotus|việc tăng lương|n|B2
+hinnankorotus|việc tăng giá|n|B2
+markkinat|thị trường|n|B1
+vienti|xuất khẩu|n|B1
+tuonti|nhập khẩu|n|B1
+teollisuus|công nghiệp|n|B1
+ala|lĩnh vực, ngành|n|B1
+sijoittaa|đầu tư|v|B2
+sijoitus|khoản đầu tư|n|B2
+osake|cổ phiếu|n|B2
+voitto|lợi nhuận; chiến thắng|n|B1
+tappio|khoản lỗ, thất bại|n|B2
+kustannus|chi phí|n|B1
+kilpailija|đối thủ cạnh tranh|n|B1
+kysyntä|nhu cầu (cầu)|n|B2
+tarjonta|nguồn cung|n|B2
+tuottaa|sản xuất, tạo ra|v|B1
+tuottavuus|năng suất|n|B2
+yritystoiminta|hoạt động kinh doanh|n|B2
+perustaa|thành lập, dựa trên|v|B1
+omistaja|chủ sở hữu|n|B1
+rahoitus|tài chính, nguồn vốn|n|B2
+tukea|hỗ trợ|v|B1
+avustus|khoản trợ cấp, viện trợ|n|B2
+#law
+tuomioistuin|tòa án|n|B1
+tuomari|thẩm phán|n|B1
+syyttäjä|công tố viên|n|B2
+asianajaja|luật sư bào chữa|n|B2
+rikos|tội phạm, hành vi phạm tội|n|B1
+rikollinen|kẻ phạm tội; có tính tội phạm|n|B1
+varkaus|vụ trộm cắp|n|B1
+murha|vụ giết người|n|B1
+sakko|tiền phạt|n|B1
+vankila|nhà tù|n|B1
+tuomio|bản án, phán quyết|n|B1
+oikeudenkäynti|phiên tòa|n|B2
+todistaja|nhân chứng|n|B1
+syytetty|bị cáo|n|B2
+uhri|nạn nhân|n|B1
+asetus|sắc lệnh, quy định|n|B2
+säännös|điều khoản quy định|n|B2
+sääntö|quy tắc|n|A2
+kielto|lệnh cấm|n|B1
+noudattaa|tuân thủ|v|B1
+kantelu|đơn khiếu nại|n|B2
+valitus|lời phàn nàn; đơn kháng cáo|n|B1
+perintö|di sản, thừa kế|n|B2
+avioliitto|hôn nhân|n|B1
+avioero|ly hôn|n|B1
+huoltaja|người giám hộ|n|B1
+lapsilisä|trợ cấp trẻ em|n|B1
+asumistuki|trợ cấp nhà ở|n|B1
+toimeentulotuki|trợ cấp sinh hoạt tối thiểu|n|B2
+sosiaalityöntekijä|nhân viên công tác xã hội|n|B2
+turvapaikka|quyền tị nạn, nơi trú ẩn|n|B2
+pakolainen|người tị nạn|n|B1
+kansalainen|công dân|n|B1
+äänestää|bỏ phiếu|v|B1
+ehdokas|ứng cử viên|n|B1
+puolue|đảng chính trị|n|B1
+kunta|đô thị, thành phố (đơn vị hành chính)|n|B1
+kaupunginvaltuusto|hội đồng thành phố|n|B2
+eduskunta|quốc hội|n|B1
+ministeri|bộ trưởng|n|B1
+pääministeri|thủ tướng|n|B1
+kansanedustaja|nghị sĩ|n|B2
+päätöksenteko|việc ra quyết định|n|B2
+poliitikko|chính trị gia|n|B1
+politiikka|chính trị, chính sách|n|B1
+demokratia|nền dân chủ|n|B1
+#society
+yhteisö|cộng đồng|n|B1
+ryhmä|nhóm|n|A2
+jäsen|thành viên|n|B1
+järjestö|tổ chức|n|B1
+yhdistys|hội, hiệp hội|n|B1
+seura|hội, câu lạc bộ; bạn đồng hành|n|B1
+vapaaehtoistyö|công việc tình nguyện|n|B1
+naapurusto|khu phố|n|B2
+asukas|cư dân|n|B1
+väestö|dân số|n|B1
+ikääntyminen|sự già hóa|n|B2
+nuoriso|thanh thiếu niên|n|B1
+lapsuus|thời thơ ấu|n|B1
+vanhuus|tuổi già|n|B1
+sukupolvi|thế hệ|n|B1
+sukupuoli|giới tính|n|B1
+syrjintä|sự phân biệt đối xử|n|B2
+ennakkoluulo|định kiến|n|B2
+rasismi|phân biệt chủng tộc|n|B2
+suvaitsevaisuus|sự khoan dung|n|B2
+monimuotoisuus|sự đa dạng|n|B2
+maahanmuutto|việc nhập cư|n|B2
+siirtolainen|người di cư|n|B2
+vähemmistö|nhóm thiểu số|n|B2
+enemmistö|đa số|n|B2
+identiteetti|bản sắc|n|B2
+arvo|giá trị; cấp bậc|n|B1
+asenne|thái độ|n|B1
+käytös|hành vi, cách cư xử|n|B1
+tottumus|thói quen|n|B1
+kunnioitus|sự tôn trọng|n|B1
+luottamus|sự tin tưởng|n|B1
+vastuullinen|có trách nhiệm|a|B1
+rehellinen|trung thực|a|B1
+reilu|công bằng, tử tế|a|B1
+epäreilu|bất công|a|B1
+oikeudenmukainen|công bằng|a|B2
+#abstract
+vaikutus|ảnh hưởng, tác động|n|B1
+edellytys|điều kiện tiên quyết|n|B2
+mahdollistaa|tạo điều kiện, làm cho khả thi|v|B2
+estää|ngăn chặn|v|B1
+este|trở ngại|n|B1
+riski|rủi ro|n|B1
+vaara|mối nguy hiểm|n|B1
+onnistua|thành công|v|B1
+epäonnistua|thất bại|v|B1
+onnistuminen|sự thành công|n|B1
+tavoite|mục tiêu|n|B1
+pyrkiä|cố gắng hướng tới|v|B2
+saavuttaa|đạt được|v|B1
+ponnistelu|sự nỗ lực|n|B2
+kiinnostus|sự quan tâm|n|B1
+kiinnostua|trở nên quan tâm|v|B1
+tarve|nhu cầu|n|B1
+vaatia|đòi hỏi, yêu cầu|v|B1
+vaatimus|yêu cầu, đòi hỏi|n|B1
+odotus|sự kỳ vọng, chờ đợi|n|B1
+olettaa|giả định, cho rằng|v|B2
+oletus|giả định|n|B2
+todennäköinen|có khả năng xảy ra|a|B1
+epätodennäköinen|khó xảy ra|a|B2
+varma|chắc chắn|a|A2
+epävarma|không chắc chắn|a|B1
+selvä|rõ ràng|a|A2
+epäselvä|không rõ ràng|a|B1
+yleinen|phổ biến, chung|a|B1
+harvinainen|hiếm|a|B1
+tavallinen|bình thường, thông thường|a|A2
+erityinen|đặc biệt|a|B1
+pääasia|điều chính yếu|n|B1
+yksityiskohta|chi tiết|n|B1
+kokonaisuus|tổng thể|n|B2
+perusta|nền tảng, cơ sở|n|B1
+perustua|dựa trên|v|B1
+johtua|xuất phát từ, do bởi|v|B2
+aiheuttaa|gây ra|v|B1
+seurata|theo dõi; theo sau|v|B1
+johtaa|dẫn đến; lãnh đạo|v|B1
+riippua|phụ thuộc|v|B1
+liittyä|liên quan; tham gia|v|B1
+koskea|liên quan đến; chạm vào|v|B1
+sisältää|bao gồm, chứa đựng|v|B1
+käsittää|hiểu; bao gồm|v|B2
+muodostaa|hình thành, tạo thành|v|B2
+kehittyä|phát triển lên|v|B1
+kehitys|sự phát triển|n|B1
+muutos|sự thay đổi|n|B1
+muuttua|thay đổi, trở nên|v|B1
+säilyttää|giữ gìn, bảo quản|v|B1
+säilyä|được giữ nguyên|v|B2
+jatkua|tiếp diễn|v|B1
+lisääntyä|gia tăng|v|B1
+vähentyä|giảm đi|v|B1
+kasvaa|lớn lên, tăng trưởng|v|A2
+laskea|đếm; giảm xuống|v|A2
+vaihdella|dao động, thay đổi|v|B2
+#verbs
+huomata|nhận thấy|v|B1
+havaita|phát hiện, nhận ra|v|B1
+tajuta|nhận ra, hiểu ra|v|B1
+vakuuttaa|thuyết phục, cam đoan|v|B2
+suostua|đồng ý, chấp thuận|v|B1
+kieltäytyä|từ chối|v|B1
+hyväksyä|chấp nhận|v|B1
+hylätä|bác bỏ, từ bỏ|v|B1
+valita|chọn|v|A2
+harkita|cân nhắc|v|B1
+kannattaa|đáng làm; ủng hộ|v|B1
+vastustaa|phản đối|v|B1
+puolustaa|bảo vệ, biện hộ|v|B1
+syyttää|buộc tội, đổ lỗi|v|B1
+pahoitella|lấy làm tiếc|v|B2
+osallistua|tham gia|v|B1
+järjestää|tổ chức, sắp xếp|v|B1
+valmistaa|chuẩn bị, chế tạo|v|B1
+valmistautua|chuẩn bị tinh thần, sẵn sàng|v|B1
+tarkistaa|kiểm tra lại|v|B1
+tarkastaa|kiểm tra, thanh tra|v|B1
+mitata|đo|v|B1
+luoda|tạo ra|v|B1
+suunnitella|lên kế hoạch, thiết kế|v|B1
+muistuttaa|nhắc nhở; giống như|v|B1
+muistella|hồi tưởng|v|B1
+kokea|trải nghiệm|v|B1
+selvitä|vượt qua, xoay xở được|v|B1
+selvittää|làm rõ, tìm hiểu|v|B1
+hoitaa|chăm sóc, xử lý|v|B1
+huolehtia|chăm lo|v|B1
+yrittää|cố gắng, thử|v|A2
+epäröidä|do dự|v|B2
+päästä|đạt được, vào được|v|A2
+pääsy|lối vào, quyền truy cập|n|B1
+selviytyä|sống sót, đối phó được|v|B1
+riittää|đủ|v|B1
+puuttua|thiếu; can thiệp|v|B1
+tapahtua|xảy ra|v|A2
+sattua|xảy ra tình cờ|v|B1
+kuulostaa|nghe có vẻ|v|B1
+tuntua|có cảm giác|v|B1
+osoittaa|chỉ ra, chứng tỏ|v|B1
+ilmetä|lộ ra, thể hiện ra|v|B2
+esiintyä|xuất hiện, biểu diễn|v|B1
+mainostaa|quảng cáo|v|B1
+#adjectives
+tarkka|chính xác, tỉ mỉ|a|B1
+perusteellinen|kỹ lưỡng|a|B2
+yksinkertainen|đơn giản|a|B1
+monimutkainen|phức tạp|a|B1
+selkeä|rõ ràng, dễ hiểu|a|B1
+jännittävä|hấp dẫn, gay cấn|a|B1
+huolellinen|cẩn thận|a|B1
+huolimaton|cẩu thả|a|B2
+uskomaton|khó tin|a|B1
+ihmeellinen|kỳ diệu|a|B1
+ihana|tuyệt vời, đáng yêu|a|A2
+kamala|kinh khủng|a|B1
+hirveä|khủng khiếp|a|B1
+mahtava|tuyệt vời, hùng vĩ|a|B1
+upea|lộng lẫy|a|B1
+hieno|tuyệt, đẹp, tinh tế|a|A2
+välttämätön|thiết yếu, bắt buộc|a|B1
+riittävä|đủ|a|B1
+riittämätön|không đủ|a|B2
+tuore|tươi, mới|a|B1
+kypsä|chín|a|B1
+raaka|sống, thô|a|B1
+ainoa|duy nhất|a|B1
+viimeinen|cuối cùng|a|A2
+seuraava|tiếp theo|a|A2
+edellinen|trước đó|a|B1
+nykyinen|hiện tại|a|B1
+entinen|trước đây, cũ|a|B1
+tuleva|sắp tới|a|B1
+nykyaikainen|hiện đại|a|B1
+perinteinen|truyền thống|a|B1
+kansainvälinen|quốc tế|a|B1
+kansallinen|thuộc quốc gia|a|B1
+paikallinen|địa phương|a|B1
+alueellinen|thuộc khu vực|a|B2
+julkinen|công cộng|a|B1
+yksityinen|riêng tư, tư nhân|a|B1
+virallinen|chính thức|a|B1
+epävirallinen|không chính thức|a|B2
+henkilökohtainen|cá nhân|a|B1
+ammatillinen|thuộc chuyên môn nghề nghiệp|a|B2
+taloudellinen|thuộc kinh tế; tiết kiệm|a|B1
+sosiaalinen|thuộc xã hội|a|B1
+poliittinen|thuộc chính trị|a|B1
+kulttuurinen|thuộc văn hóa|a|B2
+fyysinen|thuộc thể chất|a|B1
+henkinen|thuộc tinh thần|a|B1
+sähköinen|điện tử|a|B1
+digitaalinen|kỹ thuật số|a|B1
+#grammar
+kuitenkin|tuy nhiên|d|B1
+siksi|vì vậy|d|B1
+joten|vì thế|d|B1
+silti|vẫn, tuy vậy|d|B1
+lisäksi|ngoài ra|d|B1
+esimerkiksi|ví dụ|d|A2
+toisaalta|mặt khác|d|B1
+ensinnäkin|trước hết|d|B1
+lopuksi|cuối cùng|d|B1
+yleensä|thường thì, nói chung|d|A2
+melko|khá|d|A2
+aika|khá; thời gian|d|A2
+hieman|một chút|d|A2
+täysin|hoàn toàn|d|B1
+lähes|gần như|d|B1
+ainakin|ít nhất|d|A2
+ehdottomasti|nhất định|d|B1
+tietysti|tất nhiên|d|A2
+luultavasti|có lẽ, chắc là|d|B1
+todella|thực sự|d|A2
+oikeastaan|thực ra|d|B1
+tavallaan|theo một nghĩa nào đó|d|B1
+suunnilleen|xấp xỉ|d|B1
+noin|khoảng; như vậy|d|A2
+jopa|thậm chí|d|B1
+ainoastaan|chỉ riêng|d|B1
+mielellään|sẵn lòng|d|B1
+yhdessä|cùng nhau|d|A2
+erikseen|riêng biệt|d|B1
+yksin|một mình|d|A2
+kesken|giữa chừng; giữa (nhau)|d|B2
+vastaan|chống lại; ngược lại|d|B1
+mukaan|theo; cùng|d|B1
+sijaan|thay vì|d|B1
+vuoksi|vì, do|d|B1
+takia|vì, do|d|B1
+kautta|qua, thông qua|d|B1
+läpi|xuyên qua|d|B1
+ympäri|xung quanh|d|B1
+välillä|giữa; đôi khi|d|B1
+asti|cho đến|d|A2
+saakka|cho đến khi|d|B1

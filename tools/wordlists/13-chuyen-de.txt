@@ -1,0 +1,265 @@
+@pack chuyen-de
+@prefix cd
+@desc Chủ đề chuyên sâu: thực vật, kỹ thuật và xây dựng, y học, tôn giáo, nông nghiệp, bếp núc. Do AI soạn, cần rà soát.
+@topic plants|Thực vật|🌿
+@topic technical|Kỹ thuật & xây dựng|🛠️
+@topic cooking|Nấu ăn & thực phẩm|🍳
+#plants
+kasvi|thực vật, cây|n|A2
+puu|cây gỗ|n|A1
+pensas|bụi cây|n|B1
+heinä|cỏ khô|n|A2
+ruoho|cỏ|n|B1
+sammal|rêu|n|B1
+sieni|nấm|n|B1
+saniainen|dương xỉ|n|B2
+mänty|thông|n|B1
+kuusi|vân sam|n|B1
+koivu|bạch dương|n|B1
+leppä|tống quán sủi|n|B2
+haapa|dương run|n|B2
+tammi|sồi|n|B2
+vaahtera|phong|n|B2
+pihlaja|thanh lương trà|n|B2
+kataja|bách xù|n|B2
+lehti|lá|n|A2
+oksa|cành|n|B1
+runko|thân cây|n|B1
+juuri|rễ|n|B1
+siemen|hạt giống|n|B1
+kukka|hoa|n|A1
+terälehti|cánh hoa|n|B2
+kukinto|cụm hoa|n|C1
+hedelmä|quả|n|A2
+marja|quả mọng|n|A2
+mustikka|việt quất|n|A2
+puolukka|quả nam việt|n|B1
+lakka|dâu mây|n|B1
+vadelma|mâm xôi|n|B1
+variksenmarja|dâu quạ|n|C1
+sienestys|đi hái nấm|n|B2
+kanttarelli|nấm kèn|n|B2
+herkkutatti|nấm porcini|n|C1
+ruusu|hoa hồng|n|A2
+tulppaani|hoa tulip|n|B1
+voikukka|bồ công anh|n|B1
+horsma|liễu thảo|n|C1
+nokkonen|cây tầm ma|n|B2
+puutarha|vườn|n|A2
+puutarhuri|người làm vườn|n|B1
+kasvihuone|nhà kính|n|B1
+siementää|gieo hạt|v|B2
+kylvää|gieo|v|B2
+istuttaa|trồng|v|B1
+kastella|tưới|v|B1
+kitkeä|nhổ cỏ|v|B2
+leikata|cắt tỉa|v|A2
+lannoittaa|bón phân|v|C1
+kukoistaa|nở rộ|v|C1
+kuihtua|héo|v|C1
+versoa|nảy mầm|v|C1
+kantaa hedelmää|ra quả|p|B2
+lannoite|phân bón|n|B2
+multa|đất trồng|n|B1
+komposti|phân ủ|n|B2
+#technical
+rakennus|tòa nhà|n|A2
+rakentaa|xây dựng|v|A2
+rakennusala|ngành xây dựng|n|B2
+rakennustyömaa|công trường|n|B1
+rakennusmestari|thợ cả xây dựng|n|B2
+työmaa|công trường|n|B1
+perustus|nền móng|n|B2
+seinä|tường|n|A1
+katto|mái, trần|n|A2
+lattia|sàn|n|A2
+ikkunalasi|kính cửa sổ|n|B2
+eriste|vật liệu cách nhiệt|n|C1
+eristys|sự cách nhiệt|n|B2
+putki|ống|n|B1
+putkimies|thợ ống nước|n|B1
+sähkömies|thợ điện|n|B1
+sähköasentaja|thợ lắp điện|n|B2
+johto|dây, dây dẫn|n|B1
+pistorasia|ổ cắm|n|B1
+sulake|cầu chì|n|B2
+jännite|điện áp|n|B2
+virta|dòng điện, dòng chảy|n|B1
+teho|công suất, hiệu quả|n|B2
+koneisto|bộ máy|n|B2
+moottori|động cơ|n|B1
+pyörä|bánh xe, xe đạp|n|A1
+akseli|trục|n|C1
+vaihde|bộ số, hộp số|n|B2
+rengas|lốp xe, vòng|n|B1
+jarru|phanh|n|B1
+polttoaine|nhiên liệu|n|B2
+bensiini|xăng|n|A2
+diesel|dầu diesel|n|B2
+huolto|bảo dưỡng|n|B1
+korjaus|sự sửa chữa|n|B1
+korjata|sửa chữa|v|A2
+vika|lỗi, hỏng hóc|n|B1
+rikkoutua|bị hỏng|v|B1
+vuotaa|rò rỉ|v|B2
+tukkeutua|bị tắc|v|C1
+ruuvi|ốc vít|n|B1
+mutteri|đai ốc|n|B2
+naula|đinh|n|B1
+vasara|búa|n|B1
+pihdit|kìm|n|B2
+saha|cưa|n|B1
+pora|máy khoan|n|B1
+poranterä|mũi khoan|n|C1
+ruuvimeisseli|tua vít|n|B2
+jakoavain|cờ lê|n|C1
+mittanauha|thước dây|n|B2
+vesivaaka|thước thủy|n|C1
+työkalu|dụng cụ|n|A2
+työkalupakki|hộp đồ nghề|n|B2
+konepaja|xưởng cơ khí|n|C1
+hitsata|hàn|v|C1
+valaa|đúc, rót|v|C1
+sorvata|tiện|v|C1
+teräs|thép|n|B1
+rauta|sắt|n|A2
+alumiini|nhôm|n|B2
+kupari|đồng|n|B2
+betoni|bê tông|n|B2
+tiili|gạch|n|B1
+laasti|vữa|n|C1
+asfaltti|nhựa đường|n|B2
+sora|sỏi|n|B2
+hiekka|cát|n|A2
+savi|đất sét|n|B2
+kivi|đá|n|A2
+lasi|thủy tinh, ly|n|A1
+muovi|nhựa|n|A2
+kumi|cao su|n|B1
+puutavara|gỗ xây dựng|n|B2
+lauta|tấm ván|n|B1
+hirsi|khúc gỗ|n|B2
+piirustus|bản vẽ|n|B1
+suunnitelma|kế hoạch|n|A2
+mitoitus|việc tính kích thước|n|C1
+kuormitus|tải trọng|n|C1
+kantava|chịu lực|a|C1
+lujuus|độ bền|n|C1
+laatu|chất lượng|n|B1
+standardi|tiêu chuẩn|n|B2
+määräys|quy định|n|B2
+lupa|giấy phép|n|A2
+rakennuslupa|giấy phép xây dựng|n|B2
+tarkastus|sự kiểm tra|n|B2
+kone|máy móc|n|A2
+laite|thiết bị|n|A2
+automaatio|tự động hóa|n|C1
+robotti|robot|n|B1
+anturi|cảm biến|n|C1
+piiri|mạch|n|C1
+akku|pin sạc|n|B1
+paristo|pin|n|B1
+laturi|bộ sạc|n|B1
+latautua|được sạc|v|B2
+kytkeä|nối, bật|v|B1
+kytkin|công tắc|n|B1
+sammuttaa|tắt|v|A2
+käynnistää|khởi động|v|A2
+#cooking
+keittiö|nhà bếp|n|A1
+resepti|công thức nấu ăn|n|A2
+ainesosa|nguyên liệu|n|B1
+raaka-aine|nguyên liệu thô|n|B2
+mauste|gia vị|n|B1
+suola|muối|n|A1
+pippuri|hạt tiêu|n|A2
+kaneli|quế|n|B1
+inkivääri|gừng|n|B1
+valkosipuli|tỏi|n|A2
+sipuli|hành tây|n|A2
+tilli|thì là|n|B1
+persilja|ngò tây|n|B1
+paistaa|chiên, nướng|v|A2
+keittää|nấu, luộc|v|A2
+hauduttaa|ninh, hầm|v|C1
+kypsentää|nấu chín|v|B2
+kuullottaa|xào nhẹ|v|C1
+marinoida|ướp|v|B2
+silputa|thái nhỏ|v|C1
+pilkkoa|băm, chặt|v|B2
+raastaa|bào|v|B2
+sekoittaa|trộn|v|B1
+vaivata|nhào|v|B2
+vatkata|đánh (trứng)|v|B2
+kaataa|rót, đổ|v|A2
+maustaa|nêm gia vị|v|B2
+leipoa|nướng bánh|v|B1
+uuni|lò nướng|n|A2
+liesi|bếp|n|A2
+kattila|nồi|n|A2
+paistinpannu|chảo|n|A2
+veitsi|dao|n|A1
+lusikka|muỗng|n|A1
+haarukka|nĩa|n|A1
+lautanen|đĩa|n|A1
+kuppi|tách|n|A1
+kulho|bát|n|A2
+leikkuulauta|thớt|n|B1
+vedenkeitin|ấm đun nước điện|n|B1
+mikroaaltouuni|lò vi sóng|n|B1
+jääkaappi|tủ lạnh|n|A1
+pakastin|tủ đông|n|B1
+astianpesukone|máy rửa bát|n|B1
+jauhot|bột mì|n|A2
+sokeri|đường|n|A1
+hiiva|men|n|B1
+leivinjauhe|bột nở|n|B2
+voi|bơ|n|A1
+kerma|kem tươi|n|A2
+smetana|kem chua|n|B1
+juusto|phô mai|n|A1
+rahka|sữa chua đặc kiểu Phần Lan|n|B2
+viili|sữa chua lên men|n|B2
+kala|cá|n|A1
+lohi|cá hồi|n|A2
+silakka|cá trích Baltic|n|B1
+siika|cá trắng|n|B2
+kuha|cá rô pike|n|B2
+ahven|cá rô|n|B2
+hauki|cá chó|n|B2
+rapu|tôm càng|n|B2
+katkarapu|tôm|n|B1
+liha|thịt|n|A1
+possu|thịt heo|n|B1
+nauta|thịt bò|n|B1
+kana|thịt gà|n|A2
+lammas|thịt cừu|n|B1
+poro|tuần lộc, thịt tuần lộc|n|B1
+makkara|xúc xích|n|A2
+kinkku|giăm bông|n|A2
+peruna|khoai tây|n|A1
+porkkana|cà rốt|n|A2
+lanttu|củ cải vàng|n|B1
+kaali|bắp cải|n|B1
+kukkakaali|súp lơ|n|B1
+parsakaali|bông cải xanh|n|B1
+kurkku|dưa leo|n|A2
+tomaatti|cà chua|n|A1
+paprika|ớt chuông|n|B1
+pinaatti|rau bina|n|B1
+salaatti|rau xà lách|n|A2
+herne|đậu Hà Lan|n|B1
+papu|đậu|n|B1
+linssi|đậu lăng|n|B2
+riisi|gạo, cơm|n|A1
+pasta|mì ống|n|A1
+kaurahiutale|yến mạch cán|n|B2
+puuro|cháo|n|A2
+ruisleipä|bánh mì lúa mạch đen|n|B1
+pulla|bánh bao ngọt|n|B1
+karjalanpiirakka|bánh Karelia|n|B2
+mämmi|món mämmi (lễ Phục sinh)|n|C1
+leipäjuusto|phô mai nướng Phần Lan|n|C1
+lihapulla|thịt viên|n|B1
+kalakeitto|súp cá|n|B2
+hernekeitto|súp đậu Hà Lan|n|B2

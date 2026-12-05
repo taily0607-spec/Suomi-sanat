@@ -1,0 +1,1854 @@
+{
+ "pack": "c2-1",
+ "description": "Lô C1–C2 số 1 (triết học và tôn giáo, lịch sử, địa lý và sinh vật, miêu tả và văn chương). Do AI soạn, cần rà soát.",
+ "words": [
+  {
+   "id": "c2a-001",
+   "fi": "filosofia",
+   "vi": "triết học",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-002",
+   "fi": "filosofi",
+   "vi": "nhà triết học",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-003",
+   "fi": "etiikka",
+   "vi": "đạo đức học",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-004",
+   "fi": "eettinen",
+   "vi": "thuộc đạo đức",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-005",
+   "fi": "moraali",
+   "vi": "đạo đức, tinh thần",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-006",
+   "fi": "moraalinen",
+   "vi": "thuộc đạo đức",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-007",
+   "fi": "omatunto",
+   "vi": "lương tâm",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-008",
+   "fi": "hyve",
+   "vi": "đức hạnh",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-009",
+   "fi": "paheksua",
+   "vi": "không tán thành",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-010",
+   "fi": "paheksunta",
+   "vi": "sự không tán thành",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-011",
+   "fi": "ihanteellinen",
+   "vi": "lý tưởng",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-012",
+   "fi": "järki",
+   "vi": "lý trí",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-013",
+   "fi": "tunne",
+   "vi": "cảm xúc, cảm giác",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-014",
+   "fi": "tahdonvapaus",
+   "vi": "tự do ý chí",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-015",
+   "fi": "kohtalo",
+   "vi": "số phận",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-016",
+   "fi": "sattuma",
+   "vi": "sự ngẫu nhiên",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-017",
+   "fi": "sattumanvarainen",
+   "vi": "ngẫu nhiên",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-018",
+   "fi": "välttämättömyys",
+   "vi": "sự tất yếu",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-019",
+   "fi": "olemassaolo",
+   "vi": "sự tồn tại",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-020",
+   "fi": "olemus",
+   "vi": "bản chất",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-021",
+   "fi": "todellisuus",
+   "vi": "thực tại",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-022",
+   "fi": "näennäinen",
+   "vi": "bề ngoài, giả tạo",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-023",
+   "fi": "harha",
+   "vi": "ảo tưởng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-024",
+   "fi": "illuusio",
+   "vi": "ảo ảnh",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-025",
+   "fi": "usko",
+   "vi": "niềm tin, đức tin",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-026",
+   "fi": "uskonnollinen",
+   "vi": "thuộc tôn giáo",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-027",
+   "fi": "jumala",
+   "vi": "Chúa, thần",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-028",
+   "fi": "hengellinen",
+   "vi": "thuộc tâm linh",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-029",
+   "fi": "henki",
+   "vi": "tinh thần, linh hồn; hơi thở",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-030",
+   "fi": "sielu",
+   "vi": "linh hồn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-031",
+   "fi": "kuolemattomuus",
+   "vi": "sự bất tử",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-032",
+   "fi": "ikuisuus",
+   "vi": "sự vĩnh cửu",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-033",
+   "fi": "ikuinen",
+   "vi": "vĩnh cửu",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-034",
+   "fi": "rukous",
+   "vi": "lời cầu nguyện",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-035",
+   "fi": "rukoilla",
+   "vi": "cầu nguyện",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-036",
+   "fi": "siunaus",
+   "vi": "phước lành",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-037",
+   "fi": "siunata",
+   "vi": "ban phước",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-038",
+   "fi": "synti",
+   "vi": "tội lỗi (tôn giáo)",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-039",
+   "fi": "pappi",
+   "vi": "linh mục, mục sư",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-040",
+   "fi": "seurakunta",
+   "vi": "giáo xứ, hội thánh",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-041",
+   "fi": "kristinusko",
+   "vi": "đạo Cơ Đốc",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-042",
+   "fi": "buddhalaisuus",
+   "vi": "Phật giáo",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-043",
+   "fi": "islam",
+   "vi": "đạo Hồi",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-044",
+   "fi": "juutalaisuus",
+   "vi": "Do Thái giáo",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-045",
+   "fi": "ateisti",
+   "vi": "người vô thần",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-046",
+   "fi": "agnostikko",
+   "vi": "người theo thuyết bất khả tri",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-047",
+   "fi": "hartaus",
+   "vi": "sự sùng đạo, trang nghiêm",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-048",
+   "fi": "juhlallinen",
+   "vi": "trang trọng",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-049",
+   "fi": "pyhä",
+   "vi": "thiêng liêng, thánh",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-050",
+   "fi": "kunnioittaa",
+   "vi": "tôn trọng",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "philosophy"
+  },
+  {
+   "id": "c2a-051",
+   "fi": "aikakausi",
+   "vi": "thời đại",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-052",
+   "fi": "keskiaika",
+   "vi": "thời Trung cổ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-053",
+   "fi": "esihistoria",
+   "vi": "thời tiền sử",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-054",
+   "fi": "muinainen",
+   "vi": "cổ xưa",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-055",
+   "fi": "antiikki",
+   "vi": "thời cổ đại",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-056",
+   "fi": "valtakunta",
+   "vi": "đế quốc, vương quốc",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-057",
+   "fi": "keisari",
+   "vi": "hoàng đế",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-058",
+   "fi": "kuningas",
+   "vi": "vua",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-059",
+   "fi": "kuningatar",
+   "vi": "nữ hoàng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-060",
+   "fi": "ruhtinas",
+   "vi": "hoàng tử, lãnh chúa",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-061",
+   "fi": "aatelinen",
+   "vi": "quý tộc",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-062",
+   "fi": "talonpoika",
+   "vi": "nông dân (thời xưa)",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-063",
+   "fi": "rahvas",
+   "vi": "dân thường",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-064",
+   "fi": "kansa",
+   "vi": "dân tộc, nhân dân",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-065",
+   "fi": "kansakunta",
+   "vi": "quốc gia, dân tộc",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-066",
+   "fi": "kansallisuus",
+   "vi": "dân tộc, quốc tịch",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-067",
+   "fi": "siirtomaa",
+   "vi": "thuộc địa",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-068",
+   "fi": "itsenäistyä",
+   "vi": "trở nên độc lập",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-069",
+   "fi": "miehitys",
+   "vi": "sự chiếm đóng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-070",
+   "fi": "miehittää",
+   "vi": "chiếm đóng",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-071",
+   "fi": "vapautus",
+   "vi": "sự giải phóng; sự miễn",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-072",
+   "fi": "sisällissota",
+   "vi": "nội chiến",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-073",
+   "fi": "maailmansota",
+   "vi": "thế chiến",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-074",
+   "fi": "talvisota",
+   "vi": "Chiến tranh Mùa đông (1939–1940)",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-075",
+   "fi": "jatkosota",
+   "vi": "Chiến tranh Tiếp nối (1941–1944)",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-076",
+   "fi": "rauhansopimus",
+   "vi": "hiệp ước hòa bình",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-077",
+   "fi": "aselepo",
+   "vi": "hiệp định đình chiến",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-078",
+   "fi": "evakko",
+   "vi": "người sơ tán (do chiến tranh)",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-079",
+   "fi": "sotakorvaus",
+   "vi": "bồi thường chiến tranh",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-080",
+   "fi": "rintama",
+   "vi": "mặt trận",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-081",
+   "fi": "taistelu",
+   "vi": "trận chiến",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-082",
+   "fi": "taistella",
+   "vi": "chiến đấu",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-083",
+   "fi": "antautua",
+   "vi": "đầu hàng",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-084",
+   "fi": "vallata",
+   "vi": "chiếm lấy",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-085",
+   "fi": "valloittaa",
+   "vi": "chinh phục",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-086",
+   "fi": "perustaja",
+   "vi": "người sáng lập",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-087",
+   "fi": "perustaminen",
+   "vi": "việc thành lập",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-088",
+   "fi": "muistomerkki",
+   "vi": "đài tưởng niệm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-089",
+   "fi": "muistopäivä",
+   "vi": "ngày tưởng niệm",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-090",
+   "fi": "kulttuuriperintö",
+   "vi": "di sản văn hóa",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-091",
+   "fi": "arkeologia",
+   "vi": "khảo cổ học",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-092",
+   "fi": "arkisto",
+   "vi": "kho lưu trữ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-093",
+   "fi": "asiakirja",
+   "vi": "tài liệu, hồ sơ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-094",
+   "fi": "käsikirjoitus",
+   "vi": "bản thảo, kịch bản",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-095",
+   "fi": "kronikka",
+   "vi": "biên niên sử",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-096",
+   "fi": "aikalainen",
+   "vi": "người cùng thời",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-097",
+   "fi": "vuosisata",
+   "vi": "thế kỷ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-098",
+   "fi": "vuosikymmen",
+   "vi": "thập kỷ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-099",
+   "fi": "vuosituhat",
+   "vi": "thiên niên kỷ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-100",
+   "fi": "ajanlasku",
+   "vi": "cách tính niên đại",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-101",
+   "fi": "aikajana",
+   "vi": "dòng thời gian",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "c2a-102",
+   "fi": "maantiede",
+   "vi": "địa lý",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-103",
+   "fi": "maanosa",
+   "vi": "châu lục",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-104",
+   "fi": "niemimaa",
+   "vi": "bán đảo",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-105",
+   "fi": "saaristo",
+   "vi": "quần đảo",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-106",
+   "fi": "vuoristo",
+   "vi": "dãy núi",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-107",
+   "fi": "tunturi",
+   "vi": "ngọn đồi núi cao (fell, Lapland)",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-108",
+   "fi": "harju",
+   "vi": "sườn đồi, dãy đồi",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-109",
+   "fi": "laakso",
+   "vi": "thung lũng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-110",
+   "fi": "rinne",
+   "vi": "sườn dốc",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-111",
+   "fi": "kallio",
+   "vi": "vách đá, tảng đá lớn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-112",
+   "fi": "luola",
+   "vi": "hang động",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-113",
+   "fi": "vesiputous",
+   "vi": "thác nước",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-114",
+   "fi": "koski",
+   "vi": "ghềnh thác",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-115",
+   "fi": "suo",
+   "vi": "đầm lầy",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-116",
+   "fi": "kosteikko",
+   "vi": "vùng đất ngập nước",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-117",
+   "fi": "niitty",
+   "vi": "đồng cỏ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-118",
+   "fi": "pelto",
+   "vi": "cánh đồng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-119",
+   "fi": "havumetsä",
+   "vi": "rừng lá kim",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-120",
+   "fi": "lehtimetsä",
+   "vi": "rừng lá rộng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-122",
+   "fi": "mänty",
+   "vi": "cây thông",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-123",
+   "fi": "koivu",
+   "vi": "cây bạch dương",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-124",
+   "fi": "tammi",
+   "vi": "cây sồi",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-125",
+   "fi": "paju",
+   "vi": "cây liễu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-126",
+   "fi": "pihlaja",
+   "vi": "cây thanh lương trà",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-127",
+   "fi": "ruusu",
+   "vi": "hoa hồng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-128",
+   "fi": "tulppaani",
+   "vi": "hoa tulip",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-129",
+   "fi": "voikukka",
+   "vi": "hoa bồ công anh",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-130",
+   "fi": "sammal",
+   "vi": "rêu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-131",
+   "fi": "saniainen",
+   "vi": "cây dương xỉ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-132",
+   "fi": "hyönteinen",
+   "vi": "côn trùng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-133",
+   "fi": "hämähäkki",
+   "vi": "con nhện",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-134",
+   "fi": "muurahainen",
+   "vi": "con kiến",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-135",
+   "fi": "sudenkorento",
+   "vi": "con chuồn chuồn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-136",
+   "fi": "käärme",
+   "vi": "con rắn",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-137",
+   "fi": "sammakko",
+   "vi": "con ếch",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-138",
+   "fi": "ahven",
+   "vi": "cá rô",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-139",
+   "fi": "hauki",
+   "vi": "cá chó",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-140",
+   "fi": "lohi",
+   "vi": "cá hồi",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-141",
+   "fi": "silakka",
+   "vi": "cá trích Baltic",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-142",
+   "fi": "kotka",
+   "vi": "chim đại bàng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-143",
+   "fi": "pöllö",
+   "vi": "con cú",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-144",
+   "fi": "joutsen",
+   "vi": "chim thiên nga",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-145",
+   "fi": "kurki",
+   "vi": "chim sếu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-146",
+   "fi": "tikka",
+   "vi": "chim gõ kiến",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-147",
+   "fi": "lokki",
+   "vi": "chim mòng biển",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-148",
+   "fi": "ankka",
+   "vi": "con vịt",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-149",
+   "fi": "hanhi",
+   "vi": "con ngỗng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-150",
+   "fi": "ilves",
+   "vi": "linh miêu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-151",
+   "fi": "kettu",
+   "vi": "con cáo",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-152",
+   "fi": "saukko",
+   "vi": "con rái cá",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-153",
+   "fi": "majava",
+   "vi": "con hải ly",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-154",
+   "fi": "hirvi",
+   "vi": "nai sừng tấm (moose)",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-155",
+   "fi": "peura",
+   "vi": "con hươu",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-156",
+   "fi": "norppa",
+   "vi": "hải cẩu vòng Saimaa",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-157",
+   "fi": "hylje",
+   "vi": "con hải cẩu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-158",
+   "fi": "valas",
+   "vi": "cá voi",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-159",
+   "fi": "delfiini",
+   "vi": "cá heo",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2a-160",
+   "fi": "ylevä",
+   "vi": "cao thượng, trang trọng",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-161",
+   "fi": "kaino",
+   "vi": "rụt rè, e thẹn",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-162",
+   "fi": "jalo",
+   "vi": "cao quý, cao thượng",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-163",
+   "fi": "mahtipontinen",
+   "vi": "hoa mỹ, phô trương",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-164",
+   "fi": "mauton",
+   "vi": "vô vị, thiếu thẩm mỹ",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-165",
+   "fi": "hienostunut",
+   "vi": "tinh tế, thanh lịch",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-166",
+   "fi": "karu",
+   "vi": "khắc nghiệt, hoang sơ",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-167",
+   "fi": "autio",
+   "vi": "hoang vắng",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-168",
+   "fi": "ikävystyttävä",
+   "vi": "nhàm chán",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-169",
+   "fi": "haikea",
+   "vi": "buồn man mác",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-170",
+   "fi": "nostalginen",
+   "vi": "hoài niệm",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-171",
+   "fi": "nostalgia",
+   "vi": "nỗi hoài niệm",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-172",
+   "fi": "melankolinen",
+   "vi": "u sầu",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-173",
+   "fi": "synkkä",
+   "vi": "u ám, ảm đạm",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-174",
+   "fi": "kaamea",
+   "vi": "ảm đạm, kinh khủng",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-175",
+   "fi": "kimmeltävä",
+   "vi": "lấp lánh",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-176",
+   "fi": "kimallus",
+   "vi": "ánh lấp lánh",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-177",
+   "fi": "hämärä",
+   "vi": "chạng vạng, mờ mờ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-178",
+   "fi": "hämärtyä",
+   "vi": "trở nên mờ tối",
+   "pos": "động từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-179",
+   "fi": "kajastaa",
+   "vi": "le lói",
+   "pos": "động từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-180",
+   "fi": "hehkua",
+   "vi": "rực sáng, tỏa nhiệt",
+   "pos": "động từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-181",
+   "fi": "loistaa",
+   "vi": "tỏa sáng",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-182",
+   "fi": "kiiltää",
+   "vi": "bóng loáng",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-183",
+   "fi": "tuoksua",
+   "vi": "tỏa hương",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-184",
+   "fi": "haju",
+   "vi": "mùi (khó chịu hoặc nói chung)",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-185",
+   "fi": "tuoksu",
+   "vi": "hương thơm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-186",
+   "fi": "maku",
+   "vi": "hương vị, sở thích",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-187",
+   "fi": "kosketus",
+   "vi": "sự chạm, sự tiếp xúc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-188",
+   "fi": "kuiskata",
+   "vi": "thì thầm",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-189",
+   "fi": "kuiskaus",
+   "vi": "lời thì thầm",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-190",
+   "fi": "huokaista",
+   "vi": "thở dài",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-191",
+   "fi": "huokaus",
+   "vi": "tiếng thở dài",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-192",
+   "fi": "hymyillä",
+   "vi": "mỉm cười",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-193",
+   "fi": "hymy",
+   "vi": "nụ cười",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-194",
+   "fi": "nyökätä",
+   "vi": "gật đầu",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-195",
+   "fi": "ravistaa",
+   "vi": "lắc, rung",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-196",
+   "fi": "vavista",
+   "vi": "run rẩy",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-197",
+   "fi": "vapista",
+   "vi": "run (vì sợ, lạnh)",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-198",
+   "fi": "säikähtää",
+   "vi": "giật mình, hoảng sợ",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-199",
+   "fi": "hätkähtää",
+   "vi": "giật mình",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-200",
+   "fi": "jähmettyä",
+   "vi": "đông cứng lại",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-201",
+   "fi": "kangistua",
+   "vi": "cứng đờ",
+   "pos": "động từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-202",
+   "fi": "horjahtaa",
+   "vi": "loạng choạng",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-203",
+   "fi": "kompastua",
+   "vi": "vấp ngã",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-204",
+   "fi": "rämpiä",
+   "vi": "lội, lê bước",
+   "pos": "động từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-205",
+   "fi": "kahlata",
+   "vi": "lội qua",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-206",
+   "fi": "ryömiä",
+   "vi": "bò, trườn",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-207",
+   "fi": "kiivetä",
+   "vi": "leo trèo",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-208",
+   "fi": "hypätä",
+   "vi": "nhảy",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-209",
+   "fi": "sukeltaa",
+   "vi": "lặn",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-210",
+   "fi": "kellua",
+   "vi": "nổi, trôi nổi",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-211",
+   "fi": "upota",
+   "vi": "chìm",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-212",
+   "fi": "liukua",
+   "vi": "trượt",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-213",
+   "fi": "singota",
+   "vi": "phóng, ném mạnh",
+   "pos": "động từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-214",
+   "fi": "heittää",
+   "vi": "ném",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-215",
+   "fi": "tarttua",
+   "vi": "nắm lấy, bám vào",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-216",
+   "fi": "puristaa",
+   "vi": "siết, ép",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-217",
+   "fi": "pitää kiinni",
+   "vi": "giữ chặt",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-218",
+   "fi": "irrottaa",
+   "vi": "tháo ra, gỡ ra",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-219",
+   "fi": "kiinnittää",
+   "vi": "gắn, buộc, cố định",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-220",
+   "fi": "solmia",
+   "vi": "thắt nút, ký kết",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-221",
+   "fi": "solmu",
+   "vi": "nút thắt",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-222",
+   "fi": "punoa",
+   "vi": "bện, tết",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-223",
+   "fi": "kutoa",
+   "vi": "dệt",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-224",
+   "fi": "neuloa",
+   "vi": "đan",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-225",
+   "fi": "ommella",
+   "vi": "may",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-226",
+   "fi": "ommel",
+   "vi": "đường may, mũi khâu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-227",
+   "fi": "kangas",
+   "vi": "vải",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-228",
+   "fi": "villa",
+   "vi": "len",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-229",
+   "fi": "nahka",
+   "vi": "da thuộc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-230",
+   "fi": "puuvilla",
+   "vi": "bông (vải)",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-231",
+   "fi": "silkki",
+   "vi": "lụa",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "literary"
+  },
+  {
+   "id": "c2a-232",
+   "fi": "pellava",
+   "vi": "cây lanh, vải lanh",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "literary"
+  }
+ ]
+}

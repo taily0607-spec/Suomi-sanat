@@ -1,0 +1,1094 @@
+{
+ "pack": "c2-3",
+ "description": "Lô C2 số 3 (trừu tượng nâng cao, pháp luật, kinh tế, khoa học, văn chương). Do AI soạn, cần rà soát.",
+ "words": [
+  {
+   "id": "c2c-002",
+   "fi": "ristiriitaisuus",
+   "vi": "tính mâu thuẫn",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-003",
+   "fi": "epäjohdonmukaisuus",
+   "vi": "sự thiếu nhất quán",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-004",
+   "fi": "kaksinaismoralismi",
+   "vi": "đạo đức giả hai mặt",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-005",
+   "fi": "näennäisyys",
+   "vi": "tính bề ngoài, giả tạo",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-006",
+   "fi": "vääjäämätön",
+   "vi": "không thể tránh khỏi",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-007",
+   "fi": "horjumaton",
+   "vi": "vững vàng, không lay chuyển",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-010",
+   "fi": "problematisoida",
+   "vi": "đặt thành vấn đề",
+   "pos": "động từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-011",
+   "fi": "hahmottaa",
+   "vi": "hình dung, nắm được",
+   "pos": "động từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-019",
+   "fi": "oikeuttaa",
+   "vi": "biện minh, trao quyền",
+   "pos": "động từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-020",
+   "fi": "edellyttää",
+   "vi": "đòi hỏi, giả định",
+   "pos": "động từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-021",
+   "fi": "ilmentää",
+   "vi": "thể hiện, biểu lộ",
+   "pos": "động từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-022",
+   "fi": "heijastaa",
+   "vi": "phản chiếu",
+   "pos": "động từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-025",
+   "fi": "olettamus",
+   "vi": "giả định",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-027",
+   "fi": "poikkeustapaus",
+   "vi": "trường hợp ngoại lệ",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-029",
+   "fi": "yhteensopivuus",
+   "vi": "tính tương thích",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-030",
+   "fi": "riippuvuussuhde",
+   "vi": "quan hệ phụ thuộc",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-031",
+   "fi": "syy-seuraussuhde",
+   "vi": "quan hệ nhân quả",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-032",
+   "fi": "merkityksellisyys",
+   "vi": "tính có ý nghĩa",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-033",
+   "fi": "ylimalkainen",
+   "vi": "chung chung, sơ sài",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-035",
+   "fi": "pinnallinen",
+   "vi": "nông cạn, hời hợt",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-042",
+   "fi": "häilyvä",
+   "vi": "dao động, mơ hồ",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "abstract"
+  },
+  {
+   "id": "c2c-046",
+   "fi": "tuomiovalta",
+   "vi": "quyền xét xử",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "c2c-047",
+   "fi": "syytteeseenpano",
+   "vi": "việc truy tố",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "c2c-048",
+   "fi": "todistustaakka",
+   "vi": "nghĩa vụ chứng minh",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "c2c-049",
+   "fi": "vastuuvapaus",
+   "vi": "sự miễn trách nhiệm",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "c2c-050",
+   "fi": "vanhentuminen",
+   "vi": "thời hiệu, sự hết hạn",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "c2c-051",
+   "fi": "purkaa sopimus",
+   "vi": "hủy hợp đồng",
+   "pos": "động từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "c2c-052",
+   "fi": "sopimusrike",
+   "vi": "vi phạm hợp đồng",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "c2c-054",
+   "fi": "oikeusturva",
+   "vi": "sự bảo vệ pháp lý",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "c2c-056",
+   "fi": "muutoksenhaku",
+   "vi": "việc kháng nghị",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "c2c-058",
+   "fi": "täytäntöönpano",
+   "vi": "việc thi hành",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "c2c-059",
+   "fi": "lainvoimainen",
+   "vi": "có hiệu lực pháp luật",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "c2c-062",
+   "fi": "puolueeton",
+   "vi": "vô tư, trung lập",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "c2c-063",
+   "fi": "hyvitys",
+   "vi": "sự bồi hoàn",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "c2c-064",
+   "fi": "rangaistusasteikko",
+   "vi": "khung hình phạt",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "c2c-065",
+   "fi": "lieventävä seikka",
+   "vi": "tình tiết giảm nhẹ",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "c2c-066",
+   "fi": "raskauttava seikka",
+   "vi": "tình tiết tăng nặng",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "c2c-068",
+   "fi": "vapauttaa syytteestä",
+   "vi": "tuyên trắng án",
+   "pos": "động từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "c2c-070",
+   "fi": "kumota",
+   "vi": "hủy bỏ, bác bỏ",
+   "pos": "động từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "c2c-072",
+   "fi": "säätää",
+   "vi": "ban hành (luật)",
+   "pos": "động từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "c2c-074",
+   "fi": "noususuhdanne",
+   "vi": "chu kỳ đi lên",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-075",
+   "fi": "laskusuhdanne",
+   "vi": "chu kỳ đi xuống",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-077",
+   "fi": "deflaatio",
+   "vi": "giảm phát",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-078",
+   "fi": "korkotaso",
+   "vi": "mức lãi suất",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-080",
+   "fi": "velkakriisi",
+   "vi": "khủng hoảng nợ",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-081",
+   "fi": "verokanta",
+   "vi": "mức thuế suất",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-082",
+   "fi": "verotulo",
+   "vi": "thu nhập từ thuế",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-083",
+   "fi": "julkinen talous",
+   "vi": "tài chính công",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-084",
+   "fi": "budjettivaje",
+   "vi": "thâm hụt ngân sách",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-085",
+   "fi": "ylijäämä",
+   "vi": "thặng dư",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-086",
+   "fi": "alijäämä",
+   "vi": "thâm hụt",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-090",
+   "fi": "kilpailukyky",
+   "vi": "khả năng cạnh tranh",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-091",
+   "fi": "työmarkkinat",
+   "vi": "thị trường lao động",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-093",
+   "fi": "osakemarkkinat",
+   "vi": "thị trường chứng khoán",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-094",
+   "fi": "arvopaperi",
+   "vi": "chứng khoán",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-095",
+   "fi": "sijoittaja",
+   "vi": "nhà đầu tư",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-098",
+   "fi": "pääomavirta",
+   "vi": "dòng vốn",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-101",
+   "fi": "yrityssaneeraus",
+   "vi": "cải tổ doanh nghiệp",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-106",
+   "fi": "kustannustehokas",
+   "vi": "hiệu quả về chi phí",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-107",
+   "fi": "kestävä kehitys",
+   "vi": "phát triển bền vững",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-109",
+   "fi": "tulonjako",
+   "vi": "phân phối thu nhập",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "c2c-113",
+   "fi": "koeasetelma",
+   "vi": "bố trí thí nghiệm",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-114",
+   "fi": "otanta",
+   "vi": "lấy mẫu, mẫu",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-115",
+   "fi": "keskihajonta",
+   "vi": "độ lệch chuẩn",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-116",
+   "fi": "korrelaatio",
+   "vi": "tương quan",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-117",
+   "fi": "tilastollinen merkitsevyys",
+   "vi": "ý nghĩa thống kê",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-118",
+   "fi": "toistettavuus",
+   "vi": "khả năng lặp lại",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-119",
+   "fi": "luotettavuus",
+   "vi": "độ tin cậy",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-120",
+   "fi": "päättelyketju",
+   "vi": "chuỗi suy luận",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-121",
+   "fi": "havainnointi",
+   "vi": "việc quan sát",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-122",
+   "fi": "mittausvirhe",
+   "vi": "sai số đo",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-125",
+   "fi": "kvantitatiivinen",
+   "vi": "định lượng",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-126",
+   "fi": "kvalitatiivinen",
+   "vi": "định tính",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-127",
+   "fi": "empiirinen",
+   "vi": "thực nghiệm",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-128",
+   "fi": "teoreettinen",
+   "vi": "lý thuyết",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-129",
+   "fi": "induktiivinen",
+   "vi": "quy nạp",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-130",
+   "fi": "deduktiivinen",
+   "vi": "diễn dịch",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-131",
+   "fi": "paradigma",
+   "vi": "mô hình tư duy",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-132",
+   "fi": "perimä",
+   "vi": "hệ gen, di truyền",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-133",
+   "fi": "solubiologia",
+   "vi": "sinh học tế bào",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-136",
+   "fi": "säteily",
+   "vi": "bức xạ",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-137",
+   "fi": "painovoima",
+   "vi": "trọng lực",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-138",
+   "fi": "suhteellisuusteoria",
+   "vi": "thuyết tương đối",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-139",
+   "fi": "kvanttimekaniikka",
+   "vi": "cơ học lượng tử",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-141",
+   "fi": "koneoppiminen",
+   "vi": "học máy",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-142",
+   "fi": "algoritmi",
+   "vi": "thuật toán",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-143",
+   "fi": "salaus",
+   "vi": "mã hóa",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "science"
+  },
+  {
+   "id": "c2c-145",
+   "fi": "kirjallisuudenlaji",
+   "vi": "thể loại văn học",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-147",
+   "fi": "tyylikeino",
+   "vi": "biện pháp tu từ",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-151",
+   "fi": "kaksoismerkitys",
+   "vi": "nghĩa kép",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-152",
+   "fi": "sanaleikki",
+   "vi": "chơi chữ",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-153",
+   "fi": "ironia",
+   "vi": "mỉa mai",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-154",
+   "fi": "satiiri",
+   "vi": "châm biếm",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-155",
+   "fi": "runomitta",
+   "vi": "nhịp thơ, thể thơ",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-156",
+   "fi": "loppusointu",
+   "vi": "vần cuối",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-157",
+   "fi": "alkusointu",
+   "vi": "điệp âm đầu",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-158",
+   "fi": "juonenkäänne",
+   "vi": "bước ngoặt cốt truyện",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-159",
+   "fi": "henkilöhahmo",
+   "vi": "nhân vật",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-161",
+   "fi": "kuvaus",
+   "vi": "sự miêu tả",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-162",
+   "fi": "elävä kuvaus",
+   "vi": "miêu tả sinh động",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-165",
+   "fi": "riipaiseva",
+   "vi": "thấu tim, đau lòng",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-166",
+   "fi": "hykerryttävä",
+   "vi": "buồn cười dễ thương",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-167",
+   "fi": "mukaansatempaava",
+   "vi": "cuốn hút",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-168",
+   "fi": "omaperäinen",
+   "vi": "độc đáo",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-169",
+   "fi": "kliseinen",
+   "vi": "sáo mòn",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-170",
+   "fi": "kaunokirjallisuus",
+   "vi": "văn học nghệ thuật",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-171",
+   "fi": "elämäkerta",
+   "vi": "tiểu sử",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-172",
+   "fi": "muistelmat",
+   "vi": "hồi ký",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-173",
+   "fi": "esipuhe",
+   "vi": "lời tựa",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-174",
+   "fi": "jälkisanat",
+   "vi": "lời bạt",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "literary"
+  },
+  {
+   "id": "c2c-176",
+   "fi": "itsenäistyminen",
+   "vi": "việc giành độc lập",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "history"
+  },
+  {
+   "id": "c2c-180",
+   "fi": "jälleenrakennus",
+   "vi": "tái thiết",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "history"
+  },
+  {
+   "id": "c2c-181",
+   "fi": "siirtolaisuus",
+   "vi": "di cư",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "history"
+  },
+  {
+   "id": "c2c-184",
+   "fi": "ruhtinaskunta",
+   "vi": "công quốc",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "history"
+  },
+  {
+   "id": "c2c-186",
+   "fi": "uuden ajan alku",
+   "vi": "đầu thời cận đại",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "history"
+  },
+  {
+   "id": "c2c-187",
+   "fi": "teollistuminen",
+   "vi": "công nghiệp hóa",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "history"
+  },
+  {
+   "id": "c2c-193",
+   "fi": "vastarinta",
+   "vi": "sự kháng cự",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "history"
+  },
+  {
+   "id": "c2c-194",
+   "fi": "kansallisromantiikka",
+   "vi": "chủ nghĩa lãng mạn dân tộc",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "history"
+  },
+  {
+   "id": "c2c-195",
+   "fi": "itsetuntemus",
+   "vi": "sự hiểu mình",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "psychology"
+  },
+  {
+   "id": "c2c-196",
+   "fi": "itsekritiikki",
+   "vi": "tự phê bình",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "psychology"
+  },
+  {
+   "id": "c2c-198",
+   "fi": "epäluulo",
+   "vi": "sự nghi ngờ",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "psychology"
+  },
+  {
+   "id": "c2c-204",
+   "fi": "sinnikäs",
+   "vi": "kiên trì, bền bỉ",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "psychology"
+  },
+  {
+   "id": "c2c-205",
+   "fi": "periksiantamaton",
+   "vi": "không chịu khuất phục",
+   "pos": "tính từ",
+   "level": "C2",
+   "topic": "psychology"
+  },
+  {
+   "id": "c2c-207",
+   "fi": "henkinen kasvu",
+   "vi": "sự trưởng thành tinh thần",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "psychology"
+  },
+  {
+   "id": "c2c-208",
+   "fi": "stressinhallinta",
+   "vi": "quản lý căng thẳng",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "psychology"
+  },
+  {
+   "id": "c2c-210",
+   "fi": "palautuminen",
+   "vi": "sự phục hồi",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "psychology"
+  },
+  {
+   "id": "c2c-211",
+   "fi": "selviytyminen",
+   "vi": "sự sống sót, vượt qua",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "psychology"
+  },
+  {
+   "id": "c2c-215",
+   "fi": "vesistö",
+   "vi": "hệ thống sông hồ",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2c-216",
+   "fi": "jääkausi",
+   "vi": "kỷ băng hà",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2c-217",
+   "fi": "harjanne",
+   "vi": "dãy đồi cát",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2c-220",
+   "fi": "kallioperä",
+   "vi": "nền đá gốc",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2c-222",
+   "fi": "kasvihuoneilmiö",
+   "vi": "hiệu ứng nhà kính",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2c-223",
+   "fi": "sademetsä",
+   "vi": "rừng mưa nhiệt đới",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2c-224",
+   "fi": "aavikoituminen",
+   "vi": "sa mạc hóa",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2c-225",
+   "fi": "luonnonvara",
+   "vi": "tài nguyên thiên nhiên",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "geography"
+  },
+  {
+   "id": "c2c-226",
+   "fi": "uusiutuva energia",
+   "vi": "năng lượng tái tạo",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "geography"
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+@pack c2-1
+@prefix c2a
+@desc Lô C1–C2 số 1 (triết học và tôn giáo, lịch sử, địa lý và sinh vật, miêu tả và văn chương). Do AI soạn, cần rà soát.
+@topic philosophy|Triết học & tôn giáo|🕊️
+@topic history|Lịch sử|🏺
+@topic geography|Địa lý & sinh vật|🏞️
+@topic literary|Miêu tả & văn chương|✍️
+#philosophy
+filosofia|triết học|n|B2
+filosofi|nhà triết học|n|C1
+etiikka|đạo đức học|n|C1
+eettinen|thuộc đạo đức|a|C1
+moraali|đạo đức, tinh thần|n|C1
+moraalinen|thuộc đạo đức|a|C1
+omatunto|lương tâm|n|C1
+hyve|đức hạnh|n|C1
+paheksua|không tán thành|v|C1
+paheksunta|sự không tán thành|n|C2
+ihanteellinen|lý tưởng|a|C1
+järki|lý trí|n|B2
+tunne|cảm xúc, cảm giác|n|A2
+tahdonvapaus|tự do ý chí|n|C2
+kohtalo|số phận|n|B2
+sattuma|sự ngẫu nhiên|n|C1
+sattumanvarainen|ngẫu nhiên|a|C1
+välttämättömyys|sự tất yếu|n|C1
+olemassaolo|sự tồn tại|n|C1
+olemus|bản chất|n|C2
+todellisuus|thực tại|n|B2
+näennäinen|bề ngoài, giả tạo|a|C1
+harha|ảo tưởng|n|C1
+illuusio|ảo ảnh|n|C1
+usko|niềm tin, đức tin|n|B1
+uskonnollinen|thuộc tôn giáo|a|B2
+jumala|Chúa, thần|n|B1
+hengellinen|thuộc tâm linh|a|C1
+henki|tinh thần, linh hồn; hơi thở|n|B2
+sielu|linh hồn|n|B2
+kuolemattomuus|sự bất tử|n|C2
+ikuisuus|sự vĩnh cửu|n|C1
+ikuinen|vĩnh cửu|a|B2
+rukous|lời cầu nguyện|n|B2
+rukoilla|cầu nguyện|v|B2
+siunaus|phước lành|n|C1
+siunata|ban phước|v|C1
+synti|tội lỗi (tôn giáo)|n|B2
+pappi|linh mục, mục sư|n|B2
+seurakunta|giáo xứ, hội thánh|n|B2
+kristinusko|đạo Cơ Đốc|n|B2
+buddhalaisuus|Phật giáo|n|B2
+islam|đạo Hồi|n|B2
+juutalaisuus|Do Thái giáo|n|C1
+ateisti|người vô thần|n|C1
+agnostikko|người theo thuyết bất khả tri|n|C2
+hartaus|sự sùng đạo, trang nghiêm|n|C2
+juhlallinen|trang trọng|a|C1
+pyhä|thiêng liêng, thánh|a|B2
+kunnioittaa|tôn trọng|v|B1
+#history
+aikakausi|thời đại|n|B2
+keskiaika|thời Trung cổ|n|B2
+esihistoria|thời tiền sử|n|C1
+muinainen|cổ xưa|a|B2
+antiikki|thời cổ đại|n|C1
+valtakunta|đế quốc, vương quốc|n|B2
+keisari|hoàng đế|n|B2
+kuningas|vua|n|A2
+kuningatar|nữ hoàng|n|A2
+ruhtinas|hoàng tử, lãnh chúa|n|C1
+aatelinen|quý tộc|n|C1
+talonpoika|nông dân (thời xưa)|n|B2
+rahvas|dân thường|n|C1
+kansa|dân tộc, nhân dân|n|B1
+kansakunta|quốc gia, dân tộc|n|C1
+kansallisuus|dân tộc, quốc tịch|n|B2
+siirtomaa|thuộc địa|n|C1
+itsenäistyä|trở nên độc lập|v|C1
+miehitys|sự chiếm đóng|n|C1
+miehittää|chiếm đóng|v|C1
+vapautus|sự giải phóng; sự miễn|n|C1
+sisällissota|nội chiến|n|B2
+maailmansota|thế chiến|n|B2
+talvisota|Chiến tranh Mùa đông (1939–1940)|n|B2
+jatkosota|Chiến tranh Tiếp nối (1941–1944)|n|B2
+rauhansopimus|hiệp ước hòa bình|n|C1
+aselepo|hiệp định đình chiến|n|C1
+evakko|người sơ tán (do chiến tranh)|n|C1
+sotakorvaus|bồi thường chiến tranh|n|C1
+rintama|mặt trận|n|B2
+taistelu|trận chiến|n|B2
+taistella|chiến đấu|v|B2
+antautua|đầu hàng|v|C1
+vallata|chiếm lấy|v|C1
+valloittaa|chinh phục|v|C1
+perustaja|người sáng lập|n|B2
+perustaminen|việc thành lập|n|B2
+muistomerkki|đài tưởng niệm|n|B2
+muistopäivä|ngày tưởng niệm|n|C1
+kulttuuriperintö|di sản văn hóa|n|C1
+arkeologia|khảo cổ học|n|C1
+arkisto|kho lưu trữ|n|B2
+asiakirja|tài liệu, hồ sơ|n|B2
+käsikirjoitus|bản thảo, kịch bản|n|C1
+kronikka|biên niên sử|n|C2
+aikalainen|người cùng thời|n|C2
+vuosisata|thế kỷ|n|B1
+vuosikymmen|thập kỷ|n|B1
+vuosituhat|thiên niên kỷ|n|C1
+ajanlasku|cách tính niên đại|n|C2
+aikajana|dòng thời gian|n|C1
+#geography
+maantiede|địa lý|n|B1
+maanosa|châu lục|n|B1
+niemimaa|bán đảo|n|B2
+saaristo|quần đảo|n|B2
+vuoristo|dãy núi|n|B2
+tunturi|ngọn đồi núi cao (fell, Lapland)|n|B1
+harju|sườn đồi, dãy đồi|n|B2
+laakso|thung lũng|n|B1
+rinne|sườn dốc|n|B2
+kallio|vách đá, tảng đá lớn|n|B1
+luola|hang động|n|B1
+vesiputous|thác nước|n|B1
+koski|ghềnh thác|n|B1
+suo|đầm lầy|n|B1
+kosteikko|vùng đất ngập nước|n|C1
+niitty|đồng cỏ|n|B2
+pelto|cánh đồng|n|A2
+havumetsä|rừng lá kim|n|B1
+lehtimetsä|rừng lá rộng|n|B1
+kuusi|cây vân sam|n|A2
+mänty|cây thông|n|A2
+koivu|cây bạch dương|n|A2
+tammi|cây sồi|n|B1
+paju|cây liễu|n|B2
+pihlaja|cây thanh lương trà|n|B2
+ruusu|hoa hồng|n|A2
+tulppaani|hoa tulip|n|A2
+voikukka|hoa bồ công anh|n|B1
+sammal|rêu|n|B1
+saniainen|cây dương xỉ|n|B2
+hyönteinen|côn trùng|n|B1
+hämähäkki|con nhện|n|B1
+muurahainen|con kiến|n|B1
+sudenkorento|con chuồn chuồn|n|B2
+käärme|con rắn|n|A2
+sammakko|con ếch|n|A2
+ahven|cá rô|n|B1
+hauki|cá chó|n|B1
+lohi|cá hồi|n|A2
+silakka|cá trích Baltic|n|B1
+kotka|chim đại bàng|n|B1
+pöllö|con cú|n|A2
+joutsen|chim thiên nga|n|A2
+kurki|chim sếu|n|B1
+tikka|chim gõ kiến|n|B1
+lokki|chim mòng biển|n|A2
+ankka|con vịt|n|A2
+hanhi|con ngỗng|n|A2
+ilves|linh miêu|n|B1
+kettu|con cáo|n|A2
+saukko|con rái cá|n|B1
+majava|con hải ly|n|B1
+hirvi|nai sừng tấm (moose)|n|A2
+peura|con hươu|n|A2
+norppa|hải cẩu vòng Saimaa|n|B1
+hylje|con hải cẩu|n|B1
+valas|cá voi|n|A2
+delfiini|cá heo|n|A2
+#literary
+ylevä|cao thượng, trang trọng|a|C2
+kaino|rụt rè, e thẹn|a|C2
+jalo|cao quý, cao thượng|a|C1
+mahtipontinen|hoa mỹ, phô trương|a|C2
+mauton|vô vị, thiếu thẩm mỹ|a|C2
+hienostunut|tinh tế, thanh lịch|a|C1
+karu|khắc nghiệt, hoang sơ|a|C1
+autio|hoang vắng|a|C1
+ikävystyttävä|nhàm chán|a|C1
+haikea|buồn man mác|a|C2
+nostalginen|hoài niệm|a|C1
+nostalgia|nỗi hoài niệm|n|C1
+melankolinen|u sầu|a|C2
+synkkä|u ám, ảm đạm|a|C1
+kaamea|ảm đạm, kinh khủng|a|C2
+kimmeltävä|lấp lánh|a|C2
+kimallus|ánh lấp lánh|n|C2
+hämärä|chạng vạng, mờ mờ|n|B2
+hämärtyä|trở nên mờ tối|v|C2
+kajastaa|le lói|v|C2
+hehkua|rực sáng, tỏa nhiệt|v|C2
+loistaa|tỏa sáng|v|B2
+kiiltää|bóng loáng|v|C1
+tuoksua|tỏa hương|v|B1
+haju|mùi (khó chịu hoặc nói chung)|n|B1
+tuoksu|hương thơm|n|B1
+maku|hương vị, sở thích|n|A2
+kosketus|sự chạm, sự tiếp xúc|n|B1
+kuiskata|thì thầm|v|B2
+kuiskaus|lời thì thầm|n|C1
+huokaista|thở dài|v|C1
+huokaus|tiếng thở dài|n|C1
+hymyillä|mỉm cười|v|A2
+hymy|nụ cười|n|A2
+nyökätä|gật đầu|v|B2
+ravistaa|lắc, rung|v|B1
+vavista|run rẩy|v|C1
+vapista|run (vì sợ, lạnh)|v|C1
+säikähtää|giật mình, hoảng sợ|v|B2
+hätkähtää|giật mình|v|C1
+jähmettyä|đông cứng lại|v|C1
+kangistua|cứng đờ|v|C2
+horjahtaa|loạng choạng|v|C1
+kompastua|vấp ngã|v|B1
+rämpiä|lội, lê bước|v|C2
+kahlata|lội qua|v|B2
+ryömiä|bò, trườn|v|B2
+kiivetä|leo trèo|v|B1
+hypätä|nhảy|v|A2
+sukeltaa|lặn|v|B1
+kellua|nổi, trôi nổi|v|B2
+upota|chìm|v|B2
+liukua|trượt|v|B2
+singota|phóng, ném mạnh|v|C2
+heittää|ném|v|A2
+tarttua|nắm lấy, bám vào|v|B1
+puristaa|siết, ép|v|B1
+pitää kiinni|giữ chặt|p|B1
+irrottaa|tháo ra, gỡ ra|v|B1
+kiinnittää|gắn, buộc, cố định|v|B1
+solmia|thắt nút, ký kết|v|B2
+solmu|nút thắt|n|B2
+punoa|bện, tết|v|C1
+kutoa|dệt|v|B2
+neuloa|đan|v|B1
+ommella|may|v|B1
+ommel|đường may, mũi khâu|n|B2
+kangas|vải|n|B1
+villa|len|n|A2
+nahka|da thuộc|n|B1
+puuvilla|bông (vải)|n|B1
+silkki|lụa|n|B1
+pellava|cây lanh, vải lanh|n|B2

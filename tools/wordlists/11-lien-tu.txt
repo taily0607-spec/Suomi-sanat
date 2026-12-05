@@ -1,0 +1,106 @@
+@pack lien-tu
+@prefix lt
+@desc Liên từ, từ nối và trạng từ liên kết câu đầy đủ. Do AI soạn, cần rà soát.
+#grammar
+ja|và|d|A1
+sekä|cũng như, và (trang trọng)|d|B1
+sekä ... että|vừa ... vừa, cả ... lẫn|p|B1
+joko ... tai|hoặc ... hoặc|p|B1
+ei ... eikä|không ... cũng không|p|B2
+sekä ... että|cả ... lẫn|p|B1
+eikä|và không, cũng không|d|A2
+vaan|mà (sau phủ định)|d|A2
+vaikka|mặc dù, dù cho|d|A2
+vaikkakin|mặc dù (nhấn mạnh)|d|B2
+että|rằng, để|d|A1
+jotta|để, nhằm|d|B1
+sillä|bởi vì, vì (văn viết)|d|B2
+joten|vì vậy, nên|d|B1
+siis|vậy thì, tức là|d|A2
+niin|vậy, như vậy, rất|d|A1
+sitten|sau đó, rồi|d|A1
+ennen kuin|trước khi|p|A2
+sen jälkeen kun|sau khi|p|B1
+jälkeen|sau|d|A2
+kunnes|cho đến khi|d|B1
+sillä aikaa kun|trong khi|p|B1
+samalla kun|đồng thời khi|p|B2
+sitä mukaa kuin|càng ... thì càng|p|C1
+mitä ... sitä|càng ... càng|p|B2
+mikäli|nếu như, trong trường hợp|d|B2
+jollei|nếu không, trừ khi|d|C1
+ellei|nếu không, trừ khi|d|C1
+paitsi|trừ, ngoại trừ|d|B1
+sitä paitsi|hơn nữa, vả lại|p|B2
+lisäksi|ngoài ra|d|B1
+sen lisäksi|ngoài điều đó ra|p|B2
+myöskään|cũng không|d|B1
+kuitenkaan|tuy nhiên ... không|d|B2
+toisaalta|mặt khác|d|B1
+toisaalta ... toisaalta|một mặt ... mặt khác|p|B2
+ensinnäkin|trước hết|d|B1
+toiseksi|thứ hai|d|B1
+lopuksi|cuối cùng|d|B1
+viimein|cuối cùng, rốt cuộc|d|B1
+loppujen lopuksi|rốt cuộc|p|B2
+yhtäältä|một mặt|d|C1
+toisaalta|mặt khác|d|B1
+päinvastoin|ngược lại|d|B2
+vastaavasti|tương tự|d|C1
+samoin|cũng vậy|d|B1
+samaten|cũng như vậy|d|C1
+tästä syystä|vì lý do này|p|B2
+sen vuoksi|vì thế|p|B2
+sen takia|vì vậy|p|B1
+sen tähden|vì lẽ đó|p|C1
+näin ollen|như vậy thì|p|C1
+sen sijaan|thay vào đó|p|B2
+kuitenkin|tuy nhiên|d|B1
+silti|dù vậy|d|B1
+siitä huolimatta|bất chấp điều đó|p|B2
+joka tapauksessa|dù sao đi nữa|p|B2
+muutenkin|dù sao, vả lại|d|C1
+joskus|đôi khi|d|A2
+esimerkiksi|ví dụ|d|A2
+nimittäin|bởi vì, cụ thể là|d|C1
+eli|tức là, hay là|d|B2
+toisin sanoen|nói cách khác|p|B2
+tarkemmin sanottuna|nói chính xác hơn|p|C1
+erityisesti|đặc biệt là|d|B1
+lähinnä|chủ yếu|d|B2
+muun muassa|trong đó có, ngoài ra còn|p|B1
+niin sanottu|cái gọi là|p|B2
+koska|bởi vì|d|A2
+koskapa|vì rằng|d|C1
+kun|khi, vì|d|A1
+kerran|một khi, vì đã|d|C1
+vaikka kuinka|dù có thế nào|p|C1
+kuin|hơn, như|d|A2
+kuten|như là|d|B1
+niin kuin|giống như|p|B1
+ikään kuin|như thể|p|C1
+aivan kuin|y như là|p|B2
+ellei sitten|trừ khi|p|C2
+mutta|nhưng|d|A1
+ainoastaan|chỉ|d|B1
+ainakin|ít nhất|d|B1
+korkeintaan|nhiều nhất|d|B2
+vähintään|tối thiểu|d|B2
+jopa|thậm chí|d|B1
+edes|dù chỉ|d|B1
+sentään|dù sao thì|d|B2
+kyllä|có, quả thật|d|A1
+tosin|tuy rằng, thật ra|d|C1
+toki|dĩ nhiên|d|B2
+tietenkin|tất nhiên|d|A2
+luonnollisesti|một cách tự nhiên, dĩ nhiên|d|B2
+oikeastaan|thật ra|d|B1
+itse asiassa|thực ra|p|B1
+pikemminkin|đúng hơn|d|C1
+ennemmin|thà|d|B2
+joko|hoặc|d|B1
+tai|hoặc|d|A1
+tahi|hoặc (cổ)|d|C2
+vai|hay là|d|A2
+entä|còn ... thì sao|d|A2
+sekä että|cả ... lẫn|p|B1

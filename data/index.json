@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "name": "Từ vựng tiếng Phần Lan - tiếng Việt",
+  "topics": "topics.json",
+  "packs": [
+    "packs/sample-30.json",
+    "packs/yki-trung-cap.json",
+    "packs/co-ban-1.json",
+    "packs/co-ban-2.json",
+    "packs/b1-1.json",
+    "packs/b1-2.json",
+    "packs/b2-1.json",
+    "packs/c1-1.json",
+    "packs/c2-1.json",
+    "packs/c2-2.json",
+    "packs/c2-3.json",
+    "packs/lien-tu.json",
+    "packs/dong-tinh-tu.json",
+    "packs/chuyen-de.json",
+    "packs/c1-c2-4.json"
+  ]
+}

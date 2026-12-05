@@ -1,0 +1,814 @@
+{
+ "pack": "c1-c2-4",
+ "description": "Lô C1–C2 số 4 (y học, tôn giáo, hành chính, kinh doanh, truyền thông, thiên nhiên, biểu đạt trang trọng). Do AI soạn, cần rà soát.",
+ "words": [
+  {
+   "id": "cf-003",
+   "fi": "ennuste",
+   "vi": "tiên lượng, dự báo",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "cf-004",
+   "fi": "komplikaatio",
+   "vi": "biến chứng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "cf-011",
+   "fi": "rokotus",
+   "vi": "sự tiêm chủng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "cf-015",
+   "fi": "kasvain",
+   "vi": "khối u",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "cf-019",
+   "fi": "kolesteroli",
+   "vi": "cholesterol",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "cf-025",
+   "fi": "uniongelma",
+   "vi": "rối loạn giấc ngủ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "cf-027",
+   "fi": "hoitotoimenpide",
+   "vi": "thủ thuật điều trị",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "health"
+  },
+  {
+   "id": "cf-029",
+   "fi": "nukutus",
+   "vi": "gây mê",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "cf-030",
+   "fi": "puudutus",
+   "vi": "gây tê",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "health"
+  },
+  {
+   "id": "cf-032",
+   "fi": "tehohoito",
+   "vi": "chăm sóc đặc biệt",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "cf-034",
+   "fi": "perusterveydenhuolto",
+   "vi": "chăm sóc sức khỏe ban đầu",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "cf-035",
+   "fi": "erikoissairaanhoito",
+   "vi": "chăm sóc y tế chuyên khoa",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "health"
+  },
+  {
+   "id": "cf-036",
+   "fi": "lähete",
+   "vi": "giấy chuyển viện",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "cf-037",
+   "fi": "reseptilääke",
+   "vi": "thuốc kê đơn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "cf-039",
+   "fi": "annostus",
+   "vi": "liều dùng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "cf-046",
+   "fi": "lievittää",
+   "vi": "làm dịu",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "health"
+  },
+  {
+   "id": "cf-049",
+   "fi": "uskova",
+   "vi": "tín đồ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-053",
+   "fi": "piispa",
+   "vi": "giám mục",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-054",
+   "fi": "raamattu",
+   "vi": "Kinh Thánh",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-058",
+   "fi": "enkeli",
+   "vi": "thiên thần",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-059",
+   "fi": "paholainen",
+   "vi": "ma quỷ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-061",
+   "fi": "helvetti",
+   "vi": "địa ngục",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-064",
+   "fi": "armo",
+   "vi": "ân sủng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-066",
+   "fi": "kaste",
+   "vi": "lễ rửa tội, sương",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-067",
+   "fi": "rippikoulu",
+   "vi": "lớp xưng tội",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-068",
+   "fi": "konfirmaatio",
+   "vi": "lễ thêm sức",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-069",
+   "fi": "vihkiminen",
+   "vi": "lễ cưới, thánh hiến",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-070",
+   "fi": "hautajaiset",
+   "vi": "đám tang",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-072",
+   "fi": "juhlapyhä",
+   "vi": "ngày lễ tôn giáo",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-073",
+   "fi": "luterilainen",
+   "vi": "thuộc phái Luther",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-074",
+   "fi": "ortodoksinen",
+   "vi": "chính thống giáo",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-075",
+   "fi": "katolinen",
+   "vi": "công giáo",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-076",
+   "fi": "muslimi",
+   "vi": "người Hồi giáo",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-079",
+   "fi": "hindulaisuus",
+   "vi": "Ấn Độ giáo",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-080",
+   "fi": "juutalainen",
+   "vi": "người Do Thái",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-081",
+   "fi": "moskeija",
+   "vi": "nhà thờ Hồi giáo",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-082",
+   "fi": "temppeli",
+   "vi": "đền, chùa",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-083",
+   "fi": "synagoga",
+   "vi": "giáo đường Do Thái",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-084",
+   "fi": "uskonnonvapaus",
+   "vi": "tự do tôn giáo",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-085",
+   "fi": "uskonnoton",
+   "vi": "không theo tôn giáo",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "religion"
+  },
+  {
+   "id": "cf-089",
+   "fi": "säädös",
+   "vi": "văn bản quy phạm",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "cf-090",
+   "fi": "direktiivi",
+   "vi": "chỉ thị (EU)",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "cf-091",
+   "fi": "valvontaviranomainen",
+   "vi": "cơ quan giám sát",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "cf-092",
+   "fi": "lupaviranomainen",
+   "vi": "cơ quan cấp phép",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "cf-093",
+   "fi": "hallintopäätös",
+   "vi": "quyết định hành chính",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "cf-094",
+   "fi": "hallintovalitus",
+   "vi": "khiếu nại hành chính",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "cf-095",
+   "fi": "oikaisuvaatimus",
+   "vi": "yêu cầu đính chính",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "cf-097",
+   "fi": "esteellisyys",
+   "vi": "sự không đủ tư cách (vì xung đột lợi ích)",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "cf-100",
+   "fi": "vaitiolovelvollisuus",
+   "vi": "nghĩa vụ giữ kín",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "cf-101",
+   "fi": "tekijänoikeus",
+   "vi": "bản quyền",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "cf-102",
+   "fi": "patentti",
+   "vi": "bằng sáng chế",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "cf-103",
+   "fi": "tavaramerkki",
+   "vi": "nhãn hiệu",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "cf-105",
+   "fi": "reklamaatio",
+   "vi": "khiếu nại hàng hóa",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "cf-106",
+   "fi": "palautusoikeus",
+   "vi": "quyền trả hàng",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "cf-114",
+   "fi": "työtaistelu",
+   "vi": "tranh chấp lao động",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "cf-115",
+   "fi": "tasa-arvolaki",
+   "vi": "luật bình đẳng",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "law"
+  },
+  {
+   "id": "cf-119",
+   "fi": "tilinpäätös",
+   "vi": "báo cáo tài chính",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "cf-120",
+   "fi": "kirjanpito",
+   "vi": "kế toán",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "cf-122",
+   "fi": "tilintarkastaja",
+   "vi": "kiểm toán viên",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "cf-124",
+   "fi": "ennakkovero",
+   "vi": "thuế tạm nộp",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "cf-126",
+   "fi": "verovähennys",
+   "vi": "khoản khấu trừ thuế",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "cf-128",
+   "fi": "sosiaaliturva",
+   "vi": "an sinh xã hội",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "cf-130",
+   "fi": "työttömyyskorvaus",
+   "vi": "trợ cấp thất nghiệp",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "cf-133",
+   "fi": "opintolaina",
+   "vi": "khoản vay du học",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "cf-135",
+   "fi": "lyhennys",
+   "vi": "khoản trả gốc",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "cf-136",
+   "fi": "korkomeno",
+   "vi": "chi phí lãi",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "cf-138",
+   "fi": "takaaja",
+   "vi": "người bảo lãnh",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "cf-139",
+   "fi": "luottotieto",
+   "vi": "thông tin tín dụng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "cf-140",
+   "fi": "maksuhäiriö",
+   "vi": "nợ xấu",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "cf-141",
+   "fi": "ulosotto",
+   "vi": "cưỡng chế thi hành",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "cf-142",
+   "fi": "velkajärjestely",
+   "vi": "tái cơ cấu nợ",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "cf-143",
+   "fi": "tuloveroprosentti",
+   "vi": "mức thuế thu nhập",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "cf-144",
+   "fi": "palkkakehitys",
+   "vi": "diễn biến tiền lương",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "economy"
+  },
+  {
+   "id": "cf-146",
+   "fi": "elinkustannus",
+   "vi": "chi phí sinh hoạt",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "cf-148",
+   "fi": "markkinaosuus",
+   "vi": "thị phần",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "cf-149",
+   "fi": "toimitusketju",
+   "vi": "chuỗi cung ứng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "cf-153",
+   "fi": "uutistoimisto",
+   "vi": "hãng thông tấn",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "media"
+  },
+  {
+   "id": "cf-154",
+   "fi": "päätoimittaja",
+   "vi": "tổng biên tập",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "media"
+  },
+  {
+   "id": "cf-156",
+   "fi": "pääkirjoitus",
+   "vi": "bài xã luận",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "media"
+  },
+  {
+   "id": "cf-157",
+   "fi": "mielipidekirjoitus",
+   "vi": "bài ý kiến",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "media"
+  },
+  {
+   "id": "cf-158",
+   "fi": "lehdistötiedote",
+   "vi": "thông cáo báo chí",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "media"
+  },
+  {
+   "id": "cf-162",
+   "fi": "uutisankka",
+   "vi": "tin vịt",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "media"
+  },
+  {
+   "id": "cf-163",
+   "fi": "disinformaatio",
+   "vi": "thông tin sai lệch",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "media"
+  },
+  {
+   "id": "cf-164",
+   "fi": "valeuutinen",
+   "vi": "tin giả",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "media"
+  },
+  {
+   "id": "cf-165",
+   "fi": "lähdekritiikki",
+   "vi": "phê phán nguồn",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "media"
+  },
+  {
+   "id": "cf-167",
+   "fi": "sensuuri",
+   "vi": "kiểm duyệt",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "media"
+  },
+  {
+   "id": "cf-169",
+   "fi": "mediataito",
+   "vi": "kỹ năng truyền thông",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "media"
+  },
+  {
+   "id": "cf-170",
+   "fi": "suoratoisto",
+   "vi": "phát trực tuyến",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "media"
+  },
+  {
+   "id": "cf-171",
+   "fi": "podcast",
+   "vi": "podcast",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "media"
+  },
+  {
+   "id": "cf-173",
+   "fi": "vaikuttaja",
+   "vi": "người có sức ảnh hưởng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "media"
+  },
+  {
+   "id": "cf-174",
+   "fi": "luonnonilmiö",
+   "vi": "hiện tượng tự nhiên",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "nature"
+  },
+  {
+   "id": "cf-178",
+   "fi": "routa",
+   "vi": "đất đóng băng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "nature"
+  },
+  {
+   "id": "cf-179",
+   "fi": "sulaminen",
+   "vi": "sự tan chảy",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "nature"
+  },
+  {
+   "id": "cf-184",
+   "fi": "salama",
+   "vi": "tia chớp",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "nature"
+  },
+  {
+   "id": "cf-187",
+   "fi": "räntä",
+   "vi": "mưa tuyết",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "nature"
+  },
+  {
+   "id": "cf-189",
+   "fi": "lumipyry",
+   "vi": "bão tuyết",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "nature"
+  },
+  {
+   "id": "cf-191",
+   "fi": "huurre",
+   "vi": "sương muối",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "nature"
+  },
+  {
+   "id": "cf-192",
+   "fi": "kuura",
+   "vi": "sương giá",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "nature"
+  },
+  {
+   "id": "cf-193",
+   "fi": "rantaviiva",
+   "vi": "đường bờ biển",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "nature"
+  },
+  {
+   "id": "cf-194",
+   "fi": "virtaama",
+   "vi": "lưu lượng nước",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "nature"
+  },
+  {
+   "id": "cf-195",
+   "fi": "vedenpinta",
+   "vi": "mực nước",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "nature"
+  }
+ ]
+}

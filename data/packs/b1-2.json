@@ -1,0 +1,2118 @@
+{
+ "pack": "b1-2",
+ "description": "Lô B1–B2 số 2 (văn hóa Phần Lan, dịch vụ và nhà ở, quan hệ, công sở, khoa học và công nghệ). Do AI soạn, cần rà soát.",
+ "words": [
+  {
+   "id": "b1b-001",
+   "fi": "jokamiehenoikeus",
+   "vi": "quyền tự do đi lại trong thiên nhiên",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-002",
+   "fi": "sisu",
+   "vi": "nghị lực kiên cường kiểu Phần Lan",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-003",
+   "fi": "kahvitauko",
+   "vi": "giờ nghỉ uống cà phê",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-004",
+   "fi": "saunominen",
+   "vi": "việc xông hơi sauna",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-005",
+   "fi": "löyly",
+   "vi": "hơi nước nóng trong sauna",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-006",
+   "fi": "lauteet",
+   "vi": "bậc ngồi trong sauna",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-007",
+   "fi": "avanto",
+   "vi": "lỗ khoét trên băng để ngâm mình",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-008",
+   "fi": "lakritsi",
+   "vi": "kẹo cam thảo",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-009",
+   "fi": "ruisleipä",
+   "vi": "bánh mì lúa mạch đen",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-010",
+   "fi": "karjalanpiirakka",
+   "vi": "bánh Karelia (bánh gạo nhân)",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-011",
+   "fi": "kaurapuuro",
+   "vi": "cháo yến mạch",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-012",
+   "fi": "glögi",
+   "vi": "rượu vang nóng gia vị",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-013",
+   "fi": "joulupukki",
+   "vi": "ông già Noel",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-014",
+   "fi": "joulukuusi",
+   "vi": "cây thông Noel",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-015",
+   "fi": "kinkku",
+   "vi": "giăm bông",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-016",
+   "fi": "pulla",
+   "vi": "bánh bột men ngọt",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-017",
+   "fi": "voileipä",
+   "vi": "bánh mì kẹp",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-018",
+   "fi": "poronliha",
+   "vi": "thịt tuần lộc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-019",
+   "fi": "lohikeitto",
+   "vi": "súp cá hồi",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-020",
+   "fi": "mustikka",
+   "vi": "quả việt quất",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-021",
+   "fi": "puolukka",
+   "vi": "quả nam việt quất đỏ (lingonberry)",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-022",
+   "fi": "lakka",
+   "vi": "quả dâu mây (cloudberry)",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-023",
+   "fi": "sieni",
+   "vi": "cây nấm",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-024",
+   "fi": "kantarelli",
+   "vi": "nấm chanterelle",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-025",
+   "fi": "revontulet",
+   "vi": "cực quang",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-026",
+   "fi": "yötön yö",
+   "vi": "đêm trắng",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-027",
+   "fi": "kaamos",
+   "vi": "đêm cực (mùa tối ở vùng cực)",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-028",
+   "fi": "Lappi",
+   "vi": "vùng Lapland",
+   "pos": "danh từ riêng",
+   "level": "A1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-029",
+   "fi": "Helsinki",
+   "vi": "thủ đô Helsinki",
+   "pos": "danh từ riêng",
+   "level": "A1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-030",
+   "fi": "pohjoinen",
+   "vi": "phía bắc",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-031",
+   "fi": "etelä",
+   "vi": "phía nam",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-032",
+   "fi": "itä",
+   "vi": "phía đông",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-033",
+   "fi": "länsi",
+   "vi": "phía tây",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-034",
+   "fi": "pohjoismaat",
+   "vi": "các nước Bắc Âu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-035",
+   "fi": "Ruotsi",
+   "vi": "Thụy Điển",
+   "pos": "danh từ riêng",
+   "level": "A1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-036",
+   "fi": "Venäjä",
+   "vi": "Nga",
+   "pos": "danh từ riêng",
+   "level": "A1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-037",
+   "fi": "Viro",
+   "vi": "Estonia",
+   "pos": "danh từ riêng",
+   "level": "A1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-038",
+   "fi": "Saksa",
+   "vi": "Đức",
+   "pos": "danh từ riêng",
+   "level": "A1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-039",
+   "fi": "Englanti",
+   "vi": "nước Anh",
+   "pos": "danh từ riêng",
+   "level": "A1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-040",
+   "fi": "Ranska",
+   "vi": "Pháp",
+   "pos": "danh từ riêng",
+   "level": "A1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-041",
+   "fi": "Kiina",
+   "vi": "Trung Quốc",
+   "pos": "danh từ riêng",
+   "level": "A1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-042",
+   "fi": "Japani",
+   "vi": "Nhật Bản",
+   "pos": "danh từ riêng",
+   "level": "A1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-043",
+   "fi": "Yhdysvallat",
+   "vi": "Hoa Kỳ",
+   "pos": "danh từ riêng",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-044",
+   "fi": "Euroopan unioni",
+   "vi": "Liên minh châu Âu",
+   "pos": "danh từ riêng",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-045",
+   "fi": "suomen kieli",
+   "vi": "tiếng Phần Lan",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-046",
+   "fi": "ruotsin kieli",
+   "vi": "tiếng Thụy Điển",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-047",
+   "fi": "englannin kieli",
+   "vi": "tiếng Anh",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-048",
+   "fi": "vietnamin kieli",
+   "vi": "tiếng Việt",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-049",
+   "fi": "itsenäisyys",
+   "vi": "nền độc lập",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-050",
+   "fi": "kansallislaulu",
+   "vi": "quốc ca",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-051",
+   "fi": "peruskoulu",
+   "vi": "trường phổ thông cơ sở",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-052",
+   "fi": "ylioppilas",
+   "vi": "học sinh đỗ kỳ thi tú tài",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-053",
+   "fi": "vapaa-aika",
+   "vi": "thời gian rảnh",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-054",
+   "fi": "kesämökki",
+   "vi": "nhà gỗ nghỉ mùa hè",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-055",
+   "fi": "polttopuu",
+   "vi": "củi đốt",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "b1b-056",
+   "fi": "kirjastokortti",
+   "vi": "thẻ thư viện",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-057",
+   "fi": "pankkitunnus",
+   "vi": "mã định danh ngân hàng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-058",
+   "fi": "verkkopankki",
+   "vi": "ngân hàng trực tuyến",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-059",
+   "fi": "tunnistautuminen",
+   "vi": "việc xác thực danh tính",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-060",
+   "fi": "asiointi",
+   "vi": "việc giao dịch, làm thủ tục",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-061",
+   "fi": "jono",
+   "vi": "hàng chờ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-062",
+   "fi": "vuoronumero",
+   "vi": "số thứ tự chờ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-063",
+   "fi": "aukioloaika",
+   "vi": "giờ mở cửa",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-064",
+   "fi": "suljettu",
+   "vi": "đã đóng cửa",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-065",
+   "fi": "auki",
+   "vi": "đang mở",
+   "pos": "trạng từ",
+   "level": "A1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-066",
+   "fi": "osoitteenmuutos",
+   "vi": "việc thông báo đổi địa chỉ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-067",
+   "fi": "väestörekisteri",
+   "vi": "hệ thống đăng ký dân cư",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-068",
+   "fi": "veronpalautus",
+   "vi": "hoàn thuế",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-069",
+   "fi": "veroilmoitus",
+   "vi": "tờ khai thuế",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-070",
+   "fi": "eläkevakuutus",
+   "vi": "bảo hiểm hưu trí",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-071",
+   "fi": "työttömyyskassa",
+   "vi": "quỹ bảo hiểm thất nghiệp",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-072",
+   "fi": "kotivakuutus",
+   "vi": "bảo hiểm nhà ở",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-073",
+   "fi": "matkavakuutus",
+   "vi": "bảo hiểm du lịch",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-074",
+   "fi": "vahinko",
+   "vi": "thiệt hại",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-075",
+   "fi": "korvaus",
+   "vi": "khoản bồi thường",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-076",
+   "fi": "takaus",
+   "vi": "sự bảo lãnh",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-077",
+   "fi": "vakuus",
+   "vi": "tài sản đảm bảo",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-078",
+   "fi": "omavastuu",
+   "vi": "mức tự chi trả",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-079",
+   "fi": "kuntoutus",
+   "vi": "phục hồi chức năng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-080",
+   "fi": "koulukuljetus",
+   "vi": "xe đưa đón học sinh",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-081",
+   "fi": "kerho",
+   "vi": "câu lạc bộ nhỏ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-082",
+   "fi": "leiri",
+   "vi": "trại, trại hè",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-083",
+   "fi": "vanhempainloma",
+   "vi": "nghỉ phép nuôi con",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-084",
+   "fi": "äitiysloma",
+   "vi": "nghỉ thai sản",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-085",
+   "fi": "isyysloma",
+   "vi": "nghỉ phép làm cha",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-086",
+   "fi": "hoitovapaa",
+   "vi": "nghỉ chăm con nhỏ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-087",
+   "fi": "lastenhoito",
+   "vi": "việc chăm sóc trẻ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-088",
+   "fi": "palvelutalo",
+   "vi": "nhà dưỡng lão có hỗ trợ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-089",
+   "fi": "kotihoito",
+   "vi": "chăm sóc tại nhà",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-090",
+   "fi": "jätehuolto",
+   "vi": "việc thu gom rác",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-091",
+   "fi": "pantti",
+   "vi": "tiền đặt cọc vỏ chai",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-092",
+   "fi": "pullonpalautus",
+   "vi": "trả vỏ chai",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-093",
+   "fi": "kierrätyspiste",
+   "vi": "điểm tái chế",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-094",
+   "fi": "vesimaksu",
+   "vi": "phí nước",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-095",
+   "fi": "sähkölasku",
+   "vi": "hóa đơn điện",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-096",
+   "fi": "vuokrasopimus",
+   "vi": "hợp đồng thuê nhà",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-097",
+   "fi": "vuokravakuus",
+   "vi": "tiền đặt cọc thuê nhà",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-098",
+   "fi": "irtisanomisaika",
+   "vi": "thời hạn báo trước",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-099",
+   "fi": "kiinteistö",
+   "vi": "bất động sản",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-100",
+   "fi": "taloyhtiö",
+   "vi": "công ty chung cư (ban quản lý)",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-101",
+   "fi": "yhtiökokous",
+   "vi": "đại hội cư dân chung cư",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-102",
+   "fi": "vastike",
+   "vi": "phí quản lý chung cư",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-103",
+   "fi": "omakotitalo",
+   "vi": "nhà riêng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-104",
+   "fi": "rivitalo",
+   "vi": "nhà liền kề",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-105",
+   "fi": "kerrostalo",
+   "vi": "chung cư cao tầng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-106",
+   "fi": "asuntolaina",
+   "vi": "khoản vay mua nhà",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-107",
+   "fi": "asuinalue",
+   "vi": "khu dân cư",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-108",
+   "fi": "rakennus",
+   "vi": "tòa nhà",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-109",
+   "fi": "lämpöpumppu",
+   "vi": "bơm nhiệt",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-110",
+   "fi": "kaukolämpö",
+   "vi": "hệ thống sưởi khu vực",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-111",
+   "fi": "vesijohto",
+   "vi": "đường ống nước",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "b1b-112",
+   "fi": "suhde",
+   "vi": "mối quan hệ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-113",
+   "fi": "ystävyys",
+   "vi": "tình bạn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-114",
+   "fi": "tapailla",
+   "vi": "hẹn hò, gặp gỡ thường xuyên",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-115",
+   "fi": "seurustella",
+   "vi": "hẹn hò, yêu đương",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-116",
+   "fi": "kihlata",
+   "vi": "đính hôn",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-117",
+   "fi": "mennä naimisiin",
+   "vi": "kết hôn",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-118",
+   "fi": "häät",
+   "vi": "đám cưới",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-119",
+   "fi": "hääpari",
+   "vi": "cô dâu chú rể",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-120",
+   "fi": "puoliso",
+   "vi": "vợ/chồng, bạn đời",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-121",
+   "fi": "avopuoliso",
+   "vi": "bạn đời sống chung không kết hôn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-122",
+   "fi": "eroaminen",
+   "vi": "việc ly thân, chia tay",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-123",
+   "fi": "riita",
+   "vi": "cuộc cãi vã",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-124",
+   "fi": "riidellä",
+   "vi": "cãi nhau",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-125",
+   "fi": "anteeksianto",
+   "vi": "sự tha thứ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-126",
+   "fi": "kiitollinen",
+   "vi": "biết ơn",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-127",
+   "fi": "kiitollisuus",
+   "vi": "lòng biết ơn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-128",
+   "fi": "kaipaus",
+   "vi": "nỗi khao khát, nhớ mong",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-129",
+   "fi": "yksinäisyys",
+   "vi": "sự cô đơn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-130",
+   "fi": "läheinen",
+   "vi": "thân thiết; người thân",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-131",
+   "fi": "kannustaa",
+   "vi": "khuyến khích",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-132",
+   "fi": "rohkaista",
+   "vi": "động viên",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-133",
+   "fi": "lohduttaa",
+   "vi": "an ủi",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-134",
+   "fi": "halata",
+   "vi": "ôm",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-135",
+   "fi": "suudella",
+   "vi": "hôn",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-136",
+   "fi": "tervehtiä",
+   "vi": "chào hỏi",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-137",
+   "fi": "esitellä",
+   "vi": "giới thiệu",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-138",
+   "fi": "kutsua",
+   "vi": "mời; gọi",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-139",
+   "fi": "vierailla",
+   "vi": "đi thăm, ghé thăm",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-140",
+   "fi": "vierailu",
+   "vi": "chuyến thăm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-141",
+   "fi": "jäähyväiset",
+   "vi": "lời từ biệt",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-142",
+   "fi": "salaisuus",
+   "vi": "điều bí mật",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-143",
+   "fi": "juoruta",
+   "vi": "buôn chuyện",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-144",
+   "fi": "kehua",
+   "vi": "khen ngợi",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-145",
+   "fi": "moittia",
+   "vi": "chê trách",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-146",
+   "fi": "arvostella",
+   "vi": "phê bình, đánh giá",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-147",
+   "fi": "kiusata",
+   "vi": "bắt nạt, trêu chọc",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-148",
+   "fi": "kiusaaminen",
+   "vi": "việc bắt nạt",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-149",
+   "fi": "uhkailla",
+   "vi": "đe dọa",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-150",
+   "fi": "suojata",
+   "vi": "che chở, bảo vệ",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-151",
+   "fi": "turvata",
+   "vi": "bảo đảm, giữ an toàn",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-152",
+   "fi": "kasvattaa",
+   "vi": "nuôi dạy; trồng",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-153",
+   "fi": "kasvatus",
+   "vi": "việc nuôi dạy",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "relationships"
+  },
+  {
+   "id": "b1b-154",
+   "fi": "työyhteisö",
+   "vi": "tập thể nơi làm việc",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-155",
+   "fi": "työilmapiiri",
+   "vi": "bầu không khí làm việc",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-156",
+   "fi": "työolot",
+   "vi": "điều kiện làm việc",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-157",
+   "fi": "työturvallisuus",
+   "vi": "an toàn lao động",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-158",
+   "fi": "työtapaturma",
+   "vi": "tai nạn lao động",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-159",
+   "fi": "työterveys",
+   "vi": "y tế lao động",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-160",
+   "fi": "työnjako",
+   "vi": "sự phân công lao động",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-161",
+   "fi": "työehtosopimus",
+   "vi": "thỏa ước lao động tập thể",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-162",
+   "fi": "joustava",
+   "vi": "linh hoạt",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-163",
+   "fi": "kehityskeskustelu",
+   "vi": "buổi trao đổi phát triển cá nhân",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-164",
+   "fi": "palaute",
+   "vi": "phản hồi",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-165",
+   "fi": "osaaminen",
+   "vi": "năng lực, chuyên môn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-166",
+   "fi": "taito",
+   "vi": "kỹ năng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-167",
+   "fi": "pätevyys",
+   "vi": "trình độ, tư cách chuyên môn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-168",
+   "fi": "pätevä",
+   "vi": "có năng lực, đủ tư cách",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-169",
+   "fi": "ammattitaito",
+   "vi": "tay nghề",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-170",
+   "fi": "perehdytys",
+   "vi": "hướng dẫn nhân viên mới",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-171",
+   "fi": "täydennyskoulutus",
+   "vi": "đào tạo bổ sung",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-172",
+   "fi": "urakehitys",
+   "vi": "sự phát triển sự nghiệp",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-173",
+   "fi": "vastuualue",
+   "vi": "lĩnh vực phụ trách",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-174",
+   "fi": "kiire",
+   "vi": "sự gấp rút, vội vàng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-175",
+   "fi": "kuormitus",
+   "vi": "áp lực, gánh nặng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-176",
+   "fi": "työuupumus",
+   "vi": "kiệt sức vì công việc",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-177",
+   "fi": "lomautus",
+   "vi": "việc cho nghỉ việc tạm thời",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-178",
+   "fi": "irtisanominen",
+   "vi": "việc sa thải, chấm dứt hợp đồng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-179",
+   "fi": "eroraha",
+   "vi": "trợ cấp thôi việc",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-180",
+   "fi": "palkkatodistus",
+   "vi": "giấy chứng nhận lương",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-181",
+   "fi": "verokortti",
+   "vi": "thẻ thuế",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-182",
+   "fi": "palkkalaskelma",
+   "vi": "bảng lương",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-183",
+   "fi": "bruttopalkka",
+   "vi": "lương gộp",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-184",
+   "fi": "nettopalkka",
+   "vi": "lương thực lĩnh",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-185",
+   "fi": "tuntipalkka",
+   "vi": "lương theo giờ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-186",
+   "fi": "kuukausipalkka",
+   "vi": "lương tháng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-187",
+   "fi": "työsuhde",
+   "vi": "quan hệ lao động",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-188",
+   "fi": "itsenäinen",
+   "vi": "độc lập, tự chủ",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-189",
+   "fi": "yhteistyö",
+   "vi": "sự hợp tác",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-190",
+   "fi": "yhteistyökumppani",
+   "vi": "đối tác hợp tác",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-191",
+   "fi": "sopeutua",
+   "vi": "thích nghi",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-192",
+   "fi": "neuvotella",
+   "vi": "đàm phán",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-193",
+   "fi": "neuvottelu",
+   "vi": "cuộc đàm phán",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-194",
+   "fi": "ratkaista",
+   "vi": "giải quyết",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-195",
+   "fi": "ongelmanratkaisu",
+   "vi": "việc giải quyết vấn đề",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-196",
+   "fi": "johtaminen",
+   "vi": "việc lãnh đạo, quản lý",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-197",
+   "fi": "organisaatio",
+   "vi": "tổ chức",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-198",
+   "fi": "osasto",
+   "vi": "phòng ban, khoa",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-199",
+   "fi": "yksikkö",
+   "vi": "đơn vị",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-200",
+   "fi": "henkilöstö",
+   "vi": "nhân sự (tập thể)",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-201",
+   "fi": "henkilökunta",
+   "vi": "đội ngũ nhân viên",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-202",
+   "fi": "vastuuhenkilö",
+   "vi": "người phụ trách",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-203",
+   "fi": "edustaja",
+   "vi": "người đại diện",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-204",
+   "fi": "edustaa",
+   "vi": "đại diện cho",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-205",
+   "fi": "tehokas",
+   "vi": "hiệu quả",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-206",
+   "fi": "tehokkuus",
+   "vi": "tính hiệu quả",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-207",
+   "fi": "laadukas",
+   "vi": "chất lượng cao",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-208",
+   "fi": "onnistunut",
+   "vi": "thành công",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "b1b-209",
+   "fi": "tiede",
+   "vi": "khoa học",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-210",
+   "fi": "teknologia",
+   "vi": "công nghệ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-211",
+   "fi": "tekniikka",
+   "vi": "kỹ thuật",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-212",
+   "fi": "kone",
+   "vi": "cỗ máy",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-213",
+   "fi": "laite",
+   "vi": "thiết bị",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-214",
+   "fi": "väline",
+   "vi": "dụng cụ, phương tiện",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-215",
+   "fi": "työkalu",
+   "vi": "công cụ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-216",
+   "fi": "keksintö",
+   "vi": "phát minh",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-217",
+   "fi": "keksiä",
+   "vi": "phát minh, nghĩ ra",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-218",
+   "fi": "löytö",
+   "vi": "phát hiện",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-219",
+   "fi": "kokeilu",
+   "vi": "sự thử nghiệm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-220",
+   "fi": "tilasto",
+   "vi": "thống kê",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-221",
+   "fi": "prosentti",
+   "vi": "phần trăm",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-222",
+   "fi": "keskiarvo",
+   "vi": "giá trị trung bình",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-224",
+   "fi": "kasvu",
+   "vi": "sự tăng trưởng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-225",
+   "fi": "tekoäly",
+   "vi": "trí tuệ nhân tạo",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-226",
+   "fi": "robotti",
+   "vi": "rô-bốt",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-227",
+   "fi": "älypuhelin",
+   "vi": "điện thoại thông minh",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-228",
+   "fi": "langaton",
+   "vi": "không dây",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-229",
+   "fi": "ohjelmisto",
+   "vi": "phần mềm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-230",
+   "fi": "laitteisto",
+   "vi": "phần cứng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-231",
+   "fi": "päivitys",
+   "vi": "bản cập nhật",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-232",
+   "fi": "päivittää",
+   "vi": "cập nhật",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-233",
+   "fi": "asentaa",
+   "vi": "cài đặt, lắp đặt",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-234",
+   "fi": "käynnistää",
+   "vi": "khởi động",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-235",
+   "fi": "sammuttaa",
+   "vi": "tắt, dập tắt",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-236",
+   "fi": "kirjautua",
+   "vi": "đăng nhập",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-237",
+   "fi": "rekisteröityä",
+   "vi": "đăng ký tài khoản",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-238",
+   "fi": "varmuuskopio",
+   "vi": "bản sao lưu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-239",
+   "fi": "virus",
+   "vi": "vi-rút",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-240",
+   "fi": "haittaohjelma",
+   "vi": "phần mềm độc hại",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-241",
+   "fi": "tietomurto",
+   "vi": "vụ xâm nhập dữ liệu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-242",
+   "fi": "kyberturvallisuus",
+   "vi": "an ninh mạng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-243",
+   "fi": "avaruus",
+   "vi": "vũ trụ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-244",
+   "fi": "planeetta",
+   "vi": "hành tinh",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-245",
+   "fi": "maapallo",
+   "vi": "trái đất",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-246",
+   "fi": "atomi",
+   "vi": "nguyên tử",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-247",
+   "fi": "molekyyli",
+   "vi": "phân tử",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-248",
+   "fi": "kemia",
+   "vi": "hóa học",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-249",
+   "fi": "fysiikka",
+   "vi": "vật lý",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-250",
+   "fi": "biologia",
+   "vi": "sinh học",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-251",
+   "fi": "matematiikka",
+   "vi": "toán học",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-252",
+   "fi": "lääketiede",
+   "vi": "y học",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-253",
+   "fi": "geeni",
+   "vi": "gen",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-254",
+   "fi": "solu",
+   "vi": "tế bào",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-255",
+   "fi": "bakteeri",
+   "vi": "vi khuẩn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-256",
+   "fi": "teoria",
+   "vi": "lý thuyết",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-257",
+   "fi": "hypoteesi",
+   "vi": "giả thuyết",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-258",
+   "fi": "menetelmä",
+   "vi": "phương pháp",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-259",
+   "fi": "aineisto",
+   "vi": "tư liệu, dữ liệu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-260",
+   "fi": "havainto",
+   "vi": "sự quan sát, nhận xét",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-261",
+   "fi": "tulkita",
+   "vi": "diễn giải",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-262",
+   "fi": "päätellä",
+   "vi": "suy luận",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-263",
+   "fi": "analysoida",
+   "vi": "phân tích",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-264",
+   "fi": "analyysi",
+   "vi": "bản phân tích",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "b1b-265",
+   "fi": "tutkia",
+   "vi": "nghiên cứu, khảo sát",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "science"
+  }
+ ]
+}

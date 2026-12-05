@@ -1,0 +1,1342 @@
+{
+ "pack": "chuyen-de",
+ "description": "Chủ đề chuyên sâu: thực vật, kỹ thuật và xây dựng, y học, tôn giáo, nông nghiệp, bếp núc. Do AI soạn, cần rà soát.",
+ "words": [
+  {
+   "id": "cd-003",
+   "fi": "pensas",
+   "vi": "bụi cây",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-004",
+   "fi": "heinä",
+   "vi": "cỏ khô",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-012",
+   "fi": "leppä",
+   "vi": "tống quán sủi",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-013",
+   "fi": "haapa",
+   "vi": "dương run",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-015",
+   "fi": "vaahtera",
+   "vi": "phong",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-017",
+   "fi": "kataja",
+   "vi": "bách xù",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-019",
+   "fi": "oksa",
+   "vi": "cành",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-020",
+   "fi": "runko",
+   "vi": "thân cây",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-021",
+   "fi": "juuri",
+   "vi": "rễ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-022",
+   "fi": "siemen",
+   "vi": "hạt giống",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-024",
+   "fi": "terälehti",
+   "vi": "cánh hoa",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-025",
+   "fi": "kukinto",
+   "vi": "cụm hoa",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-026",
+   "fi": "hedelmä",
+   "vi": "quả",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-031",
+   "fi": "vadelma",
+   "vi": "mâm xôi",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-032",
+   "fi": "variksenmarja",
+   "vi": "dâu quạ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-033",
+   "fi": "sienestys",
+   "vi": "đi hái nấm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-034",
+   "fi": "kanttarelli",
+   "vi": "nấm kèn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-035",
+   "fi": "herkkutatti",
+   "vi": "nấm porcini",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-039",
+   "fi": "horsma",
+   "vi": "liễu thảo",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-040",
+   "fi": "nokkonen",
+   "vi": "cây tầm ma",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-042",
+   "fi": "puutarhuri",
+   "vi": "người làm vườn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-043",
+   "fi": "kasvihuone",
+   "vi": "nhà kính",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-044",
+   "fi": "siementää",
+   "vi": "gieo hạt",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-045",
+   "fi": "kylvää",
+   "vi": "gieo",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-046",
+   "fi": "istuttaa",
+   "vi": "trồng",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-047",
+   "fi": "kastella",
+   "vi": "tưới",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-048",
+   "fi": "kitkeä",
+   "vi": "nhổ cỏ",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-050",
+   "fi": "lannoittaa",
+   "vi": "bón phân",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-051",
+   "fi": "kukoistaa",
+   "vi": "nở rộ",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-052",
+   "fi": "kuihtua",
+   "vi": "héo",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-053",
+   "fi": "versoa",
+   "vi": "nảy mầm",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-054",
+   "fi": "kantaa hedelmää",
+   "vi": "ra quả",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-055",
+   "fi": "lannoite",
+   "vi": "phân bón",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-056",
+   "fi": "multa",
+   "vi": "đất trồng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-057",
+   "fi": "komposti",
+   "vi": "phân ủ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "plants"
+  },
+  {
+   "id": "cd-060",
+   "fi": "rakennusala",
+   "vi": "ngành xây dựng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-061",
+   "fi": "rakennustyömaa",
+   "vi": "công trường",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-062",
+   "fi": "rakennusmestari",
+   "vi": "thợ cả xây dựng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-063",
+   "fi": "työmaa",
+   "vi": "công trường",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-064",
+   "fi": "perustus",
+   "vi": "nền móng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-068",
+   "fi": "ikkunalasi",
+   "vi": "kính cửa sổ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-069",
+   "fi": "eriste",
+   "vi": "vật liệu cách nhiệt",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-071",
+   "fi": "putki",
+   "vi": "ống",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-074",
+   "fi": "sähköasentaja",
+   "vi": "thợ lắp điện",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-075",
+   "fi": "johto",
+   "vi": "dây, dây dẫn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-076",
+   "fi": "pistorasia",
+   "vi": "ổ cắm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-077",
+   "fi": "sulake",
+   "vi": "cầu chì",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-079",
+   "fi": "virta",
+   "vi": "dòng điện, dòng chảy",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-080",
+   "fi": "teho",
+   "vi": "công suất, hiệu quả",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-081",
+   "fi": "koneisto",
+   "vi": "bộ máy",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-082",
+   "fi": "moottori",
+   "vi": "động cơ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-084",
+   "fi": "akseli",
+   "vi": "trục",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-085",
+   "fi": "vaihde",
+   "vi": "bộ số, hộp số",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-087",
+   "fi": "jarru",
+   "vi": "phanh",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-088",
+   "fi": "polttoaine",
+   "vi": "nhiên liệu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-090",
+   "fi": "diesel",
+   "vi": "dầu diesel",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-092",
+   "fi": "korjaus",
+   "vi": "sự sửa chữa",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-094",
+   "fi": "vika",
+   "vi": "lỗi, hỏng hóc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-095",
+   "fi": "rikkoutua",
+   "vi": "bị hỏng",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-096",
+   "fi": "vuotaa",
+   "vi": "rò rỉ",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-097",
+   "fi": "tukkeutua",
+   "vi": "bị tắc",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-098",
+   "fi": "ruuvi",
+   "vi": "ốc vít",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-099",
+   "fi": "mutteri",
+   "vi": "đai ốc",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-100",
+   "fi": "naula",
+   "vi": "đinh",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-101",
+   "fi": "vasara",
+   "vi": "búa",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-102",
+   "fi": "pihdit",
+   "vi": "kìm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-103",
+   "fi": "saha",
+   "vi": "cưa",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-104",
+   "fi": "pora",
+   "vi": "máy khoan",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-105",
+   "fi": "poranterä",
+   "vi": "mũi khoan",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-106",
+   "fi": "ruuvimeisseli",
+   "vi": "tua vít",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-107",
+   "fi": "jakoavain",
+   "vi": "cờ lê",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-108",
+   "fi": "mittanauha",
+   "vi": "thước dây",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-109",
+   "fi": "vesivaaka",
+   "vi": "thước thủy",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-111",
+   "fi": "työkalupakki",
+   "vi": "hộp đồ nghề",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-112",
+   "fi": "konepaja",
+   "vi": "xưởng cơ khí",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-113",
+   "fi": "hitsata",
+   "vi": "hàn",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-114",
+   "fi": "valaa",
+   "vi": "đúc, rót",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-115",
+   "fi": "sorvata",
+   "vi": "tiện",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-116",
+   "fi": "teräs",
+   "vi": "thép",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-117",
+   "fi": "rauta",
+   "vi": "sắt",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-118",
+   "fi": "alumiini",
+   "vi": "nhôm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-119",
+   "fi": "kupari",
+   "vi": "đồng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-120",
+   "fi": "betoni",
+   "vi": "bê tông",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-121",
+   "fi": "tiili",
+   "vi": "gạch",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-122",
+   "fi": "laasti",
+   "vi": "vữa",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-123",
+   "fi": "asfaltti",
+   "vi": "nhựa đường",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-124",
+   "fi": "sora",
+   "vi": "sỏi",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-125",
+   "fi": "hiekka",
+   "vi": "cát",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-126",
+   "fi": "savi",
+   "vi": "đất sét",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-130",
+   "fi": "kumi",
+   "vi": "cao su",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-131",
+   "fi": "puutavara",
+   "vi": "gỗ xây dựng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-132",
+   "fi": "lauta",
+   "vi": "tấm ván",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-133",
+   "fi": "hirsi",
+   "vi": "khúc gỗ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-134",
+   "fi": "piirustus",
+   "vi": "bản vẽ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-136",
+   "fi": "mitoitus",
+   "vi": "việc tính kích thước",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-138",
+   "fi": "kantava",
+   "vi": "chịu lực",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-139",
+   "fi": "lujuus",
+   "vi": "độ bền",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-141",
+   "fi": "standardi",
+   "vi": "tiêu chuẩn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-144",
+   "fi": "rakennuslupa",
+   "vi": "giấy phép xây dựng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-145",
+   "fi": "tarkastus",
+   "vi": "sự kiểm tra",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-150",
+   "fi": "anturi",
+   "vi": "cảm biến",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-151",
+   "fi": "piiri",
+   "vi": "mạch",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-153",
+   "fi": "paristo",
+   "vi": "pin",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-155",
+   "fi": "latautua",
+   "vi": "được sạc",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-156",
+   "fi": "kytkeä",
+   "vi": "nối, bật",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-157",
+   "fi": "kytkin",
+   "vi": "công tắc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "cd-162",
+   "fi": "ainesosa",
+   "vi": "nguyên liệu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-163",
+   "fi": "raaka-aine",
+   "vi": "nguyên liệu thô",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-164",
+   "fi": "mauste",
+   "vi": "gia vị",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-167",
+   "fi": "kaneli",
+   "vi": "quế",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-168",
+   "fi": "inkivääri",
+   "vi": "gừng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-169",
+   "fi": "valkosipuli",
+   "vi": "tỏi",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-171",
+   "fi": "tilli",
+   "vi": "thì là",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-172",
+   "fi": "persilja",
+   "vi": "ngò tây",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-175",
+   "fi": "hauduttaa",
+   "vi": "ninh, hầm",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-176",
+   "fi": "kypsentää",
+   "vi": "nấu chín",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-177",
+   "fi": "kuullottaa",
+   "vi": "xào nhẹ",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-178",
+   "fi": "marinoida",
+   "vi": "ướp",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-179",
+   "fi": "silputa",
+   "vi": "thái nhỏ",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-180",
+   "fi": "pilkkoa",
+   "vi": "băm, chặt",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-181",
+   "fi": "raastaa",
+   "vi": "bào",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-182",
+   "fi": "sekoittaa",
+   "vi": "trộn",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-183",
+   "fi": "vaivata",
+   "vi": "nhào",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-184",
+   "fi": "vatkata",
+   "vi": "đánh (trứng)",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-185",
+   "fi": "kaataa",
+   "vi": "rót, đổ",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-186",
+   "fi": "maustaa",
+   "vi": "nêm gia vị",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-187",
+   "fi": "leipoa",
+   "vi": "nướng bánh",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-189",
+   "fi": "liesi",
+   "vi": "bếp",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-190",
+   "fi": "kattila",
+   "vi": "nồi",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-191",
+   "fi": "paistinpannu",
+   "vi": "chảo",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-197",
+   "fi": "kulho",
+   "vi": "bát",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-198",
+   "fi": "leikkuulauta",
+   "vi": "thớt",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-199",
+   "fi": "vedenkeitin",
+   "vi": "ấm đun nước điện",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-200",
+   "fi": "mikroaaltouuni",
+   "vi": "lò vi sóng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-202",
+   "fi": "pakastin",
+   "vi": "tủ đông",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-203",
+   "fi": "astianpesukone",
+   "vi": "máy rửa bát",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-204",
+   "fi": "jauhot",
+   "vi": "bột mì",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-206",
+   "fi": "hiiva",
+   "vi": "men",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-207",
+   "fi": "leivinjauhe",
+   "vi": "bột nở",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-209",
+   "fi": "kerma",
+   "vi": "kem tươi",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-210",
+   "fi": "smetana",
+   "vi": "kem chua",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-212",
+   "fi": "rahka",
+   "vi": "sữa chua đặc kiểu Phần Lan",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-213",
+   "fi": "viili",
+   "vi": "sữa chua lên men",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-217",
+   "fi": "siika",
+   "vi": "cá trắng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-218",
+   "fi": "kuha",
+   "vi": "cá rô pike",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-221",
+   "fi": "rapu",
+   "vi": "tôm càng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-222",
+   "fi": "katkarapu",
+   "vi": "tôm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-224",
+   "fi": "possu",
+   "vi": "thịt heo",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-225",
+   "fi": "nauta",
+   "vi": "thịt bò",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-227",
+   "fi": "lammas",
+   "vi": "thịt cừu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-233",
+   "fi": "lanttu",
+   "vi": "củ cải vàng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-234",
+   "fi": "kaali",
+   "vi": "bắp cải",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-235",
+   "fi": "kukkakaali",
+   "vi": "súp lơ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-236",
+   "fi": "parsakaali",
+   "vi": "bông cải xanh",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-239",
+   "fi": "paprika",
+   "vi": "ớt chuông",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-240",
+   "fi": "pinaatti",
+   "vi": "rau bina",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-242",
+   "fi": "herne",
+   "vi": "đậu Hà Lan",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-243",
+   "fi": "papu",
+   "vi": "đậu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-244",
+   "fi": "linssi",
+   "vi": "đậu lăng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-246",
+   "fi": "pasta",
+   "vi": "mì ống",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-247",
+   "fi": "kaurahiutale",
+   "vi": "yến mạch cán",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-248",
+   "fi": "puuro",
+   "vi": "cháo",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-252",
+   "fi": "mämmi",
+   "vi": "món mämmi (lễ Phục sinh)",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-253",
+   "fi": "leipäjuusto",
+   "vi": "phô mai nướng Phần Lan",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-254",
+   "fi": "lihapulla",
+   "vi": "thịt viên",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-255",
+   "fi": "kalakeitto",
+   "vi": "súp cá",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "cooking"
+  },
+  {
+   "id": "cd-256",
+   "fi": "hernekeitto",
+   "vi": "súp đậu Hà Lan",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "cooking"
+  }
+ ]
+}

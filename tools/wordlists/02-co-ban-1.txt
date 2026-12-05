@@ -1,0 +1,488 @@
+@pack co-ban-1
+@prefix cb
+@desc Lô từ nền tảng số 1 (số đếm, màu sắc, cơ thể, quần áo, động vật, nhà cửa, thiên nhiên, động từ, tính từ…). Do AI soạn, cần rà soát.
+@topic numbers|Số đếm|🔢
+@topic colors|Màu sắc|🎨
+@topic body|Cơ thể|🧍
+@topic clothes|Quần áo|👕
+@topic animals|Động vật|🐾
+@topic places|Địa điểm|📍
+@topic verbs|Động từ thông dụng|🏃
+@topic adjectives|Tính từ thông dụng|✨
+@topic grammar|Từ chức năng|🧩
+@topic communication|Giao tiếp & công nghệ|📱
+#numbers
+yksi|một|m|A1
+kaksi|hai|m|A1
+kolme|ba|m|A1
+neljä|bốn|m|A1
+viisi|năm (số 5)|m|A1
+kuusi|sáu (số 6); cây vân sam|m|A1
+seitsemän|bảy|m|A1
+kahdeksan|tám|m|A1
+yhdeksän|chín|m|A1
+kymmenen|mười|m|A1
+sata|một trăm|m|A1
+tuhat|một nghìn|m|A1
+nolla|số không|m|A1
+ensimmäinen|thứ nhất, đầu tiên|a|A2
+puoli|một nửa|n|A2
+#colors
+punainen|màu đỏ|a|A1
+sininen|màu xanh dương|a|A1
+vihreä|màu xanh lá|a|A1
+keltainen|màu vàng|a|A1
+musta|màu đen|a|A1
+valkoinen|màu trắng|a|A1
+harmaa|màu xám|a|A1
+ruskea|màu nâu|a|A1
+oranssi|màu cam|a|A1
+vaaleanpunainen|màu hồng|a|A2
+violetti|màu tím|a|A2
+#body
+pää|đầu|n|A1
+kasvot|khuôn mặt|n|A2
+silmä|mắt|n|A1
+korva|tai|n|A1
+nenä|mũi|n|A1
+suu|miệng|n|A1
+hammas|răng|n|A1
+hiukset|tóc|n|A1
+kaula|cổ|n|A2
+olkapää|vai|n|A2
+käsi|tay, bàn tay|n|A1
+sormi|ngón tay|n|A1
+jalka|chân|n|A1
+polvi|đầu gối|n|A2
+selkä|lưng|n|A2
+vatsa|bụng|n|A2
+sydän|tim|n|A2
+iho|da|n|A2
+luu|xương|n|B1
+veri|máu|n|A2
+#clothes
+vaate|quần áo, trang phục|n|A2
+paita|áo sơ mi|n|A1
+housut|quần dài|n|A1
+takki|áo khoác|n|A1
+mekko|váy liền|n|A1
+hame|váy|n|A2
+kenkä|giày|n|A1
+sukka|tất|n|A2
+hattu|mũ|n|A1
+pipo|mũ len|n|A2
+lapaset|găng tay hở ngón|n|A2
+huivi|khăn quàng|n|A2
+vyö|thắt lưng|n|B1
+laukku|túi xách|n|A2
+kello|đồng hồ; chuông|n|A1
+silmälasit|kính mắt|n|A2
+sormus|chiếc nhẫn|n|B1
+#animals
+eläin|động vật|n|A1
+koira|con chó|n|A1
+kissa|con mèo|n|A1
+lintu|con chim|n|A1
+hevonen|con ngựa|n|A1
+lehmä|con bò|n|A1
+sika|con lợn|n|A2
+kana|con gà|n|A1
+hiiri|con chuột|n|A2
+karhu|con gấu|n|A1
+susi|con sói|n|A2
+poro|tuần lộc|n|A2
+jänis|thỏ rừng|n|A2
+orava|con sóc|n|A2
+perhonen|con bướm|n|A2
+hyttynen|con muỗi|n|A2
+mehiläinen|con ong|n|B1
+#food
+riisi|gạo, cơm|n|A1
+peruna|khoai tây|n|A1
+tomaatti|cà chua|n|A1
+sipuli|hành tây|n|A1
+porkkana|cà rốt|n|A1
+kurkku|dưa chuột|n|A2
+banaani|quả chuối|n|A1
+appelsiini|quả cam|n|A1
+mansikka|dâu tây|n|A1
+marja|quả mọng|n|A2
+muna|quả trứng|n|A1
+voi|bơ|n|A1
+sokeri|đường|n|A1
+suola|muối|n|A1
+pippuri|hạt tiêu|n|A2
+kakku|bánh ngọt|n|A1
+keksi|bánh quy|n|A2
+suklaa|sô-cô-la|n|A1
+jäätelö|kem|n|A1
+mehu|nước ép|n|A1
+olut|bia|n|A1
+viini|rượu vang|n|A1
+tee|trà|n|A1
+keitto|món súp|n|A1
+salaatti|món salad|n|A2
+makkara|xúc xích|n|A1
+aamiainen|bữa sáng|n|A1
+lounas|bữa trưa|n|A1
+päivällinen|bữa tối|n|A2
+välipala|bữa ăn nhẹ|n|A2
+lautanen|cái đĩa|n|A2
+lasi|cái ly; thủy tinh|n|A1
+kuppi|cái cốc|n|A2
+veitsi|con dao|n|A2
+haarukka|cái dĩa|n|A2
+lusikka|cái thìa|n|A2
+keittää|nấu, luộc|v|A2
+paistaa|chiên, nướng|v|A2
+syödä|ăn|v|A1
+juoda|uống|v|A1
+kokata|nấu ăn|v|B1
+maistaa|nếm; có vị|v|A2
+herkullinen|ngon tuyệt|a|A2
+makea|ngọt|a|A2
+suolainen|mặn|a|A2
+hapan|chua|a|A2
+katkera|đắng|a|B1
+#home
+sänky|cái giường|n|A1
+pöytä|cái bàn|n|A1
+tuoli|cái ghế|n|A1
+sohva|ghế sofa|n|A1
+ikkuna|cửa sổ|n|A1
+ovi|cửa ra vào|n|A1
+seinä|bức tường|n|A2
+lattia|sàn nhà|n|A2
+katto|mái nhà, trần nhà|n|A2
+piha|sân|n|A2
+puutarha|khu vườn|n|A2
+olohuone|phòng khách|n|A1
+makuuhuone|phòng ngủ|n|A1
+vessa|nhà vệ sinh|n|A1
+suihku|vòi hoa sen|n|A1
+jääkaappi|tủ lạnh|n|A1
+uuni|lò nướng|n|A2
+valo|ánh sáng, đèn|n|A1
+lamppu|bóng đèn|n|A2
+matto|tấm thảm|n|A2
+peili|cái gương|n|A2
+kaappi|cái tủ|n|A1
+hylly|cái kệ|n|A2
+laatikko|cái hộp, ngăn kéo|n|A2
+tiskata|rửa bát|v|A2
+pestä|rửa, giặt|v|A2
+imuroida|hút bụi|v|B1
+avata|mở|v|A1
+sulkea|đóng|v|A2
+lukita|khóa lại|v|B1
+#nature
+puu|cái cây|n|A1
+kukka|bông hoa|n|A1
+ruoho|cỏ|n|A2
+järvi|cái hồ|n|A1
+meri|biển|n|A1
+joki|dòng sông|n|A1
+vuori|ngọn núi|n|A2
+saari|hòn đảo|n|A2
+kivi|hòn đá|n|A2
+maa|đất; đất nước|n|A1
+taivas|bầu trời|n|A2
+kuu|mặt trăng|n|A2
+tähti|ngôi sao|n|A1
+pilvi|đám mây|n|A2
+ukkonen|sấm sét|n|B1
+myrsky|cơn bão|n|B1
+jää|băng|n|A2
+sumu|sương mù|n|B1
+ranta|bờ biển, bãi biển|n|A2
+luonto|thiên nhiên|n|A2
+kesä|mùa hè|n|A1
+talvi|mùa đông|n|A1
+kevät|mùa xuân|n|A1
+syksy|mùa thu|n|A1
+vuodenaika|mùa trong năm|n|A2
+sataa|mưa rơi, tuyết rơi|v|A1
+#places
+kaupunki|thành phố|n|A1
+kylä|ngôi làng|n|A2
+katu|con phố|n|A1
+tori|chợ, quảng trường|n|A2
+puisto|công viên|n|A1
+kirkko|nhà thờ|n|A1
+museo|bảo tàng|n|A2
+posti|bưu điện|n|A2
+poliisi|cảnh sát|n|A2
+hotelli|khách sạn|n|A1
+uimahalli|bể bơi trong nhà|n|A2
+silta|cây cầu|n|A2
+keskusta|trung tâm|n|A2
+lähiö|vùng ngoại ô|n|B1
+Suomi|Phần Lan|x|A1
+Vietnam|Việt Nam|x|A1
+Eurooppa|châu Âu|x|A2
+Aasia|châu Á|x|A2
+ulkomaat|nước ngoài|n|A2
+kotimaa|quê hương, đất nước mình|n|B1
+koti|nhà, tổ ấm|n|A1
+#people
+äiti|mẹ|n|A1
+isä|bố|n|A1
+veli|anh, em trai|n|A1
+sisko|chị, em gái|n|A1
+poika|con trai, cậu bé|n|A1
+tyttö|con gái, cô bé|n|A1
+mies|người đàn ông|n|A1
+nainen|người phụ nữ|n|A1
+poikaystävä|bạn trai|n|A2
+tyttöystävä|bạn gái|n|A2
+isoäiti|bà|n|A2
+isoisä|ông|n|A2
+setä|chú, bác (nam)|n|B1
+täti|dì, cô|n|A2
+serkku|anh chị em họ|n|B1
+lapsenlapsi|cháu (của ông bà)|n|B1
+vauva|em bé|n|A1
+aikuinen|người lớn|n|A2
+vieras|khách; xa lạ|n|A2
+kaveri|bạn, đồng đội|n|A2
+tuttava|người quen|n|B1
+johtaja|giám đốc, người lãnh đạo|n|B1
+sairaanhoitaja|y tá|n|A2
+kokki|đầu bếp|n|A2
+kuljettaja|tài xế|n|B1
+insinööri|kỹ sư|n|A2
+opiskelija|sinh viên|n|A1
+pomo|sếp|n|A2
+#greetings
+moi|chào (thân mật)|d|A1
+huomenta|chào buổi sáng|p|A1
+hyvää päivää|xin chào (ban ngày)|p|A1
+hyvää iltaa|chào buổi tối|p|A1
+hyvää yötä|chúc ngủ ngon|p|A1
+näkemiin|tạm biệt|d|A1
+tervetuloa|chào mừng|d|A1
+ole hyvä|xin mời; không có chi|p|A1
+ei se mitään|không sao đâu|p|A2
+onnea|chúc may mắn, chúc mừng|d|A1
+hauska tavata|rất vui được gặp|p|A1
+mitä kuuluu|bạn khỏe không|p|A1
+kyllä|vâng, có|d|A1
+ei|không|d|A1
+ehkä|có lẽ|d|A1
+kippis|cạn ly|d|A1
+hyvää ruokahalua|chúc ngon miệng|p|A1
+#grammar
+oikealla|bên phải|d|A1
+vasemmalla|bên trái|d|A1
+suoraan|đi thẳng|d|A1
+lähellä|ở gần|d|A1
+kaukana|ở xa|d|A1
+edessä|ở phía trước|d|A2
+takana|ở phía sau|d|A2
+päällä|ở trên|d|A2
+alla|ở dưới|d|A2
+sisällä|bên trong|d|A2
+ulkona|bên ngoài|d|A2
+täällä|ở đây|d|A1
+siellä|ở đó|d|A1
+missä|ở đâu|r|A1
+mihin|đến đâu|r|A1
+mistä|từ đâu|r|A1
+milloin|khi nào|r|A1
+miksi|tại sao|r|A1
+miten|như thế nào|r|A1
+kuka|ai|r|A1
+mikä|cái gì|r|A1
+paljon|nhiều|d|A1
+vähän|ít|d|A1
+kaikki|tất cả|r|A1
+myös|cũng|d|A1
+mutta|nhưng|d|A1
+tai|hoặc|d|A1
+koska|bởi vì|d|A2
+jos|nếu|d|A2
+kun|khi|d|A2
+vain|chỉ|d|A1
+hyvin|rất, tốt|d|A1
+liian|quá|d|A2
+tosi|thật, rất|d|A2
+#verbs
+olla|là, thì, ở|v|A1
+tulla|đến|v|A1
+mennä|đi|v|A1
+tehdä|làm|v|A1
+nähdä|nhìn thấy|v|A1
+tietää|biết (thông tin)|v|A1
+haluta|muốn|v|A1
+voida|có thể|v|A1
+täytyä|phải, cần phải|v|A2
+antaa|cho, đưa|v|A1
+ottaa|lấy|v|A1
+löytää|tìm thấy|v|A2
+etsiä|tìm kiếm|v|A2
+odottaa|chờ đợi|v|A2
+auttaa|giúp đỡ|v|A1
+kysyä|hỏi|v|A1
+vastata|trả lời|v|A1
+ajatella|nghĩ|v|A2
+uskoa|tin|v|A2
+rakastaa|yêu|v|A2
+asua|sống, cư trú|v|A1
+elää|sống|v|A2
+nukkua|ngủ|v|A1
+herätä|thức dậy|v|A2
+nousta|đứng dậy, đi lên|v|A2
+istua|ngồi|v|A1
+seistä|đứng|v|A2
+kävellä|đi bộ|v|A1
+juosta|chạy|v|A1
+ajaa|lái xe, đi (bằng xe)|v|A1
+lentää|bay|v|A2
+kantaa|mang, vác|v|A2
+tuoda|mang đến|v|A2
+viedä|mang đi|v|A2
+laittaa|đặt, để; cho vào|v|A2
+jäädä|ở lại|v|A2
+palata|quay lại|v|B1
+aloittaa|bắt đầu|v|A2
+lopettaa|kết thúc, dừng|v|A2
+jatkaa|tiếp tục|v|A2
+kokeilla|thử|v|A2
+käyttää|sử dụng|v|A2
+tarvita|cần|v|A2
+näyttää|cho xem; trông có vẻ|v|A2
+kuulla|nghe thấy|v|A2
+tuntea|cảm thấy; quen biết|v|A2
+osata|biết cách, có khả năng|v|A2
+opettaa|dạy|v|A2
+laulaa|hát|v|A1
+tanssia|nhảy múa|v|A1
+pelata|chơi (trò chơi, thể thao)|v|A1
+nauraa|cười|v|A2
+itkeä|khóc|v|A2
+rakentaa|xây dựng|v|A2
+lainata|mượn, cho mượn|v|A2
+kuolla|chết|v|A2
+syntyä|được sinh ra|v|A2
+pudota|rơi|v|B1
+rikkoa|làm vỡ, phá|v|B1
+korjata|sửa chữa|v|B1
+leikata|cắt|v|B1
+lämmittää|làm ấm|v|B1
+#adjectives
+iso|to, lớn|a|A1
+pieni|nhỏ|a|A1
+hyvä|tốt|a|A1
+huono|tệ, xấu|a|A1
+uusi|mới|a|A1
+kaunis|đẹp|a|A1
+ruma|xấu xí|a|A2
+helppo|dễ|a|A1
+vaikea|khó|a|A1
+nopea|nhanh|a|A1
+hidas|chậm|a|A1
+pitkä|dài, cao|a|A1
+lyhyt|ngắn|a|A1
+paksu|dày, mập|a|A2
+ohut|mỏng|a|A2
+painava|nặng|a|A2
+kevyt|nhẹ|a|A2
+kova|cứng; mạnh|a|A2
+pehmeä|mềm|a|A2
+puhdas|sạch|a|A1
+likainen|bẩn|a|A2
+avoin|mở, cởi mở|a|A2
+kiinni|đóng (đang đóng)|d|A1
+täysi|đầy|a|A2
+tyhjä|trống rỗng|a|A2
+kuuma|nóng|a|A1
+märkä|ướt|a|A2
+kuiva|khô|a|A2
+iloinen|vui vẻ|a|A1
+surullinen|buồn|a|A1
+vihainen|tức giận|a|A2
+väsynyt|mệt mỏi|a|A1
+onnellinen|hạnh phúc|a|A2
+tyytyväinen|hài lòng|a|B1
+yksinäinen|cô đơn|a|B1
+hauska|vui, hài hước|a|A1
+tylsä|chán|a|A2
+mielenkiintoinen|thú vị|a|A2
+outo|lạ lùng|a|B1
+tuttu|quen thuộc|a|A2
+oma|của riêng mình|a|A2
+sama|giống nhau, cùng|a|A1
+erilainen|khác nhau|a|A2
+oikea|đúng; bên phải; thật|a|A1
+väärä|sai|a|A2
+valmis|xong, sẵn sàng|a|A2
+vapaa|tự do, rảnh|a|A1
+varattu|bận, đã đặt trước|a|A2
+kiireinen|bận rộn|a|A2
+rauhallinen|yên tĩnh, bình tĩnh|a|A2
+vahva|mạnh mẽ|a|A2
+heikko|yếu|a|A2
+rikas|giàu|a|A2
+köyhä|nghèo|a|A2
+nälkäinen|đói|a|A1
+janoinen|khát|a|A2
+viisas|khôn ngoan|a|B1
+tyhmä|ngốc|a|A2
+ystävällinen|thân thiện|a|A2
+kohtelias|lịch sự|a|B1
+tarpeellinen|cần thiết|a|B1
+vaarallinen|nguy hiểm|a|B1
+turvallinen|an toàn|a|B1
+ilmainen|miễn phí|a|A2
+#communication
+puhelin|điện thoại|n|A1
+netti|mạng internet|n|A1
+kuva|bức ảnh, hình|n|A1
+sovellus|ứng dụng|n|A2
+salasana|mật khẩu|n|A2
+tiedosto|tệp tin|n|B1
+ohjelma|chương trình|n|A2
+uutiset|tin tức|n|A2
+lehti|tờ báo, tạp chí; lá|n|A1
+kirje|bức thư|n|A2
+paketti|bưu kiện|n|A2
+kirja|quyển sách|n|A1
+sanakirja|từ điển|n|A2
+teksti|văn bản|n|A2
+otsikko|tiêu đề|n|B1
+kysymys|câu hỏi|n|A1
+vastaus|câu trả lời|n|A1
+esimerkki|ví dụ|n|A2
+tarina|câu chuyện|n|A2
+idea|ý tưởng|n|A2
+suunnitelma|kế hoạch|n|A2
+tulos|kết quả|n|A2
+tapa|cách thức; thói quen|n|A2
+tarkoitus|mục đích|n|B1
+merkitys|ý nghĩa|n|B1
+ero|sự khác biệt|n|B1
+osa|phần, bộ phận|n|A2
+määrä|số lượng|n|B1
+numero|con số|n|A1
+nimi|tên|n|A1
+ikä|tuổi|n|A1
+elämä|cuộc sống|n|A2
+kuolema|cái chết|n|B1
+rakkaus|tình yêu|n|A2
+rauha|hòa bình, sự yên tĩnh|n|A2
+sota|chiến tranh|n|A2
+raha|tiền|n|A1
+yritys|công ty; nỗ lực|n|B1
+tehdas|nhà máy|n|A2
+valtio|nhà nước, quốc gia|n|B1
+hallitus|chính phủ|n|B1
+presidentti|tổng thống|n|A2
+laki|luật|n|B1
+vaalit|cuộc bầu cử|n|B1
+uskonto|tôn giáo|n|B1
+kulttuuri|văn hóa|n|A2
+historia|lịch sử|n|A2
+perinne|truyền thống|n|B1
+vapaus|sự tự do|n|B1
+turvallisuus|sự an toàn, an ninh|n|B2
+terveys|sức khỏe|n|A2

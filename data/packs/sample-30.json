@@ -1,0 +1,41 @@
+{
+  "pack": "sample-30",
+  "description": "30 từ mẫu để kiểm thử (5 từ mỗi cấp độ).",
+  "words": [
+    { "id": "a1-001", "fi": "kiitos", "vi": "cảm ơn", "pos": "thán từ", "level": "A1", "topic": "greetings", "example": { "fi": "Kiitos paljon!", "vi": "Cảm ơn rất nhiều!" } },
+    { "id": "a1-002", "fi": "hei", "vi": "xin chào", "pos": "thán từ", "level": "A1", "topic": "greetings", "example": { "fi": "Hei, mitä kuuluu?", "vi": "Xin chào, bạn khỏe không?" } },
+    { "id": "a1-003", "fi": "vesi", "vi": "nước", "pos": "danh từ", "level": "A1", "topic": "food", "example": { "fi": "Haluan lasillisen vettä.", "vi": "Tôi muốn một ly nước." } },
+    { "id": "a1-004", "fi": "talo", "vi": "ngôi nhà", "pos": "danh từ", "level": "A1", "topic": "home", "example": { "fi": "Talo on iso.", "vi": "Ngôi nhà rất lớn." } },
+    { "id": "a1-005", "fi": "ystävä", "vi": "bạn bè", "pos": "danh từ", "level": "A1", "topic": "people", "example": { "fi": "Hän on minun ystäväni.", "vi": "Anh ấy/cô ấy là bạn của tôi." } },
+
+    { "id": "a2-001", "fi": "koulu", "vi": "trường học", "pos": "danh từ", "level": "A2", "topic": "education", "example": { "fi": "Lapset menevät kouluun.", "vi": "Bọn trẻ đến trường." } },
+    { "id": "a2-002", "fi": "matka", "vi": "chuyến đi", "pos": "danh từ", "level": "A2", "topic": "travel", "example": { "fi": "Meillä on pitkä matka.", "vi": "Chúng tôi có một chuyến đi dài." } },
+    { "id": "a2-003", "fi": "työ", "vi": "công việc", "pos": "danh từ", "level": "A2", "topic": "work", "example": { "fi": "Työ alkaa kahdeksalta.", "vi": "Công việc bắt đầu lúc tám giờ." } },
+    { "id": "a2-004", "fi": "kauppa", "vi": "cửa hàng", "pos": "danh từ", "level": "A2", "topic": "shopping", "example": { "fi": "Menen kauppaan.", "vi": "Tôi đi đến cửa hàng." } },
+    { "id": "a2-005", "fi": "sää", "vi": "thời tiết", "pos": "danh từ", "level": "A2", "topic": "nature", "example": { "fi": "Sää on kaunis tänään.", "vi": "Hôm nay thời tiết đẹp." } },
+
+    { "id": "b1-001", "fi": "kokemus", "vi": "kinh nghiệm", "pos": "danh từ", "level": "B1", "topic": "work", "example": { "fi": "Minulla on paljon kokemusta.", "vi": "Tôi có nhiều kinh nghiệm." } },
+    { "id": "b1-002", "fi": "ympäristö", "vi": "môi trường", "pos": "danh từ", "level": "B1", "topic": "nature", "example": { "fi": "Ympäristö on tärkeä.", "vi": "Môi trường rất quan trọng." } },
+    { "id": "b1-003", "fi": "päättää", "vi": "quyết định", "pos": "động từ", "level": "B1", "topic": "abstract", "example": { "fi": "Päätin muuttaa Helsinkiin.", "vi": "Tôi đã quyết định chuyển đến Helsinki." } },
+    { "id": "b1-004", "fi": "kehittää", "vi": "phát triển", "pos": "động từ", "level": "B1", "topic": "work", "example": { "fi": "Haluan kehittää taitojani.", "vi": "Tôi muốn phát triển kỹ năng của mình." } },
+    { "id": "b1-005", "fi": "mielipide", "vi": "ý kiến", "pos": "danh từ", "level": "B1", "topic": "society", "example": { "fi": "Mikä on sinun mielipiteesi?", "vi": "Ý kiến của bạn là gì?" } },
+
+    { "id": "b2-001", "fi": "tasapaino", "vi": "sự cân bằng", "pos": "danh từ", "level": "B2", "topic": "abstract", "example": { "fi": "Etsin tasapainoa työn ja vapaa-ajan välillä.", "vi": "Tôi tìm sự cân bằng giữa công việc và thời gian rảnh." } },
+    { "id": "b2-002", "fi": "vaikuttaa", "vi": "ảnh hưởng", "pos": "động từ", "level": "B2", "topic": "abstract", "example": { "fi": "Sää vaikuttaa mielialaan.", "vi": "Thời tiết ảnh hưởng đến tâm trạng." } },
+    { "id": "b2-003", "fi": "kestävä", "vi": "bền vững", "pos": "tính từ", "level": "B2", "topic": "nature", "example": { "fi": "Kestävä kehitys on tärkeää.", "vi": "Phát triển bền vững rất quan trọng." } },
+    { "id": "b2-004", "fi": "yhteiskunta", "vi": "xã hội", "pos": "danh từ", "level": "B2", "topic": "society", "example": { "fi": "Yhteiskunta muuttuu nopeasti.", "vi": "Xã hội thay đổi nhanh chóng." } },
+    { "id": "b2-005", "fi": "haaste", "vi": "thách thức", "pos": "danh từ", "level": "B2", "topic": "abstract", "example": { "fi": "Se on suuri haaste.", "vi": "Đó là một thách thức lớn." } },
+
+    { "id": "c1-001", "fi": "huomattava", "vi": "đáng kể", "pos": "tính từ", "level": "C1", "topic": "abstract", "example": { "fi": "Huomattava parannus.", "vi": "Một sự cải thiện đáng kể." } },
+    { "id": "c1-002", "fi": "toteuttaa", "vi": "thực hiện", "pos": "động từ", "level": "C1", "topic": "work", "example": { "fi": "Suunnitelma toteutetaan ensi vuonna.", "vi": "Kế hoạch sẽ được thực hiện vào năm sau." } },
+    { "id": "c1-003", "fi": "näkökulma", "vi": "góc nhìn", "pos": "danh từ", "level": "C1", "topic": "abstract", "example": { "fi": "Tämä on uusi näkökulma.", "vi": "Đây là một góc nhìn mới." } },
+    { "id": "c1-004", "fi": "kyseenalaistaa", "vi": "đặt nghi vấn", "pos": "động từ", "level": "C1", "topic": "society", "example": { "fi": "Hän kyseenalaisti päätöksen.", "vi": "Anh ấy đặt nghi vấn về quyết định." } },
+    { "id": "c1-005", "fi": "ristiriita", "vi": "mâu thuẫn", "pos": "danh từ", "level": "C1", "topic": "abstract", "example": { "fi": "Sanojen ja tekojen välillä on ristiriita.", "vi": "Có mâu thuẫn giữa lời nói và hành động." } },
+
+    { "id": "c2-001", "fi": "epäilemättä", "vi": "không nghi ngờ gì", "pos": "trạng từ", "level": "C2", "topic": "abstract", "example": { "fi": "Hän on epäilemättä paras.", "vi": "Không nghi ngờ gì, anh ấy là người giỏi nhất." } },
+    { "id": "c2-002", "fi": "sisäistää", "vi": "thấm nhuần, nội hóa", "pos": "động từ", "level": "C2", "topic": "abstract", "example": { "fi": "Hän sisäisti uudet arvot.", "vi": "Anh ấy đã thấm nhuần các giá trị mới." } },
+    { "id": "c2-003", "fi": "kaikinpuolinen", "vi": "toàn diện", "pos": "tính từ", "level": "C2", "topic": "abstract", "example": { "fi": "Kaikinpuolinen tuki.", "vi": "Sự hỗ trợ toàn diện." } },
+    { "id": "c2-004", "fi": "mielivaltainen", "vi": "tùy tiện", "pos": "tính từ", "level": "C2", "topic": "society", "example": { "fi": "Mielivaltainen päätös.", "vi": "Một quyết định tùy tiện." } },
+    { "id": "c2-005", "fi": "vaikeaselkoinen", "vi": "khó hiểu", "pos": "tính từ", "level": "C2", "topic": "abstract", "example": { "fi": "Teksti on vaikeaselkoinen.", "vi": "Văn bản này khó hiểu." } }
+  ]
+}

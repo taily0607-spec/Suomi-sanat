@@ -1,0 +1,237 @@
+@pack c2-3
+@prefix c2c
+@desc Lô C2 số 3 (trừu tượng nâng cao, pháp luật, kinh tế, khoa học, văn chương). Do AI soạn, cần rà soát.
+#abstract
+ennakkoluulo|định kiến|n|C2
+ristiriitaisuus|tính mâu thuẫn|n|C2
+epäjohdonmukaisuus|sự thiếu nhất quán|n|C2
+kaksinaismoralismi|đạo đức giả hai mặt|n|C2
+näennäisyys|tính bề ngoài, giả tạo|n|C2
+vääjäämätön|không thể tránh khỏi|a|C2
+horjumaton|vững vàng, không lay chuyển|a|C2
+kiistaton|không thể chối cãi|a|C2
+kyseenalaistaa|nghi vấn, đặt dấu hỏi|v|C2
+problematisoida|đặt thành vấn đề|v|C2
+hahmottaa|hình dung, nắm được|v|C2
+kärjistää|làm trầm trọng, đẩy lên cực đoan|v|C2
+lieventää|làm dịu, giảm nhẹ|v|C2
+sivuuttaa|bỏ qua, lờ đi|v|C2
+painottaa|nhấn mạnh|v|C2
+perustella|biện minh, đưa lý lẽ|v|C2
+kiistää|phủ nhận, chối|v|C2
+myöntää|thừa nhận, cho phép|v|C2
+oikeuttaa|biện minh, trao quyền|v|C2
+edellyttää|đòi hỏi, giả định|v|C2
+ilmentää|thể hiện, biểu lộ|v|C2
+heijastaa|phản chiếu|v|C2
+vaikuttaa|có ảnh hưởng, có vẻ|v|C2
+johtopäätös|kết luận|n|C2
+olettamus|giả định|n|C2
+ennakkotapaus|tiền lệ|n|C2
+poikkeustapaus|trường hợp ngoại lệ|n|C2
+vastakohta|điều đối lập|n|C2
+yhteensopivuus|tính tương thích|n|C2
+riippuvuussuhde|quan hệ phụ thuộc|n|C2
+syy-seuraussuhde|quan hệ nhân quả|n|C2
+merkityksellisyys|tính có ý nghĩa|n|C2
+ylimalkainen|chung chung, sơ sài|a|C2
+perusteellinen|kỹ lưỡng, thấu đáo|a|C2
+pinnallinen|nông cạn, hời hợt|a|C2
+kunnianhimoinen|đầy tham vọng|a|C2
+tasapainoinen|cân bằng, điềm đạm|a|C2
+mielivaltainen|tùy tiện, độc đoán|a|C2
+sattumanvarainen|ngẫu nhiên|a|C2
+johdonmukainen|nhất quán, mạch lạc|a|C2
+ilmeinen|rõ ràng, hiển nhiên|a|C2
+häilyvä|dao động, mơ hồ|a|C2
+#law
+oikeusvaltio|nhà nước pháp quyền|n|C2
+perustuslaki|hiến pháp|n|C2
+lainsäätäjä|nhà lập pháp|n|C2
+tuomiovalta|quyền xét xử|n|C2
+syytteeseenpano|việc truy tố|n|C2
+todistustaakka|nghĩa vụ chứng minh|n|C2
+vastuuvapaus|sự miễn trách nhiệm|n|C2
+vanhentuminen|thời hiệu, sự hết hạn|n|C2
+purkaa sopimus|hủy hợp đồng|v|C2
+sopimusrike|vi phạm hợp đồng|n|C2
+vahingonkorvaus|bồi thường thiệt hại|n|C2
+oikeusturva|sự bảo vệ pháp lý|n|C2
+valitusoikeus|quyền kháng cáo|n|C2
+muutoksenhaku|việc kháng nghị|n|C2
+päätöksenteko|việc ra quyết định|n|C2
+täytäntöönpano|việc thi hành|n|C2
+lainvoimainen|có hiệu lực pháp luật|a|C2
+pätevä|có giá trị, đủ năng lực|a|C2
+mitätön|vô hiệu, tầm thường|a|C2
+puolueeton|vô tư, trung lập|a|C2
+hyvitys|sự bồi hoàn|n|C2
+rangaistusasteikko|khung hình phạt|n|C2
+lieventävä seikka|tình tiết giảm nhẹ|n|C2
+raskauttava seikka|tình tiết tăng nặng|n|C2
+syyllistyä|phạm (tội)|v|C2
+vapauttaa syytteestä|tuyên trắng án|v|C2
+tuomita|kết án, phán xử|v|C2
+kumota|hủy bỏ, bác bỏ|v|C2
+vahvistaa|xác nhận, củng cố|v|C2
+säätää|ban hành (luật)|v|C2
+#economy
+taantuma|suy thoái|n|C2
+noususuhdanne|chu kỳ đi lên|n|C2
+laskusuhdanne|chu kỳ đi xuống|n|C2
+inflaatio|lạm phát|n|C2
+deflaatio|giảm phát|n|C2
+korkotaso|mức lãi suất|n|C2
+velkaantuminen|sự mắc nợ|n|C2
+velkakriisi|khủng hoảng nợ|n|C2
+verokanta|mức thuế suất|n|C2
+verotulo|thu nhập từ thuế|n|C2
+julkinen talous|tài chính công|n|C2
+budjettivaje|thâm hụt ngân sách|n|C2
+ylijäämä|thặng dư|n|C2
+alijäämä|thâm hụt|n|C2
+kauppatase|cán cân thương mại|n|C2
+vaihtotase|cán cân vãng lai|n|C2
+tuottavuus|năng suất|n|C2
+kilpailukyky|khả năng cạnh tranh|n|C2
+työmarkkinat|thị trường lao động|n|C2
+työttömyysaste|tỷ lệ thất nghiệp|n|C2
+osakemarkkinat|thị trường chứng khoán|n|C2
+arvopaperi|chứng khoán|n|C2
+sijoittaja|nhà đầu tư|n|C2
+osinko|cổ tức|n|C2
+pääoma|vốn|n|C2
+pääomavirta|dòng vốn|n|C2
+yritysjärjestely|tái cơ cấu doanh nghiệp|n|C2
+konkurssi|phá sản|n|C2
+yrityssaneeraus|cải tổ doanh nghiệp|n|C2
+fuusio|sáp nhập|n|C2
+yritysosto|thâu tóm doanh nghiệp|n|C2
+liikevaihto|doanh thu|n|C2
+liikevoitto|lợi nhuận kinh doanh|n|C2
+kustannustehokas|hiệu quả về chi phí|a|C2
+kestävä kehitys|phát triển bền vững|n|C2
+hyvinvointivaltio|nhà nước phúc lợi|n|C2
+tulonjako|phân phối thu nhập|n|C2
+eriarvoisuus|bất bình đẳng|n|C2
+köyhyysraja|ngưỡng nghèo|n|C2
+#science
+hypoteesi|giả thuyết|n|C2
+koeasetelma|bố trí thí nghiệm|n|C2
+otanta|lấy mẫu, mẫu|n|C2
+keskihajonta|độ lệch chuẩn|n|C2
+korrelaatio|tương quan|n|C2
+tilastollinen merkitsevyys|ý nghĩa thống kê|n|C2
+toistettavuus|khả năng lặp lại|n|C2
+luotettavuus|độ tin cậy|n|C2
+päättelyketju|chuỗi suy luận|n|C2
+havainnointi|việc quan sát|n|C2
+mittausvirhe|sai số đo|n|C2
+aineisto|tư liệu, dữ liệu|n|C2
+tutkimusmenetelmä|phương pháp nghiên cứu|n|C2
+kvantitatiivinen|định lượng|a|C2
+kvalitatiivinen|định tính|a|C2
+empiirinen|thực nghiệm|a|C2
+teoreettinen|lý thuyết|a|C2
+induktiivinen|quy nạp|a|C2
+deduktiivinen|diễn dịch|a|C2
+paradigma|mô hình tư duy|n|C2
+perimä|hệ gen, di truyền|n|C2
+solubiologia|sinh học tế bào|n|C2
+molekyyli|phân tử|n|C2
+atomi|nguyên tử|n|C2
+säteily|bức xạ|n|C2
+painovoima|trọng lực|n|C2
+suhteellisuusteoria|thuyết tương đối|n|C2
+kvanttimekaniikka|cơ học lượng tử|n|C2
+tekoäly|trí tuệ nhân tạo|n|C2
+koneoppiminen|học máy|n|C2
+algoritmi|thuật toán|n|C2
+salaus|mã hóa|n|C2
+kyberturvallisuus|an ninh mạng|n|C2
+#literary
+kirjallisuudenlaji|thể loại văn học|n|C2
+kertoja|người kể chuyện|n|C2
+tyylikeino|biện pháp tu từ|n|C2
+vertauskuva|ẩn dụ, hình tượng|n|C2
+vertaus|so sánh, ngụ ngôn|n|C2
+liioittelu|sự phóng đại|n|C2
+kaksoismerkitys|nghĩa kép|n|C2
+sanaleikki|chơi chữ|n|C2
+ironia|mỉa mai|n|C2
+satiiri|châm biếm|n|C2
+runomitta|nhịp thơ, thể thơ|n|C2
+loppusointu|vần cuối|n|C2
+alkusointu|điệp âm đầu|n|C2
+juonenkäänne|bước ngoặt cốt truyện|n|C2
+henkilöhahmo|nhân vật|n|C2
+tunnelma|bầu không khí|n|C2
+kuvaus|sự miêu tả|n|C2
+elävä kuvaus|miêu tả sinh động|n|C2
+haikea|man mác buồn|a|C2
+synkkä|u ám|a|C2
+riipaiseva|thấu tim, đau lòng|a|C2
+hykerryttävä|buồn cười dễ thương|a|C2
+mukaansatempaava|cuốn hút|a|C2
+omaperäinen|độc đáo|a|C2
+kliseinen|sáo mòn|a|C2
+kaunokirjallisuus|văn học nghệ thuật|n|C2
+elämäkerta|tiểu sử|n|C2
+muistelmat|hồi ký|n|C2
+esipuhe|lời tựa|n|C2
+jälkisanat|lời bạt|n|C2
+#history
+vallankumous|cách mạng|n|C2
+itsenäistyminen|việc giành độc lập|n|C2
+sisällissota|nội chiến|n|C2
+talvisota|Chiến tranh Mùa Đông|n|C2
+jatkosota|Chiến tranh Tiếp diễn|n|C2
+jälleenrakennus|tái thiết|n|C2
+siirtolaisuus|di cư|n|C2
+siirtomaa|thuộc địa|n|C2
+valtakunta|đế quốc, vương quốc|n|C2
+ruhtinaskunta|công quốc|n|C2
+keskiaika|Trung cổ|n|C2
+uuden ajan alku|đầu thời cận đại|n|C2
+teollistuminen|công nghiệp hóa|n|C2
+kaupungistuminen|đô thị hóa|n|C2
+sotakorvaus|bồi thường chiến tranh|n|C2
+rauhansopimus|hiệp ước hòa bình|n|C2
+aselepo|đình chiến|n|C2
+miehitys|sự chiếm đóng|n|C2
+vastarinta|sự kháng cự|n|C2
+kansallisromantiikka|chủ nghĩa lãng mạn dân tộc|n|C2
+#psychology
+itsetuntemus|sự hiểu mình|n|C2
+itsekritiikki|tự phê bình|n|C2
+epävarmuus|sự bất an|n|C2
+epäluulo|sự nghi ngờ|n|C2
+kateellinen|ghen tị|a|C2
+ylimielinen|kiêu ngạo|a|C2
+nöyrä|khiêm nhường|a|C2
+itsepäinen|bướng bỉnh|a|C2
+herkkä|nhạy cảm|a|C2
+sinnikäs|kiên trì, bền bỉ|a|C2
+periksiantamaton|không chịu khuất phục|a|C2
+mielenkiintoinen|thú vị|a|C2
+henkinen kasvu|sự trưởng thành tinh thần|n|C2
+stressinhallinta|quản lý căng thẳng|n|C2
+uupumus|kiệt sức|n|C2
+palautuminen|sự phục hồi|n|C2
+selviytyminen|sự sống sót, vượt qua|n|C2
+vuorovaikutus|sự tương tác|n|C2
+#geography
+niemimaa|bán đảo|n|C2
+saaristo|quần đảo|n|C2
+vesistö|hệ thống sông hồ|n|C2
+jääkausi|kỷ băng hà|n|C2
+harjanne|dãy đồi cát|n|C2
+suo|đầm lầy|n|C2
+tunturi|đồi núi Lapland|n|C2
+kallioperä|nền đá gốc|n|C2
+ilmastonmuutos|biến đổi khí hậu|n|C2
+kasvihuoneilmiö|hiệu ứng nhà kính|n|C2
+sademetsä|rừng mưa nhiệt đới|n|C2
+aavikoituminen|sa mạc hóa|n|C2
+luonnonvara|tài nguyên thiên nhiên|n|C2
+uusiutuva energia|năng lượng tái tạo|n|C2

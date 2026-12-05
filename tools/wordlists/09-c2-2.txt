@@ -1,0 +1,265 @@
+@pack c2-2
+@prefix c2b
+@desc Lô B2–C2 số 2 (ngôn ngữ học và ngữ pháp, y học nâng cao, nghệ thuật và âm nhạc, vấn đề xã hội và hội nhập). Do AI soạn, cần rà soát.
+@topic linguistics|Ngôn ngữ học & ngữ pháp|🔤
+@topic arts|Nghệ thuật & âm nhạc|🎭
+#linguistics
+kielitiede|ngôn ngữ học|n|C1
+kielenkäyttö|cách sử dụng ngôn ngữ|n|C1
+murre|phương ngữ|n|B2
+slangi|tiếng lóng|n|B2
+sanonta|thành ngữ, cách diễn đạt|n|B2
+sananlasku|tục ngữ|n|B2
+vertauskuva|phép ẩn dụ|n|C1
+vertaus|phép so sánh, ví von|n|C1
+kielikuva|hình ảnh tu từ|n|C1
+tyyli|phong cách|n|B1
+sävy|sắc thái, âm điệu|n|B2
+vivahde|sắc thái tinh tế|n|C2
+vivahteikas|giàu sắc thái|a|C2
+kieliopillinen|thuộc ngữ pháp|a|C1
+taivutus|sự biến cách, chia từ|n|B2
+taivuttaa|chia (từ), uốn cong|v|B2
+sijamuoto|cách (ngữ pháp)|n|B2
+yksikkö|số ít; đơn vị|n|B1
+monikko|số nhiều|n|B1
+verbi|động từ (ngữ pháp)|n|B1
+substantiivi|danh từ (ngữ pháp)|n|B1
+adjektiivi|tính từ (ngữ pháp)|n|B1
+adverbi|trạng từ (ngữ pháp)|n|B1
+pronomini|đại từ|n|B1
+partikkeli|tiểu từ|n|C1
+liite|hậu tố đính kèm; phụ lục|n|B2
+johdin|hậu tố phái sinh|n|C2
+yhdyssana|từ ghép|n|B2
+lyhenne|từ viết tắt|n|B1
+lyhentää|rút ngắn|v|B1
+virke|câu (trong văn bản)|n|B2
+lausuma|lời phát biểu|n|C1
+kappale|đoạn văn; bản nhạc; cái|n|A2
+luku|chương; con số|n|A2
+sivu|trang; bên|n|A1
+rivi|dòng, hàng|n|A2
+sarake|cột|n|B1
+välimerkki|dấu câu|n|B1
+pilkku|dấu phẩy|n|A2
+piste|dấu chấm; điểm|n|A2
+kaksoispiste|dấu hai chấm|n|B1
+lainausmerkit|dấu ngoặc kép|n|B1
+sulut|dấu ngoặc đơn|n|B1
+kysymysmerkki|dấu hỏi|n|A2
+huutomerkki|dấu chấm than|n|A2
+oikeinkirjoitus|chính tả|n|B1
+kirjoitusvirhe|lỗi chính tả|n|B1
+kielenhuolto|việc chuẩn hóa ngôn ngữ|n|C2
+yleiskieli|ngôn ngữ chuẩn|n|C1
+puhekieli|khẩu ngữ|n|B1
+kirjakieli|ngôn ngữ viết|n|B1
+murteellinen|thuộc phương ngữ|a|C1
+äidinkielinen|có tiếng mẹ đẻ là; bản ngữ|a|B2
+kaksikielinen|song ngữ|a|B1
+monikielinen|đa ngôn ngữ|a|B2
+kielikylpy|phương pháp nhúng ngôn ngữ|n|C1
+kielikurssi|khóa học ngôn ngữ|n|A2
+kielikoe|bài thi ngôn ngữ|n|B1
+ääntää|phát âm|v|B1
+rytmi|nhịp điệu|n|B1
+intonaatio|ngữ điệu|n|C1
+sointi|âm sắc|n|C2
+vokaali|nguyên âm|n|B1
+konsonantti|phụ âm|n|B1
+äänne|âm vị, âm tố|n|C1
+astevaihtelu|sự luân phiên phụ âm (Phần Lan)|n|B2
+vokaalisointu|hòa âm nguyên âm|n|B2
+pääte|đuôi, hậu tố cuối từ|n|B2
+vartalo|thân từ; thân hình|n|B2
+kantasana|từ gốc|n|C1
+#health
+diagnoosi|chẩn đoán|n|B2
+diagnosoida|chẩn đoán|v|C1
+oireyhtymä|hội chứng|n|C1
+krooninen|mãn tính|a|C1
+akuutti|cấp tính|a|C1
+tarttuva|lây nhiễm|a|B2
+tartunta|sự lây nhiễm|n|B2
+epidemia|dịch bệnh|n|B2
+pandemia|đại dịch|n|B2
+eristys|sự cách ly; cách nhiệt|n|C1
+karanteeni|kiểm dịch|n|C1
+immuunijärjestelmä|hệ miễn dịch|n|C1
+vastustuskyky|sức đề kháng|n|B2
+vasta-aine|kháng thể|n|C2
+antibiootti|kháng sinh|n|B2
+kipulääke|thuốc giảm đau|n|B1
+lääkitys|việc dùng thuốc, thuốc men|n|B2
+annos|liều; phần ăn|n|B1
+haittavaikutus|tác dụng phụ|n|C1
+vasta-aihe|chống chỉ định|n|C2
+yliherkkyys|sự quá mẫn|n|C2
+ihottuma|phát ban|n|B2
+kutina|sự ngứa|n|B2
+turvotus|chỗ sưng|n|C1
+tulehtua|bị viêm|v|C1
+parantua|lành lại, khỏi bệnh|v|B1
+paraneminen|sự lành bệnh|n|B2
+toipumisaika|thời gian hồi phục|n|C1
+kuntoutua|phục hồi chức năng|v|C1
+fysioterapeutti|nhà vật lý trị liệu|n|B2
+fysioterapia|vật lý trị liệu|n|B2
+röntgen|chụp X-quang|n|B1
+ultraääni|siêu âm|n|B2
+verikoe|xét nghiệm máu|n|B1
+verenkierto|tuần hoàn máu|n|C1
+valtimo|động mạch|n|C1
+laskimo|tĩnh mạch|n|C1
+sydänkohtaus|cơn nhồi máu cơ tim|n|B2
+aivohalvaus|đột quỵ|n|B2
+aivot|bộ não|n|B1
+keuhkot|phổi|n|B1
+maksa|gan|n|B1
+munuainen|thận|n|B1
+haima|tuyến tụy|n|C2
+suolisto|ruột|n|B2
+mahalaukku|dạ dày|n|B2
+nivel|khớp|n|B1
+lihas|cơ bắp|n|B1
+jänne|gân|n|B2
+nikama|đốt sống|n|C1
+selkäranka|cột sống|n|B2
+kallo|hộp sọ|n|B2
+kylkiluu|xương sườn|n|B2
+hermo|dây thần kinh|n|B2
+hermosto|hệ thần kinh|n|C1
+aistit|các giác quan|n|B1
+näkö|thị giác|n|B1
+kuulo|thính giác|n|B1
+hajuaisti|khứu giác|n|B2
+makuaisti|vị giác|n|B2
+tuntoaisti|xúc giác|n|B2
+kuuro|điếc|a|B1
+sokea|mù|a|B1
+vammainen|khuyết tật|a|B1
+vamma|khuyết tật; thương tích|n|B1
+esteetön|không có rào cản|a|B2
+apuväline|dụng cụ hỗ trợ|n|B2
+pyörätuoli|xe lăn|n|B1
+kävelykeppi|gậy đi bộ|n|B1
+hoivata|chăm nom|v|C1
+hoiva|sự chăm nom|n|C1
+omaishoitaja|người chăm sóc người thân|n|C1
+saattohoito|chăm sóc cuối đời|n|C1
+elvytys|việc hồi sức|n|C1
+hengitys|hơi thở|n|B1
+hengittää|thở|v|A2
+pulssi|mạch đập|n|B1
+ruumiinlämpö|thân nhiệt|n|B2
+ruumiillinen|thuộc cơ thể|a|C1
+#arts
+säveltäjä|nhà soạn nhạc|n|B1
+säveltää|sáng tác nhạc|v|B1
+sävel|giai điệu, nốt nhạc|n|B1
+sanoitus|lời bài hát|n|B2
+sanoittaja|người viết lời|n|B2
+orkesteri|dàn nhạc|n|B1
+kuoro|ca đoàn, hợp xướng|n|B1
+laulaja|ca sĩ|n|A2
+soittaa|chơi nhạc cụ; gọi điện|v|A1
+soitin|nhạc cụ|n|A2
+kitara|đàn guitar|n|A1
+piano|đàn piano|n|A1
+viulu|đàn vĩ cầm|n|A2
+rumpu|cái trống|n|A2
+huilu|cây sáo|n|B1
+harmonikka|đàn accordion|n|B1
+kantele|đàn kantele|n|B1
+urut|đàn organ|n|B1
+musiikkikappale|bản nhạc|n|B1
+levy|đĩa nhạc; tấm|n|A2
+albumi|album|n|A2
+esiintyjä|người biểu diễn|n|B1
+yleisö|khán giả, công chúng|n|B1
+lava|sân khấu|n|B1
+verho|tấm màn|n|B1
+ohjaaja|đạo diễn, người hướng dẫn|n|B1
+käsikirjoittaja|biên kịch|n|C1
+tuottaja|nhà sản xuất|n|B1
+elokuvafestivaali|liên hoan phim|n|B2
+dokumentti|phim tài liệu, hồ sơ|n|B2
+animaatio|phim hoạt hình|n|B2
+komedia|hài kịch|n|B1
+tragedia|bi kịch|n|B2
+jännitys|sự hồi hộp, căng thẳng|n|B1
+trilleri|phim ly kỳ|n|B2
+kauhu|nỗi kinh hoàng; kinh dị|n|B2
+rakkaustarina|chuyện tình|n|B1
+päähenkilö|nhân vật chính|n|B1
+sivuhenkilö|nhân vật phụ|n|B2
+juoni|cốt truyện|n|B2
+kertoja|người kể chuyện|n|B2
+kerronta|lối kể chuyện|n|C1
+tunnelma|bầu không khí|n|B1
+teema|chủ đề (của tác phẩm)|n|B2
+symboli|biểu tượng|n|B2
+kirjallisuuskritiikki|phê bình văn học|n|C1
+kriitikko|nhà phê bình|n|C1
+arvostelu|bài phê bình, việc chấm điểm|n|B1
+kuvataide|mỹ thuật|n|B1
+maalaus|bức tranh|n|B1
+maalata|vẽ tranh, sơn|v|A2
+piirros|bức vẽ|n|A2
+piirtää|vẽ (nét)|v|A2
+veistos|tác phẩm điêu khắc|n|B2
+taidemuseo|bảo tàng nghệ thuật|n|B1
+galleria|phòng tranh|n|B1
+valokuvaaja|nhiếp ảnh gia|n|B1
+valokuvata|chụp ảnh|v|B1
+arkkitehti|kiến trúc sư|n|B1
+arkkitehtuuri|kiến trúc|n|B2
+muotoilu|thiết kế (tạo hình)|n|B2
+muotoilija|nhà thiết kế|n|B2
+käsityö|đồ thủ công, nghề thủ công|n|A2
+käsityöläinen|thợ thủ công|n|B2
+perinnekäsityö|thủ công truyền thống|n|C1
+#society
+köyhyysraja|ngưỡng nghèo|n|C1
+syrjäytyminen|sự bị gạt ra lề xã hội|n|C1
+syrjäytyä|bị gạt ra lề xã hội|v|C1
+syrjäytynyt|bị gạt ra lề xã hội|a|C1
+päihdeongelma|vấn đề nghiện chất|n|C1
+huumeet|ma túy|n|B1
+huumeriippuvuus|nghiện ma túy|n|C1
+peliriippuvuus|nghiện cờ bạc|n|C1
+uhkapeli|cờ bạc|n|C1
+kodittomuus|tình trạng vô gia cư|n|C1
+asunnoton|không có nhà ở; người vô gia cư|a|C1
+mielenterveysongelma|vấn đề sức khỏe tâm thần|n|C1
+ikäsyrjintä|phân biệt đối xử theo tuổi|n|C1
+sukupuolten tasa-arvo|bình đẳng giới|p|C1
+tasa-arvoinen|bình đẳng|a|B2
+palkkaero|chênh lệch lương|n|C1
+vanhemmuus|vai trò làm cha mẹ|n|C1
+perhevapaa|nghỉ phép gia đình|n|C1
+huoltajuus|quyền giám hộ|n|C1
+lastensuojelu|bảo vệ trẻ em|n|C1
+sijaishuolto|chăm sóc thay thế (nuôi dưỡng)|n|C2
+huostaanotto|việc nhà nước nhận chăm sóc trẻ|n|C2
+adoptio|việc nhận con nuôi|n|C1
+adoptoida|nhận nuôi|v|C1
+hedelmöityshoito|điều trị hiếm muộn|n|C2
+perhesuunnittelu|kế hoạch hóa gia đình|n|C1
+ehkäisy|việc phòng ngừa, tránh thai|n|B2
+abortti|phá thai|n|C1
+syntyvyys|tỷ lệ sinh|n|C1
+kuolleisuus|tỷ lệ tử vong|n|C1
+elinikä|tuổi thọ|n|B2
+huoltosuhde|tỷ lệ phụ thuộc|n|C2
+väestönkasvu|sự tăng dân số|n|C1
+kaupungistuminen|quá trình đô thị hóa|n|C1
+maaltamuutto|việc di cư từ nông thôn ra thành thị|n|C1
+muuttoliike|làn sóng di cư|n|C1
+työperäinen maahanmuutto|nhập cư vì lao động|p|C1
+perheenyhdistäminen|đoàn tụ gia đình|n|C1
+kotouttaminen|việc hỗ trợ hội nhập|n|C1
+kotoutumiskoulutus|khóa đào tạo hội nhập|n|C1
+kansalaisuushakemus|đơn xin quốc tịch|n|C1
+kaksoiskansalaisuus|song tịch|n|C1

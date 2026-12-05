@@ -1,0 +1,534 @@
+{
+ "pack": "lien-tu",
+ "description": "Liên từ, từ nối và trạng từ liên kết câu đầy đủ. Do AI soạn, cần rà soát.",
+ "words": [
+  {
+   "id": "lt-001",
+   "fi": "ja",
+   "vi": "và",
+   "pos": "trạng từ",
+   "level": "A1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-002",
+   "fi": "sekä",
+   "vi": "cũng như, và (trang trọng)",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-003",
+   "fi": "sekä ... että",
+   "vi": "vừa ... vừa, cả ... lẫn",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-004",
+   "fi": "joko ... tai",
+   "vi": "hoặc ... hoặc",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-005",
+   "fi": "ei ... eikä",
+   "vi": "không ... cũng không",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-007",
+   "fi": "eikä",
+   "vi": "và không, cũng không",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-008",
+   "fi": "vaan",
+   "vi": "mà (sau phủ định)",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-009",
+   "fi": "vaikka",
+   "vi": "mặc dù, dù cho",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-010",
+   "fi": "vaikkakin",
+   "vi": "mặc dù (nhấn mạnh)",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-011",
+   "fi": "että",
+   "vi": "rằng, để",
+   "pos": "trạng từ",
+   "level": "A1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-012",
+   "fi": "jotta",
+   "vi": "để, nhằm",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-013",
+   "fi": "sillä",
+   "vi": "bởi vì, vì (văn viết)",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-015",
+   "fi": "siis",
+   "vi": "vậy thì, tức là",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-016",
+   "fi": "niin",
+   "vi": "vậy, như vậy, rất",
+   "pos": "trạng từ",
+   "level": "A1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-017",
+   "fi": "sitten",
+   "vi": "sau đó, rồi",
+   "pos": "trạng từ",
+   "level": "A1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-018",
+   "fi": "ennen kuin",
+   "vi": "trước khi",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-019",
+   "fi": "sen jälkeen kun",
+   "vi": "sau khi",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-021",
+   "fi": "kunnes",
+   "vi": "cho đến khi",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-022",
+   "fi": "sillä aikaa kun",
+   "vi": "trong khi",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-023",
+   "fi": "samalla kun",
+   "vi": "đồng thời khi",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-024",
+   "fi": "sitä mukaa kuin",
+   "vi": "càng ... thì càng",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-025",
+   "fi": "mitä ... sitä",
+   "vi": "càng ... càng",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-027",
+   "fi": "jollei",
+   "vi": "nếu không, trừ khi",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-028",
+   "fi": "ellei",
+   "vi": "nếu không, trừ khi",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-029",
+   "fi": "paitsi",
+   "vi": "trừ, ngoại trừ",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-030",
+   "fi": "sitä paitsi",
+   "vi": "hơn nữa, vả lại",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-032",
+   "fi": "sen lisäksi",
+   "vi": "ngoài điều đó ra",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-033",
+   "fi": "myöskään",
+   "vi": "cũng không",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-034",
+   "fi": "kuitenkaan",
+   "vi": "tuy nhiên ... không",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-036",
+   "fi": "toisaalta ... toisaalta",
+   "vi": "một mặt ... mặt khác",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-038",
+   "fi": "toiseksi",
+   "vi": "thứ hai",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-040",
+   "fi": "viimein",
+   "vi": "cuối cùng, rốt cuộc",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-041",
+   "fi": "loppujen lopuksi",
+   "vi": "rốt cuộc",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-042",
+   "fi": "yhtäältä",
+   "vi": "một mặt",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-045",
+   "fi": "vastaavasti",
+   "vi": "tương tự",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-046",
+   "fi": "samoin",
+   "vi": "cũng vậy",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-047",
+   "fi": "samaten",
+   "vi": "cũng như vậy",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-049",
+   "fi": "sen vuoksi",
+   "vi": "vì thế",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-050",
+   "fi": "sen takia",
+   "vi": "vì vậy",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-051",
+   "fi": "sen tähden",
+   "vi": "vì lẽ đó",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-058",
+   "fi": "muutenkin",
+   "vi": "dù sao, vả lại",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-064",
+   "fi": "tarkemmin sanottuna",
+   "vi": "nói chính xác hơn",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-068",
+   "fi": "niin sanottu",
+   "vi": "cái gọi là",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-070",
+   "fi": "koskapa",
+   "vi": "vì rằng",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-072",
+   "fi": "kerran",
+   "vi": "một khi, vì đã",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-073",
+   "fi": "vaikka kuinka",
+   "vi": "dù có thế nào",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-074",
+   "fi": "kuin",
+   "vi": "hơn, như",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-075",
+   "fi": "kuten",
+   "vi": "như là",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-076",
+   "fi": "niin kuin",
+   "vi": "giống như",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-077",
+   "fi": "ikään kuin",
+   "vi": "như thể",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-078",
+   "fi": "aivan kuin",
+   "vi": "y như là",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-079",
+   "fi": "ellei sitten",
+   "vi": "trừ khi",
+   "pos": "cụm từ",
+   "level": "C2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-086",
+   "fi": "edes",
+   "vi": "dù chỉ",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-087",
+   "fi": "sentään",
+   "vi": "dù sao thì",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-089",
+   "fi": "tosin",
+   "vi": "tuy rằng, thật ra",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-090",
+   "fi": "toki",
+   "vi": "dĩ nhiên",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-091",
+   "fi": "tietenkin",
+   "vi": "tất nhiên",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-092",
+   "fi": "luonnollisesti",
+   "vi": "một cách tự nhiên, dĩ nhiên",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-094",
+   "fi": "itse asiassa",
+   "vi": "thực ra",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-095",
+   "fi": "pikemminkin",
+   "vi": "đúng hơn",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-096",
+   "fi": "ennemmin",
+   "vi": "thà",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-097",
+   "fi": "joko",
+   "vi": "hoặc",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-099",
+   "fi": "tahi",
+   "vi": "hoặc (cổ)",
+   "pos": "trạng từ",
+   "level": "C2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-100",
+   "fi": "vai",
+   "vi": "hay là",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-101",
+   "fi": "entä",
+   "vi": "còn ... thì sao",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "lt-102",
+   "fi": "sekä että",
+   "vi": "cả ... lẫn",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "grammar"
+  }
+ ]
+}

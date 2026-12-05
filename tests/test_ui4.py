@@ -1,0 +1,46 @@
+"""Kiểm thử giao diện bài kiểm tra trình độ (dùng bộ dữ liệu thật). Chạy: python3 -I tests/test_ui4.py"""
+import functools, http.server, os, threading
+from playwright.sync_api import sync_playwright
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+class Quiet(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *a, **k): pass
+server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=ROOT))
+BASE = f"http://127.0.0.1:{server.server_address[1]}/index.html"
+threading.Thread(target=server.serve_forever, daemon=True).start()
+errors, failures = [], []
+def check(name, cond):
+    print(("PASS " if cond else "FAIL ") + name)
+    if not cond: failures.append(name)
+
+with sync_playwright() as p:
+    b = p.chromium.launch()
+    page = b.new_context(viewport={"width": 390, "height": 800}).new_page()
+    page.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
+    page.on("pageerror", lambda e: errors.append(str(e)))
+    page.on("dialog", lambda d: d.accept())
+    page.goto(BASE); page.wait_for_selector(".today")
+    page.click("a[href='#/placement']"); page.wait_for_selector("#placement-area .option")
+    check("Câu 1/36", "Câu 1 / 36" in page.locator("#placement-area").inner_text())
+    for i in range(36):
+        page.wait_for_selector("#placement-area .option")
+        if i % 3 == 0: page.click("[data-action='pl-unknown']")
+        else: page.click(".option >> nth=0")
+        page.click("#pl-next")
+    page.wait_for_selector("text=Lộ trình gợi ý")
+    txt = page.locator("#placement-area").inner_text()
+    check("Có bảng kết quả 6 cấp", page.locator("#placement-area tbody tr").count() == 6)
+    check("Có lộ trình và nút học", page.locator("#placement-area a.btn[href^='#/study/level-']").count() == 1)
+    check("Không cuộn ngang 390px", page.evaluate("document.documentElement.scrollWidth <= 390"))
+    page.click("[data-action='pl-mark-correct']")
+    check("Báo đã loại từ", "Đã loại" in page.locator("#placement-area").inner_text())
+    page.goto(BASE + "#/settings"); page.wait_for_selector("[data-action='reset-progress']")
+    check("Cài đặt hiện nút hoàn tác", page.locator("[data-action='unmark-known']").count() == 1)
+    page.click("[data-action='unmark-known']")
+    page.wait_for_selector("text=Từ đã loại bằng bài kiểm tra trình độ: 0")
+    check("Hoàn tác xong còn 0 từ", True)
+    check("Không có lỗi console", not errors)
+    if errors: print(errors)
+    b.close()
+print("FAILED" if failures else "ALL OK")
+raise SystemExit(1 if failures else 0)

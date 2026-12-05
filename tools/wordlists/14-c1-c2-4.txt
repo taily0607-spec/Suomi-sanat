@@ -1,0 +1,205 @@
+@pack c1-c2-4
+@prefix cf
+@desc Lô C1–C2 số 4 (y học, tôn giáo, hành chính, kinh doanh, truyền thông, thiên nhiên, biểu đạt trang trọng). Do AI soạn, cần rà soát.
+@topic religion|Tôn giáo|⛪
+#health
+diagnoosi|chẩn đoán|n|C1
+oire|triệu chứng|n|B2
+ennuste|tiên lượng, dự báo|n|C1
+komplikaatio|biến chứng|n|C1
+tulehdus|viêm|n|B2
+infektio|nhiễm trùng|n|B2
+tartunta|sự lây nhiễm|n|B2
+epidemia|dịch bệnh|n|C1
+pandemia|đại dịch|n|C1
+rokote|vắc-xin|n|B2
+rokotus|sự tiêm chủng|n|B2
+vasta-aine|kháng thể|n|C1
+vastustuskyky|sức đề kháng|n|B2
+syöpä|ung thư|n|B2
+kasvain|khối u|n|C1
+aivohalvaus|đột quỵ|n|C1
+sydänkohtaus|nhồi máu cơ tim|n|C1
+verenpaine|huyết áp|n|B2
+kolesteroli|cholesterol|n|B2
+diabetes|tiểu đường|n|B2
+allergia|dị ứng|n|B1
+astma|hen suyễn|n|B2
+masennus|trầm cảm|n|B2
+ahdistus|lo âu|n|B2
+uniongelma|rối loạn giấc ngủ|n|C1
+kuntoutus|phục hồi chức năng|n|C1
+hoitotoimenpide|thủ thuật điều trị|n|C2
+leikkaus|phẫu thuật|n|B1
+nukutus|gây mê|n|C1
+puudutus|gây tê|n|C2
+ensiapu|sơ cứu|n|B1
+tehohoito|chăm sóc đặc biệt|n|C1
+saattohoito|chăm sóc cuối đời|n|C2
+perusterveydenhuolto|chăm sóc sức khỏe ban đầu|n|C1
+erikoissairaanhoito|chăm sóc y tế chuyên khoa|n|C2
+lähete|giấy chuyển viện|n|B2
+reseptilääke|thuốc kê đơn|n|B2
+sivuvaikutus|tác dụng phụ|n|B2
+annostus|liều dùng|n|C1
+lääkitys|việc dùng thuốc|n|B2
+riippuvuus|sự nghiện, phụ thuộc|n|C1
+kuntoutua|hồi phục chức năng|v|C1
+toipua|hồi phục|v|B2
+tarttua|lây, bám vào|v|B2
+ehkäistä|phòng ngừa|v|B2
+lievittää|làm dịu|v|C1
+#religion
+uskonto|tôn giáo|n|B1
+usko|niềm tin|n|B1
+uskova|tín đồ|n|B2
+kirkko|nhà thờ|n|A2
+seurakunta|giáo xứ|n|B2
+pappi|linh mục|n|B1
+piispa|giám mục|n|B2
+raamattu|Kinh Thánh|n|B1
+rukous|lời cầu nguyện|n|B2
+rukoilla|cầu nguyện|v|B2
+jumala|thượng đế|n|B1
+enkeli|thiên thần|n|B1
+paholainen|ma quỷ|n|B2
+taivas|thiên đường, bầu trời|n|A2
+helvetti|địa ngục|n|B2
+sielu|linh hồn|n|B2
+synti|tội lỗi|n|B2
+armo|ân sủng|n|C1
+anteeksianto|sự tha thứ|n|B2
+kaste|lễ rửa tội, sương|n|B2
+rippikoulu|lớp xưng tội|n|C1
+konfirmaatio|lễ thêm sức|n|C1
+vihkiminen|lễ cưới, thánh hiến|n|C1
+hautajaiset|đám tang|n|B1
+siunaus|lời chúc phúc|n|C1
+juhlapyhä|ngày lễ tôn giáo|n|C2
+luterilainen|thuộc phái Luther|a|B2
+ortodoksinen|chính thống giáo|a|C1
+katolinen|công giáo|a|B2
+muslimi|người Hồi giáo|n|B1
+islam|đạo Hồi|n|B1
+buddhalaisuus|Phật giáo|n|B2
+hindulaisuus|Ấn Độ giáo|n|B2
+juutalainen|người Do Thái|n|B2
+moskeija|nhà thờ Hồi giáo|n|B2
+temppeli|đền, chùa|n|B1
+synagoga|giáo đường Do Thái|n|C1
+uskonnonvapaus|tự do tôn giáo|n|C1
+uskonnoton|không theo tôn giáo|a|B2
+ateisti|người vô thần|n|C1
+pyhä|thiêng liêng|a|B2
+#law
+asetus|sắc lệnh, nghị định|n|C1
+säädös|văn bản quy phạm|n|C2
+direktiivi|chỉ thị (EU)|n|C1
+valvontaviranomainen|cơ quan giám sát|n|C2
+lupaviranomainen|cơ quan cấp phép|n|C2
+hallintopäätös|quyết định hành chính|n|C2
+hallintovalitus|khiếu nại hành chính|n|C2
+oikaisuvaatimus|yêu cầu đính chính|n|C2
+kuuleminen|việc lấy ý kiến, điều trần|n|C2
+esteellisyys|sự không đủ tư cách (vì xung đột lợi ích)|n|C2
+tietosuoja|bảo vệ dữ liệu|n|C1
+salassapito|sự giữ bí mật|n|C1
+vaitiolovelvollisuus|nghĩa vụ giữ kín|n|C2
+tekijänoikeus|bản quyền|n|C1
+patentti|bằng sáng chế|n|C1
+tavaramerkki|nhãn hiệu|n|C1
+takuu|bảo hành|n|B1
+reklamaatio|khiếu nại hàng hóa|n|C1
+palautusoikeus|quyền trả hàng|n|C2
+kuluttajansuoja|bảo vệ người tiêu dùng|n|C1
+vuokrasopimus|hợp đồng thuê|n|B1
+irtisanomisaika|thời hạn báo trước|n|C1
+koeaika|thời gian thử việc|n|B2
+työehtosopimus|thỏa ước lao động tập thể|n|C1
+ammattiliitto|công đoàn|n|B2
+lakko|đình công|n|B2
+työtaistelu|tranh chấp lao động|n|C2
+tasa-arvolaki|luật bình đẳng|n|C2
+syrjintä|phân biệt đối xử|n|B2
+häirintä|quấy rối|n|B2
+kiusaaminen|bắt nạt|n|B1
+#economy
+tilinpäätös|báo cáo tài chính|n|C1
+kirjanpito|kế toán|n|B2
+kirjanpitäjä|kế toán viên|n|B2
+tilintarkastaja|kiểm toán viên|n|C1
+arvonlisävero|thuế giá trị gia tăng|n|C1
+ennakkovero|thuế tạm nộp|n|C1
+veroilmoitus|tờ khai thuế|n|B2
+verovähennys|khoản khấu trừ thuế|n|C1
+eläkevakuutus|bảo hiểm hưu trí|n|C1
+sosiaaliturva|an sinh xã hội|n|C1
+toimeentulotuki|trợ cấp sinh hoạt|n|C1
+työttömyyskorvaus|trợ cấp thất nghiệp|n|C1
+asumistuki|trợ cấp nhà ở|n|B2
+lapsilisä|trợ cấp nuôi con|n|B2
+opintolaina|khoản vay du học|n|B2
+asuntolaina|khoản vay mua nhà|n|B2
+lyhennys|khoản trả gốc|n|C1
+korkomeno|chi phí lãi|n|C2
+vakuus|tài sản thế chấp|n|C1
+takaaja|người bảo lãnh|n|C1
+luottotieto|thông tin tín dụng|n|C1
+maksuhäiriö|nợ xấu|n|C2
+ulosotto|cưỡng chế thi hành|n|C2
+velkajärjestely|tái cơ cấu nợ|n|C2
+tuloveroprosentti|mức thuế thu nhập|n|C2
+palkkakehitys|diễn biến tiền lương|n|C2
+hintataso|mặt bằng giá|n|C1
+elinkustannus|chi phí sinh hoạt|n|C1
+ostovoima|sức mua|n|C1
+markkinaosuus|thị phần|n|C1
+toimitusketju|chuỗi cung ứng|n|C1
+tuonti|nhập khẩu|n|B2
+vienti|xuất khẩu|n|B2
+tulli|hải quan|n|B1
+#media
+uutistoimisto|hãng thông tấn|n|C1
+päätoimittaja|tổng biên tập|n|C1
+toimittaja|nhà báo|n|B1
+pääkirjoitus|bài xã luận|n|C1
+mielipidekirjoitus|bài ý kiến|n|C1
+lehdistötiedote|thông cáo báo chí|n|C1
+haastattelu|cuộc phỏng vấn|n|B1
+kommentti|bình luận|n|B1
+otsikko|tiêu đề|n|B1
+uutisankka|tin vịt|n|C2
+disinformaatio|thông tin sai lệch|n|C2
+valeuutinen|tin giả|n|C1
+lähdekritiikki|phê phán nguồn|n|C2
+sananvapaus|tự do ngôn luận|n|C1
+sensuuri|kiểm duyệt|n|C1
+yksityisyys|quyền riêng tư|n|C1
+mediataito|kỹ năng truyền thông|n|C2
+suoratoisto|phát trực tuyến|n|B2
+podcast|podcast|n|B1
+algoritmi|thuật toán|n|C1
+vaikuttaja|người có sức ảnh hưởng|n|C1
+#nature
+luonnonilmiö|hiện tượng tự nhiên|n|C1
+revontulet|cực quang|n|B1
+kaamos|đêm địa cực|n|B2
+yötön yö|đêm trắng|n|B2
+routa|đất đóng băng|n|B2
+sulaminen|sự tan chảy|n|B2
+tulva|lũ lụt|n|B2
+kuivuus|hạn hán|n|B2
+myrsky|bão|n|B1
+ukkonen|sấm sét|n|B1
+salama|tia chớp|n|B1
+tuuli|gió|n|A1
+pakkanen|giá rét|n|B1
+räntä|mưa tuyết|n|B2
+jää|băng|n|A2
+lumipyry|bão tuyết|n|B2
+sumu|sương mù|n|A2
+huurre|sương muối|n|C1
+kuura|sương giá|n|C1
+rantaviiva|đường bờ biển|n|C1
+virtaama|lưu lượng nước|n|C2
+vedenpinta|mực nước|n|C1

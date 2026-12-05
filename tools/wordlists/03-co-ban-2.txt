@@ -1,0 +1,403 @@
+@pack co-ban-2
+@prefix cb2
+@desc Lô từ nền tảng số 2 (sinh hoạt, cảm xúc, thể thao, nghề nghiệp, du lịch, mua sắm và tiền, giao thông, lịch, sức khỏe, học tập, công việc). Do AI soạn, cần rà soát.
+@topic daily|Sinh hoạt hằng ngày|🪥
+@topic emotions|Cảm xúc|😊
+@topic sports|Thể thao|⚽
+@topic jobs|Nghề nghiệp|👷
+@topic calendar|Lịch & ngày lễ|📅
+#daily
+pukeutua|mặc quần áo|v|A2
+pukea|mặc (đồ lên người)|v|A2
+riisua|cởi (quần áo)|v|B1
+peseytyä|rửa ráy, tắm rửa|v|A2
+harjata|chải, đánh (răng)|v|A2
+kampa|cái lược|n|A2
+saippua|xà phòng|n|A2
+pyyhe|khăn tắm|n|A2
+hammasharja|bàn chải đánh răng|n|A2
+hammastahna|kem đánh răng|n|A2
+shampoo|dầu gội|n|A2
+paperi|giấy|n|A1
+kynä|cây bút|n|A1
+vihko|quyển vở|n|A1
+reppu|ba lô|n|A2
+lompakko|cái ví|n|A2
+sateenvarjo|cái ô|n|A2
+valokuva|bức ảnh|n|A2
+kamera|máy ảnh|n|A2
+televisio|ti vi|n|A1
+radio|radio|n|A1
+kuulokkeet|tai nghe|n|A2
+laturi|bộ sạc|n|B1
+akku|pin, ắc quy|n|B1
+näyttö|màn hình|n|A2
+näppäimistö|bàn phím|n|B1
+tulostin|máy in|n|B1
+roska|rác|n|A2
+roskakori|thùng rác|n|A2
+pussi|cái túi|n|A2
+pullo|cái chai|n|A2
+purkki|cái hộp, lọ|n|A2
+tölkki|cái lon|n|A2
+lahja|món quà|n|A1
+kortti|tấm thẻ, thiệp|n|A1
+kuori|phong bì; vỏ|n|A2
+postimerkki|con tem|n|A2
+#emotions
+ilo|niềm vui|n|A2
+suru|nỗi buồn, sự thương tiếc|n|B1
+pelko|nỗi sợ|n|B1
+viha|cơn giận, sự thù ghét|n|B1
+ikävä|nỗi nhớ; đáng tiếc|n|A2
+häpeä|sự xấu hổ|n|B1
+ylpeys|niềm tự hào|n|B1
+huoli|nỗi lo|n|A2
+toivo|niềm hy vọng|n|A2
+stressi|căng thẳng|n|A2
+innostunut|hào hứng|a|B1
+huolissaan|lo lắng|a|A2
+peloissaan|sợ hãi|a|B1
+yllättynyt|ngạc nhiên|a|A2
+hämmentynyt|bối rối|a|B1
+nolo|ngượng ngùng|a|B1
+kateellinen|ghen tị|a|B1
+ylpeä|tự hào|a|A2
+rento|thư giãn|a|A2
+jännittynyt|căng thẳng, hồi hộp|a|B1
+levoton|bồn chồn|a|B1
+luottaa|tin tưởng|v|B1
+pelätä|sợ|v|A2
+rakastua|phải lòng, yêu|v|B1
+välittää|quan tâm|v|B1
+ihailla|ngưỡng mộ|v|B1
+ikävöidä|nhớ nhung|v|B1
+nauttia|tận hưởng|v|A2
+pettyä|thất vọng|v|B1
+yllättää|làm ngạc nhiên|v|B1
+ärsyttää|làm bực mình|v|B1
+hermostua|trở nên căng thẳng, cáu|v|B2
+#sports
+urheilu|thể thao|n|A1
+jalkapallo|bóng đá|n|A1
+jääkiekko|khúc côn cầu trên băng|n|A2
+koripallo|bóng rổ|n|A2
+tennis|quần vợt|n|A1
+hiihto|môn trượt tuyết đi bộ|n|A2
+luistella|trượt băng|v|A2
+pyöräillä|đạp xe|v|A2
+juoksu|chạy bộ|n|A2
+kuntosali|phòng tập thể hình|n|A2
+valmentaja|huấn luyện viên|n|A2
+joukkue|đội|n|A2
+peli|trận đấu, trò chơi|n|A1
+voittaa|chiến thắng|v|A2
+hävitä|thua|v|A2
+ottelu|trận đấu|n|A2
+kilpailu|cuộc thi, cuộc đua|n|A2
+pallo|quả bóng|n|A1
+maali|bàn thắng; khung thành; mục tiêu|n|A2
+pisteet|điểm số|n|A2
+mestari|nhà vô địch, bậc thầy|n|B1
+katsoja|khán giả|n|B1
+harjoitukset|buổi tập|n|A2
+venyttely|việc giãn cơ|n|B1
+uimapuku|đồ bơi|n|A2
+jooga|yoga|n|A1
+kävelylenkki|buổi đi dạo|n|A2
+retkeillä|đi dã ngoại|v|B1
+telttailla|cắm trại|v|B1
+kalastaa|câu cá|v|A2
+marjastaa|đi hái quả mọng|v|B1
+sienestää|đi hái nấm|v|B1
+#jobs
+myyjä|người bán hàng|n|A1
+kampaaja|thợ làm tóc|n|A2
+siivooja|nhân viên dọn dẹp|n|A2
+rakennustyöntekijä|công nhân xây dựng|n|B1
+sähkömies|thợ điện|n|B1
+putkimies|thợ ống nước|n|B1
+maalari|thợ sơn; họa sĩ|n|B1
+puuseppä|thợ mộc|n|B1
+lakimies|luật sư, nhà pháp lý|n|B1
+toimittaja|nhà báo|n|A2
+taiteilija|nghệ sĩ|n|A2
+muusikko|nhạc sĩ|n|A2
+näyttelijä|diễn viên|n|A2
+kirjailija|nhà văn|n|A2
+tutkija|nhà nghiên cứu|n|B1
+apulainen|trợ lý|n|B1
+sihteeri|thư ký|n|A2
+kirjanpitäjä|kế toán|n|B1
+maanviljelijä|nông dân|n|A2
+kalastaja|ngư dân|n|A2
+palomies|lính cứu hỏa|n|A2
+sotilas|binh sĩ|n|A2
+lentäjä|phi công|n|A2
+tarjoilija|nhân viên phục vụ bàn|n|A2
+vartija|nhân viên bảo vệ|n|B1
+eläinlääkäri|bác sĩ thú y|n|A2
+farmaseutti|dược sĩ|n|B1
+psykologi|nhà tâm lý học|n|B1
+tulkki|thông dịch viên|n|B1
+kääntäjä|biên dịch viên|n|B1
+ohjelmoija|lập trình viên|n|B1
+asiantuntija|chuyên gia|n|B1
+yrittäjä|doanh nhân, chủ doanh nghiệp|n|B1
+ammattilainen|người làm nghề chuyên nghiệp|n|B1
+työtön|người thất nghiệp; thất nghiệp|a|A2
+eläkeläinen|người về hưu|n|B1
+harjoittelija|thực tập sinh|n|B1
+vapaaehtoinen|tình nguyện viên|n|B1
+#travel
+matkalaukku|va li|n|A2
+passi|hộ chiếu|n|A2
+viisumi|thị thực (visa)|n|B1
+matkailija|du khách|n|B1
+mökki|nhà gỗ nghỉ dưỡng ở nông thôn|n|A2
+majoitus|chỗ ở, nơi lưu trú|n|B1
+varaus|việc đặt chỗ|n|A2
+lentokone|máy bay|n|A1
+laiva|con tàu|n|A2
+lautta|chiếc phà|n|B1
+taksi|taxi|n|A1
+metro|tàu điện ngầm|n|A1
+raitiovaunu|tàu điện mặt đất|n|A2
+matkatavarat|hành lý|n|B1
+tulli|hải quan|n|B1
+raja|biên giới; giới hạn|n|A2
+ulkomaanmatka|chuyến đi nước ngoài|n|B1
+nähtävyys|điểm tham quan|n|B1
+opas|hướng dẫn viên; sách hướng dẫn|n|A2
+suunta|hướng|n|A2
+perillä|đã đến nơi|d|B1
+eksyä|bị lạc|v|B1
+matkustaja|hành khách|n|A2
+lähtöselvitys|làm thủ tục lên máy bay|n|B1
+portti|cổng|n|A2
+turvatarkastus|kiểm tra an ninh|n|B1
+kesäloma|kỳ nghỉ hè|n|A2
+rantaloma|kỳ nghỉ biển|n|B1
+lomailla|đi nghỉ mát|v|B1
+yöpyä|nghỉ qua đêm|v|B1
+pakata|đóng gói hành lý|v|A2
+tutustua|làm quen, tìm hiểu|v|A2
+kiertää|đi vòng quanh|v|B1
+#shopping
+vaatekauppa|cửa hàng quần áo|n|A1
+ruokakauppa|cửa hàng thực phẩm|n|A1
+kauppakeskus|trung tâm thương mại|n|A2
+kauppakassi|túi đi chợ|n|A2
+ostoskori|giỏ hàng|n|A2
+ostoslista|danh sách mua sắm|n|A2
+valikoima|sự đa dạng, tuyển chọn|n|B1
+merkki|nhãn hiệu; dấu hiệu|n|A2
+laatu|chất lượng|n|A2
+takuu|bảo hành|n|B1
+verkkokauppa|cửa hàng trực tuyến|n|A2
+toimitus|việc giao hàng|n|B1
+tilaus|đơn đặt hàng|n|A2
+maksutapa|phương thức thanh toán|n|B1
+korttimaksu|thanh toán bằng thẻ|n|B1
+kolikko|đồng xu|n|A2
+seteli|tờ tiền|n|A2
+vaihtoraha|tiền thối|n|B1
+euro|đồng euro|n|A1
+sentti|xu (cent)|n|A1
+tienata|kiếm (tiền)|v|B1
+velka|khoản nợ|n|B1
+korko|lãi suất|n|B1
+tulot|thu nhập|n|B1
+menot|chi tiêu|n|B1
+budjetti|ngân sách|n|B1
+kulutus|sự tiêu dùng|n|B1
+kuluttaja|người tiêu dùng|n|B1
+sovittaa|mặc thử|v|A2
+mahtua|vừa, đủ chỗ|v|B1
+#transport
+ajoneuvo|phương tiện giao thông|n|B1
+kuorma-auto|xe tải|n|A2
+moottoripyörä|xe máy phân khối|n|A2
+liikennevalo|đèn giao thông|n|A2
+suojatie|vạch qua đường|n|A2
+jalankulkija|người đi bộ|n|B1
+kaista|làn đường|n|B1
+nopeusrajoitus|giới hạn tốc độ|n|B1
+pysäköidä|đỗ xe|v|A2
+pysäköinti|việc đỗ xe|n|A2
+bensiini|xăng|n|A2
+tankata|đổ xăng|v|B1
+rengas|lốp xe|n|B1
+rikki|hỏng, vỡ|d|A2
+korjaamo|xưởng sửa chữa|n|B1
+onnettomuus|tai nạn|n|A2
+pysähtyä|dừng lại|v|A2
+jarruttaa|phanh lại|v|B1
+kääntyä|rẽ, quay lại|v|A2
+ohittaa|vượt qua, bỏ qua|v|B1
+ylittää|băng qua, vượt quá|v|A2
+kulkea|đi lại, di chuyển|v|A2
+pyörätie|đường dành cho xe đạp|n|A2
+kypärä|mũ bảo hiểm|n|A2
+matkakortti|thẻ đi lại|n|A2
+vaihto|việc đổi (chuyến, đồ)|n|B1
+#calendar
+maanantai|thứ Hai|n|A1
+tiistai|thứ Ba|n|A1
+keskiviikko|thứ Tư|n|A1
+torstai|thứ Năm|n|A1
+perjantai|thứ Sáu|n|A1
+lauantai|thứ Bảy|n|A1
+sunnuntai|Chủ nhật|n|A1
+tammikuu|tháng Giêng (tháng 1)|n|A1
+helmikuu|tháng 2|n|A1
+maaliskuu|tháng 3|n|A1
+huhtikuu|tháng 4|n|A1
+toukokuu|tháng 5|n|A1
+kesäkuu|tháng 6|n|A1
+heinäkuu|tháng 7|n|A1
+elokuu|tháng 8|n|A1
+syyskuu|tháng 9|n|A1
+lokakuu|tháng 10|n|A1
+marraskuu|tháng 11|n|A1
+joulukuu|tháng 12|n|A1
+päivämäärä|ngày tháng|n|A2
+kalenteri|quyển lịch|n|A2
+sekunti|giây|n|A2
+hetki|khoảnh khắc|n|A2
+keskipäivä|buổi trưa|n|A2
+keskiyö|nửa đêm|n|A2
+yö|đêm|n|A1
+iltapäivä|buổi chiều|n|A1
+nyt|bây giờ|d|A1
+silloin|khi đó|d|A2
+myöhemmin|sau này|d|A2
+aikaisin|sớm|d|A2
+myöhään|muộn|d|A2
+kauan|lâu|d|A2
+äskettäin|gần đây|d|B1
+edelleen|vẫn còn, tiếp tục|d|B1
+yhä|vẫn|d|B1
+koskaan|bao giờ, từng|d|A2
+ei koskaan|không bao giờ|p|A2
+joka päivä|mỗi ngày|p|A1
+ensi viikolla|tuần sau|p|A2
+viime viikolla|tuần trước|p|A2
+ensi vuonna|năm sau|p|A2
+viime vuonna|năm ngoái|p|A2
+tulevaisuus|tương lai|n|B1
+menneisyys|quá khứ|n|B1
+syntymäpäivä|sinh nhật|n|A1
+joulu|Giáng sinh|n|A1
+pääsiäinen|Lễ Phục sinh|n|A2
+juhannus|lễ Hạ chí (Midsummer)|n|A2
+uusi vuosi|năm mới|p|A1
+itsenäisyyspäivä|Quốc khánh Phần Lan (6/12)|n|B1
+vappu|lễ 1 tháng 5 (Vappu)|n|B1
+#health
+nuha|sổ mũi|n|B1
+kurkkukipu|đau họng|n|B1
+pahoinvointi|buồn nôn|n|B1
+huimaus|chóng mặt|n|B1
+väsymys|sự mệt mỏi|n|B1
+uupumus|sự kiệt sức|n|B2
+ripuli|tiêu chảy|n|B1
+haava|vết thương|n|B1
+murtuma|gãy xương|n|B1
+nyrjähdys|bong gân|n|B2
+mustelma|vết bầm|n|B2
+palovamma|vết bỏng|n|B2
+verenpaine|huyết áp|n|B1
+diabetes|bệnh tiểu đường|n|B1
+astma|bệnh hen suyễn|n|B1
+syöpä|bệnh ung thư|n|B1
+infektio|nhiễm trùng|n|B1
+tulehdus|viêm|n|B1
+leikkaus|phẫu thuật|n|B1
+tutkimus|việc khám, kiểm tra; nghiên cứu|n|B1
+näyte|mẫu xét nghiệm|n|B2
+lääkäriaika|lịch hẹn khám bác sĩ|n|B1
+potilas|bệnh nhân|n|A2
+hoitaja|điều dưỡng|n|A2
+tabletti|viên thuốc|n|A2
+sivuvaikutus|tác dụng phụ|n|B2
+lepo|sự nghỉ ngơi|n|A2
+liikkua|di chuyển, vận động|v|A2
+laihtua|giảm cân|v|B1
+painaa|nặng (bao nhiêu cân); ấn|v|B1
+paino|cân nặng|n|A2
+pituus|chiều cao|n|B1
+raskaana|đang mang thai|a|B1
+synnyttää|sinh con|v|B1
+neuvola|trạm tư vấn sức khỏe mẹ và bé|n|B1
+hammassärky|đau răng|n|B1
+tupakoida|hút thuốc|v|A2
+tupakka|thuốc lá|n|A2
+alkoholi|rượu bia, cồn|n|A2
+ruokavalio|chế độ ăn|n|B1
+vitamiini|vitamin|n|A2
+uni|giấc ngủ; giấc mơ|n|A2
+#education
+luokka|lớp học; hạng|n|A1
+läksy|bài tập về nhà|n|A2
+arvosana|điểm số|n|A2
+oppikirja|sách giáo khoa|n|A2
+opintopiste|tín chỉ|n|B1
+väitöskirja|luận án tiến sĩ|n|B2
+esitelmä|bài thuyết trình|n|B1
+ryhmätyö|làm việc nhóm|n|B1
+kielitaito|trình độ ngoại ngữ|n|B1
+ääntäminen|cách phát âm|n|B1
+kielioppi|ngữ pháp|n|A2
+sanasto|vốn từ vựng|n|A2
+käännös|bản dịch|n|B1
+kääntää|dịch; xoay|v|B1
+tavu|âm tiết|n|B1
+kirjain|chữ cái|n|A1
+aakkoset|bảng chữ cái|n|A2
+ääni|âm thanh, giọng nói|n|A2
+suullinen|bằng miệng|a|B1
+kirjallinen|bằng văn bản|a|B1
+kertaus|việc ôn tập|n|B1
+muistiinpano|ghi chú|n|B1
+ilmoitustaulu|bảng thông báo|n|B1
+päiväkoti|nhà trẻ, mẫu giáo|n|A2
+lukio|trường trung học phổ thông|n|A2
+ammattikoulu|trường nghề|n|B1
+ammattikorkeakoulu|đại học khoa học ứng dụng|n|B1
+korkeakoulu|trường đại học, cao đẳng|n|B1
+stipendi|học bổng|n|B1
+opintotuki|trợ cấp học tập|n|B1
+valmistua|tốt nghiệp|v|B1
+läpäistä|vượt qua (kỳ thi)|v|B1
+reputtaa|trượt (kỳ thi)|v|B2
+#work
+rekrytoida|tuyển dụng|v|B2
+ansioluettelo|sơ yếu lý lịch (CV)|n|B1
+hakemuskirje|thư xin việc|n|B1
+työkokemus|kinh nghiệm làm việc|n|B1
+työhaastattelu|phỏng vấn xin việc|n|B1
+työaika|giờ làm việc|n|B1
+ylityö|làm thêm giờ|n|B1
+eläke|lương hưu|n|B1
+ammattiliitto|công đoàn|n|B1
+työmatka|quãng đường đi làm|n|B1
+etätyö|làm việc từ xa|n|B1
+tiimi|nhóm, đội|n|B1
+projekti|dự án|n|B1
+asiakaspalvelu|dịch vụ khách hàng|n|B1
+myynti|doanh số, việc bán hàng|n|B1
+markkinointi|tiếp thị|n|B1
+tuotanto|sản xuất|n|B1
+varasto|nhà kho|n|B1
+toimisto|văn phòng|n|A2
+tapaaminen|cuộc gặp|n|A2
+raportti|báo cáo|n|B1
+sopimus|hợp đồng, thỏa thuận|n|B1
+ilmoitus|thông báo|n|B1
+päättyä|kết thúc|v|B1
+erota|từ chức; ly thân|v|B2
+siirtyä|chuyển sang|v|B2
+ylennys|việc thăng chức|n|B2
+koeaika|thời gian thử việc|n|B2
+määräaikainen|có thời hạn|a|B2

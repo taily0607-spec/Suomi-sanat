@@ -1,0 +1,257 @@
+[
+  {
+    "id": "greetings",
+    "vi": "Chào hỏi",
+    "icon": "👋"
+  },
+  {
+    "id": "food",
+    "vi": "Ăn uống",
+    "icon": "🍞"
+  },
+  {
+    "id": "home",
+    "vi": "Nhà cửa",
+    "icon": "🏠"
+  },
+  {
+    "id": "people",
+    "vi": "Con người",
+    "icon": "🧑‍🤝‍🧑"
+  },
+  {
+    "id": "education",
+    "vi": "Giáo dục",
+    "icon": "🎓"
+  },
+  {
+    "id": "travel",
+    "vi": "Du lịch",
+    "icon": "🧳"
+  },
+  {
+    "id": "work",
+    "vi": "Công việc",
+    "icon": "💼"
+  },
+  {
+    "id": "shopping",
+    "vi": "Mua sắm",
+    "icon": "🛒"
+  },
+  {
+    "id": "nature",
+    "vi": "Thiên nhiên",
+    "icon": "🌲"
+  },
+  {
+    "id": "society",
+    "vi": "Xã hội",
+    "icon": "🏛️"
+  },
+  {
+    "id": "abstract",
+    "vi": "Khái niệm trừu tượng",
+    "icon": "💭"
+  },
+  {
+    "id": "health",
+    "vi": "Sức khỏe",
+    "icon": "🩺"
+  },
+  {
+    "id": "authorities",
+    "vi": "Cơ quan & giấy tờ",
+    "icon": "📄"
+  },
+  {
+    "id": "transport",
+    "vi": "Giao thông",
+    "icon": "🚌"
+  },
+  {
+    "id": "freetime",
+    "vi": "Thời gian rảnh",
+    "icon": "🎬"
+  },
+  {
+    "id": "time",
+    "vi": "Thời gian",
+    "icon": "🕒"
+  },
+  {
+    "id": "numbers",
+    "vi": "Số đếm",
+    "icon": "🔢"
+  },
+  {
+    "id": "colors",
+    "vi": "Màu sắc",
+    "icon": "🎨"
+  },
+  {
+    "id": "body",
+    "vi": "Cơ thể",
+    "icon": "🧍"
+  },
+  {
+    "id": "clothes",
+    "vi": "Quần áo",
+    "icon": "👕"
+  },
+  {
+    "id": "animals",
+    "vi": "Động vật",
+    "icon": "🐾"
+  },
+  {
+    "id": "places",
+    "vi": "Địa điểm",
+    "icon": "📍"
+  },
+  {
+    "id": "verbs",
+    "vi": "Động từ thông dụng",
+    "icon": "🏃"
+  },
+  {
+    "id": "adjectives",
+    "vi": "Tính từ thông dụng",
+    "icon": "✨"
+  },
+  {
+    "id": "grammar",
+    "vi": "Từ chức năng",
+    "icon": "🧩"
+  },
+  {
+    "id": "communication",
+    "vi": "Giao tiếp & công nghệ",
+    "icon": "📱"
+  },
+  {
+    "id": "daily",
+    "vi": "Sinh hoạt hằng ngày",
+    "icon": "🪥"
+  },
+  {
+    "id": "emotions",
+    "vi": "Cảm xúc",
+    "icon": "😊"
+  },
+  {
+    "id": "sports",
+    "vi": "Thể thao",
+    "icon": "⚽"
+  },
+  {
+    "id": "jobs",
+    "vi": "Nghề nghiệp",
+    "icon": "👷"
+  },
+  {
+    "id": "calendar",
+    "vi": "Lịch & ngày lễ",
+    "icon": "📅"
+  },
+  {
+    "id": "media",
+    "vi": "Truyền thông & văn hóa",
+    "icon": "📰"
+  },
+  {
+    "id": "environment",
+    "vi": "Môi trường",
+    "icon": "🌍"
+  },
+  {
+    "id": "economy",
+    "vi": "Kinh tế",
+    "icon": "📈"
+  },
+  {
+    "id": "law",
+    "vi": "Pháp luật & chính trị",
+    "icon": "⚖️"
+  },
+  {
+    "id": "finland",
+    "vi": "Phần Lan & văn hóa",
+    "icon": "🇫🇮"
+  },
+  {
+    "id": "services",
+    "vi": "Dịch vụ & nhà ở",
+    "icon": "🏢"
+  },
+  {
+    "id": "relationships",
+    "vi": "Quan hệ giữa người với người",
+    "icon": "🤝"
+  },
+  {
+    "id": "science",
+    "vi": "Khoa học & công nghệ",
+    "icon": "🔬"
+  },
+  {
+    "id": "psychology",
+    "vi": "Tâm lý & tính cách",
+    "icon": "🧠"
+  },
+  {
+    "id": "academic",
+    "vi": "Học thuật",
+    "icon": "📚"
+  },
+  {
+    "id": "philosophy",
+    "vi": "Triết học & tôn giáo",
+    "icon": "🕊️"
+  },
+  {
+    "id": "history",
+    "vi": "Lịch sử",
+    "icon": "🏺"
+  },
+  {
+    "id": "geography",
+    "vi": "Địa lý & sinh vật",
+    "icon": "🏞️"
+  },
+  {
+    "id": "literary",
+    "vi": "Miêu tả & văn chương",
+    "icon": "✍️"
+  },
+  {
+    "id": "linguistics",
+    "vi": "Ngôn ngữ học & ngữ pháp",
+    "icon": "🔤"
+  },
+  {
+    "id": "arts",
+    "vi": "Nghệ thuật & âm nhạc",
+    "icon": "🎭"
+  },
+  {
+    "id": "plants",
+    "vi": "Thực vật",
+    "icon": "🌿"
+  },
+  {
+    "id": "technical",
+    "vi": "Kỹ thuật & xây dựng",
+    "icon": "🛠️"
+  },
+  {
+    "id": "cooking",
+    "vi": "Nấu ăn & thực phẩm",
+    "icon": "🍳"
+  },
+  {
+    "id": "religion",
+    "vi": "Tôn giáo",
+    "icon": "⛪"
+  }
+]

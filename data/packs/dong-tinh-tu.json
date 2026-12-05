@@ -1,0 +1,662 @@
+{
+ "pack": "dong-tinh-tu",
+ "description": "Động từ và tính từ bổ sung (A2–C1). Do AI soạn, cần rà soát.",
+ "words": [
+  {
+   "id": "dt-001",
+   "fi": "mene pois tieltä",
+   "vi": "đi ra khỏi đường, tránh ra",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-002",
+   "fi": "siirry sivuun",
+   "vi": "dịch sang một bên",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-003",
+   "fi": "pysy erossa",
+   "vi": "tránh xa, đừng lại gần",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-004",
+   "fi": "väistyä",
+   "vi": "nhường chỗ, lùi bước",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-005",
+   "fi": "karttaa",
+   "vi": "tránh né, xa lánh",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-006",
+   "fi": "vältellä",
+   "vi": "lảng tránh",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-008",
+   "fi": "paeta",
+   "vi": "chạy trốn",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-009",
+   "fi": "piiloutua",
+   "vi": "ẩn mình",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-010",
+   "fi": "piilottaa",
+   "vi": "giấu đi",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-014",
+   "fi": "tunnistaa",
+   "vi": "nhận ra, nhận dạng",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-018",
+   "fi": "liittää",
+   "vi": "gắn, đính kèm",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-025",
+   "fi": "pysäyttää",
+   "vi": "dừng lại, chặn",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-028",
+   "fi": "keskeyttää",
+   "vi": "ngắt, gián đoạn",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-029",
+   "fi": "viivyttää",
+   "vi": "trì hoãn",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-030",
+   "fi": "lykätä",
+   "vi": "hoãn lại",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-031",
+   "fi": "perua",
+   "vi": "hủy bỏ",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-032",
+   "fi": "peruuntua",
+   "vi": "bị hủy",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-033",
+   "fi": "siirtää",
+   "vi": "di chuyển, dời",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-036",
+   "fi": "täyttää",
+   "vi": "điền, lấp đầy, tròn (tuổi)",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-037",
+   "fi": "tyhjentää",
+   "vi": "làm trống",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-044",
+   "fi": "huonontaa",
+   "vi": "làm xấu đi",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-053",
+   "fi": "suoriutua",
+   "vi": "hoàn thành tốt, xoay xở",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-063",
+   "fi": "sallia",
+   "vi": "cho phép",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-068",
+   "fi": "anteeksiantaa",
+   "vi": "tha thứ",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-071",
+   "fi": "uskaltaa",
+   "vi": "dám",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-073",
+   "fi": "hävetä",
+   "vi": "xấu hổ",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-075",
+   "fi": "kadehtia",
+   "vi": "ghen tị",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-076",
+   "fi": "surra",
+   "vi": "buồn rầu, thương tiếc",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-078",
+   "fi": "kaivata",
+   "vi": "nhớ, khao khát",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-080",
+   "fi": "innostua",
+   "vi": "hứng thú, phấn khích",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-081",
+   "fi": "kyllästyä",
+   "vi": "chán",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-082",
+   "fi": "rauhoittua",
+   "vi": "bình tĩnh lại",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-083",
+   "fi": "huolestua",
+   "vi": "lo lắng",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-084",
+   "fi": "yllättyä",
+   "vi": "ngạc nhiên",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-085",
+   "fi": "järkyttyä",
+   "vi": "bị sốc",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-086",
+   "fi": "loukkaantua",
+   "vi": "bị xúc phạm, bị thương",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-087",
+   "fi": "suuttua",
+   "vi": "nổi giận",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-093",
+   "fi": "kuvailla",
+   "vi": "miêu tả",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-096",
+   "fi": "väittää",
+   "vi": "khẳng định, cho rằng",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-099",
+   "fi": "vihjata",
+   "vi": "gợi ý, ám chỉ",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-100",
+   "fi": "muistuttaa mieleen",
+   "vi": "gợi nhớ",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-107",
+   "fi": "opastaa",
+   "vi": "chỉ dẫn",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-115",
+   "fi": "punnita",
+   "vi": "cân",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-117",
+   "fi": "perehtyä",
+   "vi": "tìm hiểu kỹ",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-118",
+   "fi": "omaksua",
+   "vi": "tiếp thu",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-121",
+   "fi": "käyttää hyväksi",
+   "vi": "lợi dụng",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-133",
+   "fi": "kuulua",
+   "vi": "thuộc về",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-135",
+   "fi": "koostua",
+   "vi": "bao gồm, được tạo thành",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-144",
+   "fi": "pitää huolta",
+   "vi": "chăm sóc",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "dt-146",
+   "fi": "väistämätön",
+   "vi": "không thể tránh khỏi",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-157",
+   "fi": "epätarkka",
+   "vi": "không chính xác",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-162",
+   "fi": "vakava",
+   "vi": "nghiêm trọng, nghiêm túc",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-165",
+   "fi": "kiireellinen",
+   "vi": "khẩn cấp",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-168",
+   "fi": "tarpeeton",
+   "vi": "không cần thiết",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-172",
+   "fi": "järjetön",
+   "vi": "vô lý",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-180",
+   "fi": "epärehellinen",
+   "vi": "không trung thực",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-184",
+   "fi": "epäkohtelias",
+   "vi": "bất lịch sự",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-186",
+   "fi": "töykeä",
+   "vi": "thô lỗ, cộc cằn",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-187",
+   "fi": "vihamielinen",
+   "vi": "thù địch",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-190",
+   "fi": "anteliaas",
+   "vi": "hào phóng",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-191",
+   "fi": "saita",
+   "vi": "keo kiệt",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-198",
+   "fi": "varovainen",
+   "vi": "thận trọng",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-200",
+   "fi": "arka",
+   "vi": "nhút nhát",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-203",
+   "fi": "suosittu",
+   "vi": "nổi tiếng, được ưa chuộng",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-204",
+   "fi": "tunnettu",
+   "vi": "nổi tiếng, được biết đến",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-205",
+   "fi": "tuntematon",
+   "vi": "không quen biết",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-207",
+   "fi": "epätavallinen",
+   "vi": "khác thường",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-209",
+   "fi": "erikoinen",
+   "vi": "đặc biệt, lạ lùng",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-211",
+   "fi": "hämmentävä",
+   "vi": "gây bối rối",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-212",
+   "fi": "pelottava",
+   "vi": "đáng sợ",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-213",
+   "fi": "kauhea",
+   "vi": "khủng khiếp",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-216",
+   "fi": "erinomainen",
+   "vi": "xuất sắc",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-224",
+   "fi": "tiukka",
+   "vi": "nghiêm ngặt, chặt",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-225",
+   "fi": "löysä",
+   "vi": "lỏng lẻo",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-231",
+   "fi": "leveä",
+   "vi": "rộng",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-238",
+   "fi": "kostea",
+   "vi": "ẩm",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-240",
+   "fi": "siisti",
+   "vi": "gọn gàng",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-241",
+   "fi": "epäsiisti",
+   "vi": "bừa bộn",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-244",
+   "fi": "äkillinen",
+   "vi": "đột ngột",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-245",
+   "fi": "asteittainen",
+   "vi": "dần dần",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-253",
+   "fi": "aikaisempi",
+   "vi": "trước đó",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "dt-254",
+   "fi": "myöhempi",
+   "vi": "sau này",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  }
+ ]
+}

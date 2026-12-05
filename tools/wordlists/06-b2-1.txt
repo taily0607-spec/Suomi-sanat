@@ -1,0 +1,265 @@
+@pack b2-1
+@prefix b2a
+@desc Lô B2 số 1 (tâm lý, học thuật, động từ và danh từ trừu tượng, tính từ mô tả). Do AI soạn, cần rà soát.
+@topic psychology|Tâm lý & tính cách|🧠
+@topic academic|Học thuật|📚
+#psychology
+mieliala|tâm trạng|n|B2
+mielenterveys|sức khỏe tâm thần|n|B2
+masennus|chứng trầm cảm|n|B2
+ahdistus|chứng lo âu|n|B2
+paniikki|sự hoảng loạn|n|B2
+trauma|chấn thương tâm lý|n|B2
+terapia|liệu pháp, trị liệu|n|B2
+itsetunto|lòng tự trọng|n|B2
+itseluottamus|sự tự tin|n|B2
+motivaatio|động lực|n|B2
+tahto|ý chí|n|B2
+päättäväisyys|tính quyết đoán|n|B2
+sinnikkyys|sự kiên trì|n|B2
+kärsivällisyys|sự kiên nhẫn|n|B2
+kärsivällinen|kiên nhẫn|a|B1
+malttamaton|thiếu kiên nhẫn|a|B2
+itsekäs|ích kỷ|a|B2
+epäitsekäs|vị tha|a|B2
+avulias|hay giúp đỡ|a|B2
+herkkä|nhạy cảm, mong manh|a|B2
+tunteellinen|giàu cảm xúc|a|B2
+järkevä|hợp lý, khôn ngoan|a|B2
+luova|sáng tạo|a|B1
+luovuus|sự sáng tạo|n|B2
+mielikuvitus|trí tưởng tượng|n|B2
+muisti|trí nhớ|n|B1
+keskittyä|tập trung|v|B1
+keskittymiskyky|khả năng tập trung|n|B2
+häiritä|làm phiền, gây xao nhãng|v|B2
+häiriö|sự xáo trộn, rối loạn|n|B2
+käyttäytyminen|hành vi|n|B2
+persoonallisuus|nhân cách|n|B2
+luonne|tính cách|n|B1
+ominaisuus|đặc tính|n|B2
+vahvuus|điểm mạnh|n|B2
+heikkous|điểm yếu|n|B2
+oivaltaa|nhận ra, thấu hiểu|v|B2
+oivallus|sự thấu hiểu bất chợt|n|B2
+tietoisuus|nhận thức, ý thức|n|B2
+tiedostaa|nhận thức được|v|B2
+tiedostamaton|vô thức|a|B2
+paine|áp lực|n|B1
+painostaa|gây áp lực|v|B2
+pakottaa|ép buộc|v|B2
+pakko|sự bắt buộc|n|B1
+nautinto|sự thích thú, khoái cảm|n|B2
+pettymys|sự thất vọng|n|B2
+katumus|sự hối hận|n|B2
+katua|hối hận|v|B2
+sulkeutunut|khép kín|a|B2
+ujo|nhút nhát|a|B1
+rohkea|can đảm|a|B1
+pelkuri|kẻ hèn nhát|n|B2
+itsepäinen|bướng bỉnh|a|B2
+nöyrä|khiêm tốn|a|B2
+ylimielinen|kiêu ngạo|a|B2
+epäluuloinen|đa nghi|a|B2
+luottavainen|đầy tin tưởng|a|B2
+#academic
+tutkimusmenetelmä|phương pháp nghiên cứu|n|B2
+kysely|cuộc khảo sát|n|B2
+vastaaja|người trả lời|n|B2
+otos|mẫu thống kê|n|B2
+tulokset|các kết quả|n|B1
+lähdeviite|trích dẫn nguồn|n|B2
+lähdeluettelo|danh mục tài liệu tham khảo|n|B2
+aihe|chủ đề|n|A2
+näkökohta|khía cạnh|n|B2
+tarkastella|xem xét|v|B2
+käsitellä|xử lý, bàn luận|v|B1
+esittää|trình bày, đề xuất|v|B1
+perustelu|lý lẽ, sự giải thích|n|B2
+argumentti|lập luận|n|B2
+väittämä|mệnh đề|n|B2
+kritiikki|sự phê phán|n|B2
+kriittinen|mang tính phê phán; nguy kịch|a|B2
+objektiivinen|khách quan|a|B2
+subjektiivinen|chủ quan|a|B2
+yleistää|khái quát hóa|v|B2
+yleistys|sự khái quát|n|B2
+poikkeus|ngoại lệ|n|B2
+ilmiö|hiện tượng|n|B2
+käsite|khái niệm|n|B2
+määritelmä|định nghĩa|n|B2
+määritellä|định nghĩa, xác định|v|B2
+luokitella|phân loại|v|B2
+luokitus|sự phân loại|n|B2
+rakenne|cấu trúc|n|B1
+osatekijä|thành tố|n|B2
+tekijä|nhân tố; tác giả|n|B1
+seikka|tình tiết, yếu tố|n|B2
+ristiriitainen|mâu thuẫn|a|B2
+johdonmukainen|nhất quán|a|B2
+looginen|hợp lý, có logic|a|B2
+ajankohtainen|thời sự, đang diễn ra|a|B2
+olennainen|cốt lõi, thiết yếu|a|B2
+merkityksellinen|có ý nghĩa|a|B2
+merkityksetön|vô nghĩa, không đáng kể|a|B2
+epäolennainen|không thiết yếu|a|B2
+ilmeinen|hiển nhiên|a|B2
+ilmeisesti|rõ ràng là, dường như|d|B2
+mahdollisesti|có thể là|d|B1
+pääosin|phần lớn|d|B2
+pääasiassa|chủ yếu|d|B1
+erityisesti|đặc biệt là|d|B1
+nimenomaan|chính xác là|d|B2
+lähinnä|chủ yếu, gần như|d|B2
+osittain|một phần|d|B1
+kokonaan|hoàn toàn|d|B1
+tarkoittaa|có nghĩa là|v|B1
+merkitä|đánh dấu; có nghĩa|v|B1
+kuvata|mô tả|v|B1
+#verbs
+ennustaa|dự đoán|v|B2
+ehkäistä|ngăn ngừa|v|B2
+torjua|chống lại, đẩy lùi|v|B2
+rajoittaa|hạn chế|v|B2
+rajoitus|sự hạn chế|n|B2
+laajentaa|mở rộng|v|B2
+laajentua|được mở rộng|v|B2
+supistaa|thu hẹp, cắt giảm|v|B2
+tehostaa|nâng cao hiệu quả|v|B2
+nopeuttaa|đẩy nhanh|v|B2
+hidastaa|làm chậm lại|v|B2
+korvata|thay thế; bồi thường|v|B2
+täydentää|bổ sung|v|B2
+yhdistää|kết nối, kết hợp|v|B1
+erottaa|phân biệt, tách ra|v|B2
+jakautua|chia thành|v|B2
+vaikeuttaa|làm cho khó khăn|v|B2
+helpottaa|làm dễ dàng, giảm nhẹ|v|B2
+edistää|thúc đẩy|v|B2
+edistyä|tiến bộ|v|B1
+edistys|sự tiến bộ|n|B2
+heikentää|làm suy yếu|v|B2
+vahvistaa|củng cố, xác nhận|v|B2
+korostua|trở nên nổi bật|v|B2
+pienentää|làm nhỏ đi|v|B2
+suurentaa|phóng to, làm lớn|v|B2
+nostaa|nâng lên, tăng|v|B1
+kohdistaa|nhắm vào, hướng vào|v|B2
+kohdistua|hướng tới, nhắm vào|v|B2
+ylläpitää|duy trì|v|B2
+ylläpito|việc duy trì|n|B2
+huoltaa|bảo dưỡng|v|B2
+huolto|sự bảo dưỡng|n|B1
+tarjota|cung cấp, mời|v|B1
+toimittaa|cung cấp, giao; biên tập|v|B2
+hankkia|kiếm được, tậu|v|B1
+hankinta|sự mua sắm, thu mua|n|B2
+kerätä|thu thập|v|B1
+kerääntyä|tụ tập lại|v|B2
+velvoittaa|bắt buộc|v|B2
+sitoutua|cam kết|v|B2
+sitoumus|lời cam kết|n|B2
+luopua|từ bỏ|v|B2
+pidättäytyä|kiềm chế, tránh|v|B2
+väistää|né tránh|v|B2
+välttää|tránh|v|B1
+välttämättä|nhất thiết|d|B1
+ohjata|hướng dẫn, điều khiển|v|B1
+ohjaus|sự hướng dẫn, điều khiển|n|B2
+ohje|chỉ dẫn|n|A2
+ohjeistaa|chỉ dẫn, hướng dẫn|v|B2
+neuvoa|khuyên bảo|v|B1
+neuvo|lời khuyên|n|B1
+kehottaa|khuyến cáo, thúc giục|v|B2
+varoittaa|cảnh báo|v|B1
+varoitus|lời cảnh báo|n|B1
+estyä|bị ngăn cản|v|B2
+tuomita|lên án; kết án|v|B2
+vapauttaa|giải phóng, miễn|v|B2
+vahvistua|trở nên mạnh hơn|v|B2
+heikentyä|trở nên yếu đi|v|B2
+vakiintua|trở nên ổn định|v|B2
+ratketa|được giải quyết|v|B2
+selkiintyä|trở nên rõ ràng|v|B2
+syventää|làm sâu sắc thêm|v|B2
+syventyä|đi sâu vào, chìm đắm|v|B2
+paljastaa|tiết lộ|v|B2
+paljastua|bị lộ ra|v|B2
+salata|che giấu|v|B2
+#abstract
+seuraamus|hậu quả, chế tài|n|B2
+asema|vị trí, địa vị|n|B1
+olosuhde|hoàn cảnh|n|B2
+vuorovaikutus|sự tương tác|n|B2
+riippuvuus|sự phụ thuộc, nghiện|n|B2
+riippumaton|độc lập, không phụ thuộc|a|B2
+etuoikeus|đặc quyền|n|B2
+epätasa-arvo|sự bất bình đẳng|n|B2
+eriarvoisuus|sự bất bình đẳng|n|B2
+köyhyys|sự nghèo đói|n|B2
+vauraus|sự thịnh vượng|n|B2
+hyvinvointi|phúc lợi, sự an sinh|n|B2
+hyvinvointivaltio|nhà nước phúc lợi|n|B2
+turva|sự an toàn, bảo đảm|n|B2
+elintaso|mức sống|n|B2
+elämänlaatu|chất lượng cuộc sống|n|B2
+työelämä|đời sống lao động|n|B2
+kuluttajansuoja|bảo vệ người tiêu dùng|n|B2
+kehityssuunta|xu hướng phát triển|n|B2
+suuntaus|xu hướng|n|B2
+#adjectives
+merkittävä|đáng kể, quan trọng|a|B2
+kiistaton|không thể chối cãi|a|B2
+kiistanalainen|gây tranh cãi|a|B2
+kestämätön|không bền vững, không thể chịu nổi|a|B2
+tehoton|không hiệu quả|a|B2
+hyödyllinen|hữu ích|a|B1
+hyödytön|vô dụng|a|B2
+turha|vô ích, không cần thiết|a|B1
+välitön|tức thì, trực tiếp|a|B2
+tilapäinen|tạm thời|a|B2
+pysyvä|lâu dài, cố định|a|B2
+väliaikainen|tạm thời|a|B2
+jatkuva|liên tục|a|B1
+toistuva|lặp đi lặp lại|a|B2
+satunnainen|ngẫu nhiên, thỉnh thoảng|a|B2
+säännöllinen|đều đặn|a|B1
+epäsäännöllinen|không đều đặn|a|B2
+odottamaton|bất ngờ|a|B2
+ennalta arvaamaton|khó đoán trước|a|B2
+houkutteleva|hấp dẫn, quyến rũ|a|B2
+vastenmielinen|đáng ghét, đáng kinh tởm|a|B2
+ärsyttävä|gây khó chịu|a|B1
+rasittava|nặng nề, mệt mỏi|a|B2
+raskas|nặng nề, nặng nhọc|a|B1
+väkivaltainen|bạo lực|a|B2
+rauhanomainen|hòa bình|a|B2
+aggressiivinen|hung hăng|a|B2
+vaatimaton|khiêm tốn, giản dị|a|B2
+ylellinen|xa xỉ|a|B2
+niukka|ít ỏi, thiếu thốn|a|B2
+runsas|dồi dào, phong phú|a|B2
+kattava|toàn diện|a|B2
+suppea|hạn hẹp, ngắn gọn|a|B2
+laaja|rộng lớn|a|B1
+kapea|hẹp|a|B2
+syvä|sâu|a|B1
+matala|nông, thấp|a|B1
+korkea|cao|a|A2
+jyrkkä|dốc|a|B2
+tasainen|bằng phẳng, đều|a|B1
+epätasainen|không bằng phẳng, không đều|a|B2
+sileä|nhẵn|a|B2
+karkea|thô ráp|a|B2
+terävä|sắc nhọn|a|B1
+kirkas|sáng, trong|a|B1
+himmeä|mờ, tối|a|B2
+tumma|tối màu|a|A2
+vaalea|sáng màu|a|A2
+kirjava|nhiều màu sắc|a|B2
+läpinäkyvä|trong suốt|a|B2
+aito|chân thực, đích thực|a|B1
+väärennetty|bị làm giả|a|B2
+epäilyttävä|đáng ngờ|a|B2
+luotettava|đáng tin cậy|a|B1
+epäluotettava|không đáng tin cậy|a|B2

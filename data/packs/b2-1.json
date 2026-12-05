@@ -1,0 +1,2038 @@
+{
+ "pack": "b2-1",
+ "description": "Lô B2 số 1 (tâm lý, học thuật, động từ và danh từ trừu tượng, tính từ mô tả). Do AI soạn, cần rà soát.",
+ "words": [
+  {
+   "id": "b2a-001",
+   "fi": "mieliala",
+   "vi": "tâm trạng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-002",
+   "fi": "mielenterveys",
+   "vi": "sức khỏe tâm thần",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-003",
+   "fi": "masennus",
+   "vi": "chứng trầm cảm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-004",
+   "fi": "ahdistus",
+   "vi": "chứng lo âu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-005",
+   "fi": "paniikki",
+   "vi": "sự hoảng loạn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-006",
+   "fi": "trauma",
+   "vi": "chấn thương tâm lý",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-007",
+   "fi": "terapia",
+   "vi": "liệu pháp, trị liệu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-008",
+   "fi": "itsetunto",
+   "vi": "lòng tự trọng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-009",
+   "fi": "itseluottamus",
+   "vi": "sự tự tin",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-010",
+   "fi": "motivaatio",
+   "vi": "động lực",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-011",
+   "fi": "tahto",
+   "vi": "ý chí",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-012",
+   "fi": "päättäväisyys",
+   "vi": "tính quyết đoán",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-013",
+   "fi": "sinnikkyys",
+   "vi": "sự kiên trì",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-014",
+   "fi": "kärsivällisyys",
+   "vi": "sự kiên nhẫn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-015",
+   "fi": "kärsivällinen",
+   "vi": "kiên nhẫn",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-016",
+   "fi": "malttamaton",
+   "vi": "thiếu kiên nhẫn",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-017",
+   "fi": "itsekäs",
+   "vi": "ích kỷ",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-018",
+   "fi": "epäitsekäs",
+   "vi": "vị tha",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-019",
+   "fi": "avulias",
+   "vi": "hay giúp đỡ",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-020",
+   "fi": "herkkä",
+   "vi": "nhạy cảm, mong manh",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-021",
+   "fi": "tunteellinen",
+   "vi": "giàu cảm xúc",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-022",
+   "fi": "järkevä",
+   "vi": "hợp lý, khôn ngoan",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-023",
+   "fi": "luova",
+   "vi": "sáng tạo",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-024",
+   "fi": "luovuus",
+   "vi": "sự sáng tạo",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-025",
+   "fi": "mielikuvitus",
+   "vi": "trí tưởng tượng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-026",
+   "fi": "muisti",
+   "vi": "trí nhớ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-027",
+   "fi": "keskittyä",
+   "vi": "tập trung",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-028",
+   "fi": "keskittymiskyky",
+   "vi": "khả năng tập trung",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-029",
+   "fi": "häiritä",
+   "vi": "làm phiền, gây xao nhãng",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-030",
+   "fi": "häiriö",
+   "vi": "sự xáo trộn, rối loạn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-031",
+   "fi": "käyttäytyminen",
+   "vi": "hành vi",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-032",
+   "fi": "persoonallisuus",
+   "vi": "nhân cách",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-033",
+   "fi": "luonne",
+   "vi": "tính cách",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-034",
+   "fi": "ominaisuus",
+   "vi": "đặc tính",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-035",
+   "fi": "vahvuus",
+   "vi": "điểm mạnh",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-036",
+   "fi": "heikkous",
+   "vi": "điểm yếu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-037",
+   "fi": "oivaltaa",
+   "vi": "nhận ra, thấu hiểu",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-038",
+   "fi": "oivallus",
+   "vi": "sự thấu hiểu bất chợt",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-039",
+   "fi": "tietoisuus",
+   "vi": "nhận thức, ý thức",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-040",
+   "fi": "tiedostaa",
+   "vi": "nhận thức được",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-041",
+   "fi": "tiedostamaton",
+   "vi": "vô thức",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-042",
+   "fi": "paine",
+   "vi": "áp lực",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-043",
+   "fi": "painostaa",
+   "vi": "gây áp lực",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-044",
+   "fi": "pakottaa",
+   "vi": "ép buộc",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-045",
+   "fi": "pakko",
+   "vi": "sự bắt buộc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-046",
+   "fi": "nautinto",
+   "vi": "sự thích thú, khoái cảm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-047",
+   "fi": "pettymys",
+   "vi": "sự thất vọng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-048",
+   "fi": "katumus",
+   "vi": "sự hối hận",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-049",
+   "fi": "katua",
+   "vi": "hối hận",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-050",
+   "fi": "sulkeutunut",
+   "vi": "khép kín",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-051",
+   "fi": "ujo",
+   "vi": "nhút nhát",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-052",
+   "fi": "rohkea",
+   "vi": "can đảm",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-053",
+   "fi": "pelkuri",
+   "vi": "kẻ hèn nhát",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-054",
+   "fi": "itsepäinen",
+   "vi": "bướng bỉnh",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-055",
+   "fi": "nöyrä",
+   "vi": "khiêm tốn",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-056",
+   "fi": "ylimielinen",
+   "vi": "kiêu ngạo",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-057",
+   "fi": "epäluuloinen",
+   "vi": "đa nghi",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-058",
+   "fi": "luottavainen",
+   "vi": "đầy tin tưởng",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "psychology"
+  },
+  {
+   "id": "b2a-059",
+   "fi": "tutkimusmenetelmä",
+   "vi": "phương pháp nghiên cứu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-060",
+   "fi": "kysely",
+   "vi": "cuộc khảo sát",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-061",
+   "fi": "vastaaja",
+   "vi": "người trả lời",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-062",
+   "fi": "otos",
+   "vi": "mẫu thống kê",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-063",
+   "fi": "tulokset",
+   "vi": "các kết quả",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-064",
+   "fi": "lähdeviite",
+   "vi": "trích dẫn nguồn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-065",
+   "fi": "lähdeluettelo",
+   "vi": "danh mục tài liệu tham khảo",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-066",
+   "fi": "aihe",
+   "vi": "chủ đề",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-067",
+   "fi": "näkökohta",
+   "vi": "khía cạnh",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-068",
+   "fi": "tarkastella",
+   "vi": "xem xét",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-069",
+   "fi": "käsitellä",
+   "vi": "xử lý, bàn luận",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-070",
+   "fi": "esittää",
+   "vi": "trình bày, đề xuất",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-071",
+   "fi": "perustelu",
+   "vi": "lý lẽ, sự giải thích",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-072",
+   "fi": "argumentti",
+   "vi": "lập luận",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-073",
+   "fi": "väittämä",
+   "vi": "mệnh đề",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-074",
+   "fi": "kritiikki",
+   "vi": "sự phê phán",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-075",
+   "fi": "kriittinen",
+   "vi": "mang tính phê phán; nguy kịch",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-076",
+   "fi": "objektiivinen",
+   "vi": "khách quan",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-077",
+   "fi": "subjektiivinen",
+   "vi": "chủ quan",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-078",
+   "fi": "yleistää",
+   "vi": "khái quát hóa",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-079",
+   "fi": "yleistys",
+   "vi": "sự khái quát",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-080",
+   "fi": "poikkeus",
+   "vi": "ngoại lệ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-081",
+   "fi": "ilmiö",
+   "vi": "hiện tượng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-082",
+   "fi": "käsite",
+   "vi": "khái niệm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-083",
+   "fi": "määritelmä",
+   "vi": "định nghĩa",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-084",
+   "fi": "määritellä",
+   "vi": "định nghĩa, xác định",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-085",
+   "fi": "luokitella",
+   "vi": "phân loại",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-086",
+   "fi": "luokitus",
+   "vi": "sự phân loại",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-087",
+   "fi": "rakenne",
+   "vi": "cấu trúc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-088",
+   "fi": "osatekijä",
+   "vi": "thành tố",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-089",
+   "fi": "tekijä",
+   "vi": "nhân tố; tác giả",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-090",
+   "fi": "seikka",
+   "vi": "tình tiết, yếu tố",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-091",
+   "fi": "ristiriitainen",
+   "vi": "mâu thuẫn",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-092",
+   "fi": "johdonmukainen",
+   "vi": "nhất quán",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-093",
+   "fi": "looginen",
+   "vi": "hợp lý, có logic",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-094",
+   "fi": "ajankohtainen",
+   "vi": "thời sự, đang diễn ra",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-095",
+   "fi": "olennainen",
+   "vi": "cốt lõi, thiết yếu",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-096",
+   "fi": "merkityksellinen",
+   "vi": "có ý nghĩa",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-097",
+   "fi": "merkityksetön",
+   "vi": "vô nghĩa, không đáng kể",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-098",
+   "fi": "epäolennainen",
+   "vi": "không thiết yếu",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-099",
+   "fi": "ilmeinen",
+   "vi": "hiển nhiên",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-100",
+   "fi": "ilmeisesti",
+   "vi": "rõ ràng là, dường như",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-101",
+   "fi": "mahdollisesti",
+   "vi": "có thể là",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-102",
+   "fi": "pääosin",
+   "vi": "phần lớn",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-103",
+   "fi": "pääasiassa",
+   "vi": "chủ yếu",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-104",
+   "fi": "erityisesti",
+   "vi": "đặc biệt là",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-105",
+   "fi": "nimenomaan",
+   "vi": "chính xác là",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-106",
+   "fi": "lähinnä",
+   "vi": "chủ yếu, gần như",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-107",
+   "fi": "osittain",
+   "vi": "một phần",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-108",
+   "fi": "kokonaan",
+   "vi": "hoàn toàn",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-109",
+   "fi": "tarkoittaa",
+   "vi": "có nghĩa là",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-110",
+   "fi": "merkitä",
+   "vi": "đánh dấu; có nghĩa",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-111",
+   "fi": "kuvata",
+   "vi": "mô tả",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "academic"
+  },
+  {
+   "id": "b2a-112",
+   "fi": "ennustaa",
+   "vi": "dự đoán",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-113",
+   "fi": "ehkäistä",
+   "vi": "ngăn ngừa",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-114",
+   "fi": "torjua",
+   "vi": "chống lại, đẩy lùi",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-115",
+   "fi": "rajoittaa",
+   "vi": "hạn chế",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-116",
+   "fi": "rajoitus",
+   "vi": "sự hạn chế",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-117",
+   "fi": "laajentaa",
+   "vi": "mở rộng",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-118",
+   "fi": "laajentua",
+   "vi": "được mở rộng",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-119",
+   "fi": "supistaa",
+   "vi": "thu hẹp, cắt giảm",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-120",
+   "fi": "tehostaa",
+   "vi": "nâng cao hiệu quả",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-121",
+   "fi": "nopeuttaa",
+   "vi": "đẩy nhanh",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-122",
+   "fi": "hidastaa",
+   "vi": "làm chậm lại",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-123",
+   "fi": "korvata",
+   "vi": "thay thế; bồi thường",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-124",
+   "fi": "täydentää",
+   "vi": "bổ sung",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-125",
+   "fi": "yhdistää",
+   "vi": "kết nối, kết hợp",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-126",
+   "fi": "erottaa",
+   "vi": "phân biệt, tách ra",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-127",
+   "fi": "jakautua",
+   "vi": "chia thành",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-128",
+   "fi": "vaikeuttaa",
+   "vi": "làm cho khó khăn",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-129",
+   "fi": "helpottaa",
+   "vi": "làm dễ dàng, giảm nhẹ",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-130",
+   "fi": "edistää",
+   "vi": "thúc đẩy",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-131",
+   "fi": "edistyä",
+   "vi": "tiến bộ",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-132",
+   "fi": "edistys",
+   "vi": "sự tiến bộ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-133",
+   "fi": "heikentää",
+   "vi": "làm suy yếu",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-134",
+   "fi": "vahvistaa",
+   "vi": "củng cố, xác nhận",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-135",
+   "fi": "korostua",
+   "vi": "trở nên nổi bật",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-136",
+   "fi": "pienentää",
+   "vi": "làm nhỏ đi",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-137",
+   "fi": "suurentaa",
+   "vi": "phóng to, làm lớn",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-138",
+   "fi": "nostaa",
+   "vi": "nâng lên, tăng",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-139",
+   "fi": "kohdistaa",
+   "vi": "nhắm vào, hướng vào",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-140",
+   "fi": "kohdistua",
+   "vi": "hướng tới, nhắm vào",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-141",
+   "fi": "ylläpitää",
+   "vi": "duy trì",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-142",
+   "fi": "ylläpito",
+   "vi": "việc duy trì",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-143",
+   "fi": "huoltaa",
+   "vi": "bảo dưỡng",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-144",
+   "fi": "huolto",
+   "vi": "sự bảo dưỡng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-145",
+   "fi": "tarjota",
+   "vi": "cung cấp, mời",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-146",
+   "fi": "toimittaa",
+   "vi": "cung cấp, giao; biên tập",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-147",
+   "fi": "hankkia",
+   "vi": "kiếm được, tậu",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-148",
+   "fi": "hankinta",
+   "vi": "sự mua sắm, thu mua",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-149",
+   "fi": "kerätä",
+   "vi": "thu thập",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-150",
+   "fi": "kerääntyä",
+   "vi": "tụ tập lại",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-151",
+   "fi": "velvoittaa",
+   "vi": "bắt buộc",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-152",
+   "fi": "sitoutua",
+   "vi": "cam kết",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-153",
+   "fi": "sitoumus",
+   "vi": "lời cam kết",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-154",
+   "fi": "luopua",
+   "vi": "từ bỏ",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-155",
+   "fi": "pidättäytyä",
+   "vi": "kiềm chế, tránh",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-156",
+   "fi": "väistää",
+   "vi": "né tránh",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-157",
+   "fi": "välttää",
+   "vi": "tránh",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-158",
+   "fi": "välttämättä",
+   "vi": "nhất thiết",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-159",
+   "fi": "ohjata",
+   "vi": "hướng dẫn, điều khiển",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-160",
+   "fi": "ohjaus",
+   "vi": "sự hướng dẫn, điều khiển",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-161",
+   "fi": "ohje",
+   "vi": "chỉ dẫn",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-162",
+   "fi": "ohjeistaa",
+   "vi": "chỉ dẫn, hướng dẫn",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-163",
+   "fi": "neuvoa",
+   "vi": "khuyên bảo",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-164",
+   "fi": "neuvo",
+   "vi": "lời khuyên",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-165",
+   "fi": "kehottaa",
+   "vi": "khuyến cáo, thúc giục",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-166",
+   "fi": "varoittaa",
+   "vi": "cảnh báo",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-167",
+   "fi": "varoitus",
+   "vi": "lời cảnh báo",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-168",
+   "fi": "estyä",
+   "vi": "bị ngăn cản",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-169",
+   "fi": "tuomita",
+   "vi": "lên án; kết án",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-170",
+   "fi": "vapauttaa",
+   "vi": "giải phóng, miễn",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-171",
+   "fi": "vahvistua",
+   "vi": "trở nên mạnh hơn",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-172",
+   "fi": "heikentyä",
+   "vi": "trở nên yếu đi",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-173",
+   "fi": "vakiintua",
+   "vi": "trở nên ổn định",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-174",
+   "fi": "ratketa",
+   "vi": "được giải quyết",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-175",
+   "fi": "selkiintyä",
+   "vi": "trở nên rõ ràng",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-176",
+   "fi": "syventää",
+   "vi": "làm sâu sắc thêm",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-177",
+   "fi": "syventyä",
+   "vi": "đi sâu vào, chìm đắm",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-178",
+   "fi": "paljastaa",
+   "vi": "tiết lộ",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-179",
+   "fi": "paljastua",
+   "vi": "bị lộ ra",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-180",
+   "fi": "salata",
+   "vi": "che giấu",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "b2a-181",
+   "fi": "seuraamus",
+   "vi": "hậu quả, chế tài",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "b2a-183",
+   "fi": "olosuhde",
+   "vi": "hoàn cảnh",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "b2a-184",
+   "fi": "vuorovaikutus",
+   "vi": "sự tương tác",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "b2a-185",
+   "fi": "riippuvuus",
+   "vi": "sự phụ thuộc, nghiện",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "b2a-186",
+   "fi": "riippumaton",
+   "vi": "độc lập, không phụ thuộc",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "b2a-187",
+   "fi": "etuoikeus",
+   "vi": "đặc quyền",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "b2a-188",
+   "fi": "epätasa-arvo",
+   "vi": "sự bất bình đẳng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "b2a-189",
+   "fi": "eriarvoisuus",
+   "vi": "sự bất bình đẳng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "b2a-190",
+   "fi": "köyhyys",
+   "vi": "sự nghèo đói",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "b2a-191",
+   "fi": "vauraus",
+   "vi": "sự thịnh vượng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "b2a-192",
+   "fi": "hyvinvointi",
+   "vi": "phúc lợi, sự an sinh",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "b2a-193",
+   "fi": "hyvinvointivaltio",
+   "vi": "nhà nước phúc lợi",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "b2a-194",
+   "fi": "turva",
+   "vi": "sự an toàn, bảo đảm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "b2a-195",
+   "fi": "elintaso",
+   "vi": "mức sống",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "b2a-196",
+   "fi": "elämänlaatu",
+   "vi": "chất lượng cuộc sống",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "b2a-197",
+   "fi": "työelämä",
+   "vi": "đời sống lao động",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "b2a-198",
+   "fi": "kuluttajansuoja",
+   "vi": "bảo vệ người tiêu dùng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "b2a-199",
+   "fi": "kehityssuunta",
+   "vi": "xu hướng phát triển",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "b2a-200",
+   "fi": "suuntaus",
+   "vi": "xu hướng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "b2a-201",
+   "fi": "merkittävä",
+   "vi": "đáng kể, quan trọng",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-202",
+   "fi": "kiistaton",
+   "vi": "không thể chối cãi",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-203",
+   "fi": "kiistanalainen",
+   "vi": "gây tranh cãi",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-204",
+   "fi": "kestämätön",
+   "vi": "không bền vững, không thể chịu nổi",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-205",
+   "fi": "tehoton",
+   "vi": "không hiệu quả",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-206",
+   "fi": "hyödyllinen",
+   "vi": "hữu ích",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-207",
+   "fi": "hyödytön",
+   "vi": "vô dụng",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-208",
+   "fi": "turha",
+   "vi": "vô ích, không cần thiết",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-209",
+   "fi": "välitön",
+   "vi": "tức thì, trực tiếp",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-210",
+   "fi": "tilapäinen",
+   "vi": "tạm thời",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-211",
+   "fi": "pysyvä",
+   "vi": "lâu dài, cố định",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-212",
+   "fi": "väliaikainen",
+   "vi": "tạm thời",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-213",
+   "fi": "jatkuva",
+   "vi": "liên tục",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-214",
+   "fi": "toistuva",
+   "vi": "lặp đi lặp lại",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-215",
+   "fi": "satunnainen",
+   "vi": "ngẫu nhiên, thỉnh thoảng",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-216",
+   "fi": "säännöllinen",
+   "vi": "đều đặn",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-217",
+   "fi": "epäsäännöllinen",
+   "vi": "không đều đặn",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-218",
+   "fi": "odottamaton",
+   "vi": "bất ngờ",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-219",
+   "fi": "ennalta arvaamaton",
+   "vi": "khó đoán trước",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-220",
+   "fi": "houkutteleva",
+   "vi": "hấp dẫn, quyến rũ",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-221",
+   "fi": "vastenmielinen",
+   "vi": "đáng ghét, đáng kinh tởm",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-222",
+   "fi": "ärsyttävä",
+   "vi": "gây khó chịu",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-223",
+   "fi": "rasittava",
+   "vi": "nặng nề, mệt mỏi",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-224",
+   "fi": "raskas",
+   "vi": "nặng nề, nặng nhọc",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-225",
+   "fi": "väkivaltainen",
+   "vi": "bạo lực",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-226",
+   "fi": "rauhanomainen",
+   "vi": "hòa bình",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-227",
+   "fi": "aggressiivinen",
+   "vi": "hung hăng",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-228",
+   "fi": "vaatimaton",
+   "vi": "khiêm tốn, giản dị",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-229",
+   "fi": "ylellinen",
+   "vi": "xa xỉ",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-230",
+   "fi": "niukka",
+   "vi": "ít ỏi, thiếu thốn",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-231",
+   "fi": "runsas",
+   "vi": "dồi dào, phong phú",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-232",
+   "fi": "kattava",
+   "vi": "toàn diện",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-233",
+   "fi": "suppea",
+   "vi": "hạn hẹp, ngắn gọn",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-234",
+   "fi": "laaja",
+   "vi": "rộng lớn",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-235",
+   "fi": "kapea",
+   "vi": "hẹp",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-236",
+   "fi": "syvä",
+   "vi": "sâu",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-237",
+   "fi": "matala",
+   "vi": "nông, thấp",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-238",
+   "fi": "korkea",
+   "vi": "cao",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-239",
+   "fi": "jyrkkä",
+   "vi": "dốc",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-240",
+   "fi": "tasainen",
+   "vi": "bằng phẳng, đều",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-241",
+   "fi": "epätasainen",
+   "vi": "không bằng phẳng, không đều",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-242",
+   "fi": "sileä",
+   "vi": "nhẵn",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-243",
+   "fi": "karkea",
+   "vi": "thô ráp",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-244",
+   "fi": "terävä",
+   "vi": "sắc nhọn",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-245",
+   "fi": "kirkas",
+   "vi": "sáng, trong",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-246",
+   "fi": "himmeä",
+   "vi": "mờ, tối",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-247",
+   "fi": "tumma",
+   "vi": "tối màu",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-248",
+   "fi": "vaalea",
+   "vi": "sáng màu",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-249",
+   "fi": "kirjava",
+   "vi": "nhiều màu sắc",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-250",
+   "fi": "läpinäkyvä",
+   "vi": "trong suốt",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-251",
+   "fi": "aito",
+   "vi": "chân thực, đích thực",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-252",
+   "fi": "väärennetty",
+   "vi": "bị làm giả",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-253",
+   "fi": "epäilyttävä",
+   "vi": "đáng ngờ",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-254",
+   "fi": "luotettava",
+   "vi": "đáng tin cậy",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "b2a-255",
+   "fi": "epäluotettava",
+   "vi": "không đáng tin cậy",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  }
+ ]
+}
