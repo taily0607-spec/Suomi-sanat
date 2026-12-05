@@ -1,0 +1,73 @@
+# PROJECT_STATE.md — Ứng dụng học từ vựng Phần Lan – Việt
+
+Cập nhật: 2026-12-04 · Phiên bản **0.21.0** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
+
+## Công nghệ
+HTML + CSS + JavaScript thuần (ES modules), không thư viện, không bước build. Hash-router (chạy được trên GitHub Pages). IndexedDB cho tiến độ. Service worker + manifest cho PWA/offline. Chi phí 0 EUR.
+
+## Cấu trúc tệp
+```
+index.html, manifest.webmanifest, sw.js, icons/        PWA (sw.js: khối GENERATED do tools/release.py ghi)
+css/styles.css                                         Giao diện sáng/tối
+js/app.js        Khởi động, tuyến, xử lý sự kiện, nhập/xuất tệp
+js/router.js     Hash-router
+js/data.js       Tải/kiểm tra từ vựng, applyUserWords (gộp từ người dùng nhập)
+js/db.js         IndexedDB + dự phòng bộ nhớ tạm
+js/store.js      Tiến độ SRS, yêu thích, thống kê ngày, cài đặt, từ nhập, sao lưu/khôi phục (gộp)
+js/srs.js        Thuật toán ôn tập ngắt quãng (SM-2 rút gọn), hàng đợi, thống kê, chuỗi ngày
+js/flashcard.js  Flashcard 2 chiều, chấm mức nhớ, chế độ Ôn tập SRS
+js/practice.js   Trắc nghiệm, nhập từ, tự ôn lại từ sai
+js/search.js     Tìm kiếm bỏ dấu
+js/speech.js     Phát âm fi-FI
+js/io.js         Nhập/xuất CSV/JSON
+js/pwa.js        Đăng ký SW, nút cài đặt, báo offline/cập nhật
+js/views.js, ui.js, theme.js                           Màn hình, tiện ích HTML, giao diện sáng/tối
+data/index.json, topics.json, packs/*.json             Dữ liệu: sample-30 (30 từ mẫu, dùng cho kiểm thử) + yki-trung-cap (261 từ). Thêm pack = khai báo trong index.json
+tools/wordlists/*.txt (NGUỒN từ vựng) + tools/build_packs.py (tạo data/packs/*.json, topics.json, index.json), make_icons.py, release.py                  Tạo biểu tượng; cập nhật sw.js (CHẠY MỖI LẦN SỬA MÃ/DỮ LIỆU)
+tests/                                                 Xem mục Kiểm thử
+HUONG_DAN_CAI_DAT.md, README.md, mau-nhap-tu-vung.csv  Tài liệu và tệp mẫu
+```
+
+## Tuyến (hash)
+`#/` · `#/study` · `#/study|quiz|typing/<scope>/<dir>` (scope: `all`, `fav`, `level-A1`, `topic-<id>`; dir: `fi-vi`, `vi-fi`, `mix`) · `#/placement` (kiểm tra trình độ) · `#/review` · `#/search` · `#/levels` · `#/level/A1` · `#/topics` · `#/topic/<id>` · `#/favorites` · `#/stats` · `#/settings`
+
+## Chức năng (15/15 theo đề bài) và trạng thái
+1 Học theo cấp A1–C2 ✅ · 2 Theo chủ đề ✅ · 3 Flashcard 2 chiều ✅ · 4 Phát âm ✅ (kiểm thử bằng giả lập) · 5 Trắc nghiệm ✅ · 6 Nhập từ (chấp nhận thiếu dấu ä/ö, nhiều nghĩa) ✅ · 7 SRS ✅ · 8 Tự ôn lại từ sai (đưa lại cuối phiên + hẹn 10 phút) ✅ · 9 Yêu thích ✅ · 10 Tìm kiếm ✅ · 11 Thống kê ✅ · 12 Nhập/xuất từ vựng CSV/JSON ✅ · 13 Sao lưu/khôi phục (gộp, không xóa) ✅ · 14 Sáng/tối ✅ · 15 Cài lên màn hình + offline ✅ (đã kiểm thử offline thật trên Chromium).
+
+
+## Từ vựng: 3519 từ, 51 chủ đề (xem các tệp tools/wordlists/*.txt)
+Mục tiêu người dùng: **6000 từ**, làm dần theo lô ~400–500 từ mỗi lượt "Tiếp tục" (không thể làm một lượt vì hạn mức Claude Free và chất lượng dịch). Còn thiếu khoảng 2481 từ. Tệp lô kế tiếp: 15. Phân bố cấp độ hiện tại: A1 352, A2 603, B1 1031, B2 784, C1 543, C2 206. Ưu tiên B2, C1, C2 (mỗi cấp cần ~1000+), bổ sung B1 nếu còn thiếu.
+Quy trình thêm một lô: tạo tệp mới `tools/wordlists/NN-ten.txt` (định dạng ở đầu tools/build_packs.py: @pack, @prefix, @desc, @topic, #chủ_đề, dòng `fi|vi|loại|cấp`), rồi chạy `python3 tools/build_packs.py && python3 tools/release.py && npm test`. Script tự bỏ từ trùng, tạo ID, đăng ký pack/chủ đề.
+**Quy tắc sống còn:** ID sinh theo thứ tự dòng trong tệp; chỉ được THÊM vào cuối tệp, không xóa/chèn/đổi thứ tự (làm lệch tiến độ học đã lưu). Sửa nghĩa trong dòng thì an toàn.
+Nội dung đã có: `yki-trung-cap` (tình huống đời sống kiểu YKI mức trung cấp; KHÔNG phải danh sách chính thức vì Opetushallitus không công bố) và `co-ban-1` (số đếm, màu sắc, cơ thể, quần áo, động vật, ăn uống, nhà cửa, thiên nhiên, địa điểm, gia đình, chào hỏi, từ chức năng, 100+ động từ và tính từ, giao tiếp/công nghệ). Chưa có câu ví dụ. Do AI soạn, chưa người bản ngữ rà soát. Phân bố cấp độ lệch về A1–B1; cần thêm nhiều B2–C2.
+Lô 3 (`b1-1`): truyền thông, môi trường, kinh tế, pháp luật/chính trị, xã hội, từ trừu tượng, động từ B1, tính từ B1, từ nối. Lô 4 (`b1-2`): văn hóa Phần Lan, dịch vụ và nhà ở, quan hệ, công sở, khoa học/công nghệ. Lô 2 (`co-ban-2`): sinh hoạt, cảm xúc, thể thao, nghề nghiệp, du lịch, mua sắm/tiền, giao thông, lịch và ngày lễ Phần Lan, sức khỏe, học tập, công việc. Gợi ý lô sau: lô 3–5 (B1: đời sống, xã hội, truyền thông, môi trường, nhà ở, quan hệ), lô 6–9 (B2), lô 10–13 (C1–C2: từ trừu tượng, báo chí, luật, kinh tế, khoa học). Nên đưa cho lô mới ~450 từ, ưu tiên từ B1–C2 vì A1–A2 đã khá đầy; có thể thêm cột ví dụ khi cần. Kiểm thử: `node tests/test_yki.mjs` (kiểm tra mọi từ ngoài bộ mẫu).
+Các bài kiểm thử cũ dùng bộ 30 từ mẫu qua tests/fixture.mjs (Node) và máy chủ thử nghiệm giả lập index.json (Playwright).
+
+## Kiểm thử (tất cả đạt ngày 2026-12-04)
+```
+node tests/test_data.mjs && node tests/test_logic.mjs && node tests/test_core.mjs   # logic: 27 nhóm
+python3 -I tests/test_ui.py     # 18/18   giao diện cơ bản
+python3 -I tests/test_ui2.py    # 35/35   flashcard, tìm kiếm, phát âm (giả lập)
+python3 -I tests/test_ui3.py    # 49/49   SRS, trắc nghiệm, nhập từ, yêu thích, thống kê, nhập/xuất, sao lưu, IndexedDB, offline thật
+python3 tools/release.py --check
+```
+Lỗi thật đã tìm thấy và sửa nhờ kiểm thử: (1) service worker không được đăng ký vì `initPwa` chạy sau sự kiện `load`; (2) báo lỗi nhập CSV nói "thiếu id" thay vì "cấp độ không hợp lệ".
+
+## Kiểm tra trình độ (v0.19)
+js/placement.js: 36 câu (6/cấp, từ chưa học), cấp đạt = ≥60% và liên tiếp từ A1; gợi ý cấp bắt đầu + số buổi học; nút "loại từ đã biết" (store.markKnown: thẻ interval 30 ngày, cờ known:1, không ghi đè từ đã học) và hoàn tác ở Cài đặt (store.unmarkKnown). Kiểm thử: tests/test_placement.mjs, tests/test_ui4.py.
+
+## Lỗi/hạn chế còn tồn tại
+- **Chưa thử trên thiết bị thật** (iPhone/Safari, Android Chrome): mới kiểm thử Chromium headless. Cần người dùng thử theo HUONG_DAN_CAI_DAT.md và báo lỗi.
+- Phát âm chỉ kiểm thử bằng giả lập; có giọng Phần Lan hay không phụ thuộc thiết bị.
+- Chưa triển khai thật lên GitHub Pages (cần tài khoản của người dùng).
+- Mới 1135/6000 từ. Nghĩa tiếng Việt do AI soạn, cần người biết tiếng Phần Lan rà soát. Chưa có câu ví dụ; thiếu từ B2–C2. Giai đoạn 6 (bộ dữ liệu lớn) mới có hạ tầng: nhập 20.000 từ qua CSV đã kiểm thử (<3 giây); chưa kiểm thử hiệu năng giao diện với hàng chục nghìn từ trên điện thoại thật (danh sách đã tải dần 100 từ/lần).
+- Nhập/xuất từ vựng và sao lưu dùng tải tệp qua trình duyệt; trên iPhone tệp tải về nằm trong ứng dụng Tệp.
+- Từ nhập từ CSV lưu trên máy người dùng (không chung giữa các thiết bị) trừ khi tải lên thành pack trên GitHub hoặc dùng sao lưu.
+- Cài đặt giao diện sáng/tối còn dùng localStorage (cố ý, để áp dụng trước khi vẽ trang), phần còn lại dùng IndexedDB.
+- Khi trình duyệt chặn IndexedDB, tiến độ chỉ giữ trong phiên; Cài đặt hiện cảnh báo.
+
+## Bước tiếp theo
+1. Người dùng triển khai theo HUONG_DAN_CAI_DAT.md và thử trên điện thoại; báo lỗi nếu có.
+2. Xây bộ từ vựng thật (từ nguồn có giấy phép phù hợp), nhập qua CSV/pack, rà soát nghĩa tiếng Việt.
+3. Cân nhắc: tách danh sách pack theo cấp độ để tải nhanh hơn; chế độ nghe-viết; nhắc ôn tập.
+Quy ước: sau mỗi thay đổi mã/dữ liệu chạy `python3 tools/release.py` rồi kiểm thử.

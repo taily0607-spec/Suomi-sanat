@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Học từ vựng Phần Lan</title>
+  <meta name="description" content="Ứng dụng học từ vựng tiếng Phần Lan – tiếng Việt từ A1 đến C2.">
+  <meta name="theme-color" content="#003580">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Suomi sanat">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <script>
+    // Áp dụng giao diện ngay từ đầu để tránh nháy sáng/tối.
+    (function () {
+      try {
+        var p = localStorage.getItem('fv-theme') || 'auto';
+        var dark = p === 'dark' || (p === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#view">Bỏ qua điều hướng</a>
+
+  <header class="topbar">
+    <a class="brand" href="#/">🇫🇮 <span>Suomi sanat</span></a>
+    <span id="offline-badge" class="offline-badge" hidden>Offline</span>
+  </header>
+
+  <div id="update-banner" class="update-banner" role="status" hidden>
+    Có bản cập nhật mới. <button type="button" class="btn" data-action="reload">Tải lại</button>
+  </div>
+
+  <main id="view" tabindex="-1" aria-live="polite"></main>
+
+  <nav id="nav" class="bottom-nav" aria-label="Điều hướng chính">
+    <a href="#/" data-nav="home"><span class="ico" aria-hidden="true">🏠</span>Trang chủ</a>
+    <a href="#/study" data-nav="study"><span class="ico" aria-hidden="true">🃏</span>Học</a>
+    <a href="#/search" data-nav="search"><span class="ico" aria-hidden="true">🔍</span>Tìm</a>
+    <a href="#/levels" data-nav="levels"><span class="ico" aria-hidden="true">📶</span>Cấp độ</a>
+    <a href="#/topics" data-nav="topics"><span class="ico" aria-hidden="true">🗂️</span>Chủ đề</a>
+    <a href="#/settings" data-nav="settings"><span class="ico" aria-hidden="true">⚙️</span>Cài đặt</a>
+  </nav>
+
+  <noscript><p class="center">Ứng dụng cần JavaScript để hoạt động.</p></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
