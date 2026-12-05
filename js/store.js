@@ -153,6 +153,30 @@ export const store = {
     return this._write(() => this.backend.putMany('meta', [{ key, value }]));
   },
 
+  // ----- Khoá học (lưu trong meta, đi theo sao lưu) -----
+  getCourses() {
+    const v = this.meta.get('courses');
+    return Array.isArray(v) ? v : [];
+  },
+  activeCourse() {
+    const id = this.meta.get('activeCourse');
+    return this.getCourses().find((c) => c.id === id) || null;
+  },
+  addCourse(course, makeActive = true) {
+    this.setSetting('courses', [...this.getCourses(), course]);
+    if (makeActive) this.setSetting('activeCourse', course.id);
+  },
+  setActiveCourse(id) {
+    if (this.getCourses().some((c) => c.id === id)) this.setSetting('activeCourse', id);
+  },
+  deleteCourse(id) {
+    this.setSetting('courses', this.getCourses().filter((c) => c.id !== id));
+    if (this.meta.get('activeCourse') === id) {
+      const rest = this.getCourses();
+      this.setSetting('activeCourse', rest.length ? rest[rest.length - 1].id : null);
+    }
+  },
+
   // ----- Từ vựng người dùng nhập -----
   addUserWords(words) {
     const known = new Set(this.userWords.map((w) => w.id));
@@ -218,6 +242,14 @@ export const store = {
     const incoming = (Array.isArray(obj.userWords) ? obj.userWords : []).filter(
       (w) => w && typeof w.id === 'string' && typeof w.fi === 'string' && typeof w.vi === 'string' && typeof w.level === 'string'
     );
+    const have = new Set(this.getCourses().map((c) => c.id));
+    const inCourses = (Array.isArray(obj.settings?.courses) ? obj.settings.courses : []).filter(
+      (c) => c && typeof c.id === 'string' && Array.isArray(c.targetIds) && !have.has(c.id)
+    );
+    if (inCourses.length) {
+      this.setSetting('courses', [...this.getCourses(), ...inCourses]);
+      if (!this.meta.get('activeCourse')) this.setSetting('activeCourse', inCourses[0].id);
+    }
     const addedWords = this.addUserWords(incoming);
     await this._write(async () => {
       await this.backend.putMany('progress', changedProgress);

@@ -1,10 +1,10 @@
 {
   "name": "finnish-vocab",
-  "version": "0.23.0",
+  "version": "0.24.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node tests/test_yki.mjs && node tests/test_data.mjs && node tests/test_logic.mjs && node tests/test_core.mjs && node tests/test_placement.mjs",
+    "test": "node tests/test_yki.mjs && node tests/test_data.mjs && node tests/test_logic.mjs && node tests/test_core.mjs && node tests/test_placement.mjs && node tests/test_courses.mjs",
     "test:ui": "python3 -I tests/test_ui.py && python3 -I tests/test_ui2.py && python3 -I tests/test_ui3.py && python3 -I tests/test_ui4.py",
     "release": "python3 tools/release.py"
   }

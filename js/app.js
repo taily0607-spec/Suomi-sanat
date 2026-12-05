@@ -13,7 +13,8 @@ import { localDate } from './srs.js';
 import {
   studyChooserView, studyView, reviewView, studyAreaHtml, studyAction, studyKeyToAction, _session as _studySession,
 } from './flashcard.js';
-import { placementView, placementAction, placementAreaHtml, _placementSession } from './placement.js';
+import { placementView, placementAction, placementAreaHtml, placementSetPlan, _placementSession } from './placement.js';
+import { coursesView } from './courses.js';
 import { practiceView, practiceAreaHtml, practiceAction, practiceKeyToAction, _practiceSession } from './practice.js';
 import {
   homeView, levelsView, levelView, topicsView, topicView, favoritesView, statsView, settingsView, notFoundView, moreWords,
@@ -139,6 +140,7 @@ async function start() {
     { path: '/quiz/:scope/:dir', view: practiceView('quiz'), nav: 'study' },
     { path: '/typing/:scope/:dir', view: practiceView('typing'), nav: 'study' },
     { path: '/placement', view: placementView, nav: 'study' },
+    { path: '/courses', view: coursesView, nav: 'home' },
     { path: '/review', view: reviewView, nav: 'study' },
     { path: '/review/:dir', view: reviewView, nav: 'study' },
     { path: '/search', view: searchView, nav: 'search' },
@@ -300,6 +302,16 @@ async function start() {
           status('Đã xóa các từ đã nhập.');
         }
         return;
+      case 'course-activate':
+        store.setActiveCourse(btn.dataset.id);
+        router.resolve();
+        return;
+      case 'course-delete':
+        if (confirm('Xóa khoá học này? Từ bạn đã học vẫn được giữ.')) {
+          store.deleteCourse(btn.dataset.id);
+          router.resolve();
+        }
+        return;
       case 'unmark-known': {
         const n = store.knownCount();
         if (n && confirm(`Hoàn tác: đưa ${n} từ đã loại trở lại danh sách học?`)) {
@@ -327,6 +339,9 @@ async function start() {
   root.addEventListener('change', (e) => {
     const t = e.target;
     if (t.matches('[data-setting]')) store.setSetting(t.dataset.setting, Number(t.value));
+    else if (t.matches('[data-plan]')) {
+      if (placementSetPlan(t.dataset.plan, Number(t.value))) refreshPlacement();
+    }
     else if (t.id === 'vocab-file' && t.files[0]) importVocab(t.files[0]).finally(() => (t.value = ''));
     else if (t.id === 'backup-file' && t.files[0]) importBackupFile(t.files[0]).finally(() => (t.value = ''));
   });

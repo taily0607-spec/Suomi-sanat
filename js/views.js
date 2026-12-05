@@ -7,6 +7,7 @@ import { isSpeechSupported, hasFinnishVoice } from './speech.js';
 import { store } from './store.js';
 import { buildReviewQueue, summarize, streakDays, localDate } from './srs.js';
 import { pwa, isIos } from './pwa.js';
+import { courseQueue, courseCardHtml } from './courses.js';
 
 // ---------- Danh sách từ tải dần (để chạy mượt với hàng chục nghìn từ) ----------
 export const PAGE = 100;
@@ -52,7 +53,7 @@ export function homeView({ data }) {
       </a>`
   ).join('');
 
-  const q = buildReviewQueue(data.words, store.progress, Date.now(), { newLimit: store.getSetting('newPerSession', 10) });
+  const q = courseQueue(data.words, store.progress) || buildReviewQueue(data.words, store.progress, Date.now(), { newLimit: store.getSetting('newPerSession', 10) });
   const favCount = data.words.filter((w) => store.isFavorite(w.id)).length;
   const reviewText = q.all.length
     ? `<strong>${q.due.length}</strong> từ đến hạn · <strong>${q.fresh.length}</strong> từ mới`
@@ -74,9 +75,11 @@ export function homeView({ data }) {
       </section>
 
       <p class="center"><a class="btn btn-ghost" href="#/placement">🎯 Kiểm tra trình độ (3 phút)</a></p>
+      ${courseCardHtml(data.words)}
       <div class="grid quick">
         <a class="card" href="#/study">🃏 Học &amp; luyện tập</a>
         <a class="card" href="#/favorites">⭐ Yêu thích (${favCount})</a>
+        <a class="card" href="#/courses">📘 Khoá học</a>
         <a class="card" href="#/stats">📊 Tiến độ</a>
       </div>
 

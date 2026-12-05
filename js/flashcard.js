@@ -1,6 +1,7 @@
 // Module flashcard hai chiều Phần Lan – Việt.
 // Logic thuần (buildDeck, shuffle) tách riêng khỏi phần vẽ để dễ kiểm thử.
 
+import { courseQueue } from './courses.js';
 import { LEVELS, LEVEL_INFO, wordsByLevel, wordsByTopic, countBy } from './data.js';
 import { esc, emptyState, favButton } from './ui.js';
 import { isSpeechSupported } from './speech.js';
@@ -182,7 +183,7 @@ export function studyView({ data, topicsById }, { scope, dir }) {
 /** Ôn tập ngắt quãng: từ đến hạn trước, sau đó từ mới. */
 export function reviewView({ data }, { dir = 'fi-vi' } = {}) {
   if (!DIRS[dir]) return notFoundView();
-  const q = buildReviewQueue(data.words, store.progress, Date.now(), { newLimit: store.getSetting('newPerSession', 10) });
+  const q = courseQueue(data.words, store.progress) || buildReviewQueue(data.words, store.progress, Date.now(), { newLimit: store.getSetting('newPerSession', 10) });
   if (!q.all.length) {
     return {
       title: 'Ôn tập',
