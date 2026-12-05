@@ -21,7 +21,7 @@
   {
    "id": "cd-012",
    "fi": "leppä",
-   "vi": "tống quán sủi",
+   "vi": "cây tống quán sủi (alder, mọc gần nước)",
    "pos": "danh từ",
    "level": "B2",
    "topic": "plants"
@@ -29,7 +29,7 @@
   {
    "id": "cd-013",
    "fi": "haapa",
-   "vi": "dương run",
+   "vi": "cây dương run (cây dương lá rung, aspen, lá rung trong gió)",
    "pos": "danh từ",
    "level": "B2",
    "topic": "plants"
@@ -37,7 +37,7 @@
   {
    "id": "cd-015",
    "fi": "vaahtera",
-   "vi": "phong",
+   "vi": "cây phong (maple, cây lá có hình bàn tay)",
    "pos": "danh từ",
    "level": "B2",
    "topic": "plants"
@@ -45,7 +45,7 @@
   {
    "id": "cd-017",
    "fi": "kataja",
-   "vi": "bách xù",
+   "vi": "cây bách xù (juniper, bụi cây có quả xanh dùng làm gia vị)",
    "pos": "danh từ",
    "level": "B2",
    "topic": "plants"
@@ -85,7 +85,7 @@
   {
    "id": "cd-024",
    "fi": "terälehti",
-   "vi": "cánh hoa",
+   "vi": "cánh hoa (petal)",
    "pos": "danh từ",
    "level": "B2",
    "topic": "plants"
@@ -117,7 +117,7 @@
   {
    "id": "cd-032",
    "fi": "variksenmarja",
-   "vi": "dâu quạ",
+   "vi": "quả dâu quạ (crowberry, quả đen nhỏ ở vùng lạnh)",
    "pos": "danh từ",
    "level": "C1",
    "topic": "plants"
@@ -133,7 +133,7 @@
   {
    "id": "cd-034",
    "fi": "kanttarelli",
-   "vi": "nấm kèn",
+   "vi": "nấm kèn vàng (chanterelle, nấm vàng ăn được)",
    "pos": "danh từ",
    "level": "B2",
    "topic": "plants"
@@ -141,7 +141,7 @@
   {
    "id": "cd-035",
    "fi": "herkkutatti",
-   "vi": "nấm porcini",
+   "vi": "nấm porcini (nấm tròn đầu nâu, rất ngon)",
    "pos": "danh từ",
    "level": "C1",
    "topic": "plants"
@@ -149,7 +149,7 @@
   {
    "id": "cd-039",
    "fi": "horsma",
-   "vi": "liễu thảo",
+   "vi": "cây liễu thảo (fireweed, hoa tím hồng mọc ở bãi đất)",
    "pos": "danh từ",
    "level": "C1",
    "topic": "plants"
@@ -157,7 +157,7 @@
   {
    "id": "cd-040",
    "fi": "nokkonen",
-   "vi": "cây tầm ma",
+   "vi": "cây tầm ma (cây gai ngứa, nettle)",
    "pos": "danh từ",
    "level": "B2",
    "topic": "plants"
@@ -1133,7 +1133,7 @@
   {
    "id": "cd-212",
    "fi": "rahka",
-   "vi": "sữa chua đặc kiểu Phần Lan",
+   "vi": "sữa chua đặc kiểu Phần Lan (quark, giống phô mai tươi)",
    "pos": "danh từ",
    "level": "B2",
    "topic": "cooking"
@@ -1141,7 +1141,7 @@
   {
    "id": "cd-213",
    "fi": "viili",
-   "vi": "sữa chua lên men",
+   "vi": "sữa chua lên men kiểu Phần Lan (sền sệt)",
    "pos": "danh từ",
    "level": "B2",
    "topic": "cooking"
@@ -1149,7 +1149,7 @@
   {
    "id": "cd-217",
    "fi": "siika",
-   "vi": "cá trắng",
+   "vi": "cá trắng (whitefish, cá nước ngọt)",
    "pos": "danh từ",
    "level": "B2",
    "topic": "cooking"
@@ -1157,7 +1157,7 @@
   {
    "id": "cd-218",
    "fi": "kuha",
-   "vi": "cá rô pike",
+   "vi": "cá rô-pike (zander, cá nước ngọt thịt trắng)",
    "pos": "danh từ",
    "level": "B2",
    "topic": "cooking"
@@ -1165,7 +1165,7 @@
   {
    "id": "cd-221",
    "fi": "rapu",
-   "vi": "tôm càng",
+   "vi": "tôm càng nước ngọt (crayfish)",
    "pos": "danh từ",
    "level": "B2",
    "topic": "cooking"
@@ -1205,7 +1205,7 @@
   {
    "id": "cd-233",
    "fi": "lanttu",
-   "vi": "củ cải vàng",
+   "vi": "củ cải vàng (swede/rutabaga, củ to màu vàng)",
    "pos": "danh từ",
    "level": "B1",
    "topic": "cooking"
@@ -1301,7 +1301,7 @@
   {
    "id": "cd-252",
    "fi": "mämmi",
-   "vi": "món mämmi (lễ Phục sinh)",
+   "vi": "món mämmi (món tráng miệng từ mạch đen, ăn dịp Phục sinh)",
    "pos": "danh từ",
    "level": "C1",
    "topic": "cooking"
@@ -1309,7 +1309,7 @@
   {
    "id": "cd-253",
    "fi": "leipäjuusto",
-   "vi": "phô mai nướng Phần Lan",
+   "vi": "phô mai nướng Phần Lan (phô mai ăn kèm mứt dâu mây)",
    "pos": "danh từ",
    "level": "C1",
    "topic": "cooking"

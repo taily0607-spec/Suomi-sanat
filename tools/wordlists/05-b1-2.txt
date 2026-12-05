@@ -26,8 +26,8 @@ voileipä|bánh mì kẹp|n|A1
 poronliha|thịt tuần lộc|n|B1
 lohikeitto|súp cá hồi|n|A2
 mustikka|quả việt quất|n|A1
-puolukka|quả nam việt quất đỏ (lingonberry)|n|A2
-lakka|quả dâu mây (cloudberry)|n|B1
+puolukka|quả nam việt quất đỏ (lingonberry, quả đỏ nhỏ chua)|n|A2
+lakka|quả dâu mây (cloudberry, quả vàng cam của vùng lạnh)|n|B1
 sieni|cây nấm|n|A1
 kantarelli|nấm chanterelle|n|B1
 revontulet|cực quang|n|A2

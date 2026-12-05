@@ -965,7 +965,7 @@
   {
    "id": "c2a-122",
    "fi": "mänty",
-   "vi": "cây thông",
+   "vi": "cây thông (cây lá kim, pine)",
    "pos": "danh từ",
    "level": "A2",
    "topic": "geography"
@@ -973,7 +973,7 @@
   {
    "id": "c2a-123",
    "fi": "koivu",
-   "vi": "cây bạch dương",
+   "vi": "cây bạch dương (birch, thân trắng)",
    "pos": "danh từ",
    "level": "A2",
    "topic": "geography"
@@ -981,7 +981,7 @@
   {
    "id": "c2a-124",
    "fi": "tammi",
-   "vi": "cây sồi",
+   "vi": "cây sồi (oak)",
    "pos": "danh từ",
    "level": "B1",
    "topic": "geography"
@@ -997,7 +997,7 @@
   {
    "id": "c2a-126",
    "fi": "pihlaja",
-   "vi": "cây thanh lương trà",
+   "vi": "cây thanh lương trà (cây ghi lá đỏ, rowan, quả đỏ mọng)",
    "pos": "danh từ",
    "level": "B2",
    "topic": "geography"
@@ -1021,7 +1021,7 @@
   {
    "id": "c2a-129",
    "fi": "voikukka",
-   "vi": "hoa bồ công anh",
+   "vi": "hoa bồ công anh (hoa vàng, hạt bay theo gió)",
    "pos": "danh từ",
    "level": "B1",
    "topic": "geography"
@@ -1037,7 +1037,7 @@
   {
    "id": "c2a-131",
    "fi": "saniainen",
-   "vi": "cây dương xỉ",
+   "vi": "cây dương xỉ (fern)",
    "pos": "danh từ",
    "level": "B2",
    "topic": "geography"
@@ -1093,7 +1093,7 @@
   {
    "id": "c2a-138",
    "fi": "ahven",
-   "vi": "cá rô",
+   "vi": "cá rô (perch, cá nước ngọt có sọc)",
    "pos": "danh từ",
    "level": "B1",
    "topic": "geography"
@@ -1101,7 +1101,7 @@
   {
    "id": "c2a-139",
    "fi": "hauki",
-   "vi": "cá chó",
+   "vi": "cá chó (pike, cá nước ngọt ăn thịt, miệng dài)",
    "pos": "danh từ",
    "level": "B1",
    "topic": "geography"
@@ -1117,7 +1117,7 @@
   {
    "id": "c2a-141",
    "fi": "silakka",
-   "vi": "cá trích Baltic",
+   "vi": "cá trích Baltic (cá nhỏ biển, hay ăn muối hoặc chiên)",
    "pos": "danh từ",
    "level": "B1",
    "topic": "geography"

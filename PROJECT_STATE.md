@@ -1,6 +1,6 @@
 # PROJECT_STATE.md — Ứng dụng học từ vựng Phần Lan – Việt
 
-Cập nhật: 2026-12-04 · Phiên bản **0.24.0** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
+Cập nhật: 2026-12-04 · Phiên bản **0.24.1** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
 
 ## Công nghệ
 HTML + CSS + JavaScript thuần (ES modules), không thư viện, không bước build. Hash-router (chạy được trên GitHub Pages). IndexedDB cho tiến độ. Service worker + manifest cho PWA/offline. Chi phí 0 EUR.

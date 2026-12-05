@@ -128,27 +128,27 @@ niitty|đồng cỏ|n|B2
 pelto|cánh đồng|n|A2
 havumetsä|rừng lá kim|n|B1
 lehtimetsä|rừng lá rộng|n|B1
-kuusi|cây vân sam|n|A2
-mänty|cây thông|n|A2
-koivu|cây bạch dương|n|A2
-tammi|cây sồi|n|B1
+kuusi|cây vân sam (cây thông Noel, spruce)|n|A2
+mänty|cây thông (cây lá kim, pine)|n|A2
+koivu|cây bạch dương (birch, thân trắng)|n|A2
+tammi|cây sồi (oak)|n|B1
 paju|cây liễu|n|B2
-pihlaja|cây thanh lương trà|n|B2
+pihlaja|cây thanh lương trà (cây ghi lá đỏ, rowan, quả đỏ mọng)|n|B2
 ruusu|hoa hồng|n|A2
 tulppaani|hoa tulip|n|A2
-voikukka|hoa bồ công anh|n|B1
+voikukka|hoa bồ công anh (hoa vàng, hạt bay theo gió)|n|B1
 sammal|rêu|n|B1
-saniainen|cây dương xỉ|n|B2
+saniainen|cây dương xỉ (fern)|n|B2
 hyönteinen|côn trùng|n|B1
 hämähäkki|con nhện|n|B1
 muurahainen|con kiến|n|B1
 sudenkorento|con chuồn chuồn|n|B2
 käärme|con rắn|n|A2
 sammakko|con ếch|n|A2
-ahven|cá rô|n|B1
-hauki|cá chó|n|B1
+ahven|cá rô (perch, cá nước ngọt có sọc)|n|B1
+hauki|cá chó (pike, cá nước ngọt ăn thịt, miệng dài)|n|B1
 lohi|cá hồi|n|A2
-silakka|cá trích Baltic|n|B1
+silakka|cá trích Baltic (cá nhỏ biển, hay ăn muối hoặc chiên)|n|B1
 kotka|chim đại bàng|n|B1
 pöllö|con cú|n|A2
 joutsen|chim thiên nga|n|A2

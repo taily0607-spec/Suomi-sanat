@@ -17,7 +17,7 @@ kaksi|hai|m|A1
 kolme|ba|m|A1
 neljä|bốn|m|A1
 viisi|năm (số 5)|m|A1
-kuusi|sáu (số 6); cây vân sam|m|A1
+kuusi|sáu (số 6); cây vân sam (spruce)|m|A1
 seitsemän|bảy|m|A1
 kahdeksan|tám|m|A1
 yhdeksän|chín|m|A1

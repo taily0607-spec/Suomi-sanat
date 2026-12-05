@@ -10,25 +10,25 @@ puu|cây gỗ|n|A1
 pensas|bụi cây|n|B1
 heinä|cỏ khô|n|A2
 ruoho|cỏ|n|B1
-sammal|rêu|n|B1
+sammal|rêu (moss)|n|B1
 sieni|nấm|n|B1
 saniainen|dương xỉ|n|B2
 mänty|thông|n|B1
 kuusi|vân sam|n|B1
 koivu|bạch dương|n|B1
-leppä|tống quán sủi|n|B2
-haapa|dương run|n|B2
+leppä|cây tống quán sủi (alder, mọc gần nước)|n|B2
+haapa|cây dương run (cây dương lá rung, aspen, lá rung trong gió)|n|B2
 tammi|sồi|n|B2
-vaahtera|phong|n|B2
+vaahtera|cây phong (maple, cây lá có hình bàn tay)|n|B2
 pihlaja|thanh lương trà|n|B2
-kataja|bách xù|n|B2
+kataja|cây bách xù (juniper, bụi cây có quả xanh dùng làm gia vị)|n|B2
 lehti|lá|n|A2
 oksa|cành|n|B1
 runko|thân cây|n|B1
 juuri|rễ|n|B1
 siemen|hạt giống|n|B1
 kukka|hoa|n|A1
-terälehti|cánh hoa|n|B2
+terälehti|cánh hoa (petal)|n|B2
 kukinto|cụm hoa|n|C1
 hedelmä|quả|n|A2
 marja|quả mọng|n|A2
@@ -36,15 +36,15 @@ mustikka|việt quất|n|A2
 puolukka|quả nam việt|n|B1
 lakka|dâu mây|n|B1
 vadelma|mâm xôi|n|B1
-variksenmarja|dâu quạ|n|C1
+variksenmarja|quả dâu quạ (crowberry, quả đen nhỏ ở vùng lạnh)|n|C1
 sienestys|đi hái nấm|n|B2
-kanttarelli|nấm kèn|n|B2
-herkkutatti|nấm porcini|n|C1
+kanttarelli|nấm kèn vàng (chanterelle, nấm vàng ăn được)|n|B2
+herkkutatti|nấm porcini (nấm tròn đầu nâu, rất ngon)|n|C1
 ruusu|hoa hồng|n|A2
 tulppaani|hoa tulip|n|B1
 voikukka|bồ công anh|n|B1
-horsma|liễu thảo|n|C1
-nokkonen|cây tầm ma|n|B2
+horsma|cây liễu thảo (fireweed, hoa tím hồng mọc ở bãi đất)|n|C1
+nokkonen|cây tầm ma (cây gai ngứa, nettle)|n|B2
 puutarha|vườn|n|A2
 puutarhuri|người làm vườn|n|B1
 kasvihuone|nhà kính|n|B1
@@ -218,16 +218,16 @@ voi|bơ|n|A1
 kerma|kem tươi|n|A2
 smetana|kem chua|n|B1
 juusto|phô mai|n|A1
-rahka|sữa chua đặc kiểu Phần Lan|n|B2
-viili|sữa chua lên men|n|B2
+rahka|sữa chua đặc kiểu Phần Lan (quark, giống phô mai tươi)|n|B2
+viili|sữa chua lên men kiểu Phần Lan (sền sệt)|n|B2
 kala|cá|n|A1
 lohi|cá hồi|n|A2
 silakka|cá trích Baltic|n|B1
-siika|cá trắng|n|B2
-kuha|cá rô pike|n|B2
+siika|cá trắng (whitefish, cá nước ngọt)|n|B2
+kuha|cá rô-pike (zander, cá nước ngọt thịt trắng)|n|B2
 ahven|cá rô|n|B2
 hauki|cá chó|n|B2
-rapu|tôm càng|n|B2
+rapu|tôm càng nước ngọt (crayfish)|n|B2
 katkarapu|tôm|n|B1
 liha|thịt|n|A1
 possu|thịt heo|n|B1
@@ -239,7 +239,7 @@ makkara|xúc xích|n|A2
 kinkku|giăm bông|n|A2
 peruna|khoai tây|n|A1
 porkkana|cà rốt|n|A2
-lanttu|củ cải vàng|n|B1
+lanttu|củ cải vàng (swede/rutabaga, củ to màu vàng)|n|B1
 kaali|bắp cải|n|B1
 kukkakaali|súp lơ|n|B1
 parsakaali|bông cải xanh|n|B1
@@ -258,8 +258,8 @@ puuro|cháo|n|A2
 ruisleipä|bánh mì lúa mạch đen|n|B1
 pulla|bánh bao ngọt|n|B1
 karjalanpiirakka|bánh Karelia|n|B2
-mämmi|món mämmi (lễ Phục sinh)|n|C1
-leipäjuusto|phô mai nướng Phần Lan|n|C1
+mämmi|món mämmi (món tráng miệng từ mạch đen, ăn dịp Phục sinh)|n|C1
+leipäjuusto|phô mai nướng Phần Lan (phô mai ăn kèm mứt dâu mây)|n|C1
 lihapulla|thịt viên|n|B1
 kalakeitto|súp cá|n|B2
 hernekeitto|súp đậu Hà Lan|n|B2
