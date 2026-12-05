@@ -11,9 +11,9 @@ import { parseVocabFile, wordsToCsv, wordsToPackJson } from './io.js';
 import { initPwa, promptInstall } from './pwa.js';
 import { localDate } from './srs.js';
 import {
-  studyChooserView, studyView, reviewView, studyAreaHtml, studyAction, studyKeyToAction,
+  studyChooserView, studyView, reviewView, studyAreaHtml, studyAction, studyKeyToAction, _session as _studySession,
 } from './flashcard.js';
-import { placementView, placementAction, placementAreaHtml } from './placement.js';
+import { placementView, placementAction, placementAreaHtml, _placementSession } from './placement.js';
 import { practiceView, practiceAreaHtml, practiceAction, practiceKeyToAction, _practiceSession } from './practice.js';
 import {
   homeView, levelsView, levelView, topicsView, topicView, favoritesView, statsView, settingsView, notFoundView, moreWords,
@@ -153,8 +153,14 @@ async function start() {
 
   router = createRouter(
     routes,
-    (route, params) => render(route.view(ctx, params), route.nav),
-    () => render(notFoundView(), '')
+    (route, params) => {
+      render(route.view(ctx, params), route.nav);
+      autoHook();
+    },
+    () => {
+      render(notFoundView(), '');
+      autoHook();
+    }
   );
 
   const refreshStudy = () => {
@@ -162,6 +168,7 @@ async function start() {
     if (!area) return;
     area.innerHTML = studyAreaHtml();
     (area.querySelector('.flashcard') || area.querySelector('.btn'))?.focus({ preventScroll: true });
+    autoHook();
   };
   const refreshPractice = () => {
     const area = document.getElementById('practice-area');
@@ -170,7 +177,53 @@ async function start() {
     const s = _practiceSession();
     const target = s.state === 'answered' ? area.querySelector('#next-btn') : area.querySelector('#typing-input');
     target?.focus({ preventScroll: true });
+    autoHook();
   };
+  const refreshPlacement = () => {
+    const a = document.getElementById('placement-area');
+    if (!a) return;
+    a.innerHTML = placementAreaHtml();
+    (a.querySelector('#pl-next') || a.querySelector('.btn'))?.focus({ preventScroll: true });
+    autoHook();
+  };
+
+  // Tự đọc từ Phần Lan khi xuất hiện và tự chuyển câu sau khi báo đúng/sai (có thể tắt trong Cài đặt).
+  let autoTimer = null;
+  const autoSpeakOn = () => store.getSetting('autoSpeak', 1) === 1;
+  const autoNextOn = () => store.getSetting('autoNext', 1) === 1;
+  function autoHook() {
+    clearTimeout(autoTimer);
+    if (root.querySelector('#practice-area')) {
+      const s = _practiceSession();
+      if (!s || s.state === 'done') return;
+      const item = s.items[s.i];
+      if (s.state === 'asking') {
+        if (autoSpeakOn() && item.dir === 'fi-vi') speak(item.word.fi);
+      } else {
+        if (autoSpeakOn() && item.dir === 'vi-fi') speak(item.word.fi);
+        if (autoNextOn()) {
+          autoTimer = setTimeout(() => {
+            if (practiceAction('next')) refreshPractice();
+          }, s.last.correct ? 1500 : 3500);
+        }
+      }
+    } else if (root.querySelector('#placement-area')) {
+      const s = _placementSession();
+      if (!s || s.done) return;
+      if (s.state === 'asking') {
+        if (autoSpeakOn()) speak(s.items[s.i].word.fi);
+      } else if (autoNextOn()) {
+        autoTimer = setTimeout(() => {
+          if (placementAction('pl-next')) refreshPlacement();
+        }, s.last.correct ? 1200 : 3000);
+      }
+    } else if (root.querySelector('#study-area')) {
+      const s = _studySession();
+      if (!s || s.done || !autoSpeakOn()) return;
+      const frontFi = s.dirs[s.i] === 'fi-vi';
+      if (s.flipped !== frontFi) speak(s.deck[s.i].fi);
+    }
+  }
 
   root.addEventListener('click', async (e) => {
     const btn = e.target.closest('[data-action]');
@@ -250,11 +303,7 @@ async function start() {
       }
       default:
         if (root.querySelector('#placement-area')) {
-          if (placementAction(action, btn.dataset.payload)) {
-            const a = document.getElementById('placement-area');
-            a.innerHTML = placementAreaHtml();
-            (a.querySelector('#pl-next') || a.querySelector('.btn'))?.focus({ preventScroll: true });
-          }
+          if (placementAction(action, btn.dataset.payload)) refreshPlacement();
         } else if (root.querySelector('#practice-area')) {
           if (practiceAction(action, btn.dataset.payload)) refreshPractice();
         } else if (studyAction(action)) refreshStudy();

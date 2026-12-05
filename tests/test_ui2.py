@@ -77,6 +77,8 @@ with sync_playwright() as p:
     check("Phím ← về thẻ 1", "Thẻ 1 / 5" in page.locator("#study-area").inner_text())
 
     # --- Phát âm trong flashcard
+    check("Tự đọc từ Phần Lan khi thẻ hiện ra", page.evaluate("window.__spoken.length") >= 1)
+    page.evaluate("window.__spoken = []")
     page.click("button[data-action=speak]")
     spoken = page.evaluate("window.__spoken")
     check("Phát âm đúng từ, fi-FI, dùng giọng Phần Lan",
