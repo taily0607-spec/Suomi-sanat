@@ -20,6 +20,8 @@ with sync_playwright() as p:
     page.on("pageerror", lambda e: errors.append(str(e)))
     page.goto(BASE); page.wait_for_selector(".today")
     check("Trang chủ có liên kết Ngữ pháp", page.locator("a[href='#/grammar']").count() >= 1)
+    page.goto(BASE + "#/study"); page.wait_for_selector(".today")
+    check("Trang Học có liên kết Ngữ pháp", page.locator("a[href='#/grammar']").count() == 1)
     page.goto(BASE + "#/grammar"); page.wait_for_selector(".row-card")
     check("Danh sách đủ 7 cấp A0–C2", page.locator(".row-card").count() == 7)
     check("Không cuộn ngang 390px (danh sách)", page.evaluate("document.documentElement.scrollWidth <= 390"))

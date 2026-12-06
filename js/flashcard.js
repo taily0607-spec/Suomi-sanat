@@ -73,6 +73,7 @@ export function studyChooserView({ data }) {
   return {
     title: 'Học',
     html: `<h1>Học &amp; luyện tập</h1>
+      <p><a class="btn btn-ghost" href="#/grammar">📖 Học ngữ pháp A0–C2</a></p>
       <section class="today card">
         <strong>🔁 Ôn tập ngắt quãng</strong>
         <p class="muted">${q.all.length ? `${q.due.length} từ đến hạn · ${q.fresh.length} từ mới` : 'Hôm nay không còn từ cần ôn 🎉'}</p>
