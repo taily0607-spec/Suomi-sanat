@@ -1,0 +1,638 @@
+{
+ "pack": "bo-sung-1",
+ "description": "Lô bổ sung số 1: đời sống, sức khỏe, công việc, dịch vụ, thi YKI (cụm từ nói và viết). Do AI soạn, cần rà soát.",
+ "words": [
+  {
+   "id": "bs-002",
+   "fi": "pyykinpesukone",
+   "vi": "máy giặt",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "daily"
+  },
+  {
+   "id": "bs-003",
+   "fi": "tiskikone",
+   "vi": "máy rửa bát",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "daily"
+  },
+  {
+   "id": "bs-007",
+   "fi": "viedä roskat",
+   "vi": "đổ rác",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "daily"
+  },
+  {
+   "id": "bs-008",
+   "fi": "herätyskello",
+   "vi": "đồng hồ báo thức",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "daily"
+  },
+  {
+   "id": "bs-010",
+   "fi": "pestä hampaat",
+   "vi": "đánh răng",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "daily"
+  },
+  {
+   "id": "bs-014",
+   "fi": "nukahtaa",
+   "vi": "ngủ thiếp đi",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "daily"
+  },
+  {
+   "id": "bs-015",
+   "fi": "vuode",
+   "vi": "giường",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "daily"
+  },
+  {
+   "id": "bs-016",
+   "fi": "unohtaa avain",
+   "vi": "quên chìa khóa",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "daily"
+  },
+  {
+   "id": "bs-025",
+   "fi": "parveke",
+   "vi": "ban công",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "bs-026",
+   "fi": "kellari",
+   "vi": "tầng hầm",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "bs-028",
+   "fi": "vesimittari",
+   "vi": "đồng hồ nước",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "home"
+  },
+  {
+   "id": "bs-033",
+   "fi": "aamupala",
+   "vi": "bữa sáng",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "food"
+  },
+  {
+   "id": "bs-037",
+   "fi": "kastike",
+   "vi": "nước sốt",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "food"
+  },
+  {
+   "id": "bs-039",
+   "fi": "liemi",
+   "vi": "nước dùng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "food"
+  },
+  {
+   "id": "bs-044",
+   "fi": "maistua",
+   "vi": "có vị, ngon miệng",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "food"
+  },
+  {
+   "id": "bs-045",
+   "fi": "kasvisruoka",
+   "vi": "đồ ăn chay",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "bs-046",
+   "fi": "herkku",
+   "vi": "món ngon",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "food"
+  },
+  {
+   "id": "bs-048",
+   "fi": "jano",
+   "vi": "cơn khát",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "bs-063",
+   "fi": "sairasloma",
+   "vi": "nghỉ ốm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "bs-066",
+   "fi": "työhakemus",
+   "vi": "đơn xin việc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "bs-071",
+   "fi": "vuosiloma",
+   "vi": "kỳ nghỉ phép năm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "bs-081",
+   "fi": "irtisanoutua",
+   "vi": "xin thôi việc",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "bs-082",
+   "fi": "hakea työtä",
+   "vi": "xin việc",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "bs-084",
+   "fi": "postinumero",
+   "vi": "mã bưu chính",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "bs-087",
+   "fi": "täyttää lomake",
+   "vi": "điền mẫu đơn",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "bs-094",
+   "fi": "pankkitili",
+   "vi": "tài khoản ngân hàng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "bs-095",
+   "fi": "tilisiirto",
+   "vi": "chuyển khoản",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "bs-103",
+   "fi": "kuukausilippu",
+   "vi": "vé tháng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "transport"
+  },
+  {
+   "id": "bs-107",
+   "fi": "myöhästyä",
+   "vi": "trễ",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "transport"
+  },
+  {
+   "id": "bs-108",
+   "fi": "liikennevalot",
+   "vi": "đèn giao thông",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "transport"
+  },
+  {
+   "id": "bs-111",
+   "fi": "polkupyörä",
+   "vi": "xe đạp",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "transport"
+  },
+  {
+   "id": "bs-113",
+   "fi": "ruuhka",
+   "vi": "tắc đường, giờ cao điểm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "transport"
+  },
+  {
+   "id": "bs-116",
+   "fi": "oppitunti",
+   "vi": "tiết học",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "bs-117",
+   "fi": "kotitehtävä",
+   "vi": "bài tập về nhà",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "bs-124",
+   "fi": "läsnäolo",
+   "vi": "sự có mặt",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "education"
+  },
+  {
+   "id": "bs-128",
+   "fi": "kuullun ymmärtäminen",
+   "vi": "nghe hiểu",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "bs-129",
+   "fi": "luetun ymmärtäminen",
+   "vi": "đọc hiểu",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "bs-130",
+   "fi": "kirjoittaminen",
+   "vi": "viết (kỹ năng)",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "bs-131",
+   "fi": "puhuminen",
+   "vi": "nói (kỹ năng)",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "bs-135",
+   "fi": "pelästyä",
+   "vi": "giật mình sợ",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "emotions"
+  },
+  {
+   "id": "bs-136",
+   "fi": "huolestunut",
+   "vi": "lo lắng",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "emotions"
+  },
+  {
+   "id": "bs-137",
+   "fi": "helpottunut",
+   "vi": "nhẹ nhõm",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "emotions"
+  },
+  {
+   "id": "bs-138",
+   "fi": "pettynyt",
+   "vi": "thất vọng",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "emotions"
+  },
+  {
+   "id": "bs-141",
+   "fi": "stressaantunut",
+   "vi": "bị căng thẳng",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "emotions"
+  },
+  {
+   "id": "bs-146",
+   "fi": "räntäsade",
+   "vi": "mưa tuyết",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "nature"
+  },
+  {
+   "id": "bs-147",
+   "fi": "tuulinen",
+   "vi": "có gió",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "nature"
+  },
+  {
+   "id": "bs-149",
+   "fi": "aurinkoinen",
+   "vi": "nhiều nắng",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "nature"
+  },
+  {
+   "id": "bs-158",
+   "fi": "arkipäivä",
+   "vi": "ngày thường",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "time"
+  },
+  {
+   "id": "bs-159",
+   "fi": "tänä aamuna",
+   "vi": "sáng nay",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "time"
+  },
+  {
+   "id": "bs-161",
+   "fi": "viime kuussa",
+   "vi": "tháng trước",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "time"
+  },
+  {
+   "id": "bs-162",
+   "fi": "muutaman päivän kuluttua",
+   "vi": "vài ngày nữa",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "time"
+  },
+  {
+   "id": "bs-166",
+   "fi": "vihdoin",
+   "vi": "cuối cùng thì",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "time"
+  },
+  {
+   "id": "bs-167",
+   "fi": "jo",
+   "vi": "đã (rồi)",
+   "pos": "trạng từ",
+   "level": "A1",
+   "topic": "time"
+  },
+  {
+   "id": "bs-170",
+   "fi": "vastata puhelimeen",
+   "vi": "nghe máy",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "communication"
+  },
+  {
+   "id": "bs-171",
+   "fi": "jättää viesti",
+   "vi": "để lại lời nhắn",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "communication"
+  },
+  {
+   "id": "bs-183",
+   "fi": "kutsut",
+   "vi": "bữa tiệc mời khách",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "bs-186",
+   "fi": "onnitella",
+   "vi": "chúc mừng",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "relationships"
+  },
+  {
+   "id": "bs-190",
+   "fi": "sopia riita",
+   "vi": "làm hòa",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "relationships"
+  },
+  {
+   "id": "bs-202",
+   "fi": "hiljainen",
+   "vi": "yên lặng",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "bs-203",
+   "fi": "meluisa",
+   "vi": "ồn ào",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "bs-206",
+   "fi": "terveellinen",
+   "vi": "tốt cho sức khỏe",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "bs-219",
+   "fi": "kadottaa",
+   "vi": "làm mất",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "bs-224",
+   "fi": "keskustella",
+   "vi": "thảo luận",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "bs-230",
+   "fi": "Minun mielestäni",
+   "vi": "theo ý kiến của tôi",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "yki"
+  },
+  {
+   "id": "bs-231",
+   "fi": "Olen sitä mieltä, että",
+   "vi": "tôi cho rằng",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "yki"
+  },
+  {
+   "id": "bs-232",
+   "fi": "Olen samaa mieltä",
+   "vi": "tôi đồng ý",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "yki"
+  },
+  {
+   "id": "bs-233",
+   "fi": "Olen eri mieltä",
+   "vi": "tôi không đồng ý",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "yki"
+  },
+  {
+   "id": "bs-243",
+   "fi": "Yhteenvetona",
+   "vi": "tóm lại",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "yki"
+  },
+  {
+   "id": "bs-244",
+   "fi": "Kerron teille",
+   "vi": "tôi sẽ kể cho các bạn",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "yki"
+  },
+  {
+   "id": "bs-245",
+   "fi": "Haluaisin kysyä",
+   "vi": "tôi muốn hỏi",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "yki"
+  },
+  {
+   "id": "bs-246",
+   "fi": "Voisitko toistaa",
+   "vi": "bạn có thể nhắc lại không",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "yki"
+  },
+  {
+   "id": "bs-247",
+   "fi": "En ymmärtänyt kysymystä",
+   "vi": "tôi không hiểu câu hỏi",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "yki"
+  },
+  {
+   "id": "bs-248",
+   "fi": "Voisitko puhua hitaammin",
+   "vi": "bạn có thể nói chậm hơn không",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "yki"
+  },
+  {
+   "id": "bs-249",
+   "fi": "Hyvä vastaanottaja",
+   "vi": "kính gửi người nhận",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "yki"
+  },
+  {
+   "id": "bs-250",
+   "fi": "Arvoisa asiakas",
+   "vi": "kính gửi quý khách",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "yki"
+  },
+  {
+   "id": "bs-251",
+   "fi": "Ystävällisin terveisin",
+   "vi": "trân trọng (cuối thư)",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "yki"
+  },
+  {
+   "id": "bs-252",
+   "fi": "Kiitos jo etukäteen",
+   "vi": "xin cảm ơn trước",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "yki"
+  },
+  {
+   "id": "bs-253",
+   "fi": "Pahoittelen häiriötä",
+   "vi": "xin lỗi vì làm phiền",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "yki"
+  },
+  {
+   "id": "bs-254",
+   "fi": "Otan mielelläni yhteyttä",
+   "vi": "tôi rất sẵn lòng liên hệ",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "yki"
+  }
+ ]
+}

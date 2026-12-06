@@ -37,7 +37,7 @@ export function wordItem(w, topicsById) {
   return `
     <li class="word" data-id="${esc(w.id)}">
       <div class="word-main">
-        <span class="word-fi" lang="fi">${esc(w.fi)}
+        <span class="word-fi" lang="fi">${w.emoji ? `<span class="word-emoji" aria-hidden="true">${esc(w.emoji)}</span> ` : ''}${esc(w.fi)}
           ${isSpeechSupported() ? `<button type="button" class="icon-btn" data-action="speak" data-text="${esc(w.fi)}" aria-label="Nghe phát âm ${esc(w.fi)}">🔊</button>` : ''}
         </span>
         <span class="word-vi">${esc(w.vi)}</span>

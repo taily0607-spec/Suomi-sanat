@@ -1,0 +1,274 @@
+@pack bo-sung-1
+@prefix bs
+@desc Lô bổ sung số 1: đời sống, sức khỏe, công việc, dịch vụ, thi YKI (cụm từ nói và viết). Do AI soạn, cần rà soát.
+@topic yki|Cụm từ nói & viết (YKI)|🗣️
+#daily
+pyykki|đồ giặt, quần áo cần giặt|n|A2
+pyykinpesukone|máy giặt|n|A2
+tiskikone|máy rửa bát|n|A2
+imuroida|hút bụi|v|A2
+siivota|dọn dẹp|v|A1
+tiskata|rửa bát|v|A2
+viedä roskat|đổ rác|p|A2
+herätyskello|đồng hồ báo thức|n|A2
+suihku|vòi sen, tắm vòi sen|n|A1
+pestä hampaat|đánh răng|p|A1
+kampa|cái lược|n|A2
+pyyhe|khăn tắm|n|A2
+saippua|xà phòng|n|A2
+nukahtaa|ngủ thiếp đi|v|B1
+vuode|giường|n|A2
+unohtaa avain|quên chìa khóa|p|A2
+#home
+vuokra|tiền thuê nhà|n|A2
+vuokrasopimus|hợp đồng thuê nhà|n|B1
+vuokranantaja|chủ nhà (cho thuê)|n|B1
+vuokralainen|người thuê nhà|n|B1
+taloyhtiö|công ty quản lý chung cư|n|B1
+vastike|phí quản lý chung cư|n|B1
+kerrostalo|nhà chung cư|n|A2
+omakotitalo|nhà riêng|n|B1
+parveke|ban công|n|A2
+kellari|tầng hầm|n|A2
+sauna|phòng xông hơi|n|A1
+vesimittari|đồng hồ nước|n|B2
+lämmitys|sự sưởi ấm|n|B1
+sähkölasku|hóa đơn điện|n|A2
+muuttaa|chuyển nhà|v|A2
+remontti|sửa chữa nhà|n|B1
+#food
+aamupala|bữa sáng|n|A1
+lounas|bữa trưa|n|A1
+päivällinen|bữa tối chính|n|A2
+välipala|bữa ăn nhẹ|n|A2
+kastike|nước sốt|n|B1
+mauste|gia vị|n|B1
+liemi|nước dùng|n|B1
+paistaa|rán, nướng|v|A2
+keittää|nấu, luộc|v|A2
+leikata|cắt|v|A2
+sekoittaa|trộn|v|B1
+maistua|có vị, ngon miệng|v|B1
+kasvisruoka|đồ ăn chay|n|A2
+herkku|món ngon|n|B1
+nälkäinen|đói|a|A1
+jano|cơn khát|n|A2
+#health
+kuume|sốt|n|A2
+yskä|ho|n|A2
+nuha|sổ mũi|n|A2
+päänsärky|đau đầu|n|A2
+vatsakipu|đau bụng|n|A2
+reseptilääke|thuốc kê đơn|n|B1
+apteekki|hiệu thuốc|n|A1
+ajanvaraus|đặt lịch hẹn|n|A2
+lähete|giấy giới thiệu khám|n|B1
+terveyskeskus|trung tâm y tế|n|A2
+hammaslääkäri|nha sĩ|n|A2
+leikkaus|ca phẫu thuật|n|B1
+rokotus|tiêm chủng|n|B1
+allergia|dị ứng|n|B1
+sairasloma|nghỉ ốm|n|B1
+toipua|bình phục|v|B1
+hoitaja|y tá, người chăm sóc|n|A2
+#work
+työhakemus|đơn xin việc|n|B1
+ansioluettelo|sơ yếu lý lịch (CV)|n|B1
+työhaastattelu|buổi phỏng vấn xin việc|n|B1
+työsopimus|hợp đồng lao động|n|B1
+palkka|lương|n|A2
+vuosiloma|kỳ nghỉ phép năm|n|B1
+työaika|giờ làm việc|n|A2
+ylityö|làm thêm giờ|n|B1
+työtön|thất nghiệp, người thất nghiệp|a|B1
+työnantaja|người sử dụng lao động|n|B1
+työntekijä|người lao động|n|B1
+kokous|cuộc họp|n|B1
+esimies|cấp trên, quản lý|n|B1
+työkaveri|đồng nghiệp|n|A2
+harjoittelu|thực tập|n|B1
+irtisanoutua|xin thôi việc|v|B2
+hakea työtä|xin việc|p|B1
+#services
+osoite|địa chỉ|n|A1
+postinumero|mã bưu chính|n|A2
+paketti|bưu kiện|n|A2
+lomake|mẫu đơn|n|B1
+täyttää lomake|điền mẫu đơn|p|B1
+hakemus|đơn đề nghị|n|B1
+päätös|quyết định|n|B1
+todistus|giấy chứng nhận|n|B1
+henkilötunnus|mã số định danh cá nhân|n|B1
+oleskelulupa|giấy phép cư trú|n|B1
+verokortti|thẻ thuế|n|B1
+pankkitili|tài khoản ngân hàng|n|A2
+tilisiirto|chuyển khoản|n|B1
+vakuutus|bảo hiểm|n|B1
+kirjasto|thư viện|n|A1
+lainata|mượn|v|A2
+palauttaa|trả lại|v|A2
+valittaa|phàn nàn, kêu ca|v|B1
+reklamaatio|khiếu nại hàng hóa|n|B2
+#transport
+lippu|vé|n|A1
+kuukausilippu|vé tháng|n|A2
+aikataulu|lịch trình, thời gian biểu|n|A2
+pysäkki|bến, trạm dừng|n|A1
+vaihtaa|đổi, chuyển (tuyến)|v|A2
+myöhästyä|trễ|v|A2
+liikennevalot|đèn giao thông|n|A2
+ajokortti|bằng lái xe|n|A2
+pysäköidä|đỗ xe|v|A2
+polkupyörä|xe đạp|n|A1
+kaista|làn đường|n|B1
+ruuhka|tắc đường, giờ cao điểm|n|B1
+lentokenttä|sân bay|n|A2
+matkalaukku|va li|n|A2
+#education
+oppitunti|tiết học|n|A2
+kotitehtävä|bài tập về nhà|n|A2
+koe|bài kiểm tra|n|A2
+tentti|kỳ thi (đại học)|n|B1
+arvosana|điểm số|n|B1
+todistus|giấy chứng nhận|n|B1
+kurssi|khóa học|n|A1
+ilmoittautua|đăng ký|v|A2
+läsnäolo|sự có mặt|n|B2
+sanasto|vốn từ vựng|n|B1
+ääntäminen|phát âm|n|B1
+kielioppi|ngữ pháp|n|B1
+kuullun ymmärtäminen|nghe hiểu|p|B1
+luetun ymmärtäminen|đọc hiểu|p|B1
+kirjoittaminen|viết (kỹ năng)|n|B1
+puhuminen|nói (kỹ năng)|n|B1
+#emotions
+iloinen|vui vẻ|a|A1
+surullinen|buồn|a|A1
+vihainen|giận dữ|a|A2
+pelästyä|giật mình sợ|v|B1
+huolestunut|lo lắng|a|B1
+helpottunut|nhẹ nhõm|a|B2
+pettynyt|thất vọng|a|B1
+ylpeä|tự hào|a|B1
+yksinäinen|cô đơn|a|B1
+stressaantunut|bị căng thẳng|a|B2
+rauhallinen|bình tĩnh, yên tĩnh|a|A2
+kiitollinen|biết ơn|a|B1
+#nature
+sade|mưa|n|A1
+pakkanen|giá rét|n|A2
+räntäsade|mưa tuyết|n|B1
+tuulinen|có gió|a|A2
+pilvinen|nhiều mây|a|A2
+aurinkoinen|nhiều nắng|a|A2
+ukkonen|sấm sét|n|B1
+järvi|hồ|n|A1
+metsä|rừng|n|A1
+saaristo|quần đảo|n|B1
+revontulet|cực quang|n|B1
+sienestää|đi hái nấm|v|B1
+marjastaa|đi hái quả mọng|v|B1
+#time
+viikonloppu|cuối tuần|n|A1
+arkipäivä|ngày thường|n|A2
+tänä aamuna|sáng nay|p|A1
+ensi viikolla|tuần tới|p|A2
+viime kuussa|tháng trước|p|A2
+muutaman päivän kuluttua|vài ngày nữa|p|B1
+aikaisin|sớm|d|A2
+myöhään|muộn|d|A2
+heti|ngay lập tức|d|A2
+vihdoin|cuối cùng thì|d|B1
+jo|đã (rồi)|d|A1
+vielä|vẫn, còn|d|A1
+#communication
+soittaa|gọi điện|v|A1
+vastata puhelimeen|nghe máy|p|A2
+jättää viesti|để lại lời nhắn|p|A2
+sähköposti|thư điện tử|n|A1
+liite|tệp đính kèm|n|B1
+lähettää|gửi|v|A1
+vastaanottaa|nhận|v|B1
+ilmoitus|thông báo|n|A2
+sopia|thỏa thuận, hẹn|v|A2
+ehdottaa|đề nghị|v|B1
+kutsua|mời|v|A2
+kieltäytyä|từ chối|v|B1
+#relationships
+naapuri|hàng xóm|n|A2
+vieras|khách, xa lạ|n|A2
+kutsut|bữa tiệc mời khách|n|B1
+syntymäpäivä|sinh nhật|n|A1
+häät|đám cưới|n|A2
+onnitella|chúc mừng|v|A2
+tavata|gặp|v|A1
+tutustua|làm quen|v|A2
+riidellä|cãi nhau|v|B1
+sopia riita|làm hòa|p|B2
+luottaa|tin tưởng|v|B1
+#adjectives
+kiireinen|bận rộn|a|A2
+vapaa|rảnh, tự do|a|A2
+valmis|xong, sẵn sàng|a|A2
+tärkeä|quan trọng|a|A1
+tavallinen|bình thường|a|A2
+outo|lạ lùng|a|B1
+helppo|dễ|a|A1
+vaikea|khó|a|A1
+vaarallinen|nguy hiểm|a|B1
+turvallinen|an toàn|a|B1
+hiljainen|yên lặng|a|A2
+meluisa|ồn ào|a|B1
+likainen|bẩn|a|A2
+puhdas|sạch|a|A2
+terveellinen|tốt cho sức khỏe|a|B1
+kallis|đắt|a|A1
+halpa|rẻ|a|A1
+#verbs
+muistaa|nhớ|v|A1
+unohtaa|quên|v|A1
+päättää|quyết định|v|B1
+valita|chọn|v|A2
+kokeilla|thử|v|A2
+yrittää|cố gắng|v|A2
+onnistua|thành công|v|B1
+epäonnistua|thất bại|v|B1
+tarvita|cần|v|A2
+löytää|tìm thấy|v|A1
+kadottaa|làm mất|v|B1
+korjata|sửa|v|A2
+vaihtaa|đổi|v|A2
+selittää|giải thích|v|A2
+kertoa|kể, nói cho biết|v|A1
+keskustella|thảo luận|v|B1
+suositella|giới thiệu, khuyên dùng|v|B1
+huomata|nhận thấy|v|B1
+odottaa|chờ, mong đợi|v|A2
+toivoa|hy vọng|v|A2
+#yki
+Mielestäni|theo ý tôi|d|B1
+Minun mielestäni|theo ý kiến của tôi|p|B1
+Olen sitä mieltä, että|tôi cho rằng|p|B1
+Olen samaa mieltä|tôi đồng ý|p|B1
+Olen eri mieltä|tôi không đồng ý|p|B1
+Ensinnäkin|trước hết|d|B1
+Toiseksi|thứ hai|d|B1
+Lisäksi|ngoài ra|d|B1
+Sen lisäksi|hơn nữa|p|B2
+Toisaalta|mặt khác|d|B1
+Esimerkiksi|ví dụ|d|A2
+Kuitenkin|tuy nhiên|d|B1
+Siksi|vì thế|d|B1
+Lopuksi|cuối cùng, tóm lại|d|B1
+Yhteenvetona|tóm lại|d|B2
+Kerron teille|tôi sẽ kể cho các bạn|p|B1
+Haluaisin kysyä|tôi muốn hỏi|p|B1
+Voisitko toistaa|bạn có thể nhắc lại không|p|A2
+En ymmärtänyt kysymystä|tôi không hiểu câu hỏi|p|A2
+Voisitko puhua hitaammin|bạn có thể nói chậm hơn không|p|A2
+Hyvä vastaanottaja|kính gửi người nhận|p|B1
+Arvoisa asiakas|kính gửi quý khách|p|B1
+Ystävällisin terveisin|trân trọng (cuối thư)|p|B1
+Kiitos jo etukäteen|xin cảm ơn trước|p|B1
+Pahoittelen häiriötä|xin lỗi vì làm phiền|p|B1
+Otan mielelläni yhteyttä|tôi rất sẵn lòng liên hệ|p|B2

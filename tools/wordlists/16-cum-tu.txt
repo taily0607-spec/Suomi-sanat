@@ -1,0 +1,131 @@
+@pack cum-tu-1
+@prefix bt
+@desc Lô bổ sung số 2: cụm từ cố định, thành ngữ thông dụng, từ về xã hội Phần Lan. Do AI soạn, cần rà soát.
+@topic phrases|Cụm từ & thành ngữ|💬
+#phrases
+ottaa huomioon|tính đến, lưu ý|p|B1
+ottaa selvää|tìm hiểu cho rõ|p|B2
+pitää kiinni|giữ chặt, giữ lời|p|B2
+pitää huolta|chăm sóc|p|B1
+pitää kiirettä|bận rộn, vội|p|B1
+käydä läpi|xem xét kỹ, điểm qua|p|B2
+tulla toimeen|xoay xở, hòa thuận|p|B1
+tulla mieleen|chợt nhớ ra|p|B2
+jäädä eläkkeelle|nghỉ hưu|p|B1
+jäädä kiinni|bị bắt quả tang|p|B2
+mennä hyvin|diễn ra tốt|p|A2
+mennä pieleen|hỏng việc|p|B2
+saada selville|tìm ra|p|B2
+saada aikaan|tạo ra, đạt được|p|B2
+antaa anteeksi|tha thứ|p|B1
+antaa palautetta|đưa ra phản hồi|p|B1
+ottaa yhteyttä|liên hệ|p|B1
+pitää yhteyttä|giữ liên lạc|p|B1
+olla kyse|là vấn đề về|p|B2
+olla tekemisissä|có liên quan, giao tiếp với|p|B2
+olla kiinnostunut|quan tâm|p|A2
+olla sitä mieltä|cho rằng|p|B1
+olla ylpeä|tự hào|p|B1
+olla pahoillaan|rất tiếc, xin lỗi|p|A2
+olla myöhässä|bị muộn|p|A2
+olla tosissaan|nghiêm túc|p|B2
+tehdä päätös|ra quyết định|p|B1
+tehdä töitä|làm việc|p|A1
+tehdä virhe|mắc lỗi|p|A2
+tehdä ostoksia|đi mua sắm|p|A2
+tehdä parhaansa|cố hết sức|p|B2
+käyttää hyväkseen|lợi dụng, tận dụng|p|B2
+kiinnittää huomiota|chú ý đến|p|B2
+kantaa vastuu|chịu trách nhiệm|p|B2
+ottaa vastuu|nhận trách nhiệm|p|B2
+viedä aikaa|tốn thời gian|p|B1
+viettää aikaa|dành thời gian|p|A2
+säästää rahaa|tiết kiệm tiền|p|A2
+maksaa laskut|trả hóa đơn|p|A2
+Ei se mitään.|Không sao đâu.|p|A1
+Ei kestä kiittää.|Không có gì.|p|A2
+Onneksi olkoon!|Chúc mừng!|p|A2
+Hyvää matkaa!|Chúc thượng lộ bình an!|p|A2
+Kiva kuulla.|Vui khi nghe vậy.|p|A2
+Mitä sinä tarkoitat?|Bạn có ý gì?|p|A2
+Se riippuu.|Còn tùy.|p|B1
+Se on selvä.|Rõ rồi.|p|A2
+Sama sinulle.|Bạn cũng vậy nhé.|p|A2
+Ota rauhallisesti.|Cứ bình tĩnh nhé.|p|B1
+Mitä tahansa.|Bất cứ điều gì.|p|B1
+Kaikki käy.|Cái gì cũng được.|p|B1
+Ei hätää.|Đừng lo.|p|A2
+Pidä huoli itsestäsi.|Hãy giữ gìn sức khỏe.|p|B1
+sormi suussa|đứng ngẩn ra (thành ngữ)|p|C1
+heittää veiviä|nói đùa, ba hoa (thành ngữ)|p|C1
+vetää kotiin päin|kéo về phía mình (thành ngữ)|p|C1
+olla tuuliajolla|trôi dạt, không định hướng|p|C1
+mennä metsään|nhầm lẫn, trật hướng (thành ngữ)|p|C1
+olla kuin kala vedessä|như cá gặp nước|p|B2
+kuin kalaa vedestä|bất ngờ như cá ra khỏi nước|p|C1
+ei hullumpi|không tệ|p|B2
+kerralla kuntoon|làm một lần cho xong|p|B2
+puhua suunsa puhtaaksi|nói hết ra cho nhẹ lòng|p|C1
+#society
+eduskunta|quốc hội|n|B1
+hallitus|chính phủ|n|B1
+pääministeri|thủ tướng|n|B1
+presidentti|tổng thống|n|B1
+vaalit|bầu cử|n|B1
+äänestää|bỏ phiếu|v|B1
+kunta|xã, thị trấn (đơn vị hành chính)|n|B1
+kaupunginvaltuusto|hội đồng thành phố|n|B2
+Kela|cơ quan an sinh xã hội Phần Lan|x|B1
+verottaja|cơ quan thuế|n|B1
+työvoimatoimisto|văn phòng lao động|n|B1
+maahanmuuttaja|người nhập cư|n|B1
+kotoutuminen|sự hội nhập|n|B2
+kansalaisuus|quốc tịch|n|B1
+yhdistys|hội, đoàn thể|n|B1
+vapaaehtoinen|tình nguyện viên|n|B1
+vapaaehtoistyö|công việc tình nguyện|n|B1
+järjestö|tổ chức|n|B1
+tapahtuma|sự kiện|n|A2
+kilpailu|cuộc thi|n|A2
+mielipide|ý kiến|n|B1
+keskustelu|cuộc thảo luận|n|B1
+kysely|khảo sát|n|B1
+tutkimus|nghiên cứu|n|B1
+tulos|kết quả|n|A2
+ratkaisu|giải pháp|n|B1
+ongelma|vấn đề|n|A2
+syy|nguyên nhân, lý do|n|A2
+seuraus|hậu quả|n|B1
+mahdollisuus|khả năng, cơ hội|n|B1
+tilanne|tình hình|n|A2
+kokemus|kinh nghiệm|n|A2
+taito|kỹ năng|n|B1
+tavoite|mục tiêu|n|B1
+suunnitelma|kế hoạch|n|A2
+yhteistyö|sự hợp tác|n|B1
+vastuu|trách nhiệm|n|B1
+oikeus|quyền, công lý|n|B1
+velvollisuus|nghĩa vụ|n|B1
+kansalainen|công dân|n|B1
+asukas|cư dân|n|A2
+yhteiskunta|xã hội|n|B1
+ympäristönsuojelu|bảo vệ môi trường|n|B2
+kierrättää|tái chế|v|B1
+kestävä kehitys|phát triển bền vững|p|B2
+#daily
+jonottaa|xếp hàng|v|A2
+jono|hàng, hàng đợi|n|A2
+kassa|quầy thu ngân|n|A2
+kuitti|biên lai|n|A2
+alennus|giảm giá|n|A2
+tarjous|ưu đãi, đề nghị|n|A2
+pantti|tiền đặt cọc chai|n|B1
+pullonpalautus|trả vỏ chai|n|B1
+roskis|thùng rác|n|A2
+kauppakassi|túi mua sắm|n|A2
+ostoslista|danh sách mua sắm|n|A2
+nauhoittaa|ghi âm|v|B1
+valokuvata|chụp ảnh|v|A2
+ladata|tải xuống, sạc|v|B1
+kirjautua sisään|đăng nhập|p|B1
+salasana|mật khẩu|n|B1

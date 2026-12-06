@@ -1,0 +1,60 @@
+"""Kiểm thử giao diện luyện kỹ năng, đề thi YKI và hình minh họa. Chạy: python3 -I tests/test_ui6.py"""
+import functools, http.server, os, threading
+from playwright.sync_api import sync_playwright
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+class Quiet(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *a, **k): pass
+server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=ROOT))
+BASE = f"http://127.0.0.1:{server.server_address[1]}/index.html"
+threading.Thread(target=server.serve_forever, daemon=True).start()
+errors, failures = [], []
+def check(name, cond):
+    print(("PASS " if cond else "FAIL ") + name)
+    if not cond: failures.append(name)
+
+with sync_playwright() as p:
+    b = p.chromium.launch()
+    page = b.new_context(viewport={"width": 390, "height": 800}).new_page()
+    page.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
+    page.on("pageerror", lambda e: errors.append(str(e)))
+    page.goto(BASE + "#/skills"); page.wait_for_selector(".row-card")
+    check("Trang kỹ năng có 5 mục", page.locator(".row-card").count() == 5)
+    page.goto(BASE + "#/read"); page.wait_for_selector(".sk-item")
+    check("Đọc hiểu có 6 bài (3 cấp x 2)", page.locator(".sk-item").count() == 6)
+    page.click(".sk-item >> nth=0 >> summary")
+    page.click(".sk-item >> nth=0 >> .sk-q >> nth=0 >> .sk-opt >> nth=0")
+    check("Bấm đáp án hiện đúng", page.locator(".sk-item >> nth=0 >> .sk-q >> nth=0 >> .sk-opt.ok").count() == 1)
+    check("Không cuộn ngang 390px (đọc)", page.evaluate("document.documentElement.scrollWidth <= 390"))
+    page.goto(BASE + "#/listen"); page.wait_for_selector("#sk-dict")
+    page.click("[data-skill='dict-start']"); page.wait_for_selector("#dict-input")
+    page.fill("#dict-input", "xyz"); page.click("[data-skill='dict-check']")
+    check("Nghe-chép báo đáp án khi sai", page.locator("#sk-dict .warnings").count() == 1)
+    page.click("[data-skill='dict-next']"); page.wait_for_selector("#dict-input")
+    check("Nghe-chép sang từ 2", "Từ 2/10" in page.locator("#sk-dict").inner_text())
+    page.goto(BASE + "#/speak"); page.wait_for_selector(".sk-rec")
+    check("Có ô ghi âm", page.locator(".sk-rec").count() >= 6)
+    page.goto(BASE + "#/write"); page.wait_for_selector(".sk-write", state="attached")
+    page.click(".sk-item >> nth=0 >> summary")
+    page.fill(".sk-write >> nth=0", "Hei Anna tule kylään")
+    check("Đếm từ khi viết", "4 /" in page.locator(".sk-count >> nth=0").inner_text())
+    page.goto(BASE + "#/exam"); page.wait_for_selector(".row-card")
+    check("Danh sách 3 đề", page.locator(".row-card").count() == 3)
+    page.goto(BASE + "#/exam/a2-1"); page.wait_for_selector("[data-mode='exam']")
+    for d in page.locator(".sk-item[data-kind='reading'] > summary").all(): d.click()
+    page.click(".sk-item[data-kind='reading'] >> nth=0 >> .sk-q >> nth=0 >> .sk-opt >> nth=0")
+    check("Chế độ thi chưa lộ đáp án", page.locator(".sk-opt.ok").count() == 0)
+    page.click("[data-skill='exam-submit']"); page.wait_for_selector("#exam-result table")
+    check("Nộp bài hiện bảng kết quả 4 phần", page.locator("#exam-result tbody tr").count() == 4)
+    page.wait_for_timeout(300)
+    page.goto(BASE + "#/exam"); page.wait_for_selector(".row-card")
+    check("Kết quả được lưu", "Lần gần nhất" in page.locator("#view").inner_text())
+    page.goto(BASE + "#/topic/animals"); page.wait_for_selector(".word")
+    check("Từ vựng có hình minh họa", page.locator(".word-emoji").count() >= 5)
+    page.goto(BASE + "#/study"); page.wait_for_selector(".today")
+    check("Trang Học có liên kết kỹ năng", page.locator("a[href='#/skills']").count() == 1)
+    check("Không có lỗi console", not errors)
+    if errors: print(errors)
+    b.close()
+print("FAILED" if failures else "ALL OK")
+raise SystemExit(1 if failures else 0)

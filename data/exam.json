@@ -1,0 +1,170 @@
+{
+ "version": 1,
+ "note": "Đề mô phỏng do AI soạn theo cấu trúc 4 phần của YKI (nói, nghe hiểu, đọc hiểu, viết). Không phải đề chính thức và không dùng để dự đoán điểm thi thật. Cần người bản ngữ rà soát.",
+ "speakingChecklist": [
+  "Tôi trả lời đủ ý câu hỏi",
+  "Tôi nói rõ ràng, tốc độ vừa phải, không dừng quá lâu",
+  "Tôi dùng từ nối (ensinnäkin, lisäksi, koska, siksi)",
+  "Tôi dùng đúng thì (hiện tại, quá khứ) và chia động từ đúng ngôi",
+  "Tôi nêu lý do hoặc ví dụ cụ thể"
+ ],
+ "writingChecklist": [
+  "Bài viết đạt số từ yêu cầu",
+  "Có lời chào và lời kết phù hợp với người nhận",
+  "Nêu đủ các ý đề bài yêu cầu",
+  "Câu có từ nối và chia động từ, cách (-ssa, -lla, partitiivi…) đúng",
+  "Đã đọc lại để sửa lỗi chính tả (ä, ö, chữ đôi)"
+ ],
+ "sets": [
+  {
+   "id": "a2-1", "level": "A2", "title": "Đề mô phỏng A2 số 1 (perustaso)",
+   "minutes": {"reading": 25, "listening": 20, "speaking": 10, "writing": 20},
+   "reading": [
+    {"id": "a2-1-r1", "title": "Kirjaston ilmoitus",
+     "text": "Kirjasto sulkee remontin vuoksi pääkirjaston 1.–14. maaliskuuta. Silloin kirjoja voi palauttaa pihalla olevaan laatikkoon. Lainojen eräpäivät siirtyvät automaattisesti, joten myöhästymismaksuja ei peritä. Lähikirjasto Koivukylässä on auki normaalisti: arkisin kello 10–19 ja lauantaisin kello 10–15. Pääkirjasto avataan uudelleen 15. maaliskuuta.",
+     "vi": "Thư viện chính đóng cửa sửa chữa từ 1 đến 14 tháng 3. Có thể trả sách vào hộp ngoài sân; hạn mượn tự động lùi nên không bị phạt. Thư viện khu Koivukylä mở bình thường.",
+     "questions": [
+      {"q": "Milloin pääkirjasto on kiinni?", "options": ["Koko maaliskuun", "1.–14. maaliskuuta", "Vain lauantaisin"], "answer": 1},
+      {"q": "Mitä kirjoille voi tehdä remontin aikana?", "options": ["Ne voi palauttaa pihalla olevaan laatikkoon", "Niitä ei saa palauttaa", "Ne pitää viedä lähikirjastoon"], "answer": 0},
+      {"q": "Peritäänkö myöhästymismaksu remontin aikana?", "options": ["Peritään", "Ei peritä", "Peritään vain lauantaisin"], "answer": 1}
+     ]},
+    {"id": "a2-1-r2", "title": "Viesti ystävältä",
+     "text": "Hei Aino! Kiitos viestistäsi. Minulla on lauantaina vapaapäivä, joten voin tulla käymään. Voisimmeko mennä ensin kahville ja sitten kävellä rannalle? Illalla minun pitää olla kotona, koska siskoni tulee kylään. Voin tulla kello 12. Ota sateenvarjo mukaan, koska sääennuste lupaa sadetta. Terveisin Mikko",
+     "vi": "Mikko có ngày nghỉ thứ Bảy nên đến thăm Aino lúc 12 giờ, đi uống cà phê rồi ra bãi biển. Tối anh phải ở nhà vì em gái đến chơi. Dự báo có mưa nên mang ô.",
+     "questions": [
+      {"q": "Milloin Mikko voi tulla?", "options": ["Lauantaina kello 12", "Sunnuntaina kello 12", "Lauantaina illalla"], "answer": 0},
+      {"q": "Miksi Mikko on illalla kotona?", "options": ["Hänen siskonsa tulee kylään", "Hänellä on työvuoro", "Hän on väsynyt"], "answer": 0},
+      {"q": "Mitä Aino pitäisi ottaa mukaan?", "options": ["Sateenvarjo", "Uimapuku", "Kahvia"], "answer": 0}
+     ]}
+   ],
+   "listening": [
+    {"id": "a2-1-l1", "title": "Bussikuulutus",
+     "script": "Huomio, matkustajat. Bussi numero 55 Keskustaan lähtee tänään pysäkiltä 4 eikä pysäkiltä 2. Bussi lähtee kello 15.20. Bussissa ei voi maksaa käteisellä. Lippu pitää ostaa matkakortilla tai puhelimella.",
+     "vi": "Xe buýt số 55 đi Trung tâm hôm nay khởi hành từ trạm 4 lúc 15 giờ 20. Không trả tiền mặt, phải mua vé bằng thẻ hoặc điện thoại.",
+     "questions": [
+      {"q": "Mistä bussi lähtee?", "options": ["Pysäkiltä 4", "Pysäkiltä 2", "Pysäkiltä 5"], "answer": 0},
+      {"q": "Milloin bussi lähtee?", "options": ["15.20", "15.02", "14.20"], "answer": 0},
+      {"q": "Miten lipun voi ostaa?", "options": ["Matkakortilla tai puhelimella", "Käteisellä", "Kuljettajalta"], "answer": 0}
+     ]},
+    {"id": "a2-1-l2", "title": "Apteekissa",
+     "script": "– Hyvää päivää. Haluaisin ostaa jotain kurkkukipuun.\n– Onko Teillä myös kuumetta?\n– Ei ole, mutta yskittää vähän.\n– Tässä on pastilleja. Niitä otetaan neljä kappaletta päivässä. Jos kipu jatkuu yli viikon, kannattaa mennä lääkäriin.\n– Paljonko ne maksavat?\n– Seitsemän euroa viisikymmentä.",
+     "vi": "Khách bị đau họng và hơi ho, không sốt. Dược sĩ đưa kẹo ngậm, ngày 4 viên; nếu đau quá một tuần nên đi khám. Giá 7,50 euro.",
+     "questions": [
+      {"q": "Mikä asiakkaalla on?", "options": ["Kurkkukipu ja vähän yskää", "Kuume ja päänsärky", "Vatsakipu"], "answer": 0},
+      {"q": "Montako pastillia päivässä otetaan?", "options": ["Neljä", "Kaksi", "Seitsemän"], "answer": 0},
+      {"q": "Milloin pitää mennä lääkäriin?", "options": ["Jos kipu jatkuu yli viikon", "Heti", "Jos tulee kuume huomenna"], "answer": 0}
+     ]}
+   ],
+   "speaking": [
+    {"id": "a2-1-s1", "prompt": "Kerro itsestäsi ja perheestäsi.", "vi": "Hãy kể về bản thân và gia đình bạn.", "prepare": 30, "seconds": 60,
+     "model": "Hei, minä olen Linh. Olen 32-vuotias ja asun Helsingissä. Olen kotoisin Vietnamista. Minulla on mies ja kaksi lasta. Työskentelen siivoojana. Vapaa-aikana luen ja kävelen metsässä."},
+    {"id": "a2-1-s2", "prompt": "Kerro, mitä teet tavallisena arkipäivänä aamusta iltaan.", "vi": "Kể bạn làm gì trong một ngày thường, từ sáng đến tối.", "prepare": 30, "seconds": 60,
+     "model": "Herään kello kuusi. Syön aamupalaa ja menen töihin bussilla. Työ alkaa kello kahdeksan. Syön lounaan kello yksitoista. Töiden jälkeen käyn kaupassa ja teen ruokaa. Illalla katson televisiota ja menen nukkumaan kello kymmenen."}
+   ],
+   "writing": [
+    {"id": "a2-1-w1", "prompt": "Kirjoita ystävälle viesti. Kutsu hänet syntymäpäiväjuhliin. Kerro, milloin ja missä juhlat ovat ja mitä siellä tehdään.", "vi": "Viết tin nhắn mời bạn dự tiệc sinh nhật: nói rõ khi nào, ở đâu và sẽ làm gì.", "minWords": 40,
+     "model": "Hei Anna! Täytän lauantaina 14. kesäkuuta 30 vuotta. Pidän juhlat kotonani osoitteessa Kuusitie 5. Juhlat alkavat kello 17. Tarjolla on ruokaa ja kakkua. Voimme myös mennä saunaan ja pelata pelejä. Tule mukaan! Kerro, tuletko. Terveisin Linh"}
+   ]
+  },
+  {
+   "id": "b1-1", "level": "B1", "title": "Đề mô phỏng B1 số 1 (keskitaso)",
+   "minutes": {"reading": 35, "listening": 25, "speaking": 15, "writing": 30},
+   "reading": [
+    {"id": "b1-1-r1", "title": "Kaukotyö yleistyy",
+     "text": "Yhä useampi suomalainen tekee töitä kotoa ainakin osan viikosta. Tilastokeskuksen mukaan etätyötä tekee nykyään noin kolmannes palkansaajista. Etätyön etuja ovat säästetty matka-aika ja rauhallinen työympäristö. Toisaalta moni kaipaa työkavereita ja kokee, että työ ja vapaa-aika sekoittuvat. Siksi monet työnantajat ovat ottaneet käyttöön mallin, jossa osa viikosta työskennellään toimistolla ja osa kotona.",
+     "vi": "Ngày càng nhiều người Phần Lan làm việc tại nhà. Ưu điểm: tiết kiệm thời gian đi lại, yên tĩnh. Nhược điểm: nhớ đồng nghiệp, việc và đời tư lẫn lộn. Nhiều nơi áp dụng mô hình kết hợp.",
+     "questions": [
+      {"q": "Mitä etätyön etuna mainitaan?", "options": ["Matkoihin kuluva aika säästyy", "Palkka nousee", "Työkaverit ovat lähellä"], "answer": 0},
+      {"q": "Mikä on etätyön haitta?", "options": ["Työ ja vapaa-aika voivat sekoittua", "Työ on liian rauhallista", "Matka-aika pitenee"], "answer": 0},
+      {"q": "Millaista mallia monet työnantajat käyttävät?", "options": ["Osa viikosta toimistolla, osa kotona", "Vain kotityötä", "Vain toimistotyötä"], "answer": 0}
+     ]},
+    {"id": "b1-1-r2", "title": "Taloyhtiön tiedote",
+     "text": "Asukkaille tiedoksi: Taloyhtiön saunavuorot muuttuvat 1. lokakuuta alkaen. Naisten vuoro on jatkossa tiistaisin ja perjantaisin kello 18–20, miesten vuoro keskiviikkoisin kello 18–20. Perhesauna on sunnuntaisin kello 16–18. Vuoron voi varata ilmoitustaulun listalta. Jos vuoroa ei voi käyttää, siitä pitää ilmoittaa isännöitsijälle viimeistään edellisenä päivänä. Käyttämättömästä vuorosta peritään 5 euron maksu.",
+     "vi": "Lịch xông hơi của chung cư đổi từ 1/10. Phụ nữ: thứ Ba và thứ Sáu; nam: thứ Tư; gia đình: Chủ nhật 16–18. Nếu không dùng phải báo trước một ngày, nếu không bị phạt 5 euro.",
+     "questions": [
+      {"q": "Milloin muutos alkaa?", "options": ["1. lokakuuta", "1. marraskuuta", "Heti"], "answer": 0},
+      {"q": "Milloin perhesauna on?", "options": ["Sunnuntaisin kello 16–18", "Perjantaisin kello 18–20", "Keskiviikkoisin kello 18–20"], "answer": 0},
+      {"q": "Mitä tapahtuu, jos varattu vuoro jää käyttämättä eikä siitä ilmoiteta?", "options": ["Siitä peritään 5 euron maksu", "Vuoro menee toiselle asukkaalle", "Mitään ei tapahdu"], "answer": 0}
+     ]}
+   ],
+   "listening": [
+    {"id": "b1-1-l1", "title": "Radion sää- ja liikennetiedotus",
+     "script": "Hyvää huomenta! Tässä sää ja liikenne. Etelä-Suomessa on tänään pilvistä ja iltapäivällä sataa vettä. Lämpötila on noin kahdeksan astetta. Pohjois-Suomessa on pakkasta ja tulee lunta. Liikenteessä on ruuhkaa Tampereen suunnalla onnettomuuden takia. Kuljettajia pyydetään valitsemaan toinen reitti tai lähtemään liikkeelle tavallista aikaisemmin.",
+     "vi": "Nam Phần Lan nhiều mây, chiều có mưa, khoảng 8 độ. Bắc Phần Lan lạnh và có tuyết. Hướng Tampere kẹt xe vì tai nạn; tài xế nên đổi đường hoặc đi sớm hơn.",
+     "questions": [
+      {"q": "Millainen sää on Etelä-Suomessa?", "options": ["Pilvistä ja iltapäivällä sataa", "Aurinkoista ja pakkasta", "Lumipyry"], "answer": 0},
+      {"q": "Miksi Tampereen suunnalla on ruuhkaa?", "options": ["Onnettomuuden takia", "Tietyön takia", "Lumen takia"], "answer": 0},
+      {"q": "Mitä kuljettajia pyydetään tekemään?", "options": ["Valitsemaan toinen reitti tai lähtemään aikaisemmin", "Pysymään kotona", "Ajamaan nopeammin"], "answer": 0}
+     ]},
+    {"id": "b1-1-l2", "title": "Ajanvaraus terveyskeskukseen",
+     "script": "– Terveyskeskus, Virtanen.\n– Hei, haluaisin varata ajan lääkärille. Minulla on ollut kaksi viikkoa selkäkipua.\n– Onko kipu kova?\n– On, erityisesti aamuisin.\n– Sopisiko tiistai kello 14.30?\n– Valitettavasti en pääse silloin, koska olen töissä. Onko aikaa torstaina?\n– Torstaina on vapaana kello yhdeksän.\n– Se sopii hyvin.\n– Hyvä. Tuokaa mukanne Kela-kortti. Jos ette pääse tulemaan, peruutus pitää tehdä viimeistään edellisenä päivänä.",
+     "vi": "Khách gọi đặt lịch khám vì đau lưng hai tuần. Thứ Ba 14:30 không được vì đi làm, chọn thứ Năm lúc 9 giờ. Mang theo thẻ Kela; hủy hẹn phải báo trước một ngày.",
+     "questions": [
+      {"q": "Miksi asiakas soittaa?", "options": ["Hän haluaa varata ajan selkäkivun takia", "Hän haluaa peruuttaa ajan", "Hän kysyy resepteistä"], "answer": 0},
+      {"q": "Milloin aika varataan?", "options": ["Torstaina kello 9", "Tiistaina kello 14.30", "Perjantaina kello 9"], "answer": 0},
+      {"q": "Mitä asiakkaan pitää tuoda mukanaan?", "options": ["Kela-kortti", "Lähete", "Passi"], "answer": 0}
+     ]}
+   ],
+   "speaking": [
+    {"id": "b1-1-s1", "prompt": "Kerro, miten kuljet töihin tai kouluun. Mitä hyviä ja huonoja puolia julkisessa liikenteessä on?", "vi": "Bạn đi làm/đi học bằng gì? Giao thông công cộng có ưu và nhược điểm gì?", "prepare": 45, "seconds": 90,
+     "model": "Kuljen töihin bussilla ja junalla. Matka kestää noin 40 minuuttia. Julkisen liikenteen hyvä puoli on se, että se on edullista ja ympäristöystävällistä. Lisäksi bussissa voi lukea tai kuunnella musiikkia. Toisaalta bussit voivat myöhästyä talvella, ja ruuhka-aikoina on ahdasta. Mielestäni julkinen liikenne on silti paras vaihtoehto kaupungissa."},
+    {"id": "b1-1-s2", "prompt": "Kerro kokemuksestasi, kun muutit uuteen paikkaan. Mikä oli vaikeaa ja mikä helppoa?", "vi": "Kể về lần bạn chuyển đến nơi ở mới. Điều gì khó, điều gì dễ?", "prepare": 45, "seconds": 90,
+     "model": "Muutin Suomeen kolme vuotta sitten. Ensin oli vaikeaa, koska en osannut kieltä enkä tuntenut ketään. Talvi oli myös kylmä ja pimeä. Helppoa oli se, että ihmiset olivat ystävällisiä ja viranomaiset auttoivat. Opiskelin suomea illat, ja nyt voin puhua työkavereiden kanssa. Olen oppinut, että kärsivällisyys on tärkeää."}
+   ],
+   "writing": [
+    {"id": "b1-1-w1", "prompt": "Kirjoita sähköposti taloyhtiön isännöitsijälle. Naapurisi pitää meteliä iltaisin. Kerro ongelmasta ja pyydä ratkaisua.", "vi": "Viết email cho quản lý chung cư: hàng xóm gây ồn buổi tối. Nêu vấn đề và đề nghị cách giải quyết.", "minWords": 80,
+     "model": "Hyvä isännöitsijä,\n\nasun kerrostalossa osoitteessa Koivukatu 8, asunnossa B 12. Haluan ilmoittaa ongelmasta, joka koskee naapurini asuntoa. Naapurini pitää meteliä lähes joka ilta kello 22 jälkeen. Kuuluu kovaa musiikkia ja puhetta, ja lapseni ei pysty nukkumaan. Olen kerran puhunut asiasta naapurille, mutta tilanne ei muuttunut.\n\nPyydän, että otatte asian puheeksi asukkaan kanssa ja muistutatte hiljaisuusajoista. Kiitos jo etukäteen avustanne.\n\nYstävällisin terveisin\nLinh Nguyen"}
+   ]
+  },
+  {
+   "id": "b2-1", "level": "B2", "title": "Đề mô phỏng B2 số 1 (keskitaso)",
+   "minutes": {"reading": 40, "listening": 30, "speaking": 15, "writing": 35},
+   "reading": [
+    {"id": "b2-1-r1", "title": "Nelipäiväinen työviikko herättää keskustelua",
+     "text": "Joissakin maissa on kokeiltu nelipäiväistä työviikkoa palkka säilyttäen. Kokeilujen mukaan työntekijät ovat tyytyväisempiä ja sairauspoissaolot vähenevät. Kriitikot huomauttavat kuitenkin, ettei lyhyempi viikko sovi kaikille aloille. Esimerkiksi hoitoalalla ja kaupassa työt on tehtävä viikon jokaisena päivänä, joten työntekijöitä tarvittaisiin enemmän. Tämä lisäisi kustannuksia. Kannattajien mukaan investointi kannattaa, koska levänneet työntekijät ovat tuottavampia. Tutkijat muistuttavat, että tulokset riippuvat siitä, miten työ organisoidaan.",
+     "vi": "Một số nước thử tuần làm việc 4 ngày giữ nguyên lương. Nhân viên hài lòng hơn, nghỉ ốm giảm. Người phản đối: không hợp mọi ngành, tốn chi phí. Người ủng hộ: người được nghỉ ngơi làm việc hiệu quả hơn. Nhà nghiên cứu: kết quả tùy cách tổ chức công việc.",
+     "questions": [
+      {"q": "Mitä kokeiluissa on havaittu?", "options": ["Työntekijät ovat tyytyväisempiä ja poissaolot vähenevät", "Tuottavuus on laskenut selvästi", "Palkat ovat nousseet"], "answer": 0},
+      {"q": "Miksi kriitikot epäilevät nelipäiväistä viikkoa?", "options": ["Se ei sovi kaikille aloille ja lisäisi kustannuksia", "Työntekijät eivät halua lomaa", "Se on laissa kielletty"], "answer": 0},
+      {"q": "Mitä tutkijat korostavat?", "options": ["Tulokset riippuvat työn organisoinnista", "Kokeilut ovat epäonnistuneet", "Kaikkien alojen pitää siirtyä lyhyempään viikkoon"], "answer": 0}
+     ]},
+    {"id": "b2-1-r2", "title": "Sähkösopimuksen muutos",
+     "text": "Arvoisa asiakas, ilmoitamme, että sähkösopimuksenne hinnoittelu muuttuu 1. tammikuuta alkaen. Nykyinen kiinteä hinta päättyy, ja sopimus jatkuu automaattisesti pörssisähkösopimuksena, ellette tee uutta valintaa. Pörssisähkön hinta vaihtelee tunneittain, joten laskun suuruus voi muuttua kuukaudesta toiseen. Jos haluatte säilyttää ennakoitavan hinnan, voitte valita uuden kiinteähintaisen sopimuksen verkkopalvelussamme joulukuun 20. päivään mennessä.",
+     "vi": "Giá điện cố định hết hạn từ 1/1; nếu không chọn lại, hợp đồng tự chuyển sang điện theo giá sàn giao dịch, giá đổi theo giờ. Muốn giữ giá dễ dự đoán phải chọn hợp đồng giá cố định mới trước 20/12.",
+     "questions": [
+      {"q": "Mitä tapahtuu, jos asiakas ei tee mitään?", "options": ["Sopimus muuttuu pörssisähkösopimukseksi", "Sopimus päättyy kokonaan", "Hinta pysyy samana"], "answer": 0},
+      {"q": "Miksi sähkölasku voi vaihdella?", "options": ["Pörssisähkön hinta muuttuu tunneittain", "Verot nousevat joka kuukausi", "Kulutus mitataan vain kerran vuodessa"], "answer": 0},
+      {"q": "Mihin mennessä uuden kiinteähintaisen sopimuksen voi valita?", "options": ["Joulukuun 20. päivään mennessä", "Tammikuun 1. päivään mennessä", "Kuukauden kuluessa muutoksesta"], "answer": 0}
+     ]}
+   ],
+   "listening": [
+    {"id": "b2-1-l1", "title": "Haastattelu vapaaehtoistyöstä",
+     "script": "– Tänään vieraanamme on Sari Lehtonen, joka on tehnyt vapaaehtoistyötä kymmenen vuotta. Sari, miksi aloitit?\n– Aloitin, kun jäin työttömäksi. Halusin tehdä jotain merkityksellistä ja tavata ihmisiä.\n– Mitä työtä teet nykyään?\n– Autan maahanmuuttajia suomen kielen opiskelussa. Tapaamme kerran viikossa kirjastossa.\n– Onko se vaativaa?\n– Ei ole, mutta se vaatii kärsivällisyyttä. Itse asiassa opin siitä paljon, esimerkiksi eri kulttuureista.\n– Suosittelisitko vapaaehtoistyötä muille?\n– Ehdottomasti. Se antaa enemmän kuin ottaa.",
+     "vi": "Sari làm tình nguyện 10 năm, bắt đầu khi thất nghiệp vì muốn làm việc có ý nghĩa. Giờ cô giúp người nhập cư học tiếng Phần Lan mỗi tuần một lần ở thư viện. Cô khuyên mọi người nên làm vì nó cho đi nhiều hơn nhận.",
+     "questions": [
+      {"q": "Miksi Sari aloitti vapaaehtoistyön?", "options": ["Hän oli työtön ja halusi tehdä jotain merkityksellistä", "Hän tarvitsi rahaa", "Työnantaja pyysi häntä"], "answer": 0},
+      {"q": "Mitä Sari tekee nykyään?", "options": ["Auttaa maahanmuuttajia opiskelemaan suomea", "Opettaa lapsille matematiikkaa", "Työskentelee kirjastonhoitajana"], "answer": 0},
+      {"q": "Mitä Sari sanoo vapaaehtoistyöstä?", "options": ["Se antaa enemmän kuin ottaa", "Se on vaikeaa ja väsyttävää", "Se on hyvä tapa ansaita rahaa"], "answer": 0}
+     ]},
+    {"id": "b2-1-l2", "title": "Luento saunakulttuurista",
+     "script": "Sauna on suomalaisille enemmän kuin pesupaikka. Perinteisesti sauna on ollut myös paikka, jossa on synnytetty lapsia ja hoidettu sairaita, koska se oli talon puhtain tila. Suomessa on arviolta kolme miljoonaa saunaa, vaikka asukkaita on vain noin viisi ja puoli miljoonaa. Saunominen rentouttaa, ja tutkimusten mukaan se saattaa vähentää sydänsairauksien riskiä. Saunassa vallitsee perinteisesti rauhan ja hiljaisuuden periaate: siellä ei riidellä eikä käydä kovia keskusteluja.",
+     "vi": "Sauna là nơi sinh nở, chữa bệnh vì là nơi sạch nhất nhà. Phần Lan có khoảng 3 triệu phòng xông hơi cho 5,5 triệu dân. Xông hơi giúp thư giãn và có thể giảm nguy cơ bệnh tim. Theo truyền thống trong sauna không cãi nhau.",
+     "questions": [
+      {"q": "Miksi sauna oli ennen tärkeä paikka?", "options": ["Se oli talon puhtain tila, jossa hoidettiin sairaita ja synnytettiin", "Siellä pidettiin kokouksia", "Siellä säilytettiin ruokaa"], "answer": 0},
+      {"q": "Mitä saunominen voi tutkimusten mukaan vähentää?", "options": ["Sydänsairauksien riskiä", "Nälkää", "Univaikeuksia kokonaan"], "answer": 0},
+      {"q": "Mikä on saunan perinteinen periaate?", "options": ["Siellä ollaan rauhallisesti eikä riidellä", "Siellä puhutaan työasioista", "Siellä kilpaillaan"], "answer": 0}
+     ]}
+   ],
+   "speaking": [
+    {"id": "b2-1-s1", "prompt": "Ota kantaa: onko sosiaalinen media enemmän hyödyllistä vai haitallista? Perustele mielipiteesi.", "vi": "Nêu quan điểm: mạng xã hội có lợi nhiều hơn hay có hại nhiều hơn? Hãy giải thích.", "prepare": 60, "seconds": 120,
+     "model": "Mielestäni sosiaalinen media on sekä hyödyllistä että haitallista. Ensinnäkin se auttaa pitämään yhteyttä perheeseen ja ystäviin, vaikka he asuisivat kaukana. Lisäksi sieltä saa nopeasti tietoa. Toisaalta liiallinen käyttö vie aikaa ja voi aiheuttaa stressiä, koska ihmiset vertaavat itseään muihin. Väärää tietoa leviää myös helposti. Siksi uskon, että tärkeintä on käyttää sitä harkiten ja tarkistaa lähteet."},
+    {"id": "b2-1-s2", "prompt": "Kerro, miten suhtaudut ympäristön suojeluun ja mitä voit itse tehdä sen hyväksi.", "vi": "Bạn nghĩ gì về bảo vệ môi trường và bản thân có thể làm gì?", "prepare": 60, "seconds": 120,
+     "model": "Pidän ympäristön suojelua erittäin tärkeänä, koska ilmastonmuutos vaikuttaa kaikkiin. Itse kierrätän jätteet, käytän julkista liikennettä ja yritän ostaa vähemmän tavaraa. Esimerkiksi korjaan vaatteita sen sijaan, että heittäisin ne pois. Uskon kuitenkin, että yksittäisten ihmisten tekojen lisäksi tarvitaan päätöksiä yhteiskunnan tasolla, kuten sähköä uusiutuvista energialähteistä."}
+   ],
+   "writing": [
+    {"id": "b2-1-w1", "prompt": "Kirjoita mielipidekirjoitus paikallislehteen aiheesta: Pitäisikö koulussa opettaa enemmän taloustaitoja? Perustele kantasi ja ota huomioon myös vastakkainen näkemys.", "vi": "Viết bài ý kiến cho báo địa phương: trường học có nên dạy nhiều kỹ năng quản lý tài chính hơn? Nêu lý do và cân nhắc cả quan điểm ngược lại.", "minWords": 120,
+     "model": "Koulussa pitäisi opettaa enemmän taloustaitoja. Moni nuori muuttaa kotoa ilman tietoa laskuista, veroista tai lainoista, ja velkaantuminen voi alkaa nopeasti. Jos kouluissa harjoiteltaisiin esimerkiksi budjetin tekemistä, nuoret osaisivat tehdä viisaampia päätöksiä.\n\nToisaalta joku voi väittää, että opetussuunnitelma on jo täynnä, eikä uusille aiheille ole tilaa. Tämä on perusteltu huomio. Taloustaitoja voisi kuitenkin opettaa osana matematiikkaa ja yhteiskuntaoppia, jolloin lisäaikaa ei tarvittaisi paljon.\n\nYhteenvetona voin todeta, että taloustaitojen opetus on investointi, joka maksaa itsensä takaisin. Siksi kouluissa pitäisi panostaa siihen nykyistä enemmän."}
+   ]
+  }
+ ]
+}

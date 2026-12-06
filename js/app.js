@@ -16,6 +16,9 @@ import {
 import { placementView, placementAction, placementAreaHtml, placementSetPlan, _placementSession } from './placement.js';
 import { coursesView } from './courses.js';
 import { grammarView, loadGrammar, toggleGrammarDone } from './grammar.js';
+import {
+  skillsView, readView, listenView, speakView, writeView, examListView, examView, loadExam, initSkills,
+} from './skills.js';
 import { practiceView, practiceAreaHtml, practiceAction, practiceKeyToAction, _practiceSession } from './practice.js';
 import {
   homeView, levelsView, levelView, topicsView, topicView, favoritesView, statsView, settingsView, notFoundView, moreWords,
@@ -48,8 +51,22 @@ async function buildCtx() {
   const data = await loadData('data/');
   const applied = applyUserWords(data, store.userWords);
   if (applied.skipped) data.warnings.push(`${applied.skipped} từ đã nhập bị bỏ qua (trùng ID hoặc không hợp lệ).`);
+  try {
+    // Hình minh họa (emoji) gắn theo từ Phần Lan; lỗi tải không ảnh hưởng phần còn lại.
+    const res = await fetch('data/emoji.json');
+    if (res.ok) {
+      const map = await res.json();
+      for (const w of data.words) {
+        const e = map[w.fi.toLowerCase()];
+        if (e) w.emoji = e;
+      }
+    }
+  } catch (err) {
+    console.warn('Không tải được hình minh họa:', err);
+  }
   const grammar = await loadGrammar('data/');
-  return { data, grammar, topicsById: new Map(data.topics.map((t) => [t.id, t])) };
+  const exam = await loadExam('data/');
+  return { data, grammar, exam, topicsById: new Map(data.topics.map((t) => [t.id, t])) };
 }
 
 // ---------- Tiện ích tệp ----------
@@ -148,6 +165,13 @@ async function start() {
     { path: '/search', view: searchView, nav: 'search' },
     { path: '/levels', view: levelsView, nav: 'levels' },
     { path: '/level/:id', view: levelView, nav: 'levels' },
+    { path: '/skills', view: skillsView, nav: 'study' },
+    { path: '/read', view: readView, nav: 'study' },
+    { path: '/listen', view: listenView, nav: 'study' },
+    { path: '/speak', view: speakView, nav: 'study' },
+    { path: '/write', view: writeView, nav: 'study' },
+    { path: '/exam', view: examListView, nav: 'study' },
+    { path: '/exam/:id', view: examView, nav: 'study' },
     { path: '/grammar', view: grammarView, nav: 'levels' },
     { path: '/grammar/:id', view: grammarView, nav: 'levels' },
     { path: '/topics', view: topicsView, nav: 'topics' },
@@ -157,6 +181,7 @@ async function start() {
     { path: '/settings', view: settingsView, nav: 'settings' },
   ];
 
+  initSkills(root, () => ctx);
   router = createRouter(
     routes,
     (route, params) => {

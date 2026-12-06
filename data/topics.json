@@ -253,5 +253,15 @@
     "id": "religion",
     "vi": "Tôn giáo",
     "icon": "⛪"
+  },
+  {
+    "id": "yki",
+    "vi": "Cụm từ nói & viết (YKI)",
+    "icon": "🗣️"
+  },
+  {
+    "id": "phrases",
+    "vi": "Cụm từ & thành ngữ",
+    "icon": "💬"
   }
 ]

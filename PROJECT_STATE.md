@@ -1,6 +1,6 @@
 # PROJECT_STATE.md — Ứng dụng học từ vựng Phần Lan – Việt
 
-Cập nhật: 2026-12-06 · Phiên bản **0.25.0** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
+Cập nhật: 2026-12-06 · Phiên bản **0.26.0** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
 
 ## Công nghệ
 HTML + CSS + JavaScript thuần (ES modules), không thư viện, không bước build. Hash-router (chạy được trên GitHub Pages). IndexedDB cho tiến độ. Service worker + manifest cho PWA/offline. Chi phí 0 EUR.
@@ -19,6 +19,7 @@ js/flashcard.js  Flashcard 2 chiều, chấm mức nhớ, chế độ Ôn tập 
 js/practice.js   Trắc nghiệm, nhập từ, tự ôn lại từ sai
 js/search.js     Tìm kiếm bỏ dấu
 js/grammar.js    Ngữ pháp A0–C2: tải data/grammar.json, tuyến #/grammar, tiến độ "đã học" (meta grammarDone)
+js/skills.js     Luyện nghe/nói/đọc/viết + đề thi YKI mô phỏng (tuyến #/skills, #/listen, #/speak, #/read, #/write, #/exam)
 js/speech.js     Phát âm fi-FI
 js/io.js         Nhập/xuất CSV/JSON
 js/pwa.js        Đăng ký SW, nút cài đặt, báo offline/cập nhật
@@ -36,7 +37,7 @@ HUONG_DAN_CAI_DAT.md, README.md, mau-nhap-tu-vung.csv  Tài liệu và tệp m�
 1 Học theo cấp A1–C2 ✅ · 2 Theo chủ đề ✅ · 3 Flashcard 2 chiều ✅ · 4 Phát âm ✅ (kiểm thử bằng giả lập) · 5 Trắc nghiệm ✅ · 6 Nhập từ (chấp nhận thiếu dấu ä/ö, nhiều nghĩa) ✅ · 7 SRS ✅ · 8 Tự ôn lại từ sai (đưa lại cuối phiên + hẹn 10 phút) ✅ · 9 Yêu thích ✅ · 10 Tìm kiếm ✅ · 11 Thống kê ✅ · 12 Nhập/xuất từ vựng CSV/JSON ✅ · 13 Sao lưu/khôi phục (gộp, không xóa) ✅ · 14 Sáng/tối ✅ · 15 Cài lên màn hình + offline ✅ (đã kiểm thử offline thật trên Chromium).
 
 
-## Từ vựng: 3519 từ, 51 chủ đề (xem các tệp tools/wordlists/*.txt)
+## Từ vựng: 3663 từ, 53 chủ đề (xem các tệp tools/wordlists/*.txt)
 Mục tiêu người dùng: **6000 từ**, làm dần theo lô ~400–500 từ mỗi lượt "Tiếp tục" (không thể làm một lượt vì hạn mức Claude Free và chất lượng dịch). Còn thiếu khoảng 2481 từ. Tệp lô kế tiếp: 15. Phân bố cấp độ hiện tại: A1 352, A2 603, B1 1031, B2 784, C1 543, C2 206. Ưu tiên B2, C1, C2 (mỗi cấp cần ~1000+), bổ sung B1 nếu còn thiếu.
 Quy trình thêm một lô: tạo tệp mới `tools/wordlists/NN-ten.txt` (định dạng ở đầu tools/build_packs.py: @pack, @prefix, @desc, @topic, #chủ_đề, dòng `fi|vi|loại|cấp`), rồi chạy `python3 tools/build_packs.py && python3 tools/release.py && npm test`. Script tự bỏ từ trùng, tạo ID, đăng ký pack/chủ đề.
 **Quy tắc sống còn:** ID sinh theo thứ tự dòng trong tệp; chỉ được THÊM vào cuối tệp, không xóa/chèn/đổi thứ tự (làm lệch tiến độ học đã lưu). Sửa nghĩa trong dòng thì an toàn.
@@ -62,6 +63,12 @@ js/courses.js. Kết quả kiểm tra → tạo khoá (lưu trong meta 'courses'
 
 ## Ngữ pháp A0–C2 (v0.25)
 data/grammar.json: 7 cấp, 31 chủ điểm (giải thích tiếng Việt, bảng chia dạng, ví dụ Suomi–Việt, từ vựng liên quan, 1 câu kiểm tra nhanh). Mở từ Trang chủ hoặc trang Cấp độ. Tiến độ lưu trong cài đặt (meta `grammarDone`), đi theo sao lưu. Thêm chủ điểm = sửa data/grammar.json (ID duy nhất, không đổi ID cũ) rồi chạy `python3 tools/release.py && npm test`. Nội dung do AI soạn, chưa người bản ngữ rà soát. Từ vựng liên quan chưa nằm trong bộ thẻ SRS. Kiểm thử: tests/test_grammar.mjs, tests/test_ui5.py.
+
+## Luyện kỹ năng, đề YKI, hình minh họa (v0.26)
+data/exam.json: 3 đề (A2, B1, B2), mỗi đề có 2 bài đọc, 2 bài nghe, 2 đề nói, 1 đề viết, kèm bài mẫu và bảng tự đánh giá. Phần nghe dùng giọng đọc của thiết bị (cần giọng fi-FI); ghi âm dùng MediaRecorder, bản ghi chỉ giữ trong bộ nhớ trang. Đọc/nghe tự chấm, nói/viết tự đánh giá; kết quả đề lưu trong meta `examResults`. Đáp án trong dữ liệu có thể luôn ở vị trí đầu: mã tự xáo thứ tự khi hiển thị. Thêm đề = sửa data/exam.json (ID duy nhất) rồi `python3 tools/release.py && npm test`. Đề do AI soạn, chưa người bản ngữ rà soát, không phải đề YKI chính thức.
+Hình minh họa: data/emoji.json (từ Phần Lan → emoji, ~326 từ) do `python3 tools/build_emoji.py` tạo; gắn lúc tải dữ liệu nên không đổi ID/tiến độ. Từ nhiều nghĩa nằm trong BLOCK của script.
+Từ vựng: thêm lô 15 (bo-sung-1, 79 từ) và 16 (cum-tu-1, 65 từ: cụm từ, thành ngữ, xã hội) → 3663 từ. Ngữ pháp: thêm 6 chủ điểm (37 chủ điểm).
+Đánh giá phương pháp: docs/DANH_GIA_PHUONG_PHAP.md. Kiểm thử mới: tests/test_exam.mjs, tests/test_ui6.py.
 
 ## Lỗi/hạn chế còn tồn tại
 - **Chưa thử trên thiết bị thật** (iPhone/Safari, Android Chrome): mới kiểm thử Chromium headless. Cần người dùng thử theo HUONG_DAN_CAI_DAT.md và báo lỗi.

@@ -73,7 +73,7 @@ export function studyChooserView({ data }) {
   return {
     title: 'Học',
     html: `<h1>Học &amp; luyện tập</h1>
-      <p><a class="btn btn-ghost" href="#/grammar">📖 Học ngữ pháp A0–C2</a></p>
+      <p><a class="btn btn-ghost" href="#/grammar">📖 Học ngữ pháp A0–C2</a> <a class="btn btn-ghost" href="#/skills">🎧 Nghe · nói · đọc · viết &amp; đề YKI</a></p>
       <section class="today card">
         <strong>🔁 Ôn tập ngắt quãng</strong>
         <p class="muted">${q.all.length ? `${q.due.length} từ đến hạn · ${q.fresh.length} từ mới` : 'Hôm nay không còn từ cần ôn 🎉'}</p>
@@ -150,6 +150,7 @@ export function studyAreaHtml() {
     <p class="muted center" aria-live="polite">Thẻ ${s.i + 1} / ${s.deck.length}</p>
     <button type="button" class="flashcard" data-action="flip" aria-label="Lật thẻ">
       <span class="fc-label">${frontFi ? 'Tiếng Phần Lan' : 'Tiếng Việt'}</span>
+      ${w.emoji ? `<span class="fc-emoji" aria-hidden="true">${esc(w.emoji)}</span>` : ''}
       <span class="fc-text" lang="${frontFi ? 'fi' : 'vi'}">${esc(front)}</span>
       ${answer}
     </button>

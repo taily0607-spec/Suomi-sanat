@@ -1,0 +1,526 @@
+{
+ "pack": "cum-tu-1",
+ "description": "Lô bổ sung số 2: cụm từ cố định, thành ngữ thông dụng, từ về xã hội Phần Lan. Do AI soạn, cần rà soát.",
+ "words": [
+  {
+   "id": "bt-005",
+   "fi": "pitää kiirettä",
+   "vi": "bận rộn, vội",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-006",
+   "fi": "käydä läpi",
+   "vi": "xem xét kỹ, điểm qua",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-007",
+   "fi": "tulla toimeen",
+   "vi": "xoay xở, hòa thuận",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-008",
+   "fi": "tulla mieleen",
+   "vi": "chợt nhớ ra",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-009",
+   "fi": "jäädä eläkkeelle",
+   "vi": "nghỉ hưu",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-010",
+   "fi": "jäädä kiinni",
+   "vi": "bị bắt quả tang",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-011",
+   "fi": "mennä hyvin",
+   "vi": "diễn ra tốt",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-012",
+   "fi": "mennä pieleen",
+   "vi": "hỏng việc",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-013",
+   "fi": "saada selville",
+   "vi": "tìm ra",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-014",
+   "fi": "saada aikaan",
+   "vi": "tạo ra, đạt được",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-015",
+   "fi": "antaa anteeksi",
+   "vi": "tha thứ",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-016",
+   "fi": "antaa palautetta",
+   "vi": "đưa ra phản hồi",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-017",
+   "fi": "ottaa yhteyttä",
+   "vi": "liên hệ",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-018",
+   "fi": "pitää yhteyttä",
+   "vi": "giữ liên lạc",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-019",
+   "fi": "olla kyse",
+   "vi": "là vấn đề về",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-020",
+   "fi": "olla tekemisissä",
+   "vi": "có liên quan, giao tiếp với",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-021",
+   "fi": "olla kiinnostunut",
+   "vi": "quan tâm",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-022",
+   "fi": "olla sitä mieltä",
+   "vi": "cho rằng",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-023",
+   "fi": "olla ylpeä",
+   "vi": "tự hào",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-024",
+   "fi": "olla pahoillaan",
+   "vi": "rất tiếc, xin lỗi",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-025",
+   "fi": "olla myöhässä",
+   "vi": "bị muộn",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-026",
+   "fi": "olla tosissaan",
+   "vi": "nghiêm túc",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-027",
+   "fi": "tehdä päätös",
+   "vi": "ra quyết định",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-028",
+   "fi": "tehdä töitä",
+   "vi": "làm việc",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-029",
+   "fi": "tehdä virhe",
+   "vi": "mắc lỗi",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-030",
+   "fi": "tehdä ostoksia",
+   "vi": "đi mua sắm",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-031",
+   "fi": "tehdä parhaansa",
+   "vi": "cố hết sức",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-032",
+   "fi": "käyttää hyväkseen",
+   "vi": "lợi dụng, tận dụng",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-034",
+   "fi": "kantaa vastuu",
+   "vi": "chịu trách nhiệm",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-035",
+   "fi": "ottaa vastuu",
+   "vi": "nhận trách nhiệm",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-036",
+   "fi": "viedä aikaa",
+   "vi": "tốn thời gian",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-037",
+   "fi": "viettää aikaa",
+   "vi": "dành thời gian",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-038",
+   "fi": "säästää rahaa",
+   "vi": "tiết kiệm tiền",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-039",
+   "fi": "maksaa laskut",
+   "vi": "trả hóa đơn",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-040",
+   "fi": "Ei se mitään.",
+   "vi": "Không sao đâu.",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-041",
+   "fi": "Ei kestä kiittää.",
+   "vi": "Không có gì.",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-042",
+   "fi": "Onneksi olkoon!",
+   "vi": "Chúc mừng!",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-043",
+   "fi": "Hyvää matkaa!",
+   "vi": "Chúc thượng lộ bình an!",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-044",
+   "fi": "Kiva kuulla.",
+   "vi": "Vui khi nghe vậy.",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-045",
+   "fi": "Mitä sinä tarkoitat?",
+   "vi": "Bạn có ý gì?",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-046",
+   "fi": "Se riippuu.",
+   "vi": "Còn tùy.",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-047",
+   "fi": "Se on selvä.",
+   "vi": "Rõ rồi.",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-048",
+   "fi": "Sama sinulle.",
+   "vi": "Bạn cũng vậy nhé.",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-049",
+   "fi": "Ota rauhallisesti.",
+   "vi": "Cứ bình tĩnh nhé.",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-050",
+   "fi": "Mitä tahansa.",
+   "vi": "Bất cứ điều gì.",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-051",
+   "fi": "Kaikki käy.",
+   "vi": "Cái gì cũng được.",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-052",
+   "fi": "Ei hätää.",
+   "vi": "Đừng lo.",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-053",
+   "fi": "Pidä huoli itsestäsi.",
+   "vi": "Hãy giữ gìn sức khỏe.",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-054",
+   "fi": "sormi suussa",
+   "vi": "đứng ngẩn ra (thành ngữ)",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-055",
+   "fi": "heittää veiviä",
+   "vi": "nói đùa, ba hoa (thành ngữ)",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-056",
+   "fi": "vetää kotiin päin",
+   "vi": "kéo về phía mình (thành ngữ)",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-057",
+   "fi": "olla tuuliajolla",
+   "vi": "trôi dạt, không định hướng",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-058",
+   "fi": "mennä metsään",
+   "vi": "nhầm lẫn, trật hướng (thành ngữ)",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-059",
+   "fi": "olla kuin kala vedessä",
+   "vi": "như cá gặp nước",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-060",
+   "fi": "kuin kalaa vedestä",
+   "vi": "bất ngờ như cá ra khỏi nước",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-061",
+   "fi": "ei hullumpi",
+   "vi": "không tệ",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-062",
+   "fi": "kerralla kuntoon",
+   "vi": "làm một lần cho xong",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-063",
+   "fi": "puhua suunsa puhtaaksi",
+   "vi": "nói hết ra cho nhẹ lòng",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "phrases"
+  },
+  {
+   "id": "bt-073",
+   "fi": "verottaja",
+   "vi": "cơ quan thuế",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "bt-074",
+   "fi": "työvoimatoimisto",
+   "vi": "văn phòng lao động",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "bt-106",
+   "fi": "ympäristönsuojelu",
+   "vi": "bảo vệ môi trường",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "bt-109",
+   "fi": "jonottaa",
+   "vi": "xếp hàng",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "daily"
+  },
+  {
+   "id": "bt-117",
+   "fi": "roskis",
+   "vi": "thùng rác",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "daily"
+  },
+  {
+   "id": "bt-120",
+   "fi": "nauhoittaa",
+   "vi": "ghi âm",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "daily"
+  },
+  {
+   "id": "bt-123",
+   "fi": "kirjautua sisään",
+   "vi": "đăng nhập",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "daily"
+  }
+ ]
+}

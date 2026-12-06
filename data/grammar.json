@@ -557,6 +557,146 @@
       ],
       "answer": 1
      }
+    },
+    {
+     "id": "a1-6",
+     "title": "Số đếm và partitiivi sau số",
+     "explain": "Từ số 2 trở lên, danh từ đi sau ở số ít partitiivi: kaksi kahvia (hai ly cà phê). Riêng 1 thì giữ nominatiivi: yksi kahvi. Số 11–19 ghép với -toista (yksitoista), hàng chục ghép với -kymmentä (kaksikymmentä).",
+     "forms": [
+      [
+       "1",
+       "yksi"
+      ],
+      [
+       "2",
+       "kaksi"
+      ],
+      [
+       "3",
+       "kolme"
+      ],
+      [
+       "4",
+       "neljä"
+      ],
+      [
+       "5",
+       "viisi"
+      ],
+      [
+       "10",
+       "kymmenen"
+      ],
+      [
+       "11",
+       "yksitoista"
+      ],
+      [
+       "20",
+       "kaksikymmentä"
+      ],
+      [
+       "100",
+       "sata"
+      ]
+     ],
+     "examples": [
+      {
+       "fi": "Haluan kaksi kahvia.",
+       "vi": "Tôi muốn hai ly cà phê."
+      },
+      {
+       "fi": "Minulla on kolme lasta.",
+       "vi": "Tôi có ba đứa con."
+      }
+     ],
+     "words": [
+      {
+       "fi": "sata",
+       "vi": "một trăm"
+      },
+      {
+       "fi": "tuhat",
+       "vi": "một nghìn"
+      }
+     ],
+     "quiz": {
+      "q": "Tôi có ba con mèo:",
+      "options": [
+       "Minulla on kolme kissa.",
+       "Minulla on kolme kissaa.",
+       "Minulla on kolmen kissat."
+      ],
+      "answer": 1
+     }
+    },
+    {
+     "id": "a1-7",
+     "title": "Đại từ chỉ định và từ để hỏi",
+     "explain": "Tämä là cái này, tuo là cái kia, se là nó, cái đó. Các từ để hỏi thường gặp: mikä (cái gì), kuka (ai), missä (ở đâu), minne (đi đâu), milloin (khi nào), miksi (tại sao), miten (thế nào), paljonko (bao nhiêu).",
+     "forms": [
+      [
+       "cái gì",
+       "mikä"
+      ],
+      [
+       "ai",
+       "kuka"
+      ],
+      [
+       "ở đâu",
+       "missä"
+      ],
+      [
+       "đi đâu",
+       "minne"
+      ],
+      [
+       "khi nào",
+       "milloin"
+      ],
+      [
+       "tại sao",
+       "miksi"
+      ],
+      [
+       "thế nào",
+       "miten"
+      ],
+      [
+       "bao nhiêu (tiền)",
+       "paljonko"
+      ]
+     ],
+     "examples": [
+      {
+       "fi": "Mikä tämä on?",
+       "vi": "Cái này là gì?"
+      },
+      {
+       "fi": "Missä sinä asut?",
+       "vi": "Bạn sống ở đâu?"
+      }
+     ],
+     "words": [
+      {
+       "fi": "tämä",
+       "vi": "cái này"
+      },
+      {
+       "fi": "tuo",
+       "vi": "cái kia"
+      }
+     ],
+     "quiz": {
+      "q": "“Tại sao?” là:",
+      "options": [
+       "Missä?",
+       "Milloin?",
+       "Miksi?"
+      ],
+      "answer": 2
+     }
     }
    ]
   },
@@ -844,6 +984,126 @@
       ],
       "answer": 1
      }
+    },
+    {
+     "id": "a2-6",
+     "title": "Động từ loại 3 đến 6",
+     "explain": "Loại 3 (nguyên mẫu -la, -na, -ra, -sta): bỏ đuôi, thêm -e- rồi đuôi ngôi, ví dụ mennä → menen. Loại 4 (-ata, -ätä): haluta → haluan, osata → osaan. Loại 5 (-ita, -itä): tarvita → tarvitsen. Loại 6 (-eta, -etä): vanheta → vanhenen.",
+     "forms": [
+      [
+       "mennä (loại 3)",
+       "menen, menet, menee"
+      ],
+      [
+       "tulla (loại 3)",
+       "tulen, tulet, tulee"
+      ],
+      [
+       "haluta (loại 4)",
+       "haluan, haluat, haluaa"
+      ],
+      [
+       "tarvita (loại 5)",
+       "tarvitsen, tarvitset, tarvitsee"
+      ],
+      [
+       "vanheta (loại 6)",
+       "vanhenen, vanhenet, vanhenee"
+      ]
+     ],
+     "examples": [
+      {
+       "fi": "Menen kouluun.",
+       "vi": "Tôi đi đến trường."
+      },
+      {
+       "fi": "Tarvitsen apua.",
+       "vi": "Tôi cần giúp đỡ."
+      }
+     ],
+     "words": [
+      {
+       "fi": "osata",
+       "vi": "biết (làm)"
+      },
+      {
+       "fi": "tarvita",
+       "vi": "cần"
+      }
+     ],
+     "quiz": {
+      "q": "Minä ___ (haluta) kahvia.",
+      "options": [
+       "haluata",
+       "halun",
+       "haluan"
+      ],
+      "answer": 2
+     }
+    },
+    {
+     "id": "a2-7",
+     "title": "Hậu vị và giới từ",
+     "explain": "Tiếng Phần Lan chủ yếu dùng hậu vị đứng sau danh từ ở genetiivi: pöydän alla (dưới bàn), talon takana (sau nhà), ystävän kanssa (cùng bạn). Ilman (không có) đi với partitiivi. Ennen (trước) đi với partitiivi, jälkeen (sau) đi sau genetiivi.",
+     "forms": [
+      [
+       "cùng với",
+       "ystävän kanssa"
+      ],
+      [
+       "không có",
+       "ilman rahaa"
+      ],
+      [
+       "sau (khi)",
+       "työn jälkeen"
+      ],
+      [
+       "trước",
+       "ennen työtä"
+      ],
+      [
+       "dưới",
+       "pöydän alla"
+      ],
+      [
+       "sau (vị trí)",
+       "talon takana"
+      ],
+      [
+       "trên",
+       "pöydän päällä"
+      ]
+     ],
+     "examples": [
+      {
+       "fi": "Menen elokuviin ystäväni kanssa.",
+       "vi": "Tôi đi xem phim cùng bạn."
+      },
+      {
+       "fi": "Syön aamupalan ennen työtä.",
+       "vi": "Tôi ăn sáng trước giờ làm."
+      }
+     ],
+     "words": [
+      {
+       "fi": "ilman",
+       "vi": "không có"
+      },
+      {
+       "fi": "kanssa",
+       "vi": "cùng với"
+      }
+     ],
+     "quiz": {
+      "q": "“Sau giờ làm” là:",
+      "options": [
+       "työn jälkeen",
+       "jälkeen työn",
+       "ennen työtä"
+      ],
+      "answer": 0
+     }
     }
    ]
   },
@@ -1102,6 +1362,130 @@
        "Et unohda!"
       ],
       "answer": 1
+     }
+    },
+    {
+     "id": "b1-6",
+     "title": "Liên từ thông dụng",
+     "explain": "Liên từ nối hai mệnh đề: että (rằng), koska (vì), jos (nếu), kun (khi), vaikka (mặc dù), joten (nên). Trước että, koska, jos, kun, vaikka luôn có dấu phẩy.",
+     "forms": [
+      [
+       "rằng",
+       "että"
+      ],
+      [
+       "vì",
+       "koska"
+      ],
+      [
+       "nếu",
+       "jos"
+      ],
+      [
+       "khi",
+       "kun"
+      ],
+      [
+       "mặc dù",
+       "vaikka"
+      ],
+      [
+       "nên",
+       "joten"
+      ]
+     ],
+     "examples": [
+      {
+       "fi": "Luulen, että hän tulee.",
+       "vi": "Tôi nghĩ rằng anh ấy sẽ đến."
+      },
+      {
+       "fi": "En tule, koska olen sairas.",
+       "vi": "Tôi không đến vì tôi bị ốm."
+      },
+      {
+       "fi": "Vaikka sataa, menen ulos.",
+       "vi": "Dù trời mưa tôi vẫn ra ngoài."
+      }
+     ],
+     "words": [
+      {
+       "fi": "koska",
+       "vi": "vì"
+      },
+      {
+       "fi": "vaikka",
+       "vi": "mặc dù"
+      }
+     ],
+     "quiz": {
+      "q": "“Mặc dù trời mưa, tôi ra ngoài”:",
+      "options": [
+       "Koska sataa, menen ulos.",
+       "Vaikka sataa, menen ulos.",
+       "Jos sataa, menen ulos."
+      ],
+      "answer": 1
+     }
+    },
+    {
+     "id": "b1-7",
+     "title": "So sánh nhất và trạng từ",
+     "explain": "So sánh hơn thêm -mpi (isompi), so sánh nhất thêm -in (isoin). Trạng từ thường lập bằng -sti từ tính từ: hidas → hitaasti, nopea → nopeasti. Hyvä là bất quy tắc: parempi, paras, và trạng từ là hyvin.",
+     "forms": [
+      [
+       "iso",
+       "isompi / isoin"
+      ],
+      [
+       "nopea",
+       "nopeampi / nopein"
+      ],
+      [
+       "hyvä",
+       "parempi / paras"
+      ],
+      [
+       "hidas (chậm)",
+       "hitaasti"
+      ],
+      [
+       "nopea (nhanh)",
+       "nopeasti"
+      ],
+      [
+       "hyvä (tốt)",
+       "hyvin"
+      ]
+     ],
+     "examples": [
+      {
+       "fi": "Tämä on paras kahvila.",
+       "vi": "Đây là quán cà phê tốt nhất."
+      },
+      {
+       "fi": "Hän puhuu nopeasti.",
+       "vi": "Cô ấy nói nhanh."
+      }
+     ],
+     "words": [
+      {
+       "fi": "nopea",
+       "vi": "nhanh"
+      },
+      {
+       "fi": "hidas",
+       "vi": "chậm"
+      }
+     ],
+     "quiz": {
+      "q": "“Nói chậm” (trạng từ):",
+      "options": [
+       "hitain",
+       "hidas",
+       "hitaasti"
+      ],
+      "answer": 2
      }
     }
    ]
