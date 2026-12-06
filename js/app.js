@@ -15,6 +15,7 @@ import {
 } from './flashcard.js';
 import { placementView, placementAction, placementAreaHtml, placementSetPlan, _placementSession } from './placement.js';
 import { coursesView } from './courses.js';
+import { grammarView, loadGrammar, toggleGrammarDone } from './grammar.js';
 import { practiceView, practiceAreaHtml, practiceAction, practiceKeyToAction, _practiceSession } from './practice.js';
 import {
   homeView, levelsView, levelView, topicsView, topicView, favoritesView, statsView, settingsView, notFoundView, moreWords,
@@ -47,7 +48,8 @@ async function buildCtx() {
   const data = await loadData('data/');
   const applied = applyUserWords(data, store.userWords);
   if (applied.skipped) data.warnings.push(`${applied.skipped} từ đã nhập bị bỏ qua (trùng ID hoặc không hợp lệ).`);
-  return { data, topicsById: new Map(data.topics.map((t) => [t.id, t])) };
+  const grammar = await loadGrammar('data/');
+  return { data, grammar, topicsById: new Map(data.topics.map((t) => [t.id, t])) };
 }
 
 // ---------- Tiện ích tệp ----------
@@ -146,6 +148,8 @@ async function start() {
     { path: '/search', view: searchView, nav: 'search' },
     { path: '/levels', view: levelsView, nav: 'levels' },
     { path: '/level/:id', view: levelView, nav: 'levels' },
+    { path: '/grammar', view: grammarView, nav: 'levels' },
+    { path: '/grammar/:id', view: grammarView, nav: 'levels' },
     { path: '/topics', view: topicsView, nav: 'topics' },
     { path: '/topic/:id', view: topicView, nav: 'topics' },
     { path: '/favorites', view: favoritesView, nav: 'home' },
@@ -247,6 +251,26 @@ async function start() {
       case 'speak':
         speak(btn.dataset.text);
         return;
+      case 'gram-done': {
+        const on = toggleGrammarDone(btn.dataset.id);
+        btn.textContent = on ? 'Đã học ✓' : 'Đánh dấu đã học';
+        btn.setAttribute('aria-pressed', String(on));
+        btn.closest('.gram-topic')?.classList.toggle('is-done', on);
+        const count = root.querySelector('.gram-count');
+        if (count) {
+          const all = root.querySelectorAll('.gram-topic').length;
+          count.textContent = `${root.querySelectorAll('.gram-topic.is-done').length} / ${all} chủ điểm đã học`;
+        }
+        return;
+      }
+      case 'gram-opt': {
+        btn.parentElement.querySelectorAll('.gram-opt').forEach((b) => {
+          b.classList.remove('ok', 'no');
+          if (b.dataset.ok) b.classList.add('ok');
+          else if (b === btn) b.classList.add('no');
+        });
+        return;
+      }
       case 'fav': {
         const on = store.toggleFavorite(btn.dataset.id);
         document.querySelectorAll('[data-action="fav"]').forEach((b) => {

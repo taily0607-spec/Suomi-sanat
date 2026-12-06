@@ -1,6 +1,6 @@
 # PROJECT_STATE.md — Ứng dụng học từ vựng Phần Lan – Việt
 
-Cập nhật: 2026-12-04 · Phiên bản **0.24.1** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
+Cập nhật: 2026-12-06 · Phiên bản **0.25.0** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
 
 ## Công nghệ
 HTML + CSS + JavaScript thuần (ES modules), không thư viện, không bước build. Hash-router (chạy được trên GitHub Pages). IndexedDB cho tiến độ. Service worker + manifest cho PWA/offline. Chi phí 0 EUR.
@@ -18,6 +18,7 @@ js/srs.js        Thuật toán ôn tập ngắt quãng (SM-2 rút gọn), hàng 
 js/flashcard.js  Flashcard 2 chiều, chấm mức nhớ, chế độ Ôn tập SRS
 js/practice.js   Trắc nghiệm, nhập từ, tự ôn lại từ sai
 js/search.js     Tìm kiếm bỏ dấu
+js/grammar.js    Ngữ pháp A0–C2: tải data/grammar.json, tuyến #/grammar, tiến độ "đã học" (meta grammarDone)
 js/speech.js     Phát âm fi-FI
 js/io.js         Nhập/xuất CSV/JSON
 js/pwa.js        Đăng ký SW, nút cài đặt, báo offline/cập nhật
@@ -29,7 +30,7 @@ HUONG_DAN_CAI_DAT.md, README.md, mau-nhap-tu-vung.csv  Tài liệu và tệp m�
 ```
 
 ## Tuyến (hash)
-`#/` · `#/study` · `#/study|quiz|typing/<scope>/<dir>` (scope: `all`, `fav`, `level-A1`, `topic-<id>`; dir: `fi-vi`, `vi-fi`, `mix`) · `#/placement` (kiểm tra trình độ) · `#/courses` (khoá học) · `#/review` · `#/search` · `#/levels` · `#/level/A1` · `#/topics` · `#/topic/<id>` · `#/favorites` · `#/stats` · `#/settings`
+`#/` · `#/study` · `#/study|quiz|typing/<scope>/<dir>` (scope: `all`, `fav`, `level-A1`, `topic-<id>`; dir: `fi-vi`, `vi-fi`, `mix`) · `#/placement` (kiểm tra trình độ) · `#/courses` (khoá học) · `#/grammar` · `#/grammar/<cấp A0–C2>` (ngữ pháp) · `#/review` · `#/search` · `#/levels` · `#/level/A1` · `#/topics` · `#/topic/<id>` · `#/favorites` · `#/stats` · `#/settings`
 
 ## Chức năng (15/15 theo đề bài) và trạng thái
 1 Học theo cấp A1–C2 ✅ · 2 Theo chủ đề ✅ · 3 Flashcard 2 chiều ✅ · 4 Phát âm ✅ (kiểm thử bằng giả lập) · 5 Trắc nghiệm ✅ · 6 Nhập từ (chấp nhận thiếu dấu ä/ö, nhiều nghĩa) ✅ · 7 SRS ✅ · 8 Tự ôn lại từ sai (đưa lại cuối phiên + hẹn 10 phút) ✅ · 9 Yêu thích ✅ · 10 Tìm kiếm ✅ · 11 Thống kê ✅ · 12 Nhập/xuất từ vựng CSV/JSON ✅ · 13 Sao lưu/khôi phục (gộp, không xóa) ✅ · 14 Sáng/tối ✅ · 15 Cài lên màn hình + offline ✅ (đã kiểm thử offline thật trên Chromium).
@@ -58,6 +59,9 @@ js/placement.js: 36 câu (6/cấp, từ chưa học), cấp đạt = ≥60% và 
 
 ## Khoá học & phiên 10 phút (v0.24)
 js/courses.js. Kết quả kiểm tra → tạo khoá (lưu trong meta 'courses'/'activeCourse', đi theo sao lưu): cấp bắt đầu, targetIds (từ chưa học của cấp đó), điểm từng cấp, mốc tiến độ lúc tạo, số từ mới/phiên (5/8/12) và số phiên/ngày. Phiên 10 phút = ôn từ đến hạn (tối đa 30, 12 giây/lượt) + từ mới (45 giây/từ), tự giảm từ mới khi dồn bài ôn. Làm lại kiểm tra = thêm khoá mới; xóa khoá không mất tiến độ từ (SRS dùng chung). Trang chủ và #/review dùng khoá đang chọn; không có khoá thì dùng cài đặt cũ. Kiểm thử: tests/test_courses.mjs, tests/test_ui4.py. Tự đọc cả giọng fi-FI và vi-VN (speech.js speakSeq).
+
+## Ngữ pháp A0–C2 (v0.25)
+data/grammar.json: 7 cấp, 31 chủ điểm (giải thích tiếng Việt, bảng chia dạng, ví dụ Suomi–Việt, từ vựng liên quan, 1 câu kiểm tra nhanh). Mở từ Trang chủ hoặc trang Cấp độ. Tiến độ lưu trong cài đặt (meta `grammarDone`), đi theo sao lưu. Thêm chủ điểm = sửa data/grammar.json (ID duy nhất, không đổi ID cũ) rồi chạy `python3 tools/release.py && npm test`. Nội dung do AI soạn, chưa người bản ngữ rà soát. Từ vựng liên quan chưa nằm trong bộ thẻ SRS. Kiểm thử: tests/test_grammar.mjs, tests/test_ui5.py.
 
 ## Lỗi/hạn chế còn tồn tại
 - **Chưa thử trên thiết bị thật** (iPhone/Safari, Android Chrome): mới kiểm thử Chromium headless. Cần người dùng thử theo HUONG_DAN_CAI_DAT.md và báo lỗi.
