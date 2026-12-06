@@ -70,11 +70,16 @@ Hình minh họa: data/emoji.json (từ Phần Lan → emoji, ~326 từ) do `pyt
 Từ vựng: thêm lô 15 (bo-sung-1, 79 từ) và 16 (cum-tu-1, 65 từ: cụm từ, thành ngữ, xã hội) → 3663 từ. Ngữ pháp: thêm 6 chủ điểm (37 chủ điểm).
 Đánh giá phương pháp: docs/DANH_GIA_PHUONG_PHAP.md. Kiểm thử mới: tests/test_exam.mjs, tests/test_ui6.py.
 
+## Hoàn thiện sư phạm (v0.27)
+Từ vựng: thêm lô 17 (nen-tang-1) và 18 (mo-rong-b) → 3875 từ; hạ cấp 222 từ cơ bản bị xếp cấp quá cao (sửa tại chỗ, ID không đổi). Phân bố: A1 511, A2 719, B1 1059, B2 831, C1 550, C2 205 (tích lũy A1 511, A2 1230, B1 2289, B2 3120, C1 3670). Còn thiếu khoảng 2125 từ so với mục tiêu 6000, chủ yếu B1–C1.
+Ngữ pháp: 39 chủ điểm (thêm a0-0 "Tiếng Phần Lan khác tiếng Việt thế nào?" và a0-5 "Bản đồ các cách"). Mỗi chủ điểm có `tip` (mẹo cho người Việt), `mistakes` (lỗi thường gặp), `more` (≥2 câu kiểm tra thêm); đáp án được xáo khi hiển thị.
+Câu ví dụ: data/examples.json (125 từ A1–B1, từ→{fi,vi}), gắn lúc tải trong buildCtx; từ đã có ví dụ riêng trong pack thì giữ nguyên.
+
 ## Lỗi/hạn chế còn tồn tại
 - **Chưa thử trên thiết bị thật** (iPhone/Safari, Android Chrome): mới kiểm thử Chromium headless. Cần người dùng thử theo HUONG_DAN_CAI_DAT.md và báo lỗi.
 - Phát âm chỉ kiểm thử bằng giả lập; có giọng Phần Lan hay không phụ thuộc thiết bị.
 - Chưa triển khai thật lên GitHub Pages (cần tài khoản của người dùng).
-- Mới 1135/6000 từ. Nghĩa tiếng Việt do AI soạn, cần người biết tiếng Phần Lan rà soát. Chưa có câu ví dụ; thiếu từ B2–C2. Giai đoạn 6 (bộ dữ liệu lớn) mới có hạ tầng: nhập 20.000 từ qua CSV đã kiểm thử (<3 giây); chưa kiểm thử hiệu năng giao diện với hàng chục nghìn từ trên điện thoại thật (danh sách đã tải dần 100 từ/lần).
+- Mới 1135/6000 từ. Nghĩa tiếng Việt do AI soạn, cần người biết tiếng Phần Lan rà soát. Câu ví dụ mới có ~155 từ; thiếu từ B1–C2 (hiện 3875 từ). Giai đoạn 6 (bộ dữ liệu lớn) mới có hạ tầng: nhập 20.000 từ qua CSV đã kiểm thử (<3 giây); chưa kiểm thử hiệu năng giao diện với hàng chục nghìn từ trên điện thoại thật (danh sách đã tải dần 100 từ/lần).
 - Nhập/xuất từ vựng và sao lưu dùng tải tệp qua trình duyệt; trên iPhone tệp tải về nằm trong ứng dụng Tệp.
 - Từ nhập từ CSV lưu trên máy người dùng (không chung giữa các thiết bị) trừ khi tải lên thành pack trên GitHub hoặc dùng sao lưu.
 - Cài đặt giao diện sáng/tối còn dùng localStorage (cố ý, để áp dụng trước khi vẽ trang), phần còn lại dùng IndexedDB.

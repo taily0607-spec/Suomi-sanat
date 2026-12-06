@@ -1,0 +1,486 @@
+{
+ "pack": "mo-rong-b",
+ "description": "Lô mở rộng B1–B2: động từ, tính từ, danh từ trừu tượng dùng nhiều trong bài đọc và bài viết. Do AI soạn, cần rà soát.",
+ "words": [
+  {
+   "id": "mb-002",
+   "fi": "arvella",
+   "vi": "cho rằng",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "mb-014",
+   "fi": "määrätä",
+   "vi": "quy định, chỉ định",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "mb-026",
+   "fi": "tavoitella",
+   "vi": "theo đuổi",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "mb-034",
+   "fi": "varmistaa",
+   "vi": "bảo đảm",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "mb-043",
+   "fi": "huomioida",
+   "vi": "lưu ý",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "mb-046",
+   "fi": "kiinnostaa",
+   "vi": "làm quan tâm",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "mb-047",
+   "fi": "kärsiä",
+   "vi": "chịu đựng",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "mb-057",
+   "fi": "suhtautua",
+   "vi": "có thái độ với",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "mb-063",
+   "fi": "keskeinen",
+   "vi": "trung tâm, chủ chốt",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "mb-066",
+   "fi": "oleellinen",
+   "vi": "thiết yếu",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "mb-069",
+   "fi": "suuntaa antava",
+   "vi": "mang tính ước chừng",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "mb-071",
+   "fi": "tavoitteellinen",
+   "vi": "có mục tiêu",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "mb-073",
+   "fi": "vaihteleva",
+   "vi": "đa dạng, thay đổi",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "mb-081",
+   "fi": "kiinnostava",
+   "vi": "thú vị",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "mb-085",
+   "fi": "pakollinen",
+   "vi": "bắt buộc",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "mb-086",
+   "fi": "rauhoittava",
+   "vi": "làm dịu",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "mb-092",
+   "fi": "ajatus",
+   "vi": "ý nghĩ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "abstract"
+  },
+  {
+   "id": "mb-099",
+   "fi": "huomio",
+   "vi": "sự chú ý",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "abstract"
+  },
+  {
+   "id": "mb-102",
+   "fi": "keino",
+   "vi": "phương tiện, cách",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "abstract"
+  },
+  {
+   "id": "mb-114",
+   "fi": "rooli",
+   "vi": "vai trò",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "abstract"
+  },
+  {
+   "id": "mb-120",
+   "fi": "toimenpide",
+   "vi": "biện pháp",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "mb-126",
+   "fi": "arki",
+   "vi": "đời thường",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "mb-127",
+   "fi": "elämäntapa",
+   "vi": "lối sống",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "mb-128",
+   "fi": "erilaisuus",
+   "vi": "sự khác biệt",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "mb-132",
+   "fi": "lapsiperhe",
+   "vi": "gia đình có con nhỏ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "mb-147",
+   "fi": "uutinen",
+   "vi": "tin tức",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "media"
+  },
+  {
+   "id": "mb-148",
+   "fi": "tiedotus",
+   "vi": "thông tin, thông cáo",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "media"
+  },
+  {
+   "id": "mb-150",
+   "fi": "kirjoittaja",
+   "vi": "người viết",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "media"
+  },
+  {
+   "id": "mb-151",
+   "fi": "lukija",
+   "vi": "độc giả",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "media"
+  },
+  {
+   "id": "mb-154",
+   "fi": "oppiaine",
+   "vi": "môn học",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "mb-155",
+   "fi": "opinto",
+   "vi": "việc học",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "mb-160",
+   "fi": "oppimateriaali",
+   "vi": "tài liệu học tập",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "education"
+  },
+  {
+   "id": "mb-165",
+   "fi": "säästö",
+   "vi": "tiền tiết kiệm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "economy"
+  },
+  {
+   "id": "mb-179",
+   "fi": "työnhaku",
+   "vi": "tìm việc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "mb-180",
+   "fi": "työllistyä",
+   "vi": "có việc làm",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "mb-181",
+   "fi": "työpaikkailmoitus",
+   "vi": "tin tuyển dụng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "mb-184",
+   "fi": "toistaiseksi voimassa oleva",
+   "vi": "không thời hạn",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "mb-188",
+   "fi": "päästö",
+   "vi": "khí thải",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "environment"
+  },
+  {
+   "id": "mb-195",
+   "fi": "ottaa kantaa",
+   "vi": "bày tỏ lập trường",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-196",
+   "fi": "tulla esiin",
+   "vi": "lộ ra, nổi lên",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-197",
+   "fi": "tulla kysymykseen",
+   "vi": "được xét đến",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-198",
+   "fi": "tähdätä johonkin",
+   "vi": "nhắm tới cái gì",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-199",
+   "fi": "päästä perille",
+   "vi": "đến nơi, hiểu ra",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-200",
+   "fi": "jäädä odottamaan",
+   "vi": "ở lại chờ",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-201",
+   "fi": "ottaa osaa",
+   "vi": "tham gia",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-202",
+   "fi": "ottaa riski",
+   "vi": "chấp nhận rủi ro",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-203",
+   "fi": "pitää tärkeänä",
+   "vi": "coi là quan trọng",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-204",
+   "fi": "pitää mahdollisena",
+   "vi": "cho là có thể",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-205",
+   "fi": "panna merkille",
+   "vi": "lưu ý",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-206",
+   "fi": "olla vaarassa",
+   "vi": "đang gặp nguy",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-207",
+   "fi": "olla riippuvainen",
+   "vi": "phụ thuộc",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-208",
+   "fi": "olla vastuussa",
+   "vi": "chịu trách nhiệm",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-209",
+   "fi": "olla halukas",
+   "vi": "sẵn lòng",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-210",
+   "fi": "olla valmis",
+   "vi": "sẵn sàng",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-211",
+   "fi": "olla läsnä",
+   "vi": "có mặt",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-212",
+   "fi": "ei suinkaan",
+   "vi": "hoàn toàn không",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-213",
+   "fi": "mikäli mahdollista",
+   "vi": "nếu có thể",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-215",
+   "fi": "viimeistään",
+   "vi": "chậm nhất",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-222",
+   "fi": "tarkoituksella",
+   "vi": "cố ý",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mb-223",
+   "fi": "sattumalta",
+   "vi": "tình cờ",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "phrases"
+  }
+ ]
+}

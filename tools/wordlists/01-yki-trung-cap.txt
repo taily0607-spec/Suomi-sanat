@@ -2,46 +2,46 @@
 @prefix yki
 @desc Từ vựng theo các tình huống đời sống thường gặp trong YKI mức trung cấp. Do AI soạn, không phải danh sách chính thức; cần rà soát.
 #health
-lääkäri|bác sĩ|n|A2
-sairaala|bệnh viện|n|A2
+lääkäri|bác sĩ|n|A1
+sairaala|bệnh viện|n|A1
 terveyskeskus|trạm y tế|n|A2
-apteekki|hiệu thuốc|n|A2
+apteekki|hiệu thuốc|n|A1
 hammaslääkäri|nha sĩ|n|A2
-lääke|thuốc|n|A2
-resepti|đơn thuốc|n|B1
-kipu|cơn đau|n|B1
-kuume|sốt|n|A2
-yskä|ho|n|B1
-flunssa|cảm cúm|n|B1
-päänsärky|đau đầu|n|B1
-vatsakipu|đau bụng|n|B1
+lääke|thuốc|n|A1
+resepti|đơn thuốc|n|A2
+kipu|cơn đau|n|A1
+kuume|sốt|n|A1
+yskä|ho|n|A2
+flunssa|cảm cúm|n|A1
+päänsärky|đau đầu|n|A1
+vatsakipu|đau bụng|n|A2
 allergia|dị ứng|n|B1
-sairas|ốm, bệnh|a|A2
-terve|khỏe mạnh|a|A2
-ajanvaraus|việc đặt lịch hẹn|n|B1
+sairas|ốm, bệnh|a|A1
+terve|khỏe mạnh|a|A1
+ajanvaraus|việc đặt lịch hẹn|n|A2
 sairausloma|nghỉ ốm|n|B1
 oire|triệu chứng|n|B1
 hoito|điều trị, chăm sóc|n|B1
 vakuutus|bảo hiểm|n|B1
-ensiapu|sơ cứu|n|B1
-päivystys|cấp cứu, trực|n|B1
+ensiapu|sơ cứu|n|A2
+päivystys|cấp cứu, trực|n|A2
 rokote|vắc-xin|n|B1
 #authorities
 virasto|cơ quan, văn phòng nhà nước|n|B1
-lomake|mẫu đơn|n|B1
+lomake|mẫu đơn|n|A2
 hakemus|đơn xin|n|B1
 hakea|nộp đơn, xin|v|B1
 päätös|quyết định (của cơ quan)|n|B1
 lupa|giấy phép|n|B1
 oleskelulupa|giấy phép cư trú|n|B1
-kansalaisuus|quốc tịch|n|B1
+kansalaisuus|quốc tịch|n|A2
 Kela|Cơ quan Bảo hiểm Xã hội Phần Lan|x|B1
 vero|thuế|n|B1
 henkilötunnus|mã số cá nhân|n|B1
 osoite|địa chỉ|n|A1
 puhelinnumero|số điện thoại|n|A1
-allekirjoitus|chữ ký|n|B1
-allekirjoittaa|ký tên|v|B1
+allekirjoitus|chữ ký|n|A2
+allekirjoittaa|ký tên|v|A2
 todistus|giấy chứng nhận|n|B1
 työttömyys|thất nghiệp|n|B1
 tuki|trợ cấp, sự hỗ trợ|n|B1
@@ -49,22 +49,22 @@ maksu|khoản thanh toán|n|A2
 lasku|hóa đơn|n|A2
 neuvonta|tư vấn, hướng dẫn|n|B1
 palvelu|dịch vụ|n|A2
-asiakas|khách hàng|n|A2
+asiakas|khách hàng|n|A1
 virkailija|nhân viên cơ quan|n|B2
 #work
-työpaikka|nơi làm việc|n|A2
+työpaikka|nơi làm việc|n|A1
 työntekijä|người lao động|n|B1
 työnantaja|người sử dụng lao động|n|B1
 palkka|tiền lương|n|A2
 työsopimus|hợp đồng lao động|n|B1
 haastattelu|buổi phỏng vấn|n|B1
-ammatti|nghề nghiệp|n|A2
+ammatti|nghề nghiệp|n|A1
 vuoro|ca làm việc, lượt|n|B1
 loma|kỳ nghỉ|n|A2
 kokous|cuộc họp|n|B1
 esimies|cấp trên, quản lý|n|B1
 työkaveri|đồng nghiệp|n|A2
-tehtävä|nhiệm vụ, bài tập|n|B1
+tehtävä|nhiệm vụ, bài tập|n|A1
 työskennellä|làm việc|v|B1
 ansaita|kiếm được|v|B1
 irtisanoa|chấm dứt hợp đồng, cho nghỉ việc|v|B2
@@ -72,86 +72,86 @@ osa-aikainen|bán thời gian|a|B2
 kokopäiväinen|toàn thời gian|a|B2
 harjoittelu|thực tập|n|B1
 #home
-asunto|căn hộ, chỗ ở|n|A2
+asunto|căn hộ, chỗ ở|n|A1
 vuokra|tiền thuê nhà|n|A2
 vuokranantaja|chủ nhà|n|B1
 vuokralainen|người thuê nhà|n|B1
 naapuri|hàng xóm|n|A2
 huone|phòng|n|A1
 keittiö|nhà bếp|n|A1
-kylpyhuone|phòng tắm|n|A2
+kylpyhuone|phòng tắm|n|A1
 sähkö|điện|n|A2
 lämmitys|sưởi ấm|n|B1
-muuttaa|chuyển nhà; thay đổi|v|B1
-avain|chìa khóa|n|A2
+muuttaa|chuyển nhà; thay đổi|v|A2
+avain|chìa khóa|n|A1
 kerros|tầng|n|A2
 hissi|thang máy|n|B1
-pyykki|đồ giặt|n|B1
-siivota|dọn dẹp|v|A2
+pyykki|đồ giặt|n|A2
+siivota|dọn dẹp|v|A1
 remontti|việc sửa chữa nhà|n|B1
 isännöitsijä|người quản lý tòa nhà|n|B2
 #shopping
 hinta|giá|n|A1
 halpa|rẻ|a|A1
 kallis|đắt|a|A1
-alennus|giảm giá|n|B1
-kuitti|biên lai|n|B1
-maksaa|trả tiền; có giá|v|A2
-käteinen|tiền mặt|n|B1
+alennus|giảm giá|n|A2
+kuitti|biên lai|n|A2
+maksaa|trả tiền; có giá|v|A1
+käteinen|tiền mặt|n|A2
 pankkikortti|thẻ ngân hàng|n|A2
-palauttaa|trả lại|v|B1
+palauttaa|trả lại|v|A2
 tuote|sản phẩm|n|B1
-tarjous|ưu đãi|n|B1
+tarjous|ưu đãi|n|A2
 kassa|quầy thu ngân|n|A2
 koko|kích cỡ|n|A2
 ostaa|mua|v|A1
 myydä|bán|v|A2
-pankki|ngân hàng|n|A2
+pankki|ngân hàng|n|A1
 tili|tài khoản|n|B1
 laina|khoản vay|n|B2
 säästää|tiết kiệm|v|B1
 #transport
 bussi|xe buýt|n|A1
 juna|tàu hỏa|n|A1
-pysäkki|trạm dừng|n|A2
+pysäkki|trạm dừng|n|A1
 lippu|vé|n|A1
 aikataulu|lịch trình, thời gian biểu|n|A2
-asema|nhà ga|n|A2
-lentokenttä|sân bay|n|A2
+asema|nhà ga|n|A1
+lentokenttä|sân bay|n|A1
 myöhässä|bị trễ|d|A2
 lähteä|rời đi, xuất phát|v|A2
-saapua|đến nơi|v|B1
-vaihtaa|đổi, chuyển|v|B1
-liikenne|giao thông|n|B1
+saapua|đến nơi|v|A2
+vaihtaa|đổi, chuyển|v|A2
+liikenne|giao thông|n|A2
 pyörä|xe đạp|n|A1
 auto|ô tô|n|A1
-ajokortti|bằng lái xe|n|B1
-risteys|ngã tư|n|B1
+ajokortti|bằng lái xe|n|A2
+risteys|ngã tư|n|A2
 kartta|bản đồ|n|A2
 tie|con đường|n|A1
 reitti|tuyến đường|n|B1
 #education
-oppia|học được|v|A2
-opiskella|học, theo học|v|A2
-kurssi|khóa học|n|A2
+oppia|học được|v|A1
+opiskella|học, theo học|v|A1
+kurssi|khóa học|n|A1
 opettaja|giáo viên|n|A1
-oppilas|học sinh|n|A2
+oppilas|học sinh|n|A1
 tentti|bài thi|n|B1
 koe|bài kiểm tra|n|A2
 kieli|ngôn ngữ|n|A1
 sana|từ|n|A1
-lause|câu|n|A2
+lause|câu|n|A1
 kirjoittaa|viết|v|A1
 lukea|đọc|v|A1
 kuunnella|nghe|v|A1
 puhua|nói|v|A1
-ymmärtää|hiểu|v|A2
+ymmärtää|hiểu|v|A1
 harjoitella|luyện tập|v|A2
-virhe|lỗi|n|B1
-oikein|đúng|d|A2
-väärin|sai|d|A2
+virhe|lỗi|n|A1
+oikein|đúng|d|A1
+väärin|sai|d|A1
 tutkinto|bằng cấp|n|B1
-yliopisto|đại học|n|A2
+yliopisto|đại học|n|A1
 koulutus|giáo dục, đào tạo|n|B1
 #food
 ruoka|thức ăn|n|A1
@@ -168,20 +168,20 @@ ravintola|nhà hàng|n|A1
 tilata|gọi món, đặt hàng|v|A2
 nälkä|cơn đói|n|A2
 #freetime
-harrastus|sở thích|n|A2
+harrastus|sở thích|n|A1
 liikunta|thể dục thể thao|n|A2
 elokuva|phim|n|A1
 musiikki|âm nhạc|n|A1
-kirjasto|thư viện|n|A2
+kirjasto|thư viện|n|A1
 juhla|bữa tiệc, lễ hội|n|A2
-tapahtuma|sự kiện|n|B1
-matkustaa|đi du lịch|v|A2
-retki|chuyến đi chơi|n|B1
-uida|bơi|v|A2
-hiihtää|trượt tuyết|v|B1
+tapahtuma|sự kiện|n|A2
+matkustaa|đi du lịch|v|A1
+retki|chuyến đi chơi|n|A2
+uida|bơi|v|A1
+hiihtää|trượt tuyết|v|A1
 sauna|phòng xông hơi|n|A1
 kutsu|lời mời|n|B1
-tavata|gặp|v|A2
+tavata|gặp|v|A1
 #time
 viikko|tuần|n|A1
 kuukausi|tháng|n|A1
@@ -195,25 +195,25 @@ eilen|hôm qua|d|A1
 tänään|hôm nay|d|A1
 aamu|buổi sáng|n|A1
 ilta|buổi tối|n|A1
-aina|luôn luôn|d|A2
-usein|thường xuyên|d|A2
+aina|luôn luôn|d|A1
+usein|thường xuyên|d|A1
 joskus|đôi khi|d|A2
-harvoin|hiếm khi|d|B1
+harvoin|hiếm khi|d|A2
 ennen|trước, trước khi|d|A2
 jälkeen|sau, sau khi|d|A2
 heti|ngay lập tức|d|A2
-vielä|vẫn, còn|d|A2
-pian|sớm, chẳng bao lâu nữa|d|B1
+vielä|vẫn, còn|d|A1
+pian|sớm, chẳng bao lâu nữa|d|A2
 määräaika|thời hạn|n|B2
-sopia|thỏa thuận, hẹn|v|B1
+sopia|thỏa thuận, hẹn|v|A2
 #people
 perhe|gia đình|n|A1
 lapsi|đứa trẻ|n|A1
 vanhemmat|bố mẹ|n|A2
 aviomies|chồng|n|A2
-vaimo|vợ|n|A2
-sisarus|anh chị em ruột|n|B1
-nuori|trẻ, người trẻ|a|A2
+vaimo|vợ|n|A1
+sisarus|anh chị em ruột|n|A2
+nuori|trẻ, người trẻ|a|A1
 vanha|già, cũ|a|A1
 henkilö|người, cá nhân|n|B1
 ihminen|con người|n|A2
@@ -224,9 +224,9 @@ ulkomaalainen|người nước ngoài|n|B1
 sade|mưa|n|A1
 lumi|tuyết|n|A1
 tuuli|gió|n|A1
-pakkanen|giá rét|n|B1
+pakkanen|giá rét|n|A2
 aurinko|mặt trời|n|A1
-pilvinen|có mây|a|B1
+pilvinen|có mây|a|A2
 lämmin|ấm|a|A1
 kylmä|lạnh|a|A1
 sääennuste|dự báo thời tiết|n|B1
@@ -238,11 +238,11 @@ samaa mieltä|đồng ý|p|B1
 eri mieltä|không đồng ý|p|B1
 ongelma|vấn đề|n|A2
 ratkaisu|giải pháp|n|B1
-syy|nguyên nhân, lý do|n|B1
-seuraus|hậu quả, kết quả|n|B2
+syy|nguyên nhân, lý do|n|A2
+seuraus|hậu quả, kết quả|n|B1
 etu|ưu điểm, lợi ích|n|B1
 haitta|bất lợi, tác hại|n|B2
-tärkeä|quan trọng|a|A2
+tärkeä|quan trọng|a|A1
 mahdollinen|có thể xảy ra|a|B1
 mahdoton|không thể|a|B1
 ehdottaa|đề xuất|v|B1
@@ -252,26 +252,26 @@ pyytää|yêu cầu, xin|v|A2
 anteeksi|xin lỗi|d|A1
 toivoa|mong, hy vọng|v|A2
 suositella|giới thiệu, khuyên dùng|v|B1
-kertoa|kể, cho biết|v|A2
-selittää|giải thích|v|B1
+kertoa|kể, cho biết|v|A1
+selittää|giải thích|v|A2
 ilmoittaa|thông báo, báo|v|B1
-ilmoittautua|đăng ký tham gia|v|B1
+ilmoittautua|đăng ký tham gia|v|A2
 peruuttaa|hủy|v|B1
 varata|đặt trước|v|B1
-muistaa|nhớ|v|A2
-unohtaa|quên|v|A2
+muistaa|nhớ|v|A1
+unohtaa|quên|v|A1
 kierrätys|tái chế|n|B1
 verkkosivu|trang web|n|B1
-sähköposti|thư điện tử|n|A2
-viesti|tin nhắn|n|A2
-soittaa|gọi điện|v|A2
+sähköposti|thư điện tử|n|A1
+viesti|tin nhắn|n|A1
+soittaa|gọi điện|v|A1
 tietokone|máy tính|n|A1
 asia|việc, vấn đề|n|A2
-tilanne|tình huống|n|B1
+tilanne|tình huống|n|A2
 mahdollisuus|cơ hội, khả năng|n|B1
-vastuu|trách nhiệm|n|B2
-velvollisuus|nghĩa vụ|n|B2
-oikeus|quyền; tòa án|n|B2
+vastuu|trách nhiệm|n|B1
+velvollisuus|nghĩa vụ|n|B1
+oikeus|quyền; tòa án|n|B1
 tasa-arvo|bình đẳng|n|B2
-maahanmuuttaja|người nhập cư|n|B2
+maahanmuuttaja|người nhập cư|n|B1
 kotoutuminen|sự hội nhập|n|B2

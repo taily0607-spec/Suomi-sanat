@@ -327,7 +327,7 @@
    "fi": "selkä",
    "vi": "lưng",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "body"
   },
   {
@@ -335,7 +335,7 @@
    "fi": "vatsa",
    "vi": "bụng",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "body"
   },
   {
@@ -343,7 +343,7 @@
    "fi": "sydän",
    "vi": "tim",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "body"
   },
   {
@@ -415,7 +415,7 @@
    "fi": "hame",
    "vi": "váy",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "clothes"
   },
   {
@@ -431,7 +431,7 @@
    "fi": "sukka",
    "vi": "tất",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "clothes"
   },
   {
@@ -471,7 +471,7 @@
    "fi": "vyö",
    "vi": "thắt lưng",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "clothes"
   },
   {
@@ -687,7 +687,7 @@
    "fi": "kurkku",
    "vi": "dưa chuột",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "food"
   },
   {
@@ -839,7 +839,7 @@
    "fi": "salaatti",
    "vi": "món salad",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "food"
   },
   {
@@ -991,7 +991,7 @@
    "fi": "makea",
    "vi": "ngọt",
    "pos": "tính từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "food"
   },
   {
@@ -999,7 +999,7 @@
    "fi": "suolainen",
    "vi": "mặn",
    "pos": "tính từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "food"
   },
   {
@@ -1231,7 +1231,7 @@
    "fi": "imuroida",
    "vi": "hút bụi",
    "pos": "động từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "home"
   },
   {
@@ -1247,7 +1247,7 @@
    "fi": "sulkea",
    "vi": "đóng",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "home"
   },
   {
@@ -1319,7 +1319,7 @@
    "fi": "saari",
    "vi": "hòn đảo",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "nature"
   },
   {
@@ -1375,7 +1375,7 @@
    "fi": "ukkonen",
    "vi": "sấm sét",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "nature"
   },
   {
@@ -1399,7 +1399,7 @@
    "fi": "sumu",
    "vi": "sương mù",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "nature"
   },
   {
@@ -1407,7 +1407,7 @@
    "fi": "ranta",
    "vi": "bờ biển, bãi biển",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "nature"
   },
   {
@@ -1479,7 +1479,7 @@
    "fi": "kylä",
    "vi": "ngôi làng",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "places"
   },
   {
@@ -1495,7 +1495,7 @@
    "fi": "tori",
    "vi": "chợ, quảng trường",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "places"
   },
   {
@@ -1527,7 +1527,7 @@
    "fi": "posti",
    "vi": "bưu điện",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "places"
   },
   {
@@ -1535,7 +1535,7 @@
    "fi": "poliisi",
    "vi": "cảnh sát",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "places"
   },
   {
@@ -1567,7 +1567,7 @@
    "fi": "keskusta",
    "vi": "trung tâm",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "places"
   },
   {
@@ -1719,7 +1719,7 @@
    "fi": "isoäiti",
    "vi": "bà",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "people"
   },
   {
@@ -1727,7 +1727,7 @@
    "fi": "isoisä",
    "vi": "ông",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "people"
   },
   {
@@ -1735,7 +1735,7 @@
    "fi": "setä",
    "vi": "chú, bác (nam)",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "people"
   },
   {
@@ -1751,7 +1751,7 @@
    "fi": "serkku",
    "vi": "anh chị em họ",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "people"
   },
   {
@@ -1831,7 +1831,7 @@
    "fi": "kuljettaja",
    "vi": "tài xế",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "people"
   },
   {
@@ -2359,7 +2359,7 @@
    "fi": "löytää",
    "vi": "tìm thấy",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "verbs"
   },
   {
@@ -2367,7 +2367,7 @@
    "fi": "etsiä",
    "vi": "tìm kiếm",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "verbs"
   },
   {
@@ -2375,7 +2375,7 @@
    "fi": "odottaa",
    "vi": "chờ đợi",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "verbs"
   },
   {
@@ -2455,7 +2455,7 @@
    "fi": "herätä",
    "vi": "thức dậy",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "verbs"
   },
   {
@@ -2463,7 +2463,7 @@
    "fi": "nousta",
    "vi": "đứng dậy, đi lên",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "verbs"
   },
   {
@@ -2559,7 +2559,7 @@
    "fi": "palata",
    "vi": "quay lại",
    "pos": "động từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "verbs"
   },
   {
@@ -2567,7 +2567,7 @@
    "fi": "aloittaa",
    "vi": "bắt đầu",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "verbs"
   },
   {
@@ -2575,7 +2575,7 @@
    "fi": "lopettaa",
    "vi": "kết thúc, dừng",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "verbs"
   },
   {
@@ -2607,7 +2607,7 @@
    "fi": "tarvita",
    "vi": "cần",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "verbs"
   },
   {
@@ -2623,7 +2623,7 @@
    "fi": "kuulla",
    "vi": "nghe thấy",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "verbs"
   },
   {
@@ -2647,7 +2647,7 @@
    "fi": "opettaa",
    "vi": "dạy",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "verbs"
   },
   {
@@ -2679,7 +2679,7 @@
    "fi": "nauraa",
    "vi": "cười",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "verbs"
   },
   {
@@ -2743,7 +2743,7 @@
    "fi": "korjata",
    "vi": "sửa chữa",
    "pos": "động từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "verbs"
   },
   {
@@ -2751,7 +2751,7 @@
    "fi": "leikata",
    "vi": "cắt",
    "pos": "động từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "verbs"
   },
   {
@@ -3031,7 +3031,7 @@
    "fi": "tyytyväinen",
    "vi": "hài lòng",
    "pos": "tính từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "adjectives"
   },
   {
@@ -3239,7 +3239,7 @@
    "fi": "kohtelias",
    "vi": "lịch sự",
    "pos": "tính từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "adjectives"
   },
   {
@@ -3383,7 +3383,7 @@
    "fi": "teksti",
    "vi": "văn bản",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "communication"
   },
   {
@@ -3575,7 +3575,7 @@
    "fi": "yritys",
    "vi": "công ty; nỗ lực",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "communication"
   },
   {

@@ -7,20 +7,20 @@
 @topic science|Khoa học & công nghệ|🔬
 #finland
 jokamiehenoikeus|quyền tự do đi lại trong thiên nhiên|n|B2
-sisu|nghị lực kiên cường kiểu Phần Lan|n|B2
+sisu|nghị lực kiên cường kiểu Phần Lan|n|B1
 kahvitauko|giờ nghỉ uống cà phê|n|A2
 saunominen|việc xông hơi sauna|n|A2
 löyly|hơi nước nóng trong sauna|n|B1
 lauteet|bậc ngồi trong sauna|n|B1
 avanto|lỗ khoét trên băng để ngâm mình|n|B1
 lakritsi|kẹo cam thảo|n|A2
-ruisleipä|bánh mì lúa mạch đen|n|A2
+ruisleipä|bánh mì lúa mạch đen|n|A1
 karjalanpiirakka|bánh Karelia (bánh gạo nhân)|n|A2
 kaurapuuro|cháo yến mạch|n|A2
 glögi|rượu vang nóng gia vị|n|A2
 joulupukki|ông già Noel|n|A1
 joulukuusi|cây thông Noel|n|A2
-kinkku|giăm bông|n|A2
+kinkku|giăm bông|n|A1
 pulla|bánh bột men ngọt|n|A1
 voileipä|bánh mì kẹp|n|A1
 poronliha|thịt tuần lộc|n|B1
@@ -108,7 +108,7 @@ irtisanomisaika|thời hạn báo trước|n|B2
 kiinteistö|bất động sản|n|B2
 taloyhtiö|công ty chung cư (ban quản lý)|n|B1
 yhtiökokous|đại hội cư dân chung cư|n|B2
-vastike|phí quản lý chung cư|n|B2
+vastike|phí quản lý chung cư|n|B1
 omakotitalo|nhà riêng|n|A2
 rivitalo|nhà liền kề|n|A2
 kerrostalo|chung cư cao tầng|n|A2

@@ -7,7 +7,7 @@
    "fi": "lääkäri",
    "vi": "bác sĩ",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "health"
   },
   {
@@ -15,7 +15,7 @@
    "fi": "sairaala",
    "vi": "bệnh viện",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "health"
   },
   {
@@ -31,7 +31,7 @@
    "fi": "apteekki",
    "vi": "hiệu thuốc",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "health"
   },
   {
@@ -47,7 +47,7 @@
    "fi": "lääke",
    "vi": "thuốc",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "health"
   },
   {
@@ -55,7 +55,7 @@
    "fi": "resepti",
    "vi": "đơn thuốc",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "health"
   },
   {
@@ -63,7 +63,7 @@
    "fi": "kipu",
    "vi": "cơn đau",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A1",
    "topic": "health"
   },
   {
@@ -71,7 +71,7 @@
    "fi": "kuume",
    "vi": "sốt",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "health"
   },
   {
@@ -79,7 +79,7 @@
    "fi": "yskä",
    "vi": "ho",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "health"
   },
   {
@@ -87,7 +87,7 @@
    "fi": "flunssa",
    "vi": "cảm cúm",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A1",
    "topic": "health"
   },
   {
@@ -95,7 +95,7 @@
    "fi": "päänsärky",
    "vi": "đau đầu",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A1",
    "topic": "health"
   },
   {
@@ -103,7 +103,7 @@
    "fi": "vatsakipu",
    "vi": "đau bụng",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "health"
   },
   {
@@ -119,7 +119,7 @@
    "fi": "sairas",
    "vi": "ốm, bệnh",
    "pos": "tính từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "health"
   },
   {
@@ -127,7 +127,7 @@
    "fi": "terve",
    "vi": "khỏe mạnh",
    "pos": "tính từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "health"
   },
   {
@@ -135,7 +135,7 @@
    "fi": "ajanvaraus",
    "vi": "việc đặt lịch hẹn",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "health"
   },
   {
@@ -175,7 +175,7 @@
    "fi": "ensiapu",
    "vi": "sơ cứu",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "health"
   },
   {
@@ -183,7 +183,7 @@
    "fi": "päivystys",
    "vi": "cấp cứu, trực",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "health"
   },
   {
@@ -207,7 +207,7 @@
    "fi": "lomake",
    "vi": "mẫu đơn",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "authorities"
   },
   {
@@ -255,7 +255,7 @@
    "fi": "kansalaisuus",
    "vi": "quốc tịch",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "authorities"
   },
   {
@@ -303,7 +303,7 @@
    "fi": "allekirjoitus",
    "vi": "chữ ký",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "authorities"
   },
   {
@@ -311,7 +311,7 @@
    "fi": "allekirjoittaa",
    "vi": "ký tên",
    "pos": "động từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "authorities"
   },
   {
@@ -375,7 +375,7 @@
    "fi": "asiakas",
    "vi": "khách hàng",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "authorities"
   },
   {
@@ -391,7 +391,7 @@
    "fi": "työpaikka",
    "vi": "nơi làm việc",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "work"
   },
   {
@@ -439,7 +439,7 @@
    "fi": "ammatti",
    "vi": "nghề nghiệp",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "work"
   },
   {
@@ -487,7 +487,7 @@
    "fi": "tehtävä",
    "vi": "nhiệm vụ, bài tập",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A1",
    "topic": "work"
   },
   {
@@ -543,7 +543,7 @@
    "fi": "asunto",
    "vi": "căn hộ, chỗ ở",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "home"
   },
   {
@@ -599,7 +599,7 @@
    "fi": "kylpyhuone",
    "vi": "phòng tắm",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "home"
   },
   {
@@ -623,7 +623,7 @@
    "fi": "muuttaa",
    "vi": "chuyển nhà; thay đổi",
    "pos": "động từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "home"
   },
   {
@@ -631,7 +631,7 @@
    "fi": "avain",
    "vi": "chìa khóa",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "home"
   },
   {
@@ -655,7 +655,7 @@
    "fi": "pyykki",
    "vi": "đồ giặt",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "home"
   },
   {
@@ -663,7 +663,7 @@
    "fi": "siivota",
    "vi": "dọn dẹp",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "home"
   },
   {
@@ -711,7 +711,7 @@
    "fi": "alennus",
    "vi": "giảm giá",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "shopping"
   },
   {
@@ -719,7 +719,7 @@
    "fi": "kuitti",
    "vi": "biên lai",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "shopping"
   },
   {
@@ -727,7 +727,7 @@
    "fi": "maksaa",
    "vi": "trả tiền; có giá",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "shopping"
   },
   {
@@ -735,7 +735,7 @@
    "fi": "käteinen",
    "vi": "tiền mặt",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "shopping"
   },
   {
@@ -751,7 +751,7 @@
    "fi": "palauttaa",
    "vi": "trả lại",
    "pos": "động từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "shopping"
   },
   {
@@ -767,7 +767,7 @@
    "fi": "tarjous",
    "vi": "ưu đãi",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "shopping"
   },
   {
@@ -807,7 +807,7 @@
    "fi": "pankki",
    "vi": "ngân hàng",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "shopping"
   },
   {
@@ -855,7 +855,7 @@
    "fi": "pysäkki",
    "vi": "trạm dừng",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "transport"
   },
   {
@@ -879,7 +879,7 @@
    "fi": "asema",
    "vi": "nhà ga",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "transport"
   },
   {
@@ -887,7 +887,7 @@
    "fi": "lentokenttä",
    "vi": "sân bay",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "transport"
   },
   {
@@ -911,7 +911,7 @@
    "fi": "saapua",
    "vi": "đến nơi",
    "pos": "động từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "transport"
   },
   {
@@ -919,7 +919,7 @@
    "fi": "vaihtaa",
    "vi": "đổi, chuyển",
    "pos": "động từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "transport"
   },
   {
@@ -927,7 +927,7 @@
    "fi": "liikenne",
    "vi": "giao thông",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "transport"
   },
   {
@@ -951,7 +951,7 @@
    "fi": "ajokortti",
    "vi": "bằng lái xe",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "transport"
   },
   {
@@ -959,7 +959,7 @@
    "fi": "risteys",
    "vi": "ngã tư",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "transport"
   },
   {
@@ -991,7 +991,7 @@
    "fi": "oppia",
    "vi": "học được",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "education"
   },
   {
@@ -999,7 +999,7 @@
    "fi": "opiskella",
    "vi": "học, theo học",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "education"
   },
   {
@@ -1007,7 +1007,7 @@
    "fi": "kurssi",
    "vi": "khóa học",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "education"
   },
   {
@@ -1023,7 +1023,7 @@
    "fi": "oppilas",
    "vi": "học sinh",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "education"
   },
   {
@@ -1063,7 +1063,7 @@
    "fi": "lause",
    "vi": "câu",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "education"
   },
   {
@@ -1103,7 +1103,7 @@
    "fi": "ymmärtää",
    "vi": "hiểu",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "education"
   },
   {
@@ -1119,7 +1119,7 @@
    "fi": "virhe",
    "vi": "lỗi",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A1",
    "topic": "education"
   },
   {
@@ -1127,7 +1127,7 @@
    "fi": "oikein",
    "vi": "đúng",
    "pos": "trạng từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "education"
   },
   {
@@ -1135,7 +1135,7 @@
    "fi": "väärin",
    "vi": "sai",
    "pos": "trạng từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "education"
   },
   {
@@ -1151,7 +1151,7 @@
    "fi": "yliopisto",
    "vi": "đại học",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "education"
   },
   {
@@ -1271,7 +1271,7 @@
    "fi": "harrastus",
    "vi": "sở thích",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "freetime"
   },
   {
@@ -1303,7 +1303,7 @@
    "fi": "kirjasto",
    "vi": "thư viện",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "freetime"
   },
   {
@@ -1319,7 +1319,7 @@
    "fi": "tapahtuma",
    "vi": "sự kiện",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "freetime"
   },
   {
@@ -1327,7 +1327,7 @@
    "fi": "matkustaa",
    "vi": "đi du lịch",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "freetime"
   },
   {
@@ -1335,7 +1335,7 @@
    "fi": "retki",
    "vi": "chuyến đi chơi",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "freetime"
   },
   {
@@ -1343,7 +1343,7 @@
    "fi": "uida",
    "vi": "bơi",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "freetime"
   },
   {
@@ -1351,7 +1351,7 @@
    "fi": "hiihtää",
    "vi": "trượt tuyết",
    "pos": "động từ",
-   "level": "B1",
+   "level": "A1",
    "topic": "freetime"
   },
   {
@@ -1375,7 +1375,7 @@
    "fi": "tavata",
    "vi": "gặp",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "freetime"
   },
   {
@@ -1479,7 +1479,7 @@
    "fi": "aina",
    "vi": "luôn luôn",
    "pos": "trạng từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "time"
   },
   {
@@ -1487,7 +1487,7 @@
    "fi": "usein",
    "vi": "thường xuyên",
    "pos": "trạng từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "time"
   },
   {
@@ -1503,7 +1503,7 @@
    "fi": "harvoin",
    "vi": "hiếm khi",
    "pos": "trạng từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "time"
   },
   {
@@ -1535,7 +1535,7 @@
    "fi": "vielä",
    "vi": "vẫn, còn",
    "pos": "trạng từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "time"
   },
   {
@@ -1543,7 +1543,7 @@
    "fi": "pian",
    "vi": "sớm, chẳng bao lâu nữa",
    "pos": "trạng từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "time"
   },
   {
@@ -1559,7 +1559,7 @@
    "fi": "sopia",
    "vi": "thỏa thuận, hẹn",
    "pos": "động từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "time"
   },
   {
@@ -1599,7 +1599,7 @@
    "fi": "vaimo",
    "vi": "vợ",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "people"
   },
   {
@@ -1607,7 +1607,7 @@
    "fi": "sisarus",
    "vi": "anh chị em ruột",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "people"
   },
   {
@@ -1615,7 +1615,7 @@
    "fi": "nuori",
    "vi": "trẻ, người trẻ",
    "pos": "tính từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "people"
   },
   {
@@ -1695,7 +1695,7 @@
    "fi": "pakkanen",
    "vi": "giá rét",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "nature"
   },
   {
@@ -1711,7 +1711,7 @@
    "fi": "pilvinen",
    "vi": "có mây",
    "pos": "tính từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "nature"
   },
   {
@@ -1799,7 +1799,7 @@
    "fi": "syy",
    "vi": "nguyên nhân, lý do",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "society"
   },
   {
@@ -1807,7 +1807,7 @@
    "fi": "seuraus",
    "vi": "hậu quả, kết quả",
    "pos": "danh từ",
-   "level": "B2",
+   "level": "B1",
    "topic": "society"
   },
   {
@@ -1831,7 +1831,7 @@
    "fi": "tärkeä",
    "vi": "quan trọng",
    "pos": "tính từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "society"
   },
   {
@@ -1911,7 +1911,7 @@
    "fi": "kertoa",
    "vi": "kể, cho biết",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "society"
   },
   {
@@ -1919,7 +1919,7 @@
    "fi": "selittää",
    "vi": "giải thích",
    "pos": "động từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "society"
   },
   {
@@ -1935,7 +1935,7 @@
    "fi": "ilmoittautua",
    "vi": "đăng ký tham gia",
    "pos": "động từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "society"
   },
   {
@@ -1959,7 +1959,7 @@
    "fi": "muistaa",
    "vi": "nhớ",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "society"
   },
   {
@@ -1967,7 +1967,7 @@
    "fi": "unohtaa",
    "vi": "quên",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "society"
   },
   {
@@ -1991,7 +1991,7 @@
    "fi": "sähköposti",
    "vi": "thư điện tử",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "society"
   },
   {
@@ -1999,7 +1999,7 @@
    "fi": "viesti",
    "vi": "tin nhắn",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "society"
   },
   {
@@ -2007,7 +2007,7 @@
    "fi": "soittaa",
    "vi": "gọi điện",
    "pos": "động từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "society"
   },
   {
@@ -2031,7 +2031,7 @@
    "fi": "tilanne",
    "vi": "tình huống",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "society"
   },
   {
@@ -2047,7 +2047,7 @@
    "fi": "vastuu",
    "vi": "trách nhiệm",
    "pos": "danh từ",
-   "level": "B2",
+   "level": "B1",
    "topic": "society"
   },
   {
@@ -2055,7 +2055,7 @@
    "fi": "velvollisuus",
    "vi": "nghĩa vụ",
    "pos": "danh từ",
-   "level": "B2",
+   "level": "B1",
    "topic": "society"
   },
   {
@@ -2063,7 +2063,7 @@
    "fi": "oikeus",
    "vi": "quyền; tòa án",
    "pos": "danh từ",
-   "level": "B2",
+   "level": "B1",
    "topic": "society"
   },
   {
@@ -2079,7 +2079,7 @@
    "fi": "maahanmuuttaja",
    "vi": "người nhập cư",
    "pos": "danh từ",
-   "level": "B2",
+   "level": "B1",
    "topic": "society"
   },
   {

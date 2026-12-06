@@ -9,7 +9,7 @@ kasvi|thực vật, cây|n|A2
 puu|cây gỗ|n|A1
 pensas|bụi cây|n|B1
 heinä|cỏ khô|n|A2
-ruoho|cỏ|n|B1
+ruoho|cỏ|n|A2
 sammal|rêu (moss)|n|B1
 sieni|nấm|n|B1
 saniainen|dương xỉ|n|B2
@@ -22,7 +22,7 @@ tammi|sồi|n|B2
 vaahtera|cây phong (maple, cây lá có hình bàn tay)|n|B2
 pihlaja|thanh lương trà|n|B2
 kataja|cây bách xù (juniper, bụi cây có quả xanh dùng làm gia vị)|n|B2
-lehti|lá|n|A2
+lehti|lá|n|A1
 oksa|cành|n|B1
 runko|thân cây|n|B1
 juuri|rễ|n|B1
@@ -193,7 +193,7 @@ vaivata|nhào|v|B2
 vatkata|đánh (trứng)|v|B2
 kaataa|rót, đổ|v|A2
 maustaa|nêm gia vị|v|B2
-leipoa|nướng bánh|v|B1
+leipoa|nướng bánh|v|A2
 uuni|lò nướng|n|A2
 liesi|bếp|n|A2
 kattila|nồi|n|A2
@@ -232,22 +232,22 @@ katkarapu|tôm|n|B1
 liha|thịt|n|A1
 possu|thịt heo|n|B1
 nauta|thịt bò|n|B1
-kana|thịt gà|n|A2
-lammas|thịt cừu|n|B1
-poro|tuần lộc, thịt tuần lộc|n|B1
+kana|thịt gà|n|A1
+lammas|thịt cừu|n|A2
+poro|tuần lộc, thịt tuần lộc|n|A2
 makkara|xúc xích|n|A2
-kinkku|giăm bông|n|A2
+kinkku|giăm bông|n|A1
 peruna|khoai tây|n|A1
 porkkana|cà rốt|n|A2
 lanttu|củ cải vàng (swede/rutabaga, củ to màu vàng)|n|B1
 kaali|bắp cải|n|B1
 kukkakaali|súp lơ|n|B1
 parsakaali|bông cải xanh|n|B1
-kurkku|dưa leo|n|A2
+kurkku|dưa leo|n|A1
 tomaatti|cà chua|n|A1
 paprika|ớt chuông|n|B1
 pinaatti|rau bina|n|B1
-salaatti|rau xà lách|n|A2
+salaatti|rau xà lách|n|A1
 herne|đậu Hà Lan|n|B1
 papu|đậu|n|B1
 linssi|đậu lăng|n|B2
@@ -255,9 +255,9 @@ riisi|gạo, cơm|n|A1
 pasta|mì ống|n|A1
 kaurahiutale|yến mạch cán|n|B2
 puuro|cháo|n|A2
-ruisleipä|bánh mì lúa mạch đen|n|B1
+ruisleipä|bánh mì lúa mạch đen|n|A1
 pulla|bánh bao ngọt|n|B1
-karjalanpiirakka|bánh Karelia|n|B2
+karjalanpiirakka|bánh Karelia|n|A2
 mämmi|món mämmi (món tráng miệng từ mạch đen, ăn dịp Phục sinh)|n|C1
 leipäjuusto|phô mai nướng Phần Lan (phô mai ăn kèm mứt dâu mây)|n|C1
 lihapulla|thịt viên|n|B1

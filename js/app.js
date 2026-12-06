@@ -64,6 +64,19 @@ async function buildCtx() {
   } catch (err) {
     console.warn('Không tải được hình minh họa:', err);
   }
+  try {
+    // Câu ví dụ bổ sung; từ nào đã có ví dụ riêng trong gói thì giữ nguyên.
+    const res = await fetch('data/examples.json');
+    if (res.ok) {
+      const map = await res.json();
+      for (const w of data.words) {
+        const x = map[w.fi.toLowerCase()];
+        if (x && !w.example) w.example = x;
+      }
+    }
+  } catch (err) {
+    console.warn('Không tải được câu ví dụ:', err);
+  }
   const grammar = await loadGrammar('data/');
   const exam = await loadExam('data/');
   return { data, grammar, exam, topicsById: new Map(data.topics.map((t) => [t.id, t])) };

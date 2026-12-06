@@ -54,9 +54,9 @@ käsi|tay, bàn tay|n|A1
 sormi|ngón tay|n|A1
 jalka|chân|n|A1
 polvi|đầu gối|n|A2
-selkä|lưng|n|A2
-vatsa|bụng|n|A2
-sydän|tim|n|A2
+selkä|lưng|n|A1
+vatsa|bụng|n|A1
+sydän|tim|n|A1
 iho|da|n|A2
 luu|xương|n|B1
 veri|máu|n|A2
@@ -66,14 +66,14 @@ paita|áo sơ mi|n|A1
 housut|quần dài|n|A1
 takki|áo khoác|n|A1
 mekko|váy liền|n|A1
-hame|váy|n|A2
+hame|váy|n|A1
 kenkä|giày|n|A1
-sukka|tất|n|A2
+sukka|tất|n|A1
 hattu|mũ|n|A1
 pipo|mũ len|n|A2
 lapaset|găng tay hở ngón|n|A2
 huivi|khăn quàng|n|A2
-vyö|thắt lưng|n|B1
+vyö|thắt lưng|n|A2
 laukku|túi xách|n|A2
 kello|đồng hồ; chuông|n|A1
 silmälasit|kính mắt|n|A2
@@ -102,7 +102,7 @@ peruna|khoai tây|n|A1
 tomaatti|cà chua|n|A1
 sipuli|hành tây|n|A1
 porkkana|cà rốt|n|A1
-kurkku|dưa chuột|n|A2
+kurkku|dưa chuột|n|A1
 banaani|quả chuối|n|A1
 appelsiini|quả cam|n|A1
 mansikka|dâu tây|n|A1
@@ -121,7 +121,7 @@ olut|bia|n|A1
 viini|rượu vang|n|A1
 tee|trà|n|A1
 keitto|món súp|n|A1
-salaatti|món salad|n|A2
+salaatti|món salad|n|A1
 makkara|xúc xích|n|A1
 aamiainen|bữa sáng|n|A1
 lounas|bữa trưa|n|A1
@@ -140,8 +140,8 @@ juoda|uống|v|A1
 kokata|nấu ăn|v|B1
 maistaa|nếm; có vị|v|A2
 herkullinen|ngon tuyệt|a|A2
-makea|ngọt|a|A2
-suolainen|mặn|a|A2
+makea|ngọt|a|A1
+suolainen|mặn|a|A1
 hapan|chua|a|A2
 katkera|đắng|a|B1
 #home
@@ -171,9 +171,9 @@ hylly|cái kệ|n|A2
 laatikko|cái hộp, ngăn kéo|n|A2
 tiskata|rửa bát|v|A2
 pestä|rửa, giặt|v|A2
-imuroida|hút bụi|v|B1
+imuroida|hút bụi|v|A2
 avata|mở|v|A1
-sulkea|đóng|v|A2
+sulkea|đóng|v|A1
 lukita|khóa lại|v|B1
 #nature
 puu|cái cây|n|A1
@@ -183,18 +183,18 @@ järvi|cái hồ|n|A1
 meri|biển|n|A1
 joki|dòng sông|n|A1
 vuori|ngọn núi|n|A2
-saari|hòn đảo|n|A2
+saari|hòn đảo|n|A1
 kivi|hòn đá|n|A2
 maa|đất; đất nước|n|A1
 taivas|bầu trời|n|A2
 kuu|mặt trăng|n|A2
 tähti|ngôi sao|n|A1
 pilvi|đám mây|n|A2
-ukkonen|sấm sét|n|B1
+ukkonen|sấm sét|n|A2
 myrsky|cơn bão|n|B1
 jää|băng|n|A2
-sumu|sương mù|n|B1
-ranta|bờ biển, bãi biển|n|A2
+sumu|sương mù|n|A2
+ranta|bờ biển, bãi biển|n|A1
 luonto|thiên nhiên|n|A2
 kesä|mùa hè|n|A1
 talvi|mùa đông|n|A1
@@ -204,18 +204,18 @@ vuodenaika|mùa trong năm|n|A2
 sataa|mưa rơi, tuyết rơi|v|A1
 #places
 kaupunki|thành phố|n|A1
-kylä|ngôi làng|n|A2
+kylä|ngôi làng|n|A1
 katu|con phố|n|A1
-tori|chợ, quảng trường|n|A2
+tori|chợ, quảng trường|n|A1
 puisto|công viên|n|A1
 kirkko|nhà thờ|n|A1
 museo|bảo tàng|n|A2
-posti|bưu điện|n|A2
-poliisi|cảnh sát|n|A2
+posti|bưu điện|n|A1
+poliisi|cảnh sát|n|A1
 hotelli|khách sạn|n|A1
 uimahalli|bể bơi trong nhà|n|A2
 silta|cây cầu|n|A2
-keskusta|trung tâm|n|A2
+keskusta|trung tâm|n|A1
 lähiö|vùng ngoại ô|n|B1
 Suomi|Phần Lan|x|A1
 Vietnam|Việt Nam|x|A1
@@ -235,11 +235,11 @@ mies|người đàn ông|n|A1
 nainen|người phụ nữ|n|A1
 poikaystävä|bạn trai|n|A2
 tyttöystävä|bạn gái|n|A2
-isoäiti|bà|n|A2
-isoisä|ông|n|A2
-setä|chú, bác (nam)|n|B1
+isoäiti|bà|n|A1
+isoisä|ông|n|A1
+setä|chú, bác (nam)|n|A2
 täti|dì, cô|n|A2
-serkku|anh chị em họ|n|B1
+serkku|anh chị em họ|n|A2
 lapsenlapsi|cháu (của ông bà)|n|B1
 vauva|em bé|n|A1
 aikuinen|người lớn|n|A2
@@ -249,7 +249,7 @@ tuttava|người quen|n|B1
 johtaja|giám đốc, người lãnh đạo|n|B1
 sairaanhoitaja|y tá|n|A2
 kokki|đầu bếp|n|A2
-kuljettaja|tài xế|n|B1
+kuljettaja|tài xế|n|A2
 insinööri|kỹ sư|n|A2
 opiskelija|sinh viên|n|A1
 pomo|sếp|n|A2
@@ -318,9 +318,9 @@ voida|có thể|v|A1
 täytyä|phải, cần phải|v|A2
 antaa|cho, đưa|v|A1
 ottaa|lấy|v|A1
-löytää|tìm thấy|v|A2
-etsiä|tìm kiếm|v|A2
-odottaa|chờ đợi|v|A2
+löytää|tìm thấy|v|A1
+etsiä|tìm kiếm|v|A1
+odottaa|chờ đợi|v|A1
 auttaa|giúp đỡ|v|A1
 kysyä|hỏi|v|A1
 vastata|trả lời|v|A1
@@ -330,8 +330,8 @@ rakastaa|yêu|v|A2
 asua|sống, cư trú|v|A1
 elää|sống|v|A2
 nukkua|ngủ|v|A1
-herätä|thức dậy|v|A2
-nousta|đứng dậy, đi lên|v|A2
+herätä|thức dậy|v|A1
+nousta|đứng dậy, đi lên|v|A1
 istua|ngồi|v|A1
 seistä|đứng|v|A2
 kävellä|đi bộ|v|A1
@@ -343,22 +343,22 @@ tuoda|mang đến|v|A2
 viedä|mang đi|v|A2
 laittaa|đặt, để; cho vào|v|A2
 jäädä|ở lại|v|A2
-palata|quay lại|v|B1
-aloittaa|bắt đầu|v|A2
-lopettaa|kết thúc, dừng|v|A2
+palata|quay lại|v|A2
+aloittaa|bắt đầu|v|A1
+lopettaa|kết thúc, dừng|v|A1
 jatkaa|tiếp tục|v|A2
 kokeilla|thử|v|A2
 käyttää|sử dụng|v|A2
-tarvita|cần|v|A2
+tarvita|cần|v|A1
 näyttää|cho xem; trông có vẻ|v|A2
-kuulla|nghe thấy|v|A2
+kuulla|nghe thấy|v|A1
 tuntea|cảm thấy; quen biết|v|A2
 osata|biết cách, có khả năng|v|A2
-opettaa|dạy|v|A2
+opettaa|dạy|v|A1
 laulaa|hát|v|A1
 tanssia|nhảy múa|v|A1
 pelata|chơi (trò chơi, thể thao)|v|A1
-nauraa|cười|v|A2
+nauraa|cười|v|A1
 itkeä|khóc|v|A2
 rakentaa|xây dựng|v|A2
 lainata|mượn, cho mượn|v|A2
@@ -366,8 +366,8 @@ kuolla|chết|v|A2
 syntyä|được sinh ra|v|A2
 pudota|rơi|v|B1
 rikkoa|làm vỡ, phá|v|B1
-korjata|sửa chữa|v|B1
-leikata|cắt|v|B1
+korjata|sửa chữa|v|A2
+leikata|cắt|v|A2
 lämmittää|làm ấm|v|B1
 #adjectives
 iso|to, lớn|a|A1
@@ -403,7 +403,7 @@ surullinen|buồn|a|A1
 vihainen|tức giận|a|A2
 väsynyt|mệt mỏi|a|A1
 onnellinen|hạnh phúc|a|A2
-tyytyväinen|hài lòng|a|B1
+tyytyväinen|hài lòng|a|A2
 yksinäinen|cô đơn|a|B1
 hauska|vui, hài hước|a|A1
 tylsä|chán|a|A2
@@ -429,7 +429,7 @@ janoinen|khát|a|A2
 viisas|khôn ngoan|a|B1
 tyhmä|ngốc|a|A2
 ystävällinen|thân thiện|a|A2
-kohtelias|lịch sự|a|B1
+kohtelias|lịch sự|a|A2
 tarpeellinen|cần thiết|a|B1
 vaarallinen|nguy hiểm|a|B1
 turvallinen|an toàn|a|B1
@@ -448,7 +448,7 @@ kirje|bức thư|n|A2
 paketti|bưu kiện|n|A2
 kirja|quyển sách|n|A1
 sanakirja|từ điển|n|A2
-teksti|văn bản|n|A2
+teksti|văn bản|n|A1
 otsikko|tiêu đề|n|B1
 kysymys|câu hỏi|n|A1
 vastaus|câu trả lời|n|A1
@@ -472,7 +472,7 @@ rakkaus|tình yêu|n|A2
 rauha|hòa bình, sự yên tĩnh|n|A2
 sota|chiến tranh|n|A2
 raha|tiền|n|A1
-yritys|công ty; nỗ lực|n|B1
+yritys|công ty; nỗ lực|n|A2
 tehdas|nhà máy|n|A2
 valtio|nhà nước, quốc gia|n|B1
 hallitus|chính phủ|n|B1

@@ -64,7 +64,7 @@ epäluuloinen|đa nghi|a|B2
 luottavainen|đầy tin tưởng|a|B2
 #academic
 tutkimusmenetelmä|phương pháp nghiên cứu|n|B2
-kysely|cuộc khảo sát|n|B2
+kysely|cuộc khảo sát|n|B1
 vastaaja|người trả lời|n|B2
 otos|mẫu thống kê|n|B2
 tulokset|các kết quả|n|B1
@@ -188,7 +188,7 @@ paljastua|bị lộ ra|v|B2
 salata|che giấu|v|B2
 #abstract
 seuraamus|hậu quả, chế tài|n|B2
-asema|vị trí, địa vị|n|B1
+asema|vị trí, địa vị|n|A1
 olosuhde|hoàn cảnh|n|B2
 vuorovaikutus|sự tương tác|n|B2
 riippuvuus|sự phụ thuộc, nghiện|n|B2
@@ -231,7 +231,7 @@ houkutteleva|hấp dẫn, quyến rũ|a|B2
 vastenmielinen|đáng ghét, đáng kinh tởm|a|B2
 ärsyttävä|gây khó chịu|a|B1
 rasittava|nặng nề, mệt mỏi|a|B2
-raskas|nặng nề, nặng nhọc|a|B1
+raskas|nặng nề, nặng nhọc|a|A2
 väkivaltainen|bạo lực|a|B2
 rauhanomainen|hòa bình|a|B2
 aggressiivinen|hung hăng|a|B2
@@ -242,7 +242,7 @@ runsas|dồi dào, phong phú|a|B2
 kattava|toàn diện|a|B2
 suppea|hạn hẹp, ngắn gọn|a|B2
 laaja|rộng lớn|a|B1
-kapea|hẹp|a|B2
+kapea|hẹp|a|A2
 syvä|sâu|a|B1
 matala|nông, thấp|a|B1
 korkea|cao|a|A2

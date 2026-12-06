@@ -14,7 +14,7 @@ elokuvateatteri|rạp chiếu phim|n|A2
 esitys|buổi biểu diễn, bài trình bày|n|B1
 näytelmä|vở kịch|n|B1
 konsertti|buổi hòa nhạc|n|A2
-näyttely|buổi triển lãm|n|B1
+näyttely|buổi triển lãm|n|A2
 taide|nghệ thuật|n|A2
 kirjallisuus|văn học|n|B1
 runo|bài thơ|n|B1
@@ -26,7 +26,7 @@ jakaa|chia sẻ, chia|v|B1
 ladata|tải xuống; sạc|v|B1
 tallentaa|lưu lại|v|B1
 poistaa|xóa, loại bỏ|v|B1
-lähettää|gửi|v|A2
+lähettää|gửi|v|A1
 vastaanottaa|tiếp nhận, nhận|v|B1
 yhteys|sự kết nối, mối liên hệ|n|B1
 verkko|mạng lưới|n|B1
@@ -93,7 +93,7 @@ hakkuu|việc đốn rừng|n|B2
 tulva|lũ lụt|n|B1
 kuivuus|hạn hán|n|B2
 lämpötila|nhiệt độ|n|A2
-aste|độ; bậc|n|A2
+aste|độ; bậc|n|A1
 helle|đợt nóng|n|B1
 sääilmiö|hiện tượng thời tiết|n|B2
 ympäristöystävällinen|thân thiện với môi trường|a|B1
@@ -191,7 +191,7 @@ yhdistys|hội, hiệp hội|n|B1
 seura|hội, câu lạc bộ; bạn đồng hành|n|B1
 vapaaehtoistyö|công việc tình nguyện|n|B1
 naapurusto|khu phố|n|B2
-asukas|cư dân|n|B1
+asukas|cư dân|n|A2
 väestö|dân số|n|B1
 ikääntyminen|sự già hóa|n|B2
 nuoriso|thanh thiếu niên|n|B1
@@ -347,9 +347,9 @@ hieno|tuyệt, đẹp, tinh tế|a|A2
 välttämätön|thiết yếu, bắt buộc|a|B1
 riittävä|đủ|a|B1
 riittämätön|không đủ|a|B2
-tuore|tươi, mới|a|B1
+tuore|tươi, mới|a|A2
 kypsä|chín|a|B1
-raaka|sống, thô|a|B1
+raaka|sống, thô|a|A2
 ainoa|duy nhất|a|B1
 viimeinen|cuối cùng|a|A2
 seuraava|tiếp theo|a|A2
@@ -386,7 +386,7 @@ lisäksi|ngoài ra|d|B1
 esimerkiksi|ví dụ|d|A2
 toisaalta|mặt khác|d|B1
 ensinnäkin|trước hết|d|B1
-lopuksi|cuối cùng|d|B1
+lopuksi|cuối cùng|d|A2
 yleensä|thường thì, nói chung|d|A2
 melko|khá|d|A2
 aika|khá; thời gian|d|A2
@@ -407,10 +407,10 @@ ainoastaan|chỉ riêng|d|B1
 mielellään|sẵn lòng|d|B1
 yhdessä|cùng nhau|d|A2
 erikseen|riêng biệt|d|B1
-yksin|một mình|d|A2
+yksin|một mình|d|A1
 kesken|giữa chừng; giữa (nhau)|d|B2
 vastaan|chống lại; ngược lại|d|B1
-mukaan|theo; cùng|d|B1
+mukaan|theo; cùng|d|A2
 sijaan|thay vì|d|B1
 vuoksi|vì, do|d|B1
 takia|vì, do|d|B1

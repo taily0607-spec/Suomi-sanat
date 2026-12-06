@@ -31,7 +31,7 @@ vaihtoehto|lựa chọn thay thế|n|B1
 valinta|sự lựa chọn|n|B1
 päätelmä|điều suy ra, kết luận|n|C1
 todiste|bằng chứng|n|B2
-näyttö|bằng chứng, màn hình|n|B2
+näyttö|bằng chứng, màn hình|n|A2
 todistusaineisto|chứng cứ|n|C1
 epäilys|sự nghi ngờ|n|B2
 varmuus|sự chắc chắn|n|B2
@@ -176,7 +176,7 @@ voimassa|có hiệu lực|d|B2
 voimaantulo|sự có hiệu lực|n|C1
 määräys|quy định, mệnh lệnh|n|B2
 pykälä|điều khoản|n|C1
-liite|phụ lục, tệp đính kèm|n|B2
+liite|phụ lục, tệp đính kèm|n|B1
 tulkinta|sự diễn giải|n|C1
 ennakkopäätös|án lệ|n|C1
 oikeuskäytäntö|thực tiễn xét xử|n|C1
@@ -263,8 +263,8 @@ arvokas|quý giá|a|B1
 arvoton|vô giá trị|a|C1
 kunnianhimoinen|đầy tham vọng|a|C1
 tunnollinen|tận tâm|a|C1
-ahkera|siêng năng|a|B1
-laiska|lười biếng|a|B1
+ahkera|siêng năng|a|A2
+laiska|lười biếng|a|A2
 kekseliäs|sáng tạo, nhiều sáng kiến|a|C1
 nokkela|lanh lợi, thông minh|a|C1
 tyly|phũ phàng, lạnh lùng|a|C1
@@ -340,7 +340,7 @@ yliarvioida|đánh giá quá cao|v|C1
 alittaa|thấp hơn, không đạt tới|v|C1
 sivuuttaa|bỏ qua, lờ đi|v|C1
 jättää huomiotta|bỏ qua, không để ý|p|C1
-ottaa huomioon|xem xét, tính đến|p|B2
+ottaa huomioon|xem xét, tính đến|p|B1
 kiinnittää huomiota|chú ý đến|p|B2
 vedota|viện dẫn, kêu gọi|v|C1
 nojata|dựa vào, tựa vào|v|B2
@@ -351,7 +351,7 @@ vierittää|đẩy, lăn; đổ (trách nhiệm)|v|C1
 syyllistyä|phạm (tội, lỗi)|v|C1
 syyllistää|làm cho cảm thấy có lỗi|v|C1
 osallistaa|cho tham gia, huy động|v|C1
-kuulla|nghe; hỏi ý kiến|v|B2
+kuulla|nghe; hỏi ý kiến|v|A1
 kuuleminen|việc lấy ý kiến, phiên điều trần|n|C1
 ottaa selvää|tìm hiểu|p|B2
 selvitys|báo cáo, bản giải trình|n|B2
@@ -387,7 +387,7 @@ uuvuttaa|làm kiệt sức|v|C1
 uupua|kiệt sức|v|C1
 palautua|phục hồi, trở lại|v|C1
 elpyä|hồi phục|v|C1
-toipua|bình phục|v|B2
+toipua|bình phục|v|B1
 toipuminen|sự bình phục|n|B2
 #grammar
 näin ollen|do đó|p|C1

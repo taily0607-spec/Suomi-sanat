@@ -26,6 +26,16 @@ export function validateGrammar(g) {
       if (!q || !q.q || !Array.isArray(q.options) || q.options.length < 2 || !Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.options.length) {
         errors.push(`${t.id}: câu kiểm tra không hợp lệ`);
       }
+      if (t.tip != null && typeof t.tip !== 'string') errors.push(`${t.id}: tip phải là chuỗi`);
+      if (t.mistakes != null && !Array.isArray(t.mistakes)) errors.push(`${t.id}: mistakes phải là mảng`);
+      if (t.more != null) {
+        if (!Array.isArray(t.more)) errors.push(`${t.id}: more phải là mảng`);
+        else for (const m of t.more) {
+          if (!m || !m.q || !Array.isArray(m.options) || m.options.length < 2 || !Number.isInteger(m.answer) || m.answer < 0 || m.answer >= m.options.length) {
+            errors.push(`${t.id}: câu kiểm tra thêm không hợp lệ`);
+          }
+        }
+      }
     }
   }
   return errors;
@@ -60,6 +70,19 @@ export function toggleGrammarDone(id) {
   return Boolean(map[id]);
 }
 
+function quizHtml(q, label) {
+  // Xáo trộn đáp án khi vẽ để đáp án đúng không luôn nằm cùng một vị trí.
+  const order = q.options.map((o, i) => ({ o, ok: i === q.answer }));
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  const opts = order
+    .map((x) => `<button type="button" class="gram-opt" data-action="gram-opt"${x.ok ? ' data-ok="1"' : ''}>${esc(x.o)}</button>`)
+    .join('');
+  return `<div class="gram-quiz"><p><strong>${label}</strong> ${esc(q.q)}</p>${opts}</div>`;
+}
+
 function topicHtml(t, done) {
   const forms = t.forms && t.forms.length
     ? `<div class="gram-table-wrap"><table class="gram-table"><tbody>${t.forms
@@ -72,9 +95,11 @@ function topicHtml(t, done) {
   const words = (t.words || [])
     .map((w) => `<span class="badge"><span lang="fi">${esc(w.fi)}</span> · ${esc(w.vi)}</span>`)
     .join(' ');
-  const opts = t.quiz.options
-    .map((o, i) => `<button type="button" class="gram-opt" data-action="gram-opt"${i === t.quiz.answer ? ' data-ok="1"' : ''}>${esc(o)}</button>`)
-    .join('');
+  const tip = t.tip ? `<p class="gram-tip"><strong>💡 Mẹo cho người Việt:</strong> ${esc(t.tip)}</p>` : '';
+  const mistakes = t.mistakes && t.mistakes.length
+    ? `<div class="gram-mistakes"><strong>⚠️ Lỗi thường gặp</strong><ul>${t.mistakes.map((m) => `<li>${esc(m)}</li>`).join('')}</ul></div>`
+    : '';
+  const quizzes = [quizHtml(t.quiz, 'Kiểm tra nhanh:'), ...(t.more || []).map((m, i) => quizHtml(m, `Câu ${i + 2}:`))].join('');
   const isDone = Boolean(done[t.id]);
   return `
     <details class="card gram-topic${isDone ? ' is-done' : ''}" id="g-${esc(t.id)}">
@@ -83,8 +108,10 @@ function topicHtml(t, done) {
         <p>${esc(t.explain)}</p>
         ${forms}
         <ul class="gram-examples">${examples}</ul>
+        ${tip}
+        ${mistakes}
         ${words ? `<p class="gram-words"><strong>Từ vựng liên quan:</strong> ${words}</p>` : ''}
-        <div class="gram-quiz"><p><strong>Kiểm tra nhanh:</strong> ${esc(t.quiz.q)}</p>${opts}</div>
+        ${quizzes}
         <p><button type="button" class="btn btn-ghost" data-action="gram-done" data-id="${esc(t.id)}" aria-pressed="${isDone}">${isDone ? 'Đã học ✓' : 'Đánh dấu đã học'}</button></p>
       </div>
     </details>`;

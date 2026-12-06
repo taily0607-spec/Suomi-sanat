@@ -112,7 +112,7 @@ aikajana|dòng thời gian|n|C1
 maantiede|địa lý|n|B1
 maanosa|châu lục|n|B1
 niemimaa|bán đảo|n|B2
-saaristo|quần đảo|n|B2
+saaristo|quần đảo|n|B1
 vuoristo|dãy núi|n|B2
 tunturi|ngọn đồi núi cao (fell, Lapland)|n|B1
 harju|sườn đồi, dãy đồi|n|B2
@@ -232,8 +232,8 @@ solmia|thắt nút, ký kết|v|B2
 solmu|nút thắt|n|B2
 punoa|bện, tết|v|C1
 kutoa|dệt|v|B2
-neuloa|đan|v|B1
-ommella|may|v|B1
+neuloa|đan|v|A2
+ommella|may|v|A2
 ommel|đường may, mũi khâu|n|B2
 kangas|vải|n|B1
 villa|len|n|A2

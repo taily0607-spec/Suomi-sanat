@@ -1,6 +1,6 @@
 # Đánh giá phương pháp học và giáo trình (góc nhìn giáo viên ngôn ngữ)
 
-Ngày đánh giá: 2026-12-06 · Phiên bản ứng dụng: 0.26.0 · Mục tiêu người học: thi YKI, từ vựng 6000 từ.
+Ngày đánh giá: 2026-12-06 · Phiên bản ứng dụng: 0.27.0 · Mục tiêu người học: thi YKI, từ vựng 6000 từ.
 
 ## 1. Điểm mạnh
 - **Ôn tập ngắt quãng (SRS)** và nhập từ gõ lại: đúng với nghiên cứu về ghi nhớ chủ động. Cứ giữ.
@@ -15,7 +15,7 @@ Ngày đánh giá: 2026-12-06 · Phiên bản ứng dụng: 0.26.0 · Mục tiê
 5. **Chưa có phản hồi cho nói và viết.** Ghi âm và bài viết chỉ tự đánh giá theo bảng. Điều này giới hạn tác dụng. *Khuyến nghị:* mỗi tuần nhờ người bản ngữ/giáo viên nghe 1 bản ghi và sửa 1 bài viết.
 
 ## 3. Giáo trình ngữ pháp: đối chiếu và khoảng trống
-Giáo trình hiện có 7 cấp, 37 chủ điểm sau đợt bổ sung. Đã bổ sung: số đếm với partitiivi, đại từ và từ để hỏi, động từ loại 3–6, hậu vị, liên từ, so sánh nhất và trạng từ.
+Giáo trình hiện có 7 cấp, 39 chủ điểm sau đợt bổ sung. Đã bổ sung: số đếm với partitiivi, đại từ và từ để hỏi, động từ loại 3–6, hậu vị, liên từ, so sánh nhất và trạng từ.
 
 Còn thiếu (nên làm tiếp, theo thứ tự ưu tiên cho thi YKI B1–B2):
 - Các cách còn lại: partitiivi số nhiều và akkusatiivi số nhiều, abessiivi, translatiivi (đã có sơ lược).
@@ -35,3 +35,10 @@ Quy tắc: ít nhưng đều, ngày nào cũng có phần nói to thành tiếng
 
 ## 5. Hình ảnh trong bộ từ vựng
 Đã thêm hình minh họa bằng emoji cho khoảng 320 từ cụ thể (động vật, đồ ăn, đồ vật, nghề nghiệp, thời tiết…). Lý do chọn emoji: dùng được offline, không vướng bản quyền ảnh, không làm nặng ứng dụng. Từ trừu tượng không có hình; từ nhiều nghĩa (ví dụ kuusi, lehti, kuu) cố ý bỏ qua để tránh hiểu nhầm. Muốn thêm ảnh thật: cần nguồn ảnh được cấp phép và nhiều dung lượng, nên xem xét sau.
+
+
+## 6. Cập nhật v0.27 (đánh giá lại vai giáo viên)
+- **Từ vựng:** 3875 từ; tích lũy A1 511, A2 1230, B1 2289, B2 3120, C1 3670. A1–A2 đủ cho giao tiếp cơ bản và đề A2; B1–C1 vẫn thiếu so với mức thường gặp (B1 ~2500–3000, B2 ~4500–5500). Đây là ước lượng, không có danh sách chính thức của YKI.
+- **Ngữ pháp:** thêm bài nhập môn (tiếng Phần Lan khác tiếng Việt thế nào, bản đồ các cách), mẹo cho người Việt, lỗi thường gặp và 3 câu kiểm tra mỗi chủ điểm. Phần giải thích vẫn khá cô đọng; cần giáo viên bản ngữ rà soát.
+- **Ví dụ:** 125 từ phổ biến có câu ví dụ mới.
+- **Còn lại:** nói và viết chỉ tự đánh giá; nội dung do AI soạn; chưa đủ 6000 từ.

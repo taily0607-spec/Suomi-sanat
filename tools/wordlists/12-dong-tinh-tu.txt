@@ -23,12 +23,12 @@ liittää|gắn, đính kèm|v|B1
 irrottaa|tháo ra, gỡ ra|v|B2
 kiinnittää|buộc, gắn chặt|v|B1
 avata|mở|v|A1
-sulkea|đóng|v|A2
+sulkea|đóng|v|A1
 lukita|khóa|v|B1
 vapauttaa|giải phóng, thả|v|B2
 pysäyttää|dừng lại, chặn|v|B1
 jatkaa|tiếp tục|v|A2
-lopettaa|chấm dứt, bỏ|v|A2
+lopettaa|chấm dứt, bỏ|v|A1
 keskeyttää|ngắt, gián đoạn|v|B1
 viivyttää|trì hoãn|v|B2
 lykätä|hoãn lại|v|B2
@@ -62,7 +62,7 @@ päättää|quyết định, kết thúc|v|A2
 valita|chọn|v|A2
 hylätä|từ chối, bỏ rơi|v|B2
 hyväksyä|chấp nhận|v|B1
-kieltäytyä|từ chối|v|B2
+kieltäytyä|từ chối|v|B1
 kieltää|cấm|v|B1
 sallia|cho phép|v|B2
 suostua|đồng ý|v|B2
@@ -185,7 +185,7 @@ rehellinen|trung thực|a|B1
 epärehellinen|không trung thực|a|B2
 luotettava|đáng tin cậy|a|B1
 epäluotettava|không đáng tin|a|B2
-kohtelias|lịch sự|a|B1
+kohtelias|lịch sự|a|A2
 epäkohtelias|bất lịch sự|a|B2
 ystävällinen|thân thiện|a|A2
 töykeä|thô lỗ, cộc cằn|a|B2
@@ -195,7 +195,7 @@ itsekäs|ích kỷ|a|B2
 anteliaas|hào phóng|a|B2
 saita|keo kiệt|a|B2
 laiska|lười|a|A2
-ahkera|chăm chỉ|a|B1
+ahkera|chăm chỉ|a|A2
 vastuullinen|có trách nhiệm|a|B2
 vastuuton|vô trách nhiệm|a|C1
 huolellinen|cẩn thận|a|B1

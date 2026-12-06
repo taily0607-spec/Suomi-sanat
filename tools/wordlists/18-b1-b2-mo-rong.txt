@@ -1,0 +1,236 @@
+@pack mo-rong-b
+@prefix mb
+@desc Lô mở rộng B1–B2: động từ, tính từ, danh từ trừu tượng dùng nhiều trong bài đọc và bài viết. Do AI soạn, cần rà soát.
+#verbs
+arvioida|đánh giá, ước tính|v|B2
+arvella|cho rằng|v|B2
+huolehtia|lo liệu, chăm lo|v|B1
+hyväksyä|chấp nhận|v|B1
+jakaa|chia, chia sẻ|v|B1
+järjestää|tổ chức, sắp xếp|v|B1
+kannattaa|đáng, nên; ủng hộ|v|B1
+kehittää|phát triển|v|B1
+kokea|trải nghiệm|v|B1
+korostaa|nhấn mạnh|v|B2
+kuvata|miêu tả|v|B1
+käsitellä|xử lý, bàn về|v|B2
+liittyä|liên quan, tham gia|v|B1
+määrätä|quy định, chỉ định|v|B2
+mainita|nhắc đến|v|B1
+nauttia|thưởng thức|v|B1
+osallistua|tham gia|v|B1
+perustaa|thành lập|v|B1
+poistaa|xóa, loại bỏ|v|B1
+rajoittaa|hạn chế|v|B2
+ratkaista|giải quyết|v|B1
+sisältää|bao gồm|v|B1
+sopeutua|thích nghi|v|B2
+suunnitella|lên kế hoạch|v|B1
+tarkistaa|kiểm tra|v|B1
+tavoitella|theo đuổi|v|B2
+toteuttaa|thực hiện|v|B2
+tukea|hỗ trợ|v|B1
+tulkita|diễn giải|v|B2
+vahvistaa|củng cố, xác nhận|v|B2
+vaikuttaa|ảnh hưởng, có vẻ|v|B1
+vaatia|đòi hỏi|v|B1
+valmistautua|chuẩn bị|v|B1
+varmistaa|bảo đảm|v|B1
+vertailla|so sánh|v|B2
+yhdistää|kết hợp, nối|v|B1
+ylläpitää|duy trì|v|B2
+aiheuttaa|gây ra|v|B1
+edistää|thúc đẩy|v|B2
+edustaa|đại diện|v|B2
+esiintyä|xuất hiện, biểu diễn|v|B2
+hoitaa|chăm sóc, lo|v|B1
+huomioida|lưu ý|v|B2
+ilmoittaa|thông báo|v|B1
+kiistää|phủ nhận, tranh cãi|v|B2
+kiinnostaa|làm quan tâm|v|B1
+kärsiä|chịu đựng|v|B1
+lisääntyä|tăng lên|v|B2
+muuttua|thay đổi, biến thành|v|B1
+neuvotella|đàm phán|v|B2
+nostaa|nâng lên|v|B1
+olettaa|giả định|v|B2
+paljastaa|tiết lộ|v|B2
+pyrkiä|nỗ lực hướng tới|v|B2
+selvittää|làm rõ, tìm hiểu|v|B1
+selvitä|xoay xở được|v|B1
+suhtautua|có thái độ với|v|B2
+syyttää|đổ lỗi, buộc tội|v|B2
+tehostaa|làm hiệu quả hơn|v|B2
+vähentää|giảm|v|B1
+väittää|khẳng định, cho là|v|B2
+#adjectives
+huomattava|đáng kể|a|B2
+keskeinen|trung tâm, chủ chốt|a|B2
+merkittävä|có ý nghĩa|a|B2
+olennainen|thiết yếu|a|B2
+oleellinen|thiết yếu|a|B2
+pätevä|có năng lực|a|B2
+runsas|dồi dào|a|B2
+suuntaa antava|mang tính ước chừng|p|B2
+tarpeellinen|cần thiết|a|B1
+tavoitteellinen|có mục tiêu|a|B2
+tehokas|hiệu quả|a|B1
+vaihteleva|đa dạng, thay đổi|a|B2
+vakava|nghiêm trọng, nghiêm túc|a|B1
+vapaaehtoinen|tự nguyện|a|B1
+varovainen|cẩn thận|a|B1
+yleinen|chung, phổ biến|a|B1
+erityinen|đặc biệt|a|B1
+epätavallinen|không bình thường|a|B2
+epävarma|không chắc chắn|a|B1
+kiinnostava|thú vị|a|B1
+kärsivällinen|kiên nhẫn|a|B1
+kunnianhimoinen|tham vọng|a|B2
+luotettava|đáng tin cậy|a|B1
+pakollinen|bắt buộc|a|B1
+rauhoittava|làm dịu|a|B2
+riittävä|đủ|a|B1
+sopiva|phù hợp|a|B1
+sopimaton|không phù hợp|a|B2
+tuttu|quen thuộc|a|B1
+vieras|xa lạ|a|B1
+#abstract
+ajatus|ý nghĩ|n|B1
+asenne|thái độ|n|B1
+arvo|giá trị|n|B1
+edellytys|điều kiện tiên quyết|n|B2
+esimerkki|ví dụ|n|B1
+etu|lợi thế|n|B1
+haitta|bất lợi|n|B1
+huomio|sự chú ý|n|B1
+ilmiö|hiện tượng|n|B2
+kehitys|sự phát triển|n|B1
+keino|phương tiện, cách|n|B1
+kysymys|câu hỏi, vấn đề|n|B1
+käsite|khái niệm|n|B2
+laatu|chất lượng|n|B1
+määrä|số lượng|n|B1
+mahdollisuus|khả năng|n|B1
+muutos|thay đổi|n|B1
+näkökulma|góc nhìn|n|B2
+ominaisuus|đặc tính|n|B2
+osa|phần|n|B1
+periaate|nguyên tắc|n|B2
+perusta|nền tảng|n|B2
+rooli|vai trò|n|B1
+sääntö|quy tắc|n|B1
+tapa|cách, thói quen|n|A2
+tarkoitus|mục đích|n|B1
+tehtävä|nhiệm vụ|n|B1
+tekijä|yếu tố, tác giả|n|B2
+toimenpide|biện pháp|n|B2
+tulevaisuus|tương lai|n|B1
+vaikutus|ảnh hưởng|n|B1
+vaihtoehto|lựa chọn thay thế|n|B1
+vastuu|trách nhiệm|n|B1
+yhteys|liên hệ, mối liên kết|n|B1
+#society
+arki|đời thường|n|B1
+elämäntapa|lối sống|n|B2
+erilaisuus|sự khác biệt|n|B2
+hyvinvointi|phúc lợi, sức khỏe tinh thần|n|B2
+ikääntyminen|sự già đi|n|B2
+kulutus|tiêu dùng|n|B2
+lapsiperhe|gia đình có con nhỏ|n|B1
+nuoriso|thanh thiếu niên|n|B1
+palvelu|dịch vụ|n|B1
+perinne|truyền thống|n|B1
+rahoitus|tài trợ|n|B2
+sosiaaliturva|an sinh xã hội|n|B2
+syrjäytyminen|sự bị gạt ra ngoài lề|n|B2
+tasa-arvo|bình đẳng|n|B2
+työelämä|đời sống nghề nghiệp|n|B1
+verotus|đánh thuế|n|B2
+väestö|dân số|n|B2
+yhteisö|cộng đồng|n|B2
+#media
+artikkeli|bài báo|n|B1
+mainos|quảng cáo|n|B1
+otsikko|tiêu đề|n|B2
+uutinen|tin tức|n|B1
+tiedotus|thông tin, thông cáo|n|B2
+ohjelma|chương trình|n|B1
+kirjoittaja|người viết|n|B1
+lukija|độc giả|n|B1
+#education
+koulutus|đào tạo, giáo dục|n|B1
+tutkinto|bằng cấp|n|B1
+oppiaine|môn học|n|B1
+opinto|việc học|n|B1
+opiskelija|sinh viên|n|A2
+väitöskirja|luận án tiến sĩ|n|C1
+kielitaito|trình độ ngôn ngữ|n|B1
+kielikurssi|khóa học ngôn ngữ|n|B1
+oppimateriaali|tài liệu học tập|n|B2
+palaute|phản hồi|n|B1
+#economy
+talous|nền kinh tế|n|B1
+tulot|thu nhập|n|B1
+menot|chi tiêu|n|B1
+säästö|tiền tiết kiệm|n|B1
+laina|khoản vay|n|B1
+korko|lãi suất|n|B2
+velka|nợ|n|B1
+vero|thuế|n|B1
+hintataso|mặt bằng giá|n|B2
+kustannus|chi phí|n|B1
+tuotanto|sản xuất|n|B1
+kauppa|thương mại|n|B1
+markkinat|thị trường|n|B2
+#work
+ammattitaito|năng lực nghề nghiệp|n|B2
+osaaminen|năng lực|n|B2
+kokemus|kinh nghiệm|n|B1
+vastuualue|phạm vi trách nhiệm|n|B2
+työnhaku|tìm việc|n|B1
+työllistyä|có việc làm|v|B2
+työpaikkailmoitus|tin tuyển dụng|n|B1
+työsuhde|quan hệ lao động|n|B2
+määräaikainen|có thời hạn|a|B2
+toistaiseksi voimassa oleva|không thời hạn|p|B2
+osa-aikainen|bán thời gian|a|B1
+kokopäiväinen|toàn thời gian|a|B1
+#environment
+ilmasto|khí hậu|n|B1
+päästö|khí thải|n|B2
+saaste|chất ô nhiễm|n|B2
+jäte|rác thải|n|B1
+uusiutuva|có thể tái tạo|a|B2
+luonnonvara|tài nguyên thiên nhiên|n|B2
+suojella|bảo vệ|v|B1
+säästää|tiết kiệm|v|A2
+#phrases
+ottaa kantaa|bày tỏ lập trường|p|B2
+tulla esiin|lộ ra, nổi lên|p|B2
+tulla kysymykseen|được xét đến|p|B2
+tähdätä johonkin|nhắm tới cái gì|p|B2
+päästä perille|đến nơi, hiểu ra|p|B1
+jäädä odottamaan|ở lại chờ|p|B1
+ottaa osaa|tham gia|p|B2
+ottaa riski|chấp nhận rủi ro|p|B2
+pitää tärkeänä|coi là quan trọng|p|B2
+pitää mahdollisena|cho là có thể|p|B2
+panna merkille|lưu ý|p|B2
+olla vaarassa|đang gặp nguy|p|B2
+olla riippuvainen|phụ thuộc|p|B2
+olla vastuussa|chịu trách nhiệm|p|B2
+olla halukas|sẵn lòng|p|B2
+olla valmis|sẵn sàng|p|B1
+olla läsnä|có mặt|p|B2
+ei suinkaan|hoàn toàn không|p|C1
+mikäli mahdollista|nếu có thể|p|B2
+tarvittaessa|khi cần|d|B2
+viimeistään|chậm nhất|d|B1
+vähintään|ít nhất|d|B1
+enintään|nhiều nhất|d|B2
+ainakin|ít nhất, ít ra|d|B1
+ainoastaan|duy nhất, chỉ|d|B1
+pääasiassa|chủ yếu|d|B2
+lähinnä|chủ yếu, gần như|d|B2
+tarkoituksella|cố ý|d|B2
+sattumalta|tình cờ|d|B2

@@ -253,3 +253,6 @@ progress { width: 100%; height: 12px; accent-color: var(--accent); }
 .sk-check legend { font-weight: 600; padding: 0 6px; }
 .sk-rec audio { width: 100%; margin-top: 6px; }
 textarea.sk-write { min-height: 9rem; resize: vertical; }
+
+.gram-tip { padding: 10px 12px; border-left: 4px solid var(--accent); background: var(--accent-soft); border-radius: 8px; }
+.gram-mistakes ul { margin: 6px 0 0; padding-left: 20px; display: grid; gap: 4px; }

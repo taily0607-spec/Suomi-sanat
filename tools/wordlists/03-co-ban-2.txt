@@ -154,12 +154,12 @@ matkalaukku|va li|n|A2
 passi|hộ chiếu|n|A2
 viisumi|thị thực (visa)|n|B1
 matkailija|du khách|n|B1
-mökki|nhà gỗ nghỉ dưỡng ở nông thôn|n|A2
+mökki|nhà gỗ nghỉ dưỡng ở nông thôn|n|A1
 majoitus|chỗ ở, nơi lưu trú|n|B1
 varaus|việc đặt chỗ|n|A2
 lentokone|máy bay|n|A1
-laiva|con tàu|n|A2
-lautta|chiếc phà|n|B1
+laiva|con tàu|n|A1
+lautta|chiếc phà|n|A2
 taksi|taxi|n|A1
 metro|tàu điện ngầm|n|A1
 raitiovaunu|tàu điện mặt đất|n|A2
@@ -226,7 +226,7 @@ nopeusrajoitus|giới hạn tốc độ|n|B1
 pysäköidä|đỗ xe|v|A2
 pysäköinti|việc đỗ xe|n|A2
 bensiini|xăng|n|A2
-tankata|đổ xăng|v|B1
+tankata|đổ xăng|v|A2
 rengas|lốp xe|n|B1
 rikki|hỏng, vỡ|d|A2
 korjaamo|xưởng sửa chữa|n|B1
@@ -240,7 +240,7 @@ kulkea|đi lại, di chuyển|v|A2
 pyörätie|đường dành cho xe đạp|n|A2
 kypärä|mũ bảo hiểm|n|A2
 matkakortti|thẻ đi lại|n|A2
-vaihto|việc đổi (chuyến, đồ)|n|B1
+vaihto|việc đổi (chuyến, đồ)|n|A2
 #calendar
 maanantai|thứ Hai|n|A1
 tiistai|thứ Ba|n|A1
@@ -263,7 +263,7 @@ marraskuu|tháng 11|n|A1
 joulukuu|tháng 12|n|A1
 päivämäärä|ngày tháng|n|A2
 kalenteri|quyển lịch|n|A2
-sekunti|giây|n|A2
+sekunti|giây|n|A1
 hetki|khoảnh khắc|n|A2
 keskipäivä|buổi trưa|n|A2
 keskiyö|nửa đêm|n|A2
@@ -290,12 +290,12 @@ menneisyys|quá khứ|n|B1
 syntymäpäivä|sinh nhật|n|A1
 joulu|Giáng sinh|n|A1
 pääsiäinen|Lễ Phục sinh|n|A2
-juhannus|lễ Hạ chí (Midsummer)|n|A2
+juhannus|lễ Hạ chí (Midsummer)|n|A1
 uusi vuosi|năm mới|p|A1
-itsenäisyyspäivä|Quốc khánh Phần Lan (6/12)|n|B1
-vappu|lễ 1 tháng 5 (Vappu)|n|B1
+itsenäisyyspäivä|Quốc khánh Phần Lan (6/12)|n|A2
+vappu|lễ 1 tháng 5 (Vappu)|n|A2
 #health
-nuha|sổ mũi|n|B1
+nuha|sổ mũi|n|A2
 kurkkukipu|đau họng|n|B1
 pahoinvointi|buồn nôn|n|B1
 huimaus|chóng mặt|n|B1
@@ -330,7 +330,7 @@ pituus|chiều cao|n|B1
 raskaana|đang mang thai|a|B1
 synnyttää|sinh con|v|B1
 neuvola|trạm tư vấn sức khỏe mẹ và bé|n|B1
-hammassärky|đau răng|n|B1
+hammassärky|đau răng|n|A2
 tupakoida|hút thuốc|v|A2
 tupakka|thuốc lá|n|A2
 alkoholi|rượu bia, cồn|n|A2
@@ -377,7 +377,7 @@ ansioluettelo|sơ yếu lý lịch (CV)|n|B1
 hakemuskirje|thư xin việc|n|B1
 työkokemus|kinh nghiệm làm việc|n|B1
 työhaastattelu|phỏng vấn xin việc|n|B1
-työaika|giờ làm việc|n|B1
+työaika|giờ làm việc|n|A2
 ylityö|làm thêm giờ|n|B1
 eläke|lương hưu|n|B1
 ammattiliitto|công đoàn|n|B1
@@ -385,16 +385,16 @@ työmatka|quãng đường đi làm|n|B1
 etätyö|làm việc từ xa|n|B1
 tiimi|nhóm, đội|n|B1
 projekti|dự án|n|B1
-asiakaspalvelu|dịch vụ khách hàng|n|B1
+asiakaspalvelu|dịch vụ khách hàng|n|A2
 myynti|doanh số, việc bán hàng|n|B1
 markkinointi|tiếp thị|n|B1
 tuotanto|sản xuất|n|B1
 varasto|nhà kho|n|B1
-toimisto|văn phòng|n|A2
+toimisto|văn phòng|n|A1
 tapaaminen|cuộc gặp|n|A2
 raportti|báo cáo|n|B1
 sopimus|hợp đồng, thỏa thuận|n|B1
-ilmoitus|thông báo|n|B1
+ilmoitus|thông báo|n|A2
 päättyä|kết thúc|v|B1
 erota|từ chức; ly thân|v|B2
 siirtyä|chuyển sang|v|B2

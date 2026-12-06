@@ -110,7 +110,7 @@ yritysosto|thâu tóm doanh nghiệp|n|C2
 liikevaihto|doanh thu|n|C2
 liikevoitto|lợi nhuận kinh doanh|n|C2
 kustannustehokas|hiệu quả về chi phí|a|C2
-kestävä kehitys|phát triển bền vững|n|C2
+kestävä kehitys|phát triển bền vững|n|B2
 hyvinvointivaltio|nhà nước phúc lợi|n|C2
 tulonjako|phân phối thu nhập|n|C2
 eriarvoisuus|bất bình đẳng|n|C2
@@ -222,7 +222,7 @@ selviytyminen|sự sống sót, vượt qua|n|C2
 vuorovaikutus|sự tương tác|n|C2
 #geography
 niemimaa|bán đảo|n|C2
-saaristo|quần đảo|n|C2
+saaristo|quần đảo|n|B1
 vesistö|hệ thống sông hồ|n|C2
 jääkausi|kỷ băng hà|n|C2
 harjanne|dãy đồi cát|n|C2

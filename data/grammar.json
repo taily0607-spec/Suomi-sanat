@@ -8,6 +8,87 @@
    "desc": "Âm, chữ và những câu đầu tiên.",
    "topics": [
     {
+     "id": "a0-0",
+     "title": "Tiếng Phần Lan khác tiếng Việt thế nào?",
+     "explain": "Tiếng Việt là ngôn ngữ đơn lập: từ không đổi hình, quan hệ ngữ pháp thể hiện bằng từ hư và trật tự từ. Tiếng Phần Lan là ngôn ngữ chắp dính: ta gắn đuôi vào cuối từ để chỉ nơi chốn, sở hữu, số nhiều, thì và ngôi. Tin tốt: không có giống, không có mạo từ (a, the), chỉ một đại từ ngôi ba (hän), và chữ viết đọc đúng như viết.",
+     "forms": [
+      [
+       "talo",
+       "ngôi nhà"
+      ],
+      [
+       "talossa",
+       "ở trong ngôi nhà"
+      ],
+      [
+       "talossani",
+       "ở trong nhà của tôi"
+      ],
+      [
+       "taloissa",
+       "ở trong những ngôi nhà"
+      ],
+      [
+       "taloissani",
+       "ở trong những ngôi nhà của tôi"
+      ]
+     ],
+     "examples": [
+      {
+       "fi": "Minä asun talossa.",
+       "vi": "Tôi sống trong một ngôi nhà."
+      },
+      {
+       "fi": "Hän on lääkäri.",
+       "vi": "Anh/chị ấy là bác sĩ."
+      }
+     ],
+     "words": [
+      {
+       "fi": "talo",
+       "vi": "nhà"
+      },
+      {
+       "fi": "lääkäri",
+       "vi": "bác sĩ"
+      }
+     ],
+     "quiz": {
+      "q": "Tiếng Phần Lan khác tiếng Việt chủ yếu ở điểm nào?",
+      "options": [
+       "Gắn đuôi vào cuối từ",
+       "Có mạo từ a/the",
+       "Có dấu thanh"
+      ],
+      "answer": 0
+     },
+     "tip": "Đừng cố thuộc từng từ đã chia. Hãy học quy tắc gắn đuôi, rồi áp dụng cho từ mới.",
+     "mistakes": [
+      "Tìm giới từ như “in, on, at” (tiếng Phần Lan dùng đuôi).",
+      "Tìm mạo từ (a, the) hoặc giống đực/cái (không có)."
+     ],
+     "more": [
+      {
+       "q": "Tiếng Phần Lan có phân biệt giống nam/nữ không?",
+       "options": [
+        "Không",
+        "Có, như tiếng Pháp",
+        "Chỉ ở động từ"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“talossani” nghĩa là:",
+       "options": [
+        "ở trong nhà của tôi",
+        "ngôi nhà của tôi",
+        "từ nhà tôi ra"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
      "id": "a0-1",
      "title": "Phát âm và chính tả",
      "explain": "Tiếng Phần Lan đọc đúng như viết. Có 8 nguyên âm: a e i o u y ä ö. Nguyên âm hay phụ âm viết đôi thì đọc dài, và độ dài làm đổi nghĩa. Hòa âm nguyên âm: a, o, u không đứng chung từ với ä, ö, y (vì vậy đuôi là -ssa hoặc -ssä).",
@@ -57,7 +138,32 @@
        "hải quan"
       ],
       "answer": 1
-     }
+     },
+     "tip": "Tiếng Phần Lan viết sao đọc vậy, trọng âm luôn ở âm tiết đầu. Hãy đọc to và kéo dài đúng chỗ có chữ đôi.",
+     "mistakes": [
+      "Đọc tuuli (gió) thành tuli (lửa): thiếu độ dài nguyên âm.",
+      "Gõ thiếu dấu ä, ö: vaara (nguy hiểm) khác väärä (sai)."
+     ],
+     "more": [
+      {
+       "q": "“tuli” nghĩa là gì?",
+       "options": [
+        "lửa",
+        "gió",
+        "hải quan"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Từ nào có nguyên âm dài?",
+       "options": [
+        "kuuma",
+        "kylmä",
+        "katu"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "a0-2",
@@ -109,7 +215,32 @@
        "tạm biệt"
       ],
       "answer": 1
-     }
+     },
+     "tip": "“Moi” và “Hei” dùng được mọi lúc. Người Phần Lan trả lời “Mitä kuuluu?” ngắn gọn, thường chỉ “Hyvää, kiitos.”",
+     "mistakes": [
+      "Nhầm Hyvää huomenta (chào buổi sáng) với Hyvää yötä (chúc ngủ ngon).",
+      "Quên nói kiitos sau khi được giúp."
+     ],
+     "more": [
+      {
+       "q": "Chúc ngủ ngon:",
+       "options": [
+        "Hyvää yötä",
+        "Hyvää huomenta",
+        "Hyvää päivää"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Muốn gây chú ý lịch sự để hỏi đường:",
+       "options": [
+        "Anteeksi",
+        "Kiitos",
+        "Näkemiin"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "a0-3",
@@ -169,7 +300,32 @@
        "olemme"
       ],
       "answer": 1
-     }
+     },
+     "tip": "Không có mạo từ (a, the) và không phân giống: “hän” dùng cho cả nam và nữ. Để nói “có” không dùng olla mà dùng “minulla on”.",
+     "mistakes": [
+      "Nói “Minä on opettaja” (sai ngôi): đúng là “Minä olen opettaja”.",
+      "Dùng olla để nói “tôi có”: phải nói “Minulla on”."
+     ],
+     "more": [
+      {
+       "q": "Te ___ kotona.",
+       "options": [
+        "olette",
+        "ovat",
+        "olet"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Minä ___ opiskelija.",
+       "options": [
+        "olen",
+        "on",
+        "olet"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "a0-4",
@@ -229,7 +385,154 @@
        "Olen ei kotona."
       ],
       "answer": 1
-     }
+     },
+     "tip": "Phủ định không thêm từ “không” cuối câu. Hãy chia riêng động từ phủ định (en, et, ei…) rồi giữ động từ chính ở dạng gốc.",
+     "mistakes": [
+      "Nói “Minä en olen”: đúng là “Minä en ole”.",
+      "Quên -ko khi hỏi: nói “Onko hän opettaja?”."
+     ],
+     "more": [
+      {
+       "q": "“Họ không ở nhà”:",
+       "options": [
+        "He eivät ole kotona.",
+        "He ei ole kotona.",
+        "He eivät ovat kotona."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Bạn có phải sinh viên không?”",
+       "options": [
+        "Oletko sinä opiskelija?",
+        "Olet sinä opiskelija?",
+        "Onko sinä opiskelija?"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": "a0-5",
+     "title": "Bản đồ các cách (cases)",
+     "explain": "Mỗi “cách” là một đuôi cho biết vai trò của danh từ. Ở A1–B1 bạn chỉ cần nắm khoảng 8 cách chính; các cách còn lại gặp nhiều từ B2 trở lên. Bảng dưới dùng từ talo (ngôi nhà).",
+     "forms": [
+      [
+       "nominatiivi (chủ ngữ, dạng gốc)",
+       "talo"
+      ],
+      [
+       "genetiivi (sở hữu, -n)",
+       "talon"
+      ],
+      [
+       "partitiivi (một phần, phủ định)",
+       "taloa"
+      ],
+      [
+       "inessiivi (ở trong)",
+       "talossa"
+      ],
+      [
+       "elatiivi (từ trong ra)",
+       "talosta"
+      ],
+      [
+       "illatiivi (vào trong)",
+       "taloon"
+      ],
+      [
+       "adessiivi (ở trên, bằng, có)",
+       "talolla"
+      ],
+      [
+       "ablatiivi (từ trên xuống)",
+       "talolta"
+      ],
+      [
+       "allatiivi (lên, đến, cho ai)",
+       "talolle"
+      ],
+      [
+       "essiivi (với tư cách là)",
+       "talona"
+      ],
+      [
+       "translatiivi (trở thành)",
+       "taloksi"
+      ],
+      [
+       "abessiivi (không có)",
+       "talotta"
+      ]
+     ],
+     "examples": [
+      {
+       "fi": "Minulla on talo.",
+       "vi": "Tôi có một ngôi nhà."
+      },
+      {
+       "fi": "Menen taloon.",
+       "vi": "Tôi đi vào trong ngôi nhà."
+      },
+      {
+       "fi": "Talossa on lämmin.",
+       "vi": "Trong nhà thì ấm."
+      }
+     ],
+     "words": [
+      {
+       "fi": "inessiivi",
+       "vi": "cách “ở trong” (-ssa)"
+      },
+      {
+       "fi": "partitiivi",
+       "vi": "cách bộ phận"
+      }
+     ],
+     "quiz": {
+      "q": "“taloon” nghĩa là:",
+      "options": [
+       "vào trong nhà",
+       "ở trong nhà",
+       "từ nhà ra"
+      ],
+      "answer": 0
+     },
+     "tip": "Học theo cặp ba: ở / từ / đến (ssa-sta-Vn và lla-lta-lle). Mỗi cặp là một hệ thống.",
+     "mistakes": [
+      "Thuộc bảng mà không học câu ví dụ.",
+      "Nhầm elatiivi (đi ra khỏi) với inessiivi (ở trong)."
+     ],
+     "more": [
+      {
+       "q": "“talosta” nghĩa là:",
+       "options": [
+        "từ trong nhà ra",
+        "ở trong nhà",
+        "vào trong nhà"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Cách “không có” là:",
+       "options": [
+        "abessiivi",
+        "essiivi",
+        "adessiivi"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“taloon” khác “talossa” ở chỗ nào?",
+       "options": [
+        "taloon là đi vào, talossa là ở trong",
+        "Hai từ giống nhau",
+        "taloon là số nhiều"
+       ],
+       "answer": 0
+      }
+     ]
     }
    ]
   },
@@ -304,7 +607,32 @@
        "puhuvat"
       ],
       "answer": 1
-     }
+     },
+     "tip": "Học thuộc đuôi ngôi một lần (-n, -t, kéo dài nguyên âm, -mme, -tte, -vat) rồi dùng cho gần như mọi động từ.",
+     "mistakes": [
+      "Quên chia: “Minä puhua” sai, đúng là “Minä puhun”.",
+      "Dùng nguyên mẫu sau phủ định: “En puhua” sai, đúng là “En puhu”."
+     ],
+     "more": [
+      {
+       "q": "Te ___ (puhua) suomea.",
+       "options": [
+        "puhutte",
+        "puhut",
+        "puhuvat"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Hän ei ___ (puhua) englantia.",
+       "options": [
+        "puhu",
+        "puhuu",
+        "puhuvat"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "a1-2",
@@ -368,7 +696,32 @@
        "juovat"
       ],
       "answer": 0
-     }
+     },
+     "tip": "Loại 2 rất ngắn: bỏ -da/-dä rồi thêm đuôi ngôi (syödä → syön).",
+     "mistakes": [
+      "Nhầm juoda (uống) với juosta (chạy).",
+      "Giữ đuôi -da khi chia: “minä juoda” sai, đúng là “minä juon”."
+     ],
+     "more": [
+      {
+       "q": "Sinä ___ (juoda) kahvia.",
+       "options": [
+        "juot",
+        "juon",
+        "juo"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "He ___ (syödä) riisiä.",
+       "options": [
+        "syövät",
+        "syö",
+        "syömme"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "a1-3",
@@ -424,7 +777,32 @@
        "veden"
       ],
       "answer": 1
-     }
+     },
+     "tip": "Nghĩ đơn giản: partitiivi là “một phần, một ít, không có”. Hễ phủ định hoặc lượng không rõ thì dùng partitiivi.",
+     "mistakes": [
+      "Quên partitiivi sau phủ định: “En juo kahvi” sai.",
+      "Dùng partitiivi cho việc đã xong (xem chủ điểm tân ngữ ở A2)."
+     ],
+     "more": [
+      {
+       "q": "Haluan ___ (maito).",
+       "options": [
+        "maitoa",
+        "maito",
+        "maidon"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "En syö ___ (kala).",
+       "options": [
+        "kalaa",
+        "kala",
+        "kalan"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "a1-4",
@@ -492,7 +870,32 @@
        "kaupasta"
       ],
       "answer": 1
-     }
+     },
+     "tip": "Có hai cặp ba: “trong” (-ssa, -sta, -Vn) và “trên/ngoài” (-lla, -lta, -lle). Dùng cặp “trong” cho nơi khép kín (nhà, trường, thành phố); cặp “trên” cho nơi mở hoặc bề mặt (tori, bussi, pöytä).",
+     "mistakes": [
+      "Thiếu đuôi: “Olen kauppa” sai, đúng là “Olen kaupassa”.",
+      "Nhầm hướng: “Menen kaupassa” sai, đúng là “Menen kauppaan”."
+     ],
+     "more": [
+      {
+       "q": "Tôi ở trường: Olen ___",
+       "options": [
+        "koulussa",
+        "koulusta",
+        "kouluun"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Tôi từ nhà ra: Tulen ___",
+       "options": [
+        "kotoa",
+        "kotona",
+        "kotiin"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "a1-5",
@@ -556,7 +959,32 @@
        "Minun kissa."
       ],
       "answer": 1
-     }
+     },
+     "tip": "Hãy nghĩ “ở chỗ tôi có” thay vì “tôi có”. Người sở hữu ở adessiivi (-lla/-llä), vật được có là chủ ngữ.",
+     "mistakes": [
+      "Dùng “Minä olen kissa” để nói “tôi có mèo”: sai nghĩa.",
+      "Quên partitiivi trong phủ định: “Minulla ei ole kissa” sai, đúng là “kissaa”."
+     ],
+     "more": [
+      {
+       "q": "“Anh ấy có xe”:",
+       "options": [
+        "Hänellä on auto.",
+        "Hän on auto.",
+        "Hänen on auto."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Chúng tôi không có tiền”:",
+       "options": [
+        "Meillä ei ole rahaa.",
+        "Meillä ei ole raha.",
+        "Me ei ole rahaa."
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "a1-6",
@@ -628,7 +1056,32 @@
        "Minulla on kolmen kissat."
       ],
       "answer": 1
-     }
+     },
+     "tip": "Từ số 2 trở lên dùng partitiivi số ít. Chỉ “yksi” (1) là giữ nguyên. Từ 11 đến 19 dùng số + -toista.",
+     "mistakes": [
+      "Nói “kaksi kissat” sai, đúng là “kaksi kissaa”.",
+      "Nhầm kuusi (6) với kuusi (cây vân sam): dựa vào ngữ cảnh."
+     ],
+     "more": [
+      {
+       "q": "“Mười hai”:",
+       "options": [
+        "kaksitoista",
+        "kaksikymmentä",
+        "kaksitoistaa"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Ba mươi”:",
+       "options": [
+        "kolmekymmentä",
+        "kolmetoista",
+        "kolmenkymmentä"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "a1-7",
@@ -696,7 +1149,32 @@
        "Miksi?"
       ],
       "answer": 2
-     }
+     },
+     "tip": "Từ để hỏi đứng đầu câu, động từ theo sau. Không cần trợ động từ như “do” trong tiếng Anh.",
+     "mistakes": [
+      "Nhầm missä (ở đâu, đứng yên) với minne (đi đâu).",
+      "Đặt sai thứ tự: “Sinä missä asut?” sai, đúng là “Missä sinä asut?”"
+     ],
+     "more": [
+      {
+       "q": "“Bạn đi đâu?”",
+       "options": [
+        "Minne sinä menet?",
+        "Missä sinä menet?",
+        "Mikä sinä menet?"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Ai?”",
+       "options": [
+        "Kuka?",
+        "Mikä?",
+        "Miksi?"
+       ],
+       "answer": 0
+      }
+     ]
     }
    ]
   },
@@ -767,7 +1245,32 @@
        "syönyt"
       ],
       "answer": 1
-     }
+     },
+     "tip": "Dấu hiệu quá khứ là -i- chen giữa gốc và đuôi ngôi (puhu-i-n). Thấy -i- trước -n/-t/-mme/-tte/-vat, phần lớn là quá khứ.",
+     "mistakes": [
+      "Phủ định quá khứ dùng phân từ: “En puhui” sai, đúng là “En puhunut”.",
+      "Quên đổi nguyên âm: syödä → söin."
+     ],
+     "more": [
+      {
+       "q": "Eilen minä ___ (puhua) suomea.",
+       "options": [
+        "puhuin",
+        "puhun",
+        "puhui"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "He ___ (tulla) eilen.",
+       "options": [
+        "tulivat",
+        "tulevat",
+        "tuli"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "a2-2",
@@ -827,7 +1330,32 @@
        "katen"
       ],
       "answer": 1
-     }
+     },
+     "tip": "Bậc mạnh ở âm tiết mở, bậc yếu ở âm tiết đóng (kết thúc bằng phụ âm). Học theo cặp: kauppa/kaupan, katu/kadun, leipä/leivän.",
+     "mistakes": [
+      "Giữ bậc mạnh: “kauppan” sai, đúng là “kaupan”.",
+      "Không đổi t thành d: “katun” sai, đúng là “kadun”."
+     ],
+     "more": [
+      {
+       "q": "leipä (sở hữu cách):",
+       "options": [
+        "leivän",
+        "leipän",
+        "leibän"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "kukka (sở hữu cách):",
+       "options": [
+        "kukan",
+        "kukkan",
+        "kuken"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "a2-3",
@@ -883,7 +1411,32 @@
        "talossa"
       ],
       "answer": 1
-     }
+     },
+     "tip": "Genetiivi đặt TRƯỚC danh từ: Matin kirja = “sách của Matti”. Thứ tự này ngược với tiếng Việt.",
+     "mistakes": [
+      "Đặt sau như tiếng Việt: “kirja Matin” sai.",
+      "Quên bậc phụ âm khi tạo genetiivi: “katun” sai, đúng là “kadun”."
+     ],
+     "more": [
+      {
+       "q": "“Nhà của Maria”:",
+       "options": [
+        "Marian talo",
+        "Talo Marian",
+        "Maria talo"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Xe của họ”:",
+       "options": [
+        "heidän autonsa",
+        "heidän auto",
+        "he auto"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "a2-4",
@@ -935,7 +1488,32 @@
        "kissoa"
       ],
       "answer": 0
-     }
+     },
+     "tip": "Tính từ cũng chia theo số: isot talot, không phải “iso talot”.",
+     "mistakes": [
+      "Để tính từ ở số ít: “iso talot” sai.",
+      "Quên hòa âm: kissat đúng, kissät sai."
+     ],
+     "more": [
+      {
+       "q": "“Những ngôi nhà lớn”:",
+       "options": [
+        "isot talot",
+        "iso talot",
+        "isot talo"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Những cái bàn”:",
+       "options": [
+        "pöydät",
+        "pöyät",
+        "pöytät"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "a2-5",
@@ -983,7 +1561,32 @@
        "kirja"
       ],
       "answer": 1
-     }
+     },
+     "tip": "Hỏi: hành động đã xong chưa? Xong thì dùng -n (kirjan). Chưa xong, đang diễn ra hoặc phủ định thì dùng partitiivi (kirjaa).",
+     "mistakes": [
+      "Dùng -n trong phủ định: “En osta kirjan” sai.",
+      "Dùng partitiivi cho việc đã xong: “Luin kirjaa” nghĩa là chưa đọc hết."
+     ],
+     "more": [
+      {
+       "q": "“Tôi đã đọc xong quyển sách”:",
+       "options": [
+        "Luin kirjan.",
+        "Luin kirjaa.",
+        "Luen kirja."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Tôi không mua báo”:",
+       "options": [
+        "En osta lehteä.",
+        "En osta lehden.",
+        "En ostan lehteä."
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "a2-6",
@@ -1039,7 +1642,32 @@
        "haluan"
       ],
       "answer": 2
-     }
+     },
+     "tip": "Chỉ cần nhận loại động từ qua đuôi nguyên mẫu. Loại 4 (-ata/-ätä) kéo dài nguyên âm ở ngôi ba: haluaa.",
+     "mistakes": [
+      "Nhầm loại 5 “tarvitsen” thành “tarvin”.",
+      "Dùng đuôi loại 1 cho loại 3."
+     ],
+     "more": [
+      {
+       "q": "Te ___ (mennä) kauppaan.",
+       "options": [
+        "menette",
+        "menet",
+        "menevät"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Hän ___ (osata) suomea.",
+       "options": [
+        "osaa",
+        "osaan",
+        "osaat"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "a2-7",
@@ -1103,7 +1731,32 @@
        "ennen työtä"
       ],
       "answer": 0
-     }
+     },
+     "tip": "Hậu vị đứng SAU danh từ (genetiivi), giống “giới từ đặt sau”. Ilman đi với partitiivi.",
+     "mistakes": [
+      "Đặt trước: “kanssa ystävä” sai, đúng là “ystävän kanssa”.",
+      "“ilman raha” sai, đúng là “ilman rahaa”."
+     ],
+     "more": [
+      {
+       "q": "“Không có tiền”:",
+       "options": [
+        "ilman rahaa",
+        "ilman raha",
+        "ilman rahan"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Cùng với tôi”:",
+       "options": [
+        "minun kanssani",
+        "kanssa minä",
+        "minä kanssa"
+       ],
+       "answer": 0
+      }
+     ]
     }
    ]
   },
@@ -1162,7 +1815,32 @@
        "puhuu"
       ],
       "answer": 1
-     }
+     },
+     "tip": "Perfekti = olla + -nut. Dùng khi việc từ quá khứ còn liên quan hiện tại; không đi với mốc quá khứ cụ thể như eilen.",
+     "mistakes": [
+      "“Olen syönyt eilen” sai, đúng là “Söin eilen”.",
+      "Quên chia olla."
+     ],
+     "more": [
+      {
+       "q": "“Tôi đã sống ở đây hai năm”:",
+       "options": [
+        "Olen asunut täällä kaksi vuotta.",
+        "Olen asuin täällä kaksi vuotta.",
+        "Asunut täällä kaksi vuotta."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "He ___ (tulla) jo.",
+       "options": [
+        "ovat tulleet",
+        "ovat tullut",
+        "on tulleet"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "b1-2",
@@ -1218,7 +1896,32 @@
        "Halusin"
       ],
       "answer": 1
-     }
+     },
+     "tip": "Dấu hiệu là -isi-. Dùng để lịch sự (haluaisin) và để giả định (jos minulla olisi).",
+     "mistakes": [
+      "Dùng “haluan” khi cần lịch sự (nghe hơi cộc).",
+      "Viết sai dấu hiệu: “puhisin” sai, đúng là “puhuisin”."
+     ],
+     "more": [
+      {
+       "q": "Lịch sự: “Bạn có thể giúp tôi không?”",
+       "options": [
+        "Voisitko auttaa minua?",
+        "Voinut auttaa minua?",
+        "Auttaisit voisin?"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Nếu có thời gian, tôi sẽ đến”:",
+       "options": [
+        "Jos olisi aikaa, tulisin.",
+        "Jos on aikaa, tulisin.",
+        "Jos olisi aikaa, tulen."
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "b1-3",
@@ -1266,7 +1969,32 @@
        "söin"
       ],
       "answer": 0
-     }
+     },
+     "tip": "Bị động Phần Lan nghĩa là “người ta” hoặc “chúng ta”, không nêu chủ thể. Rất phổ biến trong văn nói.",
+     "mistakes": [
+      "Quên bậc phụ âm: tehdään đúng, tehtään sai.",
+      "Thêm đuôi ngôi vào động từ bị động."
+     ],
+     "more": [
+      {
+       "q": "“Ở đây người ta nói tiếng Phần Lan”:",
+       "options": [
+        "Täällä puhutaan suomea.",
+        "Täällä puhutaan suomi.",
+        "Täällä puhuvat suomea."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Ở đây người ta làm việc”:",
+       "options": [
+        "Täällä tehdään töitä.",
+        "Täällä tehtään töitä.",
+        "Täällä teet töitä."
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "b1-4",
@@ -1314,7 +2042,32 @@
        "Minulla"
       ],
       "answer": 1
-     }
+     },
+     "tip": "Người “phải” ở genetiivi (minun, sinun, hänen…), động từ luôn ở ngôi ba, theo sau là nguyên mẫu.",
+     "mistakes": [
+      "“Minä pitää mennä” sai, đúng là “Minun pitää mennä”.",
+      "Chia pitää theo người: “pidän mennä” sai nghĩa."
+     ],
+     "more": [
+      {
+       "q": "“Họ phải học”:",
+       "options": [
+        "Heidän täytyy opiskella.",
+        "He täytyvät opiskella.",
+        "Heillä täytyy opiskella."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Bạn phải nghỉ ngơi”:",
+       "options": [
+        "Sinun pitää levätä.",
+        "Sinä pidät levätä.",
+        "Sinulla pitää levätä."
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "b1-5",
@@ -1362,7 +2115,32 @@
        "Et unohda!"
       ],
       "answer": 1
-     }
+     },
+     "tip": "Mệnh lệnh với một người là gốc động từ. Thêm -kaa/-kää cho nhiều người hoặc khi lịch sự. Phủ định: älä + gốc.",
+     "mistakes": [
+      "Dùng “ei” thay “älä”: “Ei unohda!” sai.",
+      "Nhầm số ít (Tule!) và số nhiều (Tulkaa!)."
+     ],
+     "more": [
+      {
+       "q": "“Hãy nói chậm” (nhiều người):",
+       "options": [
+        "Puhukaa hitaasti!",
+        "Puhu hitaasti!",
+        "Älä puhu hitaasti!"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Đừng đến muộn!”",
+       "options": [
+        "Älä myöhästy!",
+        "Ei myöhästy!",
+        "Älä myöhästyä!"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "b1-6",
@@ -1426,7 +2204,32 @@
        "Jos sataa, menen ulos."
       ],
       "answer": 1
-     }
+     },
+     "tip": "Trước että, koska, jos, kun, vaikka luôn có dấu phẩy. Thứ tự hai mệnh đề khá tự do.",
+     "mistakes": [
+      "Nhầm koska (vì) với kun (khi).",
+      "Thiếu dấu phẩy trước liên từ."
+     ],
+     "more": [
+      {
+       "q": "“Nếu mai mưa, tôi ở nhà”:",
+       "options": [
+        "Jos huomenna sataa, olen kotona.",
+        "Koska huomenna sataa, olen kotona.",
+        "Vaikka huomenna sataa, olen kotona."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Tôi nghĩ RẰNG anh ấy đúng”: Luulen, ___ hän on oikeassa.",
+       "options": [
+        "että",
+        "koska",
+        "jos"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "b1-7",
@@ -1486,7 +2289,32 @@
        "hitaasti"
       ],
       "answer": 2
-     }
+     },
+     "tip": "Trạng từ đuôi -sti rất đều. Hyvin, paremmin, parhaiten là bất quy tắc và cần thuộc.",
+     "mistakes": [
+      "“Hän puhuu hyvä” sai, đúng là “hyvin”.",
+      "Nhầm paras (tốt nhất) với parempi (tốt hơn)."
+     ],
+     "more": [
+      {
+       "q": "“Tốt hơn”:",
+       "options": [
+        "parempi",
+        "paras",
+        "hyvempi"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Nhanh” (trạng từ):",
+       "options": [
+        "nopeasti",
+        "nopea",
+        "nopeampi"
+       ],
+       "answer": 0
+      }
+     ]
     }
    ]
   },
@@ -1537,7 +2365,32 @@
        "syön"
       ],
       "answer": 0
-     }
+     },
+     "tip": "Dùng khi có hai việc quá khứ; việc xảy ra trước dùng pluskvamperfekti.",
+     "mistakes": [
+      "Dùng quá khứ đơn cho cả hai việc làm mất thứ tự.",
+      "Quên chia olla ở quá khứ (olin)."
+     ],
+     "more": [
+      {
+       "q": "“Khi anh ấy đến, tôi đã ăn rồi”:",
+       "options": [
+        "Kun hän tuli, olin jo syönyt.",
+        "Kun hän tuli, olen jo syönyt.",
+        "Kun hän tuli, söin jo syönyt."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Họ đã đi trước khi tôi đến”:",
+       "options": [
+        "He olivat lähteneet ennen kuin tulin.",
+        "He ovat lähteneet ennen kuin tulin.",
+        "He lähteneet ennen kuin tulin."
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "b2-2",
@@ -1585,7 +2438,32 @@
        "tekemässä"
       ],
       "answer": 1
-     }
+     },
+     "tip": "Phân từ biến động từ thành tính từ: -va (đang làm), -nut (đã làm), -tu/-ty (bị làm).",
+     "mistakes": [
+      "Nhầm -va (đang) với -tu (đã được).",
+      "Quên hòa âm: tehty đúng, tehtu sai."
+     ],
+     "more": [
+      {
+       "q": "“Người đang đọc”:",
+       "options": [
+        "lukeva",
+        "luettu",
+        "lukenut"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Quyển sách đã được đọc”:",
+       "options": [
+        "luettu kirja",
+        "lukeva kirja",
+        "lukenut kirja"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "b2-3",
@@ -1633,7 +2511,32 @@
        "lukemasta"
       ],
       "answer": 1
-     }
+     },
+     "tip": "-ma/-mä cộng đuôi cách để nói “làm gì”: -maan (để làm), -massa (đang làm), -masta (vừa thôi làm).",
+     "mistakes": [
+      "Dùng nguyên mẫu: “Menen kauppaan ostaa” sai.",
+      "Nhầm -massa (đang) với -maan (để)."
+     ],
+     "more": [
+      {
+       "q": "“Tôi đi học để học”:",
+       "options": [
+        "Menen kouluun opiskelemaan.",
+        "Menen kouluun opiskelemassa.",
+        "Menen kouluun opiskelemasta."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Tôi đang nấu ăn”:",
+       "options": [
+        "Olen laittamassa ruokaa.",
+        "Olen laittamaan ruokaa.",
+        "Olen laittamasta ruokaa."
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "b2-4",
@@ -1669,7 +2572,32 @@
        "olin"
       ],
       "answer": 1
-     }
+     },
+     "tip": "Cặp olisi + -nut ở cả hai vế, giống “would have” trong tiếng Anh.",
+     "mistakes": [
+      "Dùng quá khứ đơn trong vế điều kiện.",
+      "Quên -nut ở vế thứ hai."
+     ],
+     "more": [
+      {
+       "q": "“Nếu biết, tôi đã đến”:",
+       "options": [
+        "Jos olisin tiennyt, olisin tullut.",
+        "Jos tiesin, tulin.",
+        "Jos olen tiennyt, olen tullut."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Nếu họ có tiền, họ đã mua nhà”:",
+       "options": [
+        "Jos heillä olisi ollut rahaa, he olisivat ostaneet talon.",
+        "Jos heillä on ollut rahaa, he ostivat talon.",
+        "Jos heillä oli rahaa, he ostaisivat talon."
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "b2-5",
@@ -1717,7 +2645,32 @@
        "opettajalla"
       ],
       "answer": 1
-     }
+     },
+     "tip": "Essiivi nghĩa “là, với tư cách” (trạng thái). Translatiivi nghĩa “trở thành” (thay đổi).",
+     "mistakes": [
+      "Dùng -na cho sự thay đổi.",
+      "Quên hòa âm: -nä, -ksi/-kse-."
+     ],
+     "more": [
+      {
+       "q": "“Tôi làm việc với tư cách giáo viên”:",
+       "options": [
+        "Työskentelen opettajana.",
+        "Työskentelen opettajaksi.",
+        "Työskentelen opettajalla."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Anh ấy trở thành bác sĩ”:",
+       "options": [
+        "Hänestä tuli lääkäri.",
+        "Hänestä on lääkärinä.",
+        "Hän tuli lääkärinä."
+       ],
+       "answer": 0
+      }
+     ]
     }
    ]
   },
@@ -1768,7 +2721,32 @@
        "syömässä"
       ],
       "answer": 1
-     }
+     },
+     "tip": "Cấu trúc này chuyển cả mệnh đề thành danh từ kèm hậu tố sở hữu; chủ yếu dùng trong văn viết. Đừng ép dùng khi nói.",
+     "mistakes": [
+      "Dùng quá nhiều làm văn nặng nề.",
+      "Quên hậu tố nhân xưng (-ni, -si, -nsa)."
+     ],
+     "more": [
+      {
+       "q": "“Khi cô ấy đến”:",
+       "options": [
+        "Hänen tullessaan",
+        "Tullessa hän",
+        "Hän tullessani"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Sau khi chúng tôi ăn”:",
+       "options": [
+        "Syötyämme",
+        "Syödessämme",
+        "Syötyään"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "c1-2",
@@ -1816,7 +2794,32 @@
        "olisi kotona"
       ],
       "answer": 0
-     }
+     },
+     "tip": "Chỉ cần nhận ra khi đọc báo hay văn bản. Ở mức YKI B2 bạn chưa cần chủ động dùng.",
+     "mistakes": [
+      "Dùng trong lời nói hằng ngày (nghe cổ).",
+      "Nhầm lienee với olisi."
+     ],
+     "more": [
+      {
+       "q": "“lienee” nghĩa:",
+       "options": [
+        "có lẽ là",
+        "chắc chắn là",
+        "đã là"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Hän tullee” trên báo nghĩa:",
+       "options": [
+        "có lẽ anh ấy sẽ đến",
+        "anh ấy đến rồi",
+        "anh ấy không đến"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "c1-3",
@@ -1860,7 +2863,32 @@
        "vì tiền"
       ],
       "answer": 1
-     }
+     },
+     "tip": "Abessiivi -tta/-ttä nghĩa “không có”. Komitatiivi -ine- nghĩa “cùng với” và luôn có hậu tố nhân xưng.",
+     "mistakes": [
+      "Quên hậu tố ở komitatiivi.",
+      "Nhầm abessiivi với partitiivi."
+     ],
+     "more": [
+      {
+       "q": "“Không có tiền” (abessiivi):",
+       "options": [
+        "rahatta",
+        "rahaa",
+        "rahalla"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Cùng các con”:",
+       "options": [
+        "lapsineen",
+        "lapsia",
+        "lasten kanssaan"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "c1-4",
@@ -1896,7 +2924,32 @@
        "tehnyt"
       ],
       "answer": 0
-     }
+     },
+     "tip": "Cấu trúc on + phân từ bị động, nghĩa “người ta đã”.",
+     "mistakes": [
+      "Thêm chủ ngữ cụ thể.",
+      "Nhầm với perfekti thường."
+     ],
+     "more": [
+      {
+       "q": "“Người ta đã nói rồi”:",
+       "options": [
+        "On jo puhuttu.",
+        "On jo puhunut.",
+        "Puhutaan jo."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Thông báo đã được gửi”:",
+       "options": [
+        "Ilmoitus on lähetetty.",
+        "Ilmoitus lähetetty on.",
+        "Ilmoitus on lähettänyt."
+       ],
+       "answer": 0
+      }
+     ]
     }
    ]
   },
@@ -1963,7 +3016,32 @@
        "hän"
       ],
       "answer": 0
-     }
+     },
+     "tip": "Hiểu khẩu ngữ là kỹ năng nghe quan trọng. Trong bài viết YKI hãy dùng văn viết chuẩn.",
+     "mistakes": [
+      "Viết “mä oon” trong thư trang trọng.",
+      "Không nhận ra “mä” = minä khi nghe."
+     ],
+     "more": [
+      {
+       "q": "“Sä” là:",
+       "options": [
+        "sinä",
+        "minä",
+        "hän"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Ne” trong khẩu ngữ nghĩa:",
+       "options": [
+        "họ (he)",
+        "tôi",
+        "chúng ta"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "c2-2",
@@ -2011,7 +3089,32 @@
        "không tôi"
       ],
       "answer": 0
-     }
+     },
+     "tip": "Tiểu từ không dịch từng chữ; hãy học qua cả câu. -han thường nghĩa “mà” (điều đã biết).",
+     "mistakes": [
+      "Dịch từng chữ.",
+      "Quên hòa âm -han/-hän."
+     ],
+     "more": [
+      {
+       "q": "“Sinähän tiedät!” nghĩa:",
+       "options": [
+        "Bạn biết mà!",
+        "Bạn có biết không?",
+        "Bạn không biết."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“-kin” nghĩa:",
+       "options": [
+        "cũng",
+        "không",
+        "chỉ"
+       ],
+       "answer": 0
+      }
+     ]
     },
     {
      "id": "c2-3",
@@ -2059,7 +3162,32 @@
        "kahvin"
       ],
       "answer": 1
-     }
+     },
+     "tip": "Học động từ cùng cách đi kèm như một cụm, ví dụ pitää + elatiivi.",
+     "mistakes": [
+      "Dùng partitiivi sau pitää: “Pidän kahvia” sai.",
+      "Dịch sát nghĩa tiếng Việt."
+     ],
+     "more": [
+      {
+       "q": "“Tôi thích âm nhạc”:",
+       "options": [
+        "Pidän musiikista.",
+        "Pidän musiikkia.",
+        "Pidän musiikki."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "“Tôi đợi bạn”:",
+       "options": [
+        "Odotan sinua.",
+        "Odotan sinusta.",
+        "Odotan sinulle."
+       ],
+       "answer": 0
+      }
+     ]
     }
    ]
   }

@@ -2,13 +2,14 @@
  * Khối GENERATED do `python3 tools/release.py` tạo; ĐỪNG sửa tay. Mỗi lần sửa mã nguồn, chạy lại lệnh đó. */
 
 // BEGIN-GENERATED
-const VERSION = 'fv-8885622dbb';
+const VERSION = 'fv-67e023ce0a';
 const CORE = [
   'index.html',
   'manifest.webmanifest',
   'css/styles.css',
   'data/emoji.json',
   'data/exam.json',
+  'data/examples.json',
   'data/grammar.json',
   'data/index.json',
   'data/topics.json',
@@ -27,6 +28,8 @@ const CORE = [
   'data/packs/cum-tu-1.json',
   'data/packs/dong-tinh-tu.json',
   'data/packs/lien-tu.json',
+  'data/packs/mo-rong-b.json',
+  'data/packs/nen-tang-1.json',
   'data/packs/sample-30.json',
   'data/packs/yki-trung-cap.json',
   'icons/apple-touch-icon.png',

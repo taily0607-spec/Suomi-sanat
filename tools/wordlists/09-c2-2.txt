@@ -29,7 +29,7 @@ adjektiivi|tính từ (ngữ pháp)|n|B1
 adverbi|trạng từ (ngữ pháp)|n|B1
 pronomini|đại từ|n|B1
 partikkeli|tiểu từ|n|C1
-liite|hậu tố đính kèm; phụ lục|n|B2
+liite|hậu tố đính kèm; phụ lục|n|B1
 johdin|hậu tố phái sinh|n|C2
 yhdyssana|từ ghép|n|B2
 lyhenne|từ viết tắt|n|B1
@@ -179,7 +179,7 @@ albumi|album|n|A2
 esiintyjä|người biểu diễn|n|B1
 yleisö|khán giả, công chúng|n|B1
 lava|sân khấu|n|B1
-verho|tấm màn|n|B1
+verho|tấm màn|n|A2
 ohjaaja|đạo diễn, người hướng dẫn|n|B1
 käsikirjoittaja|biên kịch|n|C1
 tuottaja|nhà sản xuất|n|B1
@@ -212,7 +212,7 @@ veistos|tác phẩm điêu khắc|n|B2
 taidemuseo|bảo tàng nghệ thuật|n|B1
 galleria|phòng tranh|n|B1
 valokuvaaja|nhiếp ảnh gia|n|B1
-valokuvata|chụp ảnh|v|B1
+valokuvata|chụp ảnh|v|A2
 arkkitehti|kiến trúc sư|n|B1
 arkkitehtuuri|kiến trúc|n|B2
 muotoilu|thiết kế (tạo hình)|n|B2

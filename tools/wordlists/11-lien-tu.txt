@@ -40,7 +40,7 @@ toisaalta|mặt khác|d|B1
 toisaalta ... toisaalta|một mặt ... mặt khác|p|B2
 ensinnäkin|trước hết|d|B1
 toiseksi|thứ hai|d|B1
-lopuksi|cuối cùng|d|B1
+lopuksi|cuối cùng|d|A2
 viimein|cuối cùng, rốt cuộc|d|B1
 loppujen lopuksi|rốt cuộc|p|B2
 yhtäältä|một mặt|d|C1

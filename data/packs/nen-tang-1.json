@@ -1,0 +1,1222 @@
+{
+ "pack": "nen-tang-1",
+ "description": "Lô nền tảng A1–B1: đại từ, số đếm, từ thường ngày bị thiếu theo đánh giá sư phạm. Do AI soạn, cần rà soát.",
+ "words": [
+  {
+   "id": "nt-001",
+   "fi": "minä",
+   "vi": "tôi",
+   "pos": "đại từ",
+   "level": "A1",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-002",
+   "fi": "sinä",
+   "vi": "bạn",
+   "pos": "đại từ",
+   "level": "A1",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-003",
+   "fi": "hän",
+   "vi": "anh ấy, cô ấy",
+   "pos": "đại từ",
+   "level": "A1",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-004",
+   "fi": "me",
+   "vi": "chúng tôi",
+   "pos": "đại từ",
+   "level": "A1",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-005",
+   "fi": "te",
+   "vi": "các bạn",
+   "pos": "đại từ",
+   "level": "A1",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-006",
+   "fi": "he",
+   "vi": "họ",
+   "pos": "đại từ",
+   "level": "A1",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-007",
+   "fi": "se",
+   "vi": "nó, cái đó",
+   "pos": "đại từ",
+   "level": "A1",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-008",
+   "fi": "ne",
+   "vi": "chúng nó, những cái đó",
+   "pos": "đại từ",
+   "level": "A1",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-009",
+   "fi": "tämä",
+   "vi": "cái này",
+   "pos": "đại từ",
+   "level": "A1",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-010",
+   "fi": "tuo",
+   "vi": "cái kia",
+   "pos": "đại từ",
+   "level": "A1",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-011",
+   "fi": "nämä",
+   "vi": "những cái này",
+   "pos": "đại từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-012",
+   "fi": "nuo",
+   "vi": "những cái kia",
+   "pos": "đại từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-014",
+   "fi": "tuolla",
+   "vi": "ở kia",
+   "pos": "trạng từ",
+   "level": "A1",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-015",
+   "fi": "tänne",
+   "vi": "đến đây",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-016",
+   "fi": "tuonne",
+   "vi": "đến đó",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-017",
+   "fi": "kuinka",
+   "vi": "như thế nào, bao",
+   "pos": "trạng từ",
+   "level": "A1",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-018",
+   "fi": "kuinka paljon",
+   "vi": "bao nhiêu",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-019",
+   "fi": "paljonko",
+   "vi": "bao nhiêu",
+   "pos": "trạng từ",
+   "level": "A1",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-020",
+   "fi": "kenen",
+   "vi": "của ai",
+   "pos": "đại từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-021",
+   "fi": "mille",
+   "vi": "cho ai, lên cái gì",
+   "pos": "đại từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-023",
+   "fi": "ilman",
+   "vi": "không có",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-024",
+   "fi": "kanssa",
+   "vi": "cùng với",
+   "pos": "trạng từ",
+   "level": "A1",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-025",
+   "fi": "varten",
+   "vi": "để dành cho",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-027",
+   "fi": "alkaen",
+   "vi": "bắt đầu từ",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-036",
+   "fi": "taas",
+   "vi": "lại",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-044",
+   "fi": "jokin",
+   "vi": "một cái gì đó",
+   "pos": "đại từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-045",
+   "fi": "joku",
+   "vi": "ai đó",
+   "pos": "đại từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-046",
+   "fi": "mikään",
+   "vi": "không có gì",
+   "pos": "đại từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-047",
+   "fi": "kukaan",
+   "vi": "không ai",
+   "pos": "đại từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-048",
+   "fi": "jokainen",
+   "vi": "mỗi người",
+   "pos": "đại từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-049",
+   "fi": "toinen",
+   "vi": "người/cái khác, thứ hai",
+   "pos": "đại từ",
+   "level": "A1",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-050",
+   "fi": "muut",
+   "vi": "những người/cái khác",
+   "pos": "đại từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "nt-051",
+   "fi": "yksitoista",
+   "vi": "mười một",
+   "pos": "số từ",
+   "level": "A1",
+   "topic": "numbers"
+  },
+  {
+   "id": "nt-052",
+   "fi": "kaksitoista",
+   "vi": "mười hai",
+   "pos": "số từ",
+   "level": "A1",
+   "topic": "numbers"
+  },
+  {
+   "id": "nt-053",
+   "fi": "kolmetoista",
+   "vi": "mười ba",
+   "pos": "số từ",
+   "level": "A1",
+   "topic": "numbers"
+  },
+  {
+   "id": "nt-054",
+   "fi": "neljätoista",
+   "vi": "mười bốn",
+   "pos": "số từ",
+   "level": "A1",
+   "topic": "numbers"
+  },
+  {
+   "id": "nt-055",
+   "fi": "viisitoista",
+   "vi": "mười lăm",
+   "pos": "số từ",
+   "level": "A1",
+   "topic": "numbers"
+  },
+  {
+   "id": "nt-056",
+   "fi": "kuusitoista",
+   "vi": "mười sáu",
+   "pos": "số từ",
+   "level": "A1",
+   "topic": "numbers"
+  },
+  {
+   "id": "nt-057",
+   "fi": "seitsemäntoista",
+   "vi": "mười bảy",
+   "pos": "số từ",
+   "level": "A1",
+   "topic": "numbers"
+  },
+  {
+   "id": "nt-058",
+   "fi": "kahdeksantoista",
+   "vi": "mười tám",
+   "pos": "số từ",
+   "level": "A1",
+   "topic": "numbers"
+  },
+  {
+   "id": "nt-059",
+   "fi": "yhdeksäntoista",
+   "vi": "mười chín",
+   "pos": "số từ",
+   "level": "A1",
+   "topic": "numbers"
+  },
+  {
+   "id": "nt-060",
+   "fi": "kaksikymmentä",
+   "vi": "hai mươi",
+   "pos": "số từ",
+   "level": "A1",
+   "topic": "numbers"
+  },
+  {
+   "id": "nt-061",
+   "fi": "kolmekymmentä",
+   "vi": "ba mươi",
+   "pos": "số từ",
+   "level": "A1",
+   "topic": "numbers"
+  },
+  {
+   "id": "nt-062",
+   "fi": "neljäkymmentä",
+   "vi": "bốn mươi",
+   "pos": "số từ",
+   "level": "A1",
+   "topic": "numbers"
+  },
+  {
+   "id": "nt-063",
+   "fi": "viisikymmentä",
+   "vi": "năm mươi",
+   "pos": "số từ",
+   "level": "A1",
+   "topic": "numbers"
+  },
+  {
+   "id": "nt-064",
+   "fi": "kuusikymmentä",
+   "vi": "sáu mươi",
+   "pos": "số từ",
+   "level": "A1",
+   "topic": "numbers"
+  },
+  {
+   "id": "nt-065",
+   "fi": "seitsemänkymmentä",
+   "vi": "bảy mươi",
+   "pos": "số từ",
+   "level": "A1",
+   "topic": "numbers"
+  },
+  {
+   "id": "nt-066",
+   "fi": "kahdeksankymmentä",
+   "vi": "tám mươi",
+   "pos": "số từ",
+   "level": "A1",
+   "topic": "numbers"
+  },
+  {
+   "id": "nt-067",
+   "fi": "yhdeksänkymmentä",
+   "vi": "chín mươi",
+   "pos": "số từ",
+   "level": "A1",
+   "topic": "numbers"
+  },
+  {
+   "id": "nt-070",
+   "fi": "kolmas",
+   "vi": "thứ ba",
+   "pos": "số từ",
+   "level": "A2",
+   "topic": "numbers"
+  },
+  {
+   "id": "nt-072",
+   "fi": "miljoona",
+   "vi": "một triệu",
+   "pos": "số từ",
+   "level": "A2",
+   "topic": "numbers"
+  },
+  {
+   "id": "nt-075",
+   "fi": "tytär",
+   "vi": "con gái",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "people"
+  },
+  {
+   "id": "nt-079",
+   "fi": "mummo",
+   "vi": "bà (thân mật)",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "people"
+  },
+  {
+   "id": "nt-080",
+   "fi": "vaari",
+   "vi": "ông (thân mật)",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "people"
+  },
+  {
+   "id": "nt-103",
+   "fi": "käsivarsi",
+   "vi": "cánh tay",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "body"
+  },
+  {
+   "id": "nt-105",
+   "fi": "varvas",
+   "vi": "ngón chân",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "body"
+  },
+  {
+   "id": "nt-110",
+   "fi": "otsa",
+   "vi": "trán",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "body"
+  },
+  {
+   "id": "nt-111",
+   "fi": "poski",
+   "vi": "má",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "body"
+  },
+  {
+   "id": "nt-112",
+   "fi": "parta",
+   "vi": "râu",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "body"
+  },
+  {
+   "id": "nt-115",
+   "fi": "farkut",
+   "vi": "quần jeans",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "clothes"
+  },
+  {
+   "id": "nt-116",
+   "fi": "pusero",
+   "vi": "áo cánh",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "clothes"
+  },
+  {
+   "id": "nt-118",
+   "fi": "villapaita",
+   "vi": "áo len",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "clothes"
+  },
+  {
+   "id": "nt-124",
+   "fi": "saapas",
+   "vi": "ủng, bốt",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "clothes"
+  },
+  {
+   "id": "nt-125",
+   "fi": "sandaali",
+   "vi": "dép quai",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "clothes"
+  },
+  {
+   "id": "nt-130",
+   "fi": "eteinen",
+   "vi": "hành lang vào nhà",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "nt-139",
+   "fi": "tyyny",
+   "vi": "gối",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "nt-140",
+   "fi": "peitto",
+   "vi": "chăn",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "nt-142",
+   "fi": "vesihana",
+   "vi": "vòi nước",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "nt-143",
+   "fi": "valaisin",
+   "vi": "đèn",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "nt-145",
+   "fi": "lukko",
+   "vi": "ổ khóa",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "nt-146",
+   "fi": "aamupuuro",
+   "vi": "cháo sáng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "nt-150",
+   "fi": "kananmuna",
+   "vi": "trứng gà",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "food"
+  },
+  {
+   "id": "nt-154",
+   "fi": "päärynä",
+   "vi": "lê",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "food"
+  },
+  {
+   "id": "nt-155",
+   "fi": "sitruuna",
+   "vi": "chanh",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "nt-156",
+   "fi": "viinirypäle",
+   "vi": "nho",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "nt-157",
+   "fi": "persikka",
+   "vi": "đào",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "nt-159",
+   "fi": "virvoitusjuoma",
+   "vi": "nước ngọt",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "nt-160",
+   "fi": "kaakao",
+   "vi": "ca cao",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "nt-162",
+   "fi": "paistettu",
+   "vi": "rán, chiên",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "nt-163",
+   "fi": "keitetty",
+   "vi": "luộc, nấu chín",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "nt-165",
+   "fi": "maukas",
+   "vi": "ngon",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "nt-169",
+   "fi": "kitkerä",
+   "vi": "đắng",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "food"
+  },
+  {
+   "id": "nt-170",
+   "fi": "mausteinen",
+   "vi": "cay, nhiều gia vị",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "nt-176",
+   "fi": "syödä aamupalaa",
+   "vi": "ăn sáng",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "daily"
+  },
+  {
+   "id": "nt-177",
+   "fi": "lähteä töihin",
+   "vi": "đi làm",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "daily"
+  },
+  {
+   "id": "nt-178",
+   "fi": "tulla kotiin",
+   "vi": "về nhà",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "daily"
+  },
+  {
+   "id": "nt-179",
+   "fi": "mennä nukkumaan",
+   "vi": "đi ngủ",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "daily"
+  },
+  {
+   "id": "nt-180",
+   "fi": "levätä",
+   "vi": "nghỉ ngơi",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "daily"
+  },
+  {
+   "id": "nt-181",
+   "fi": "katsoa televisiota",
+   "vi": "xem tivi",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "daily"
+  },
+  {
+   "id": "nt-182",
+   "fi": "kuunnella musiikkia",
+   "vi": "nghe nhạc",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "daily"
+  },
+  {
+   "id": "nt-183",
+   "fi": "laittaa ruokaa",
+   "vi": "nấu ăn",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "daily"
+  },
+  {
+   "id": "nt-184",
+   "fi": "käydä kaupassa",
+   "vi": "đi chợ, đi mua đồ",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "daily"
+  },
+  {
+   "id": "nt-189",
+   "fi": "pitää",
+   "vi": "giữ, thích, phải",
+   "pos": "động từ",
+   "level": "A1",
+   "topic": "daily"
+  },
+  {
+   "id": "nt-190",
+   "fi": "tykätä",
+   "vi": "thích",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "daily"
+  },
+  {
+   "id": "nt-198",
+   "fi": "saada",
+   "vi": "nhận, được",
+   "pos": "động từ",
+   "level": "A1",
+   "topic": "daily"
+  },
+  {
+   "id": "nt-201",
+   "fi": "panna",
+   "vi": "đặt, để",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "daily"
+  },
+  {
+   "id": "nt-209",
+   "fi": "sanoa",
+   "vi": "nói, bảo",
+   "pos": "động từ",
+   "level": "A1",
+   "topic": "daily"
+  },
+  {
+   "id": "nt-212",
+   "fi": "katsoa",
+   "vi": "nhìn, xem",
+   "pos": "động từ",
+   "level": "A1",
+   "topic": "daily"
+  },
+  {
+   "id": "nt-220",
+   "fi": "miettiä",
+   "vi": "suy nghĩ",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "daily"
+  },
+  {
+   "id": "nt-228",
+   "fi": "käydä",
+   "vi": "đến thăm, ghé qua",
+   "pos": "động từ",
+   "level": "A1",
+   "topic": "daily"
+  },
+  {
+   "id": "nt-237",
+   "fi": "seisoa",
+   "vi": "đứng",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "daily"
+  },
+  {
+   "id": "nt-238",
+   "fi": "maata",
+   "vi": "nằm",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "daily"
+  },
+  {
+   "id": "nt-240",
+   "fi": "tulla takaisin",
+   "vi": "quay lại",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "daily"
+  },
+  {
+   "id": "nt-251",
+   "fi": "kioski",
+   "vi": "quầy bán nhỏ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "places"
+  },
+  {
+   "id": "nt-252",
+   "fi": "leipomo",
+   "vi": "tiệm bánh",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "places"
+  },
+  {
+   "id": "nt-253",
+   "fi": "rautakauppa",
+   "vi": "cửa hàng sắt, dụng cụ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "places"
+  },
+  {
+   "id": "nt-255",
+   "fi": "satama",
+   "vi": "cảng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "places"
+  },
+  {
+   "id": "nt-261",
+   "fi": "maaseutu",
+   "vi": "nông thôn",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "places"
+  },
+  {
+   "id": "nt-266",
+   "fi": "puoli tuntia",
+   "vi": "nửa giờ",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "time"
+  },
+  {
+   "id": "nt-267",
+   "fi": "vartti",
+   "vi": "mười lăm phút",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "time"
+  },
+  {
+   "id": "nt-268",
+   "fi": "aamupäivä",
+   "vi": "buổi sáng (trước trưa)",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "time"
+  },
+  {
+   "id": "nt-274",
+   "fi": "ylihuomenna",
+   "vi": "ngày kia",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "time"
+  },
+  {
+   "id": "nt-275",
+   "fi": "toissa päivänä",
+   "vi": "hôm kia",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "time"
+  },
+  {
+   "id": "nt-280",
+   "fi": "joka viikko",
+   "vi": "mỗi tuần",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "time"
+  },
+  {
+   "id": "nt-285",
+   "fi": "ensin",
+   "vi": "đầu tiên",
+   "pos": "trạng từ",
+   "level": "A1",
+   "topic": "time"
+  },
+  {
+   "id": "nt-307",
+   "fi": "rannikko",
+   "vi": "bờ biển",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "nature"
+  },
+  {
+   "id": "nt-317",
+   "fi": "kärpänen",
+   "vi": "ruồi",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "animals"
+  },
+  {
+   "id": "nt-342",
+   "fi": "viileä",
+   "vi": "mát",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "nt-353",
+   "fi": "avuliaas",
+   "vi": "hay giúp đỡ",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "nt-356",
+   "fi": "fiksu",
+   "vi": "thông minh",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "nt-363",
+   "fi": "ostos",
+   "vi": "món mua",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "shopping"
+  },
+  {
+   "id": "nt-372",
+   "fi": "väri",
+   "vi": "màu",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "shopping"
+  },
+  {
+   "id": "nt-374",
+   "fi": "pukukoppi",
+   "vi": "phòng thử đồ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "shopping"
+  },
+  {
+   "id": "nt-377",
+   "fi": "kipeä",
+   "vi": "đau, ốm",
+   "pos": "tính từ",
+   "level": "A1",
+   "topic": "health"
+  },
+  {
+   "id": "nt-388",
+   "fi": "tarvitsen apua",
+   "vi": "tôi cần giúp",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "health"
+  },
+  {
+   "id": "nt-389",
+   "fi": "Soita ambulanssi!",
+   "vi": "Gọi xe cấp cứu!",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "health"
+  },
+  {
+   "id": "nt-395",
+   "fi": "postikortti",
+   "vi": "bưu thiếp",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "communication"
+  },
+  {
+   "id": "nt-396",
+   "fi": "internet",
+   "vi": "mạng internet",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "communication"
+  },
+  {
+   "id": "nt-402",
+   "fi": "video",
+   "vi": "video",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "communication"
+  },
+  {
+   "id": "nt-415",
+   "fi": "harjoitus",
+   "vi": "bài luyện tập",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "nt-421",
+   "fi": "kuljettaa",
+   "vi": "chở, vận chuyển",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "transport"
+  },
+  {
+   "id": "nt-425",
+   "fi": "pysäköintipaikka",
+   "vi": "chỗ đỗ xe",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "transport"
+  },
+  {
+   "id": "nt-429",
+   "fi": "matkalippu",
+   "vi": "vé đi lại",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "transport"
+  },
+  {
+   "id": "nt-430",
+   "fi": "lähtö",
+   "vi": "khởi hành",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "transport"
+  },
+  {
+   "id": "nt-431",
+   "fi": "saapuminen",
+   "vi": "đến nơi",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "transport"
+  },
+  {
+   "id": "nt-432",
+   "fi": "laituri",
+   "vi": "bến, sân ga",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "transport"
+  },
+  {
+   "id": "nt-436",
+   "fi": "leffa",
+   "vi": "phim (khẩu ngữ)",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "nt-440",
+   "fi": "pelata korttia",
+   "vi": "chơi bài",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "nt-448",
+   "fi": "puutarhatyö",
+   "vi": "công việc làm vườn",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "nt-449",
+   "fi": "joulupuuro",
+   "vi": "cháo gạo Giáng sinh",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "nt-450",
+   "fi": "joulukinkku",
+   "vi": "giăm bông Giáng sinh",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "nt-459",
+   "fi": "salmiakki",
+   "vi": "kẹo cam thảo mặn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "nt-463",
+   "fi": "henkilökortti",
+   "vi": "chứng minh thư",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "nt-467",
+   "fi": "sähköpostiosoite",
+   "vi": "địa chỉ email",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "nt-468",
+   "fi": "syntymäaika",
+   "vi": "ngày sinh",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "nt-470",
+   "fi": "siviilisääty",
+   "vi": "tình trạng hôn nhân",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "nt-471",
+   "fi": "naimisissa",
+   "vi": "đã kết hôn",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "nt-472",
+   "fi": "sinkku",
+   "vi": "độc thân",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "nt-475",
+   "fi": "työpäivä",
+   "vi": "ngày làm việc",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "work"
+  },
+  {
+   "id": "nt-476",
+   "fi": "tauko",
+   "vi": "giờ nghỉ",
+   "pos": "danh từ",
+   "level": "A1",
+   "topic": "work"
+  },
+  {
+   "id": "nt-477",
+   "fi": "lomapäivä",
+   "vi": "ngày nghỉ phép",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "work"
+  },
+  {
+   "id": "nt-484",
+   "fi": "rakas",
+   "vi": "thân yêu",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "emotions"
+  }
+ ]
+}

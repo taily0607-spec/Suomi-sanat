@@ -16,5 +16,9 @@ check(validateGrammar({}).length > 0, 'validateGrammar phải báo lỗi với d
 const bad = structuredClone(g);
 bad.levels[0].topics[0].quiz.answer = 9;
 check(validateGrammar(bad).length > 0, 'validateGrammar phải bắt đáp án ngoài phạm vi');
+check(g.levels.every((l) => l.topics.every((t) => t.tip && t.mistakes && t.mistakes.length && t.more && t.more.length >= 2)), 'mỗi chủ điểm cần mẹo, lỗi thường gặp và ≥ 3 câu kiểm tra');
+const bad2 = structuredClone(g);
+bad2.levels[0].topics[0].more[0].answer = 9;
+check(validateGrammar(bad2).length > 0, 'validateGrammar phải bắt câu kiểm tra thêm sai');
 if (fail) process.exit(1);
 console.log(`test_grammar: OK (${total} chủ điểm, ${g.levels.length} cấp)`);

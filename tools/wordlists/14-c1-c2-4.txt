@@ -13,7 +13,7 @@ tartunta|sự lây nhiễm|n|B2
 epidemia|dịch bệnh|n|C1
 pandemia|đại dịch|n|C1
 rokote|vắc-xin|n|B2
-rokotus|sự tiêm chủng|n|B2
+rokotus|sự tiêm chủng|n|B1
 vasta-aine|kháng thể|n|C1
 vastustuskyky|sức đề kháng|n|B2
 syöpä|ung thư|n|B2
@@ -33,19 +33,19 @@ hoitotoimenpide|thủ thuật điều trị|n|C2
 leikkaus|phẫu thuật|n|B1
 nukutus|gây mê|n|C1
 puudutus|gây tê|n|C2
-ensiapu|sơ cứu|n|B1
+ensiapu|sơ cứu|n|A2
 tehohoito|chăm sóc đặc biệt|n|C1
 saattohoito|chăm sóc cuối đời|n|C2
 perusterveydenhuolto|chăm sóc sức khỏe ban đầu|n|C1
 erikoissairaanhoito|chăm sóc y tế chuyên khoa|n|C2
-lähete|giấy chuyển viện|n|B2
-reseptilääke|thuốc kê đơn|n|B2
+lähete|giấy chuyển viện|n|B1
+reseptilääke|thuốc kê đơn|n|B1
 sivuvaikutus|tác dụng phụ|n|B2
 annostus|liều dùng|n|C1
 lääkitys|việc dùng thuốc|n|B2
 riippuvuus|sự nghiện, phụ thuộc|n|C1
 kuntoutua|hồi phục chức năng|v|C1
-toipua|hồi phục|v|B2
+toipua|hồi phục|v|B1
 tarttua|lây, bám vào|v|B2
 ehkäistä|phòng ngừa|v|B2
 lievittää|làm dịu|v|C1
@@ -109,7 +109,7 @@ tekijänoikeus|bản quyền|n|C1
 patentti|bằng sáng chế|n|C1
 tavaramerkki|nhãn hiệu|n|C1
 takuu|bảo hành|n|B1
-reklamaatio|khiếu nại hàng hóa|n|C1
+reklamaatio|khiếu nại hàng hóa|n|B2
 palautusoikeus|quyền trả hàng|n|C2
 kuluttajansuoja|bảo vệ người tiêu dùng|n|C1
 vuokrasopimus|hợp đồng thuê|n|B1
@@ -190,10 +190,10 @@ sulaminen|sự tan chảy|n|B2
 tulva|lũ lụt|n|B2
 kuivuus|hạn hán|n|B2
 myrsky|bão|n|B1
-ukkonen|sấm sét|n|B1
+ukkonen|sấm sét|n|A2
 salama|tia chớp|n|B1
 tuuli|gió|n|A1
-pakkanen|giá rét|n|B1
+pakkanen|giá rét|n|A2
 räntä|mưa tuyết|n|B2
 jää|băng|n|A2
 lumipyry|bão tuyết|n|B2

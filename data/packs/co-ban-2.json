@@ -1151,7 +1151,7 @@
    "fi": "mökki",
    "vi": "nhà gỗ nghỉ dưỡng ở nông thôn",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "travel"
   },
   {
@@ -1183,7 +1183,7 @@
    "fi": "laiva",
    "vi": "con tàu",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "travel"
   },
   {
@@ -1191,7 +1191,7 @@
    "fi": "lautta",
    "vi": "chiếc phà",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "travel"
   },
   {
@@ -1711,7 +1711,7 @@
    "fi": "tankata",
    "vi": "đổ xăng",
    "pos": "động từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "transport"
   },
   {
@@ -1823,7 +1823,7 @@
    "fi": "vaihto",
    "vi": "việc đổi (chuyến, đồ)",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "transport"
   },
   {
@@ -1999,7 +1999,7 @@
    "fi": "sekunti",
    "vi": "giây",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "calendar"
   },
   {
@@ -2215,7 +2215,7 @@
    "fi": "juhannus",
    "vi": "lễ Hạ chí (Midsummer)",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "calendar"
   },
   {
@@ -2231,7 +2231,7 @@
    "fi": "itsenäisyyspäivä",
    "vi": "Quốc khánh Phần Lan (6/12)",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "calendar"
   },
   {
@@ -2239,7 +2239,7 @@
    "fi": "vappu",
    "vi": "lễ 1 tháng 5 (Vappu)",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "calendar"
   },
   {
@@ -2247,7 +2247,7 @@
    "fi": "nuha",
    "vi": "sổ mũi",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "health"
   },
   {
@@ -2527,7 +2527,7 @@
    "fi": "hammassärky",
    "vi": "đau răng",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "health"
   },
   {
@@ -2887,7 +2887,7 @@
    "fi": "työaika",
    "vi": "giờ làm việc",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "work"
   },
   {
@@ -2951,7 +2951,7 @@
    "fi": "asiakaspalvelu",
    "vi": "dịch vụ khách hàng",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "work"
   },
   {
@@ -2991,7 +2991,7 @@
    "fi": "toimisto",
    "vi": "văn phòng",
    "pos": "danh từ",
-   "level": "A2",
+   "level": "A1",
    "topic": "work"
   },
   {
@@ -3023,7 +3023,7 @@
    "fi": "ilmoitus",
    "vi": "thông báo",
    "pos": "danh từ",
-   "level": "B1",
+   "level": "A2",
    "topic": "work"
   },
   {
