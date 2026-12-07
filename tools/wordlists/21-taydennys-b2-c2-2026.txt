@@ -1,0 +1,68 @@
+@pack taydennys-b2-c2-2026
+@prefix tb
+@desc 60 từ bổ sung Phần Lan–Việt, đối chiếu trùng với 20 danh sách nguồn ngày 2026-12-07; CEFR ước lượng, cần người bản ngữ rà soát.
+#law
+oikeuskelpoisuus|năng lực pháp luật|n|C1
+oikeustoimikelpoisuus|năng lực hành vi pháp lý|n|C2
+valituskelpoinen|có thể kháng cáo hoặc khiếu nại|a|C1
+määräaikaisuus|tính có thời hạn|n|C1
+harkinnanvarainen|mang tính tùy nghi, theo xem xét|a|C1
+kohtuullisuus|tính hợp lý, công bằng|n|C1
+yhdenvertaisuus|sự bình đẳng trong đối xử|n|B2
+salassapitovelvollisuus|nghĩa vụ bảo mật|n|C1
+viranomaispäätös|quyết định của cơ quan có thẩm quyền|n|C1
+kuulemismenettely|thủ tục lấy ý kiến hoặc nghe giải trình|n|C2
+#work
+työsuojeluvaltuutettu|đại diện người lao động về an toàn lao động|n|C1
+työsuhde-etu|phúc lợi trong quan hệ lao động|n|B2
+työkyvyttömyys|mất khả năng lao động|n|B2
+perehdyttämisvelvollisuus|nghĩa vụ hướng dẫn hội nhập công việc|n|C2
+ammattitauti|bệnh nghề nghiệp|n|B2
+palkkasaatava|khoản tiền lương còn được nhận|n|C1
+työaikakirjanpito|sổ theo dõi thời giờ làm việc|n|C1
+#technical
+ilmanvaihtokanava|ống dẫn thông gió|n|B2
+poistoilmaventtiili|van miệng gió thải|n|B2
+tuloilmaventtiili|van miệng gió cấp|n|B2
+lämmöntalteenotto|thu hồi nhiệt|n|C1
+ilmavirta|lưu lượng không khí|n|B2
+paine-ero|chênh lệch áp suất|n|B2
+kosteusvaurio|hư hại do độ ẩm|n|B2
+homevaurio|hư hại do nấm mốc|n|B2
+vesivahinko|thiệt hại do nước|n|B1
+huoltokirja|sổ hồ sơ bảo trì|n|B2
+määräaikaishuolto|bảo dưỡng định kỳ|n|B2
+käyttöönottotarkastus|kiểm tra trước khi đưa vào sử dụng|n|C1
+rakennusautomaatio|tự động hóa tòa nhà|n|C1
+lämpötila-anturi|cảm biến nhiệt độ|n|B2
+säätöventtiili|van điều chỉnh|n|B2
+kiertovesipumppu|bơm tuần hoàn nước|n|C1
+lämmönjakohuone|phòng phân phối nhiệt|n|B2
+sulkuventtiili|van khóa|n|B2
+palovaroitinjärjestelmä|hệ thống báo khói|n|C1
+sähköturvallisuus|an toàn điện|n|B2
+vikavirtasuoja|thiết bị chống dòng rò|n|C1
+vikailmoitus|thông báo sự cố|n|B1
+kulunvalvonta|kiểm soát ra vào|n|B2
+avainhallinta|quản lý chìa khóa|n|B2
+lämmöneristys|cách nhiệt|n|B2
+jätehuoltomääräys|quy định quản lý chất thải|n|C1
+energiatehokkuus|hiệu quả năng lượng|n|B2
+energiatodistus|chứng chỉ năng lượng|n|B2
+sähkönkulutus|mức tiêu thụ điện|n|B1
+vedenkulutus|mức tiêu thụ nước|n|B1
+#housing
+asumisoikeusmaksu|khoản phí quyền cư trú|n|B2
+käyttövastike|phí sử dụng nhà ở quyền cư trú|n|B2
+taloyhtiökokous|cuộc họp công ty nhà ở|n|B2
+kunnossapitovastuu|trách nhiệm bảo trì|n|C1
+asukastoimikunta|ban đại diện cư dân|n|C1
+#finland
+väestötietojärjestelmä|hệ thống thông tin dân cư|n|C1
+kotoutumissuunnitelma|kế hoạch hội nhập|n|B2
+toimeentuloedellytys|điều kiện bảo đảm sinh kế|n|C1
+oleskelulupahakemus|đơn xin giấy phép cư trú|n|B2
+jatkolupahakemus|đơn xin gia hạn giấy phép cư trú|n|B2
+kielitaitovaatimus|yêu cầu về trình độ ngôn ngữ|n|B2
+perhesidehakemus|đơn xin cư trú theo quan hệ gia đình|n|C1
+muutoksenhakukielto|lệnh cấm kháng cáo hoặc khiếu nại|n|C2
