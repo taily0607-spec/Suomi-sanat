@@ -1,0 +1,246 @@
+{
+ "pack": "iv-technical-2026",
+ "description": "Từ vựng kỹ thuật thông gió và bảo trì tòa nhà; CEFR ước lượng, cần rà soát",
+ "words": [
+  {
+   "id": "ivtech26-001",
+   "fi": "ilmanvaihtokanavisto",
+   "vi": "hệ thống ống dẫn thông gió",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-002",
+   "fi": "ilmavirranmittaus",
+   "vi": "đo lưu lượng không khí",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-003",
+   "fi": "paine-eromittaus",
+   "vi": "đo chênh lệch áp suất",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-004",
+   "fi": "lämmöntalteenotto",
+   "vi": "thu hồi nhiệt",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-005",
+   "fi": "lämmöntalteenottolaite",
+   "vi": "thiết bị thu hồi nhiệt",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-006",
+   "fi": "suodatinluokka",
+   "vi": "cấp lọc của bộ lọc",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-007",
+   "fi": "tuloilmaventtiili",
+   "vi": "van cấp gió",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-008",
+   "fi": "poistoilmaventtiili",
+   "vi": "van hút gió thải",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-009",
+   "fi": "ilmanvaihtokonehuone",
+   "vi": "phòng đặt máy thông gió",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-010",
+   "fi": "ilmastointikanava",
+   "vi": "ống dẫn không khí điều hòa",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-011",
+   "fi": "kondenssivesi",
+   "vi": "nước ngưng tụ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-012",
+   "fi": "kondenssivesiputki",
+   "vi": "ống thoát nước ngưng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-013",
+   "fi": "kosteusvaurio",
+   "vi": "hư hại do độ ẩm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-014",
+   "fi": "kosteusmittaus",
+   "vi": "đo độ ẩm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-015",
+   "fi": "sisäilmaongelma",
+   "vi": "vấn đề chất lượng không khí trong nhà",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-016",
+   "fi": "sisäilmatutkimus",
+   "vi": "khảo sát chất lượng không khí trong nhà",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-017",
+   "fi": "rakennusautomaatio",
+   "vi": "tự động hóa tòa nhà",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-018",
+   "fi": "kiinteistöautomaatio",
+   "vi": "tự động hóa hệ thống kỹ thuật tòa nhà",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-019",
+   "fi": "säätöpelti",
+   "vi": "van điều tiết gió",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-020",
+   "fi": "palopelti",
+   "vi": "van chặn lửa",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-021",
+   "fi": "kanavapuhdistus",
+   "vi": "vệ sinh ống dẫn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-022",
+   "fi": "ilmavirran säätö",
+   "vi": "điều chỉnh lưu lượng không khí",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-023",
+   "fi": "ilmanvaihdon tasapainotus",
+   "vi": "cân bằng hệ thống thông gió",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-024",
+   "fi": "huoltokirja",
+   "vi": "sổ theo dõi bảo trì",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-025",
+   "fi": "kunnossapitosuunnitelma",
+   "vi": "kế hoạch bảo trì",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-026",
+   "fi": "ennakkohuolto",
+   "vi": "bảo trì phòng ngừa",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-027",
+   "fi": "määräaikaistarkastus",
+   "vi": "kiểm tra định kỳ bắt buộc",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-028",
+   "fi": "käyttöönottotarkastus",
+   "vi": "kiểm tra trước khi đưa vào sử dụng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-029",
+   "fi": "lämpötilan säätö",
+   "vi": "điều chỉnh nhiệt độ",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "ivtech26-030",
+   "fi": "huonekohtainen säätö",
+   "vi": "điều chỉnh theo từng phòng",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "technical"
+  }
+ ]
+}
