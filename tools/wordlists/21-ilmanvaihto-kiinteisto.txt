@@ -1,0 +1,34 @@
+@pack iv-technical-2026
+@prefix ivtech26
+@desc Từ vựng kỹ thuật thông gió và bảo trì tòa nhà
+#technical
+ilmanvaihtokanavisto|hệ thống ống dẫn thông gió|n|B2
+ilmavirranmittaus|đo lưu lượng không khí|n|C1
+paine-eromittaus|đo chênh lệch áp suất|n|C1
+lämmöntalteenotto|thu hồi nhiệt|n|B2
+lämmöntalteenottolaite|thiết bị thu hồi nhiệt|n|C1
+suodatinluokka|cấp lọc của bộ lọc|n|C1
+tuloilmaventtiili|van cấp gió|n|B2
+poistoilmaventtiili|van hút gió thải|n|B2
+ilmanvaihtokonehuone|phòng đặt máy thông gió|n|C1
+ilmastointikanava|ống dẫn không khí điều hòa|n|B2
+kondenssivesi|nước ngưng tụ|n|B2
+kondenssivesiputki|ống thoát nước ngưng|n|C1
+kosteusvaurio|hư hại do độ ẩm|n|B2
+kosteusmittaus|đo độ ẩm|n|B2
+sisäilmaongelma|vấn đề chất lượng không khí trong nhà|n|B2
+sisäilmatutkimus|khảo sát chất lượng không khí trong nhà|n|C1
+rakennusautomaatio|tự động hóa tòa nhà|n|B2
+kiinteistöautomaatio|tự động hóa hệ thống kỹ thuật tòa nhà|n|B2
+säätöpelti|van điều tiết gió|n|C1
+palopelti|van chặn lửa|n|C1
+kanavapuhdistus|vệ sinh ống dẫn|n|B2
+ilmavirran säätö|điều chỉnh lưu lượng không khí|p|B2
+ilmanvaihdon tasapainotus|cân bằng hệ thống thông gió|n|C1
+huoltokirja|sổ theo dõi bảo trì|n|B2
+kunnossapitosuunnitelma|kế hoạch bảo trì|n|C1
+ennakkohuolto|bảo trì phòng ngừa|n|B2
+määräaikaistarkastus|kiểm tra định kỳ bắt buộc|n|B2
+käyttöönottotarkastus|kiểm tra trước khi đưa vào sử dụng|n|C1
+lämpötilan säätö|điều chỉnh nhiệt độ|p|B2
+huonekohtainen säätö|điều chỉnh theo từng phòng|p|C1
