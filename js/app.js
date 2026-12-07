@@ -15,6 +15,7 @@ import {
 } from './flashcard.js';
 import { placementView, placementAction, placementAreaHtml, placementSetPlan, _placementSession } from './placement.js';
 import { coursesView } from './courses.js';
+import { loadTracks, practiceHubView, trackView, initTracks } from './tracks.js';
 import { grammarView, loadGrammar, toggleGrammarDone } from './grammar.js';
 import {
   skillsView, readView, listenView, speakView, writeView, examListView, examView, loadExam, initSkills,
@@ -79,7 +80,8 @@ async function buildCtx() {
   }
   const grammar = await loadGrammar('data/');
   const exam = await loadExam('data/');
-  return { data, grammar, exam, topicsById: new Map(data.topics.map((t) => [t.id, t])) };
+  const tracks = await loadTracks('data/');
+  return { data, grammar, exam, tracks, topicsById: new Map(data.topics.map((t) => [t.id, t])) };
 }
 
 // ---------- Tiện ích tệp ----------
@@ -173,6 +175,9 @@ async function start() {
     { path: '/typing/:scope/:dir', view: practiceView('typing'), nav: 'study' },
     { path: '/placement', view: placementView, nav: 'study' },
     { path: '/courses', view: coursesView, nav: 'home' },
+    { path: '/practice', view: practiceHubView, nav: 'study' },
+    { path: '/practice/:track', view: trackView, nav: 'study' },
+    { path: '/practice/:track/:mode', view: trackView, nav: 'study' },
     { path: '/review', view: reviewView, nav: 'study' },
     { path: '/review/:dir', view: reviewView, nav: 'study' },
     { path: '/search', view: searchView, nav: 'search' },
@@ -195,6 +200,7 @@ async function start() {
   ];
 
   initSkills(root, () => ctx);
+  initTracks(root, () => ctx);
   router = createRouter(
     routes,
     (route, params) => {

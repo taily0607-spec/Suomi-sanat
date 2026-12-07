@@ -78,6 +78,9 @@ Câu ví dụ: data/examples.json (125 từ A1–B1, từ→{fi,vi}), gắn lúc
 ## Bổ sung từ vựng (v0.27.1)
 Thêm lô 19 (bo-sung-b, 41 từ) và 20 (chuyen-de-2, 78 từ) → 3994 từ. Nhận xét: từ phổ biến đã gần hết, các lô mới trùng khoảng 60–80% (script lọc trùng trước khi ghi). Muốn lên 6000 cần nguồn từ vựng bên ngoài hoặc người rà soát, không thể chỉ viết thêm theo trí nhớ. Câu ví dụ: data/examples.json hiện 174 từ.
 
+## 4 khoá luyện & test 3 phút (v0.28)
+js/tracks.js + data/tracks.json (9 bài đọc, 9 bài nghe ngắn; gộp thêm bài đọc/nghe của exam.json và 118 câu ngữ pháp từ grammar.json; từ vựng sinh từ bộ từ). Route #/practice (hub), #/practice/:track, #/practice/:track/learn|quick (track = vocab|grammar|reading|listening). Học bài: ~8 câu ngữ pháp hoặc 2–3 bài đọc/nghe, có giải thích/bản dịch; Test 3 phút: đếm ngược 180 giây, tự chuyển câu, lưu 10 kết quả gần nhất. Tiến độ trong meta `tracks` (start/ok/bad/quick), đi theo sao lưu. Đáp án tự xáo khi hiển thị. Kiểm thử: tests/test_tracks.mjs, tests/test_ui7.py. Khoá từ vựng vẫn dùng #/courses và #/review (10 phút).
+
 ## Lỗi/hạn chế còn tồn tại
 - **Chưa thử trên thiết bị thật** (iPhone/Safari, Android Chrome): mới kiểm thử Chromium headless. Cần người dùng thử theo HUONG_DAN_CAI_DAT.md và báo lỗi.
 - Phát âm chỉ kiểm thử bằng giả lập; có giọng Phần Lan hay không phụ thuộc thiết bị.

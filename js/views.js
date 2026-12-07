@@ -80,6 +80,7 @@ export function homeView({ data }) {
         <a class="card" href="#/study">🃏 Học &amp; luyện tập</a>
         <a class="card" href="#/favorites">⭐ Yêu thích (${favCount})</a>
         <a class="card" href="#/courses">📘 Khoá học</a>
+        <a class="card" href="#/practice">⏱ 4 khoá luyện &amp; test 3 phút</a>
         <a class="card" href="#/grammar">📖 Ngữ pháp A0–C2</a>
         <a class="card" href="#/skills">🎧 Luyện kỹ năng &amp; đề YKI</a>
         <a class="card" href="#/stats">📊 Tiến độ</a>

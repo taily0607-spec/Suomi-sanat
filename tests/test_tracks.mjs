@@ -1,0 +1,22 @@
+// Kiểm thử dữ liệu và ngân hàng bài của 4 khoá luyện.
+import { readFileSync } from 'node:fs';
+import { validateTracks, buildBank } from '../js/tracks.js';
+const rd = (f) => JSON.parse(readFileSync(new URL('../data/' + f, import.meta.url), 'utf8'));
+const tracks = rd('tracks.json'), grammar = rd('grammar.json'), exam = rd('exam.json');
+let fail = 0;
+const check = (ok, msg) => { if (!ok) { fail++; console.error('LỖI:', msg); } };
+check(validateTracks(tracks).length === 0, 'validateTracks: ' + validateTracks(tracks).join('; '));
+check(validateTracks({}).length > 0, 'phải báo lỗi dữ liệu rỗng');
+const bad = structuredClone(tracks); bad.reading[0].questions[0].answer = 9;
+check(validateTracks(bad).length > 0, 'phải bắt đáp án ngoài phạm vi');
+const words = [];
+for (let i = 0; i < 30; i++) words.push({ id: 'x' + i, fi: 'sana' + i, vi: 'nghĩa ' + i, level: 'A1' });
+const ctx = { tracks, grammar, exam, data: { words } };
+const g = buildBank('grammar', ctx), r = buildBank('reading', ctx), l = buildBank('listening', ctx), v = buildBank('vocab', ctx);
+check(g.length >= 100, 'ngữ pháp: ' + g.length);
+check(r.length >= 12 && l.length >= 12, `đọc ${r.length}, nghe ${l.length}`);
+check(v.length === 30 && v.every((u) => u.questions[0].options.length === 3), 'từ vựng: 3 lựa chọn');
+check(new Set(r.concat(l, g).map((u) => u.id)).size === r.length + l.length + g.length, 'ID bài phải duy nhất');
+for (const lv of ['A1', 'A2', 'B1', 'B2']) check(r.some((u) => u.level === lv) && l.some((u) => u.level === lv), 'thiếu bài cấp ' + lv);
+if (fail) process.exit(1);
+console.log(`test_tracks: OK (ngữ pháp ${g.length}, đọc ${r.length}, nghe ${l.length})`);

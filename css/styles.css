@@ -256,3 +256,13 @@ textarea.sk-write { min-height: 9rem; resize: vertical; }
 
 .gram-tip { padding: 10px 12px; border-left: 4px solid var(--accent); background: var(--accent-soft); border-radius: 8px; }
 .gram-mistakes ul { margin: 6px 0 0; padding-left: 20px; display: grid; gap: 4px; }
+.tr-card { display: grid; gap: 10px; }
+.tr-head { display: flex; justify-content: space-between; margin: 0; }
+.tr-timer { font-variant-numeric: tabular-nums; font-weight: 700; color: var(--accent); }
+.tr-text { padding: 10px 12px; background: var(--accent-soft); border-radius: 10px; margin: 0; }
+.tr-q { margin: 0; }
+.tr-opts { display: grid; gap: 6px; }
+.tr-hub { display: flex; gap: 12px; align-items: center; text-decoration: none; color: inherit; }
+.tr-icon { font-size: 1.8rem; }
+.tr-grid { grid-template-columns: 1fr; }
+.list-plain { list-style: none; padding: 0; display: grid; gap: 4px; }

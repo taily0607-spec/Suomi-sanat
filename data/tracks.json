@@ -1,0 +1,494 @@
+{
+ "version": 1,
+ "note": "Bài đọc/nghe ngắn do AI soạn; đáp án đúng ở vị trí 0 trong dữ liệu, mã tự xáo khi hiển thị.",
+ "reading": [
+  {
+   "id": "t-r-a1-1",
+   "level": "A1",
+   "title": "Esittely",
+   "text": "Hei! Minä olen Linh. Olen Vietnamista, mutta asun Tampereella. Työskentelen kaupassa. Minulla on kaksi lasta.",
+   "vi": "Chào! Tôi là Linh, người Việt nhưng sống ở Tampere. Tôi làm ở cửa hàng và có hai con.",
+   "questions": [
+    {
+     "q": "Missä Linh asuu?",
+     "options": [
+      "Tampereella",
+      "Vietnamissa",
+      "Helsingissä"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Montako lasta Linhillä on?",
+     "options": [
+      "Kaksi",
+      "Yksi",
+      "Kolme"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "t-r-a1-2",
+   "level": "A1",
+   "title": "Kauppalista",
+   "text": "Tänään ostan maitoa, leipää ja juustoa. Kauppa on auki kello 21 asti. Kahvi on tarjouksessa.",
+   "vi": "Hôm nay tôi mua sữa, bánh mì và phô mai. Cửa hàng mở đến 21 giờ. Cà phê đang giảm giá.",
+   "questions": [
+    {
+     "q": "Mitä on tarjouksessa?",
+     "options": [
+      "Kahvi",
+      "Maito",
+      "Juusto"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Mihin asti kauppa on auki?",
+     "options": [
+      "Kello 21",
+      "Kello 12",
+      "Kello 18"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "t-r-a1-3",
+   "level": "A1",
+   "title": "Sää",
+   "text": "Tänään on kylmä. Ulkona sataa lunta. Huomenna on aurinkoista, mutta pakkasta on kymmenen astetta.",
+   "vi": "Hôm nay lạnh, có tuyết rơi. Ngày mai nắng nhưng lạnh âm 10 độ.",
+   "questions": [
+    {
+     "q": "Millainen sää on huomenna?",
+     "options": [
+      "Aurinkoista ja pakkasta",
+      "Sataa lunta",
+      "Lämmin"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Mitä ulkona sataa tänään?",
+     "options": [
+      "Lunta",
+      "Vettä",
+      "Ei mitään"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "t-r-a2-1",
+   "level": "A2",
+   "title": "Ilmoitus talossa",
+   "text": "Hyvät asukkaat! Sauna on varattu huomenna kello 18–20 perheelle Virtanen. Pyykkitupa on silloin auki normaalisti. Muistakaa sulkea ulko-ovi.",
+   "vi": "Sauna ngày mai 18–20 giờ đã được gia đình Virtanen đặt. Phòng giặt mở bình thường. Nhớ đóng cửa ngoài.",
+   "questions": [
+    {
+     "q": "Kuka on varannut saunan?",
+     "options": [
+      "Perhe Virtanen",
+      "Kaikki asukkaat",
+      "Talonmies"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Mitä asukkaiden pitää muistaa?",
+     "options": [
+      "Sulkea ulko-ovi",
+      "Maksaa vuokra",
+      "Siivota piha"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "t-r-a2-2",
+   "level": "A2",
+   "title": "Työvuoro",
+   "text": "Hei Pekka! Voitko tulla huomenna töihin jo kello kuusi? Sairastuin eikä kukaan muu pääse. Saat vapaata torstaina. Kiitos paljon!",
+   "vi": "Pekka, mai bạn đến làm lúc 6 giờ được không? Tôi bị ốm, không ai khác đến được. Bạn sẽ được nghỉ thứ Năm.",
+   "questions": [
+    {
+     "q": "Miksi kirjoittaja pyytää apua?",
+     "options": [
+      "Hän on sairas",
+      "Hänellä on loma",
+      "Hän on myöhässä"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Milloin Pekka saa vapaata?",
+     "options": [
+      "Torstaina",
+      "Huomenna",
+      "Maanantaina"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "t-r-b1-1",
+   "level": "B1",
+   "title": "Kielikurssi",
+   "text": "Kaupungin kansalaisopisto järjestää syksyllä suomen kielen kursseja aloittelijoille ja edistyneille. Kurssi kokoontuu kahdesti viikossa illalla, ja ilmoittautuminen alkaa elokuussa. Kurssimaksu on 60 euroa, mutta työttömät saavat alennusta.",
+   "vi": "Trường dạy người lớn mở lớp tiếng Phần Lan mùa thu, học hai buổi tối mỗi tuần, đăng ký từ tháng 8, học phí 60 euro, người thất nghiệp được giảm.",
+   "questions": [
+    {
+     "q": "Kuka saa alennusta?",
+     "options": [
+      "Työttömät",
+      "Opiskelijat",
+      "Eläkeläiset"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Milloin ilmoittautuminen alkaa?",
+     "options": [
+      "Elokuussa",
+      "Syyskuussa",
+      "Tammikuussa"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "t-r-b1-2",
+   "level": "B1",
+   "title": "Pyöräily",
+   "text": "Yhä useammat helsinkiläiset pyöräilevät töihin myös talvella. Kaupunki aurataa pyöräteitä ensimmäisenä, jotta ne pysyvät turvallisina. Talvirenkaat ja heijastimet ovat silti tärkeitä, koska pimeää on paljon.",
+   "vi": "Ngày càng nhiều người Helsinki đạp xe đi làm cả mùa đông. Thành phố dọn tuyết đường xe đạp trước tiên. Lốp mùa đông và đồ phản quang vẫn quan trọng vì trời tối nhiều.",
+   "questions": [
+    {
+     "q": "Miksi heijastimet ovat tärkeitä?",
+     "options": [
+      "Pimeää on paljon",
+      "Ne ovat pakollisia laissa",
+      "Ne ovat halpoja"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Mitä kaupunki tekee ensimmäisenä?",
+     "options": [
+      "Aurataa pyörätiet",
+      "Korjaa autotiet",
+      "Sulkee pyörätiet"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "t-r-b2-1",
+   "level": "B2",
+   "title": "Etätyö",
+   "text": "Etätyön yleistyminen on muuttanut työelämää pysyvästi. Monet työntekijät arvostavat joustavuutta, mutta osa kokee yksinäisyyttä ja vaikeuksia erottaa työ vapaa-ajasta. Tutkimusten mukaan paras tulos saavutetaan yhdistämällä etäpäiviä ja yhteisiä työpäiviä toimistolla.",
+   "vi": "Làm việc từ xa đã thay đổi vĩnh viễn. Nhiều người thích sự linh hoạt nhưng một số cô đơn và khó tách công việc khỏi thời gian rảnh. Kết quả tốt nhất khi kết hợp ngày làm từ xa và ngày ở văn phòng.",
+   "questions": [
+    {
+     "q": "Mikä on tutkimusten mukaan paras ratkaisu?",
+     "options": [
+      "Etä- ja toimistopäivien yhdistelmä",
+      "Pelkkä etätyö",
+      "Pelkkä toimistotyö"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Mitä haittoja etätyöstä mainitaan?",
+     "options": [
+      "Yksinäisyys ja rajojen hämärtyminen",
+      "Pienempi palkka",
+      "Pitkä työmatka"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "t-r-b2-2",
+   "level": "B2",
+   "title": "Kierrätys",
+   "text": "Suomessa kierrätetään yli puolet kotitalousjätteestä, mutta tavoite on vielä korkeampi. Asiantuntijoiden mukaan suurin ongelma on muovin lajittelu, koska väärin lajiteltu jäte voi pilata koko erän. Siksi kunnat ovat lisänneet neuvontaa asukkaille.",
+   "vi": "Phần Lan tái chế hơn một nửa rác sinh hoạt. Vấn đề lớn nhất là phân loại nhựa vì rác phân loại sai có thể làm hỏng cả lô. Vì vậy các xã tăng tư vấn cho dân.",
+   "questions": [
+    {
+     "q": "Mikä on suurin ongelma asiantuntijoiden mukaan?",
+     "options": [
+      "Muovin lajittelu",
+      "Lasin kerääminen",
+      "Jätteen hinta"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Mitä kunnat ovat tehneet?",
+     "options": [
+      "Lisänneet neuvontaa",
+      "Nostaneet maksuja",
+      "Lopettaneet keräyksen"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "listening": [
+  {
+   "id": "t-l-a1-1",
+   "level": "A1",
+   "title": "Kahvilassa",
+   "vi": "Gọi một cà phê và bánh pulla, giá 4 euro, trả bằng thẻ.",
+   "questions": [
+    {
+     "q": "Paljonko ostos maksaa?",
+     "options": [
+      "Neljä euroa",
+      "Kaksi euroa",
+      "Kymmenen euroa"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Miten asiakas maksaa?",
+     "options": [
+      "Kortilla",
+      "Käteisellä",
+      "Puhelimella"
+     ],
+     "answer": 0
+    }
+   ],
+   "script": "– Hei! Mitä saisi olla? – Yksi kahvi ja pulla, kiitos. – Se on neljä euroa. – Tässä on kortti."
+  },
+  {
+   "id": "t-l-a1-2",
+   "level": "A1",
+   "title": "Aika",
+   "vi": "Bây giờ 9 giờ, xe buýt đi lúc 10 giờ. Tôi có một tiếng, đi cửa hàng trước.",
+   "questions": [
+    {
+     "q": "Mihin aikaan bussi lähtee?",
+     "options": [
+      "Kello kymmenen",
+      "Kello yhdeksän",
+      "Kello yksitoista"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Minne puhuja menee ensin?",
+     "options": [
+      "Kauppaan",
+      "Asemalle",
+      "Kotiin"
+     ],
+     "answer": 0
+    }
+   ],
+   "script": "Kello on yhdeksän. Bussi lähtee kello kymmenen. Minulla on aikaa tunti. Menen ensin kauppaan."
+  },
+  {
+   "id": "t-l-a1-3",
+   "level": "A1",
+   "title": "Perhe",
+   "vi": "Mẹ là giáo viên, bố là đầu bếp, em trai 14 tuổi, em gái 7 tuổi.",
+   "questions": [
+    {
+     "q": "Mikä isä on ammatiltaan?",
+     "options": [
+      "Kokki",
+      "Opettaja",
+      "Lääkäri"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Kuinka vanha sisko on?",
+     "options": [
+      "Seitsemän",
+      "Neljätoista",
+      "Kymmenen"
+     ],
+     "answer": 0
+    }
+   ],
+   "script": "Tässä on perheeni. Äiti on opettaja. Isä on kokki. Veljeni on neljätoista vuotta ja siskoni seitsemän."
+  },
+  {
+   "id": "t-l-a2-1",
+   "level": "A2",
+   "title": "Lääkäriaika",
+   "vi": "Đặt lịch khám vì sốt ba ngày, hẹn mai 3 giờ chiều, nhớ mang thẻ Kela.",
+   "questions": [
+    {
+     "q": "Miksi soittaja haluaa lääkärin?",
+     "options": [
+      "Hänellä on kuumetta",
+      "Hän tarvitsee reseptin",
+      "Hänellä on kipeä jalka"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Mitä pitää ottaa mukaan?",
+     "options": [
+      "Kela-kortin",
+      "Passin",
+      "Rahaa"
+     ],
+     "answer": 0
+    }
+   ],
+   "script": "Terveyskeskus, hyvää päivää. Haluaisin varata ajan lääkärille. Minulla on ollut kuumetta kolme päivää. Voitteko tulla huomenna kello kolme? Kyllä, se sopii. Muistakaa ottaa Kela-kortti mukaan."
+  },
+  {
+   "id": "t-l-a2-2",
+   "level": "A2",
+   "title": "Juna",
+   "vi": "Tàu từ Helsinki đi Oulu trễ 20 phút, khởi hành từ đường ray 3.",
+   "questions": [
+    {
+     "q": "Kuinka paljon juna on myöhässä?",
+     "options": [
+      "Kaksikymmentä minuuttia",
+      "Kymmenen minuuttia",
+      "Tunnin"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Miltä raiteelta juna lähtee?",
+     "options": [
+      "Kolmannelta",
+      "Toiselta",
+      "Viidenneltä"
+     ],
+     "answer": 0
+    }
+   ],
+   "script": "Huomio! Juna Helsingistä Ouluun on myöhässä kaksikymmentä minuuttia. Juna lähtee raiteelta kolme. Pahoittelemme viivästystä."
+  },
+  {
+   "id": "t-l-b1-1",
+   "level": "B1",
+   "title": "Asunnon vuokraus",
+   "vi": "Hỏi thuê căn hộ 2 phòng, thuê 780 euro/tháng gồm nước, hẹn xem nhà thứ Bảy lúc 12 giờ.",
+   "questions": [
+    {
+     "q": "Mitä vuokraan kuuluu?",
+     "options": [
+      "Vesi",
+      "Sähkö",
+      "Sauna"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Milloin asuntoa mennään katsomaan?",
+     "options": [
+      "Lauantaina",
+      "Sunnuntaina",
+      "Perjantaina"
+     ],
+     "answer": 0
+    }
+   ],
+   "script": "Hei, soitan asuntoilmoituksesta. Onko kaksio vielä vapaana? Kyllä on. Vuokra on 780 euroa kuukaudessa, ja vesi kuuluu vuokraan. Voisitteko tulla katsomaan asuntoa lauantaina? Sopii hyvin, tulen kello kaksitoista."
+  },
+  {
+   "id": "t-l-b1-2",
+   "level": "B1",
+   "title": "Työhaastattelu",
+   "vi": "Phỏng vấn: 5 năm làm nhà hàng, đang học tiếng Phần Lan, muốn phát triển chăm sóc khách hàng, đường đi làm ngắn.",
+   "questions": [
+    {
+     "q": "Kuinka kauan hakija on työskennellyt ravintolassa?",
+     "options": [
+      "Viisi vuotta",
+      "Kaksi vuotta",
+      "Kymmenen vuotta"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Miksi hakija haluaa paikan?",
+     "options": [
+      "Haluaa kehittyä asiakaspalvelussa",
+      "Palkka on korkea",
+      "Työaika on lyhyt"
+     ],
+     "answer": 0
+    }
+   ],
+   "script": "Kiitos, että tulit. Kerro vähän itsestäsi. Olen työskennellyt viisi vuotta ravintolassa ja opiskelen nyt suomea. Miksi haluat tämän paikan? Haluan kehittyä asiakaspalvelussa, ja työmatka on lyhyt."
+  },
+  {
+   "id": "t-l-b2-1",
+   "level": "B2",
+   "title": "Uutinen",
+   "vi": "Bộ Tài chính: tăng trưởng chậm lại năm tới; lạm phát giảm nhưng thất nghiệp vẫn cao ở giới trẻ; chính phủ hứa hỗ trợ thêm giáo dục.",
+   "questions": [
+    {
+     "q": "Missä ryhmässä työttömyys on erityisen korkea?",
+     "options": [
+      "Nuorissa",
+      "Eläkeläisissä",
+      "Maahanmuuttajissa"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Mihin hallitus on luvannut tukea?",
+     "options": [
+      "Koulutukseen",
+      "Verojen alennukseen",
+      "Asuntoihin"
+     ],
+     "answer": 0
+    }
+   ],
+   "script": "Valtiovarainministeriön mukaan talouskasvu hidastuu ensi vuonna. Inflaatio on laskenut, mutta työttömyys on edelleen korkea erityisesti nuorten keskuudessa. Hallitus on luvannut lisää tukea koulutukseen."
+  },
+  {
+   "id": "t-l-b2-2",
+   "level": "B2",
+   "title": "Radiohaastattelu",
+   "vi": "Nhà nghiên cứu: thiếu ngủ giảm trí nhớ và tập trung; người lớn nên ngủ 7–9 giờ, tránh màn hình trước khi ngủ, giữ nhịp đều cả cuối tuần.",
+   "questions": [
+    {
+     "q": "Kuinka paljon aikuisen pitäisi nukkua?",
+     "options": [
+      "Seitsemästä yhdeksään tuntia",
+      "Viidestä kuuteen tuntia",
+      "Kymmenen tuntia"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Mitä tutkija neuvoo välttämään ennen nukkumista?",
+     "options": [
+      "Ruutuja",
+      "Ruokaa",
+      "Liikuntaa"
+     ],
+     "answer": 0
+    }
+   ],
+   "script": "Tutkija kertoo, että unen puute heikentää muistia ja keskittymiskykyä. Aikuisen suositeltu unen määrä on seitsemästä yhdeksään tuntia. Hän neuvoo välttämään ruutuja ennen nukkumaanmenoa ja pitämään säännöllisen rytmin myös viikonloppuisin."
+  }
+ ]
+}
