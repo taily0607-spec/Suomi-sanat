@@ -75,6 +75,9 @@ Từ vựng: thêm lô 17 (nen-tang-1) và 18 (mo-rong-b) → 3875 từ; hạ c�
 Ngữ pháp: 39 chủ điểm (thêm a0-0 "Tiếng Phần Lan khác tiếng Việt thế nào?" và a0-5 "Bản đồ các cách"). Mỗi chủ điểm có `tip` (mẹo cho người Việt), `mistakes` (lỗi thường gặp), `more` (≥2 câu kiểm tra thêm); đáp án được xáo khi hiển thị.
 Câu ví dụ: data/examples.json (125 từ A1–B1, từ→{fi,vi}), gắn lúc tải trong buildCtx; từ đã có ví dụ riêng trong pack thì giữ nguyên.
 
+## Bổ sung từ vựng (v0.27.1)
+Thêm lô 19 (bo-sung-b, 41 từ) và 20 (chuyen-de-2, 78 từ) → 3994 từ. Nhận xét: từ phổ biến đã gần hết, các lô mới trùng khoảng 60–80% (script lọc trùng trước khi ghi). Muốn lên 6000 cần nguồn từ vựng bên ngoài hoặc người rà soát, không thể chỉ viết thêm theo trí nhớ. Câu ví dụ: data/examples.json hiện 174 từ.
+
 ## Lỗi/hạn chế còn tồn tại
 - **Chưa thử trên thiết bị thật** (iPhone/Safari, Android Chrome): mới kiểm thử Chromium headless. Cần người dùng thử theo HUONG_DAN_CAI_DAT.md và báo lỗi.
 - Phát âm chỉ kiểm thử bằng giả lập; có giọng Phần Lan hay không phụ thuộc thiết bị.

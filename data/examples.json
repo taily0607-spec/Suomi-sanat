@@ -498,5 +498,201 @@
 "vero": {
 "fi": "Veroja maksetaan palkasta.",
 "vi": "Thuế được trả từ tiền lương."
+},
+"sairausloma": {
+"fi": "Olen sairauslomalla viikon.",
+"vi": "Tôi nghỉ ốm một tuần."
+},
+"rokote": {
+"fi": "Lapsi sai rokotteen.",
+"vi": "Đứa trẻ đã tiêm vắc-xin."
+},
+"oleskelulupa": {
+"fi": "Hain oleskelulupaa.",
+"vi": "Tôi xin giấy phép cư trú."
+},
+"vakuutus": {
+"fi": "Autossa on vakuutus.",
+"vi": "Xe có bảo hiểm."
+},
+"sakko": {
+"fi": "Sain sakon pysäköinnistä.",
+"vi": "Tôi bị phạt vì đỗ xe."
+},
+"työnantaja": {
+"fi": "Työnantaja maksaa palkan.",
+"vi": "Người sử dụng lao động trả lương."
+},
+"työsopimus": {
+"fi": "Allekirjoitin työsopimuksen.",
+"vi": "Tôi đã ký hợp đồng lao động."
+},
+"esimies": {
+"fi": "Puhun esimiehen kanssa.",
+"vi": "Tôi nói chuyện với cấp trên."
+},
+"eläke": {
+"fi": "Isoisä on eläkkeellä.",
+"vi": "Ông nội đã nghỉ hưu."
+},
+"harjoittelu": {
+"fi": "Teen harjoittelun syksyllä.",
+"vi": "Mùa thu tôi thực tập."
+},
+"uutinen": {
+"fi": "Luin uutisen netistä.",
+"vi": "Tôi đọc tin trên mạng."
+},
+"haastattelu": {
+"fi": "Huomenna on työhaastattelu.",
+"vi": "Ngày mai có phỏng vấn xin việc."
+},
+"mielipide": {
+"fi": "Mikä on sinun mielipiteesi?",
+"vi": "Ý kiến của bạn là gì?"
+},
+"ongelma": {
+"fi": "Ei ongelmaa!",
+"vi": "Không vấn đề gì!"
+},
+"tilanne": {
+"fi": "Tilanne on vaikea.",
+"vi": "Tình hình khó khăn."
+},
+"seuraus": {
+"fi": "Seuraus oli odottamaton.",
+"vi": "Hậu quả thật bất ngờ."
+},
+"mahdollisuus": {
+"fi": "Tämä on hyvä mahdollisuus.",
+"vi": "Đây là cơ hội tốt."
+},
+"kokemus": {
+"fi": "Minulla on kokemusta siivoustyöstä.",
+"vi": "Tôi có kinh nghiệm làm vệ sinh."
+},
+"päätös": {
+"fi": "Päätös tulee postissa.",
+"vi": "Quyết định sẽ được gửi qua bưu điện."
+},
+"valitus": {
+"fi": "Tein valituksen kaupungille.",
+"vi": "Tôi đã gửi khiếu nại lên thành phố."
+},
+"kansalainen": {
+"fi": "Hän on Suomen kansalainen.",
+"vi": "Anh ấy là công dân Phần Lan."
+},
+"yhteiskunta": {
+"fi": "Suomalainen yhteiskunta on tasa-arvoinen.",
+"vi": "Xã hội Phần Lan bình đẳng."
+},
+"vapaaehtoinen": {
+"fi": "Olen vapaaehtoinen järjestössä.",
+"vi": "Tôi là tình nguyện viên ở một tổ chức."
+},
+"stressi": {
+"fi": "Minulla on paljon stressiä.",
+"vi": "Tôi bị nhiều căng thẳng."
+},
+"rentoutua": {
+"fi": "Haluan rentoutua saunassa.",
+"vi": "Tôi muốn thư giãn trong phòng xông hơi."
+},
+"keskittyä": {
+"fi": "En voi keskittyä melussa.",
+"vi": "Tôi không thể tập trung khi ồn."
+},
+"muisti": {
+"fi": "Minulla on huono muisti.",
+"vi": "Trí nhớ của tôi kém."
+},
+"puoliso": {
+"fi": "Puolisoni on töissä.",
+"vi": "Vợ/chồng tôi đang đi làm."
+},
+"päiväkoti": {
+"fi": "Lapsi menee päiväkotiin.",
+"vi": "Đứa trẻ đi nhà trẻ."
+},
+"voittaa": {
+"fi": "Joukkue voitti ottelun.",
+"vi": "Đội đã thắng trận."
+},
+"valmentaja": {
+"fi": "Valmentaja kehuu pelaajia.",
+"vi": "Huấn luyện viên khen các cầu thủ."
+},
+"kattila": {
+"fi": "Keitä peruna kattilassa.",
+"vi": "Luộc khoai tây trong nồi."
+},
+"annos": {
+"fi": "Yksi annos, kiitos.",
+"vi": "Cho một suất."
+},
+"sijoittaa": {
+"fi": "Sijoitan rahaa osakkeisiin.",
+"vi": "Tôi đầu tư tiền vào cổ phiếu."
+},
+"budjetti": {
+"fi": "Kuukauden budjetti on pieni.",
+"vi": "Ngân sách tháng nhỏ."
+},
+"säästöt": {
+"fi": "Minulla on vähän säästöjä.",
+"vi": "Tôi có ít tiền tiết kiệm."
+},
+"kierrätys": {
+"fi": "Kierrätys on tärkeää.",
+"vi": "Tái chế là quan trọng."
+},
+"päivitys": {
+"fi": "Puhelimeen tuli päivitys.",
+"vi": "Điện thoại có bản cập nhật."
+},
+"asentaa": {
+"fi": "Asennan uuden sovelluksen.",
+"vi": "Tôi cài ứng dụng mới."
+},
+"tulostin": {
+"fi": "Tulostin ei toimi.",
+"vi": "Máy in không hoạt động."
+},
+"sateenvarjo": {
+"fi": "Ota sateenvarjo mukaan.",
+"vi": "Hãy mang theo ô."
+},
+"aamupala": {
+"fi": "Syön aamupalaa kello seitsemän.",
+"vi": "Tôi ăn sáng lúc bảy giờ."
+},
+"herätyskello": {
+"fi": "Herätyskello soi kuudelta.",
+"vi": "Đồng hồ báo thức reo lúc sáu giờ."
+},
+"kiittää": {
+"fi": "Haluan kiittää sinua.",
+"vi": "Tôi muốn cảm ơn bạn."
+},
+"valittaa": {
+"fi": "En halua valittaa.",
+"vi": "Tôi không muốn phàn nàn."
+},
+"vihastua": {
+"fi": "Älä vihastu minulle.",
+"vi": "Đừng giận tôi."
+},
+"huolestunut": {
+"fi": "Olen huolestunut lapsesta.",
+"vi": "Tôi lo cho đứa trẻ."
+},
+"pääkaupunki": {
+"fi": "Helsinki on Suomen pääkaupunki.",
+"vi": "Helsinki là thủ đô của Phần Lan."
+},
+"rauha": {
+"fi": "Haluan rauhaa.",
+"vi": "Tôi muốn yên tĩnh."
 }
 }

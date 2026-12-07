@@ -1,0 +1,334 @@
+{
+ "pack": "bo-sung-b",
+ "description": "Lô B1–C1: động từ, danh từ và tính từ dùng nhiều trong tin tức, công sở, sức khỏe, pháp lý. Do AI soạn, cần rà soát.",
+ "words": [
+  {
+   "id": "bb-002",
+   "fi": "ajoittaa",
+   "vi": "xếp lịch, định thời điểm",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "bb-003",
+   "fi": "alentaa",
+   "vi": "hạ thấp, giảm",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "bb-004",
+   "fi": "altistua",
+   "vi": "bị phơi nhiễm, chịu tác động",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "bb-006",
+   "fi": "anoa",
+   "vi": "xin, cầu xin",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "bb-007",
+   "fi": "arkistoida",
+   "vi": "lưu trữ",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "bb-008",
+   "fi": "asettaa",
+   "vi": "đặt, thiết lập",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "bb-013",
+   "fi": "eristää",
+   "vi": "cô lập, cách ly",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "bb-019",
+   "fi": "iskeä",
+   "vi": "đánh, giáng",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "bb-022",
+   "fi": "jäljittää",
+   "vi": "truy tìm",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "bb-024",
+   "fi": "karsia",
+   "vi": "cắt giảm, loại bớt",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "bb-027",
+   "fi": "kiristää",
+   "vi": "siết chặt",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "bb-049",
+   "fi": "pidentää",
+   "vi": "kéo dài",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "bb-053",
+   "fi": "rekisteröidä",
+   "vi": "đăng ký",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "bb-079",
+   "fi": "alhainen",
+   "vi": "thấp",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "bb-081",
+   "fi": "edullinen",
+   "vi": "giá hời, có lợi",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "bb-082",
+   "fi": "ennakoitava",
+   "vi": "có thể dự đoán",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "bb-085",
+   "fi": "hankala",
+   "vi": "rắc rối, khó xử",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "bb-092",
+   "fi": "kokonainen",
+   "vi": "nguyên vẹn",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "bb-093",
+   "fi": "kunnollinen",
+   "vi": "tử tế, đàng hoàng",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "bb-094",
+   "fi": "käytännöllinen",
+   "vi": "thực tế, thiết thực",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "bb-096",
+   "fi": "lainmukainen",
+   "vi": "hợp pháp",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "bb-103",
+   "fi": "puutteellinen",
+   "vi": "thiếu sót",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "bb-104",
+   "fi": "päättäväinen",
+   "vi": "quyết đoán",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "bb-109",
+   "fi": "sitkeä",
+   "vi": "kiên trì, dai",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "bb-114",
+   "fi": "ulkoinen",
+   "vi": "bên ngoài",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "bb-116",
+   "fi": "vakituinen",
+   "vi": "cố định, thường xuyên",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "bb-135",
+   "fi": "unettomuus",
+   "vi": "chứng mất ngủ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "bb-138",
+   "fi": "yliopistosairaala",
+   "vi": "bệnh viện đại học",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "bb-140",
+   "fi": "ravitsemus",
+   "vi": "dinh dưỡng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "bb-146",
+   "fi": "rangaistus",
+   "vi": "hình phạt",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "bb-155",
+   "fi": "maahanmuuttovirasto",
+   "vi": "Sở di trú",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "bb-174",
+   "fi": "kokoaikainen",
+   "vi": "toàn thời gian",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "bb-182",
+   "fi": "työtodistus",
+   "vi": "giấy chứng nhận làm việc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "bb-186",
+   "fi": "ura",
+   "vi": "sự nghiệp",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "bb-195",
+   "fi": "nettisivu",
+   "vi": "trang web",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "media"
+  },
+  {
+   "id": "bb-202",
+   "fi": "hyöty",
+   "vi": "lợi ích",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "abstract"
+  },
+  {
+   "id": "bb-209",
+   "fi": "päämäärä",
+   "vi": "mục tiêu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "abstract"
+  },
+  {
+   "id": "bb-217",
+   "fi": "ennen kaikkea",
+   "vi": "trước hết, nhất là",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bb-218",
+   "fi": "jossain määrin",
+   "vi": "ở một mức độ nào đó",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bb-219",
+   "fi": "kaiken kaikkiaan",
+   "vi": "nhìn chung",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "bb-220",
+   "fi": "lyhyesti sanottuna",
+   "vi": "nói ngắn gọn",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+@pack bo-sung-b
+@prefix bb
+@desc Lô B1–C1: động từ, danh từ và tính từ dùng nhiều trong tin tức, công sở, sức khỏe, pháp lý. Do AI soạn, cần rà soát.
+#verbs
+aiheuttaa|gây ra|v|B1
+ajoittaa|xếp lịch, định thời điểm|v|B2
+alentaa|hạ thấp, giảm|v|B2
+altistua|bị phơi nhiễm, chịu tác động|v|C1
+analysoida|phân tích|v|B2
+anoa|xin, cầu xin|v|C1
+arkistoida|lưu trữ|v|C1
+asettaa|đặt, thiết lập|v|B1
+edistää|thúc đẩy|v|B2
+edustaa|đại diện|v|B2
+ehdottaa|đề nghị, đề xuất|v|B1
+ehkäistä|ngăn ngừa|v|B2
+eristää|cô lập, cách ly|v|B2
+esittää|trình bày, diễn|v|B1
+estää|ngăn cản|v|B1
+huomioida|lưu ý, tính đến|v|B2
+hylätä|bác bỏ, từ chối|v|B2
+hyödyntää|tận dụng|v|B2
+iskeä|đánh, giáng|v|B2
+johtaa|dẫn đến, lãnh đạo|v|B1
+julkaista|xuất bản, công bố|v|B1
+jäljittää|truy tìm|v|C1
+kannustaa|khuyến khích|v|B2
+karsia|cắt giảm, loại bớt|v|C1
+keskeyttää|làm gián đoạn, bỏ dở|v|B2
+kiistää|phủ nhận, tranh cãi|v|B2
+kiristää|siết chặt|v|C1
+korjata|sửa chữa|v|B1
+korostaa|nhấn mạnh|v|B2
+kuormittaa|gây áp lực, quá tải|v|B2
+käsitellä|xử lý, đề cập|v|B1
+laajentaa|mở rộng|v|B2
+lieventää|làm dịu, giảm nhẹ|v|C1
+lisääntyä|tăng lên|v|B1
+luopua|từ bỏ|v|B2
+lykätä|hoãn|v|B2
+mainita|đề cập|v|B1
+mitata|đo|v|B1
+muistuttaa|nhắc nhở, giống|v|B1
+myöntää|thừa nhận, cấp|v|B2
+neuvotella|thương lượng|v|B2
+noudattaa|tuân theo|v|B2
+nostaa|nâng, tăng|v|B1
+ohjata|hướng dẫn, điều khiển|v|B1
+osallistua|tham gia|v|B1
+palauttaa|trả lại, khôi phục|v|B1
+perustaa|thành lập|v|B2
+perustella|đưa lý do|v|B2
+pidentää|kéo dài|v|B2
+puuttua|can thiệp, thiếu|v|B2
+päättää|quyết định, kết thúc|v|B1
+rajoittaa|hạn chế|v|B2
+rekisteröidä|đăng ký|v|B2
+selvittää|làm rõ, tìm hiểu|v|B1
+sisältää|bao gồm|v|B1
+sopeutua|thích nghi|v|B2
+suojella|bảo vệ|v|B1
+supistaa|thu hẹp|v|C1
+suunnitella|lên kế hoạch|v|B1
+sääntö|quy tắc|n|B1
+tarjota|cung cấp, mời|v|B1
+tavoitella|theo đuổi|v|B2
+toteuttaa|thực hiện|v|B2
+toteutua|thành hiện thực|v|B2
+tukea|hỗ trợ|v|B1
+tulkita|giải thích, phiên dịch|v|B2
+täyttää|điền, lấp đầy|v|B1
+valvoa|giám sát, thức khuya|v|B2
+vaikuttaa|ảnh hưởng|v|B1
+vaatia|yêu cầu|v|B1
+vastustaa|phản đối|v|B2
+vahvistaa|xác nhận, tăng cường|v|B2
+vähentää|giảm|v|B1
+välttää|tránh|v|B1
+yhdistää|kết nối, kết hợp|v|B1
+ylläpitää|duy trì|v|B2
+ylittää|vượt qua|v|B2
+#adjectives
+ajankohtainen|thời sự, đang diễn ra|a|B2
+alhainen|thấp|a|B2
+avoin|cởi mở, mở|a|B1
+edullinen|giá hời, có lợi|a|B1
+ennakoitava|có thể dự đoán|a|C1
+epävarma|không chắc chắn|a|B1
+erityinen|đặc biệt|a|B1
+hankala|rắc rối, khó xử|a|B2
+herkkä|nhạy cảm|a|B2
+huomattava|đáng kể|a|B2
+joustava|linh hoạt|a|B2
+kestävä|bền vững|a|B2
+kiireellinen|khẩn cấp|a|B2
+kohtuullinen|hợp lý, vừa phải|a|B2
+kokonainen|nguyên vẹn|a|B1
+kunnollinen|tử tế, đàng hoàng|a|B1
+käytännöllinen|thực tế, thiết thực|a|B1
+laaja|rộng lớn|a|B1
+lainmukainen|hợp pháp|a|C1
+luotettava|đáng tin cậy|a|B1
+maltillinen|điềm tĩnh, ôn hòa|a|C1
+merkittävä|đáng kể, quan trọng|a|B2
+oikeudenmukainen|công bằng|a|B2
+perinteinen|truyền thống|a|B1
+pitkäaikainen|lâu dài|a|B2
+puutteellinen|thiếu sót|a|B2
+päättäväinen|quyết đoán|a|B2
+raskas|nặng nề|a|B1
+rehellinen|trung thực|a|B1
+runsas|dồi dào|a|B2
+selkeä|rõ ràng|a|B1
+sitkeä|kiên trì, dai|a|C1
+tehokas|hiệu quả|a|B1
+tilapäinen|tạm thời|a|B2
+tuore|tươi, mới|a|B1
+tärkeä|quan trọng|a|A2
+ulkoinen|bên ngoài|a|B2
+vakava|nghiêm trọng|a|B1
+vakituinen|cố định, thường xuyên|a|B2
+vaarallinen|nguy hiểm|a|B1
+vastuullinen|có trách nhiệm|a|B2
+yleinen|phổ biến, chung|a|B1
+yksityinen|riêng tư|a|B1
+#health
+allergia|dị ứng|n|B1
+hengitys|hơi thở|n|B1
+hoitaja|y tá, người chăm sóc|n|B1
+hoito|điều trị|n|B1
+infektio|nhiễm trùng|n|B2
+kuntoutus|phục hồi chức năng|n|B2
+lähete|giấy giới thiệu|n|B2
+oire|triệu chứng|n|B2
+reseptilääke|thuốc kê đơn|n|B1
+rokote|vắc-xin|n|B1
+sairausloma|nghỉ ốm|n|B1
+sydän|tim|n|A2
+tarttuva|lây|a|B2
+tutkimus|nghiên cứu, khám|n|B1
+unettomuus|chứng mất ngủ|n|B2
+vammainen|khuyết tật|a|B2
+verenpaine|huyết áp|n|B2
+yliopistosairaala|bệnh viện đại học|n|B2
+mielenterveys|sức khỏe tâm thần|n|B2
+ravitsemus|dinh dưỡng|n|B2
+#society
+asianajaja|luật sư|n|B2
+laki|luật|n|B1
+oikeus|quyền, tòa án|n|B1
+oikeudenkäynti|phiên tòa|n|C1
+päätös|quyết định|n|B1
+rangaistus|hình phạt|n|B2
+sakko|tiền phạt|n|B1
+todiste|bằng chứng|n|B2
+tuomio|bản án|n|B2
+valitus|khiếu nại|n|B1
+vastuu|trách nhiệm|n|B1
+vakuutus|bảo hiểm|n|B1
+oleskelulupa|giấy phép cư trú|n|B1
+kansalaisuus|quốc tịch|n|B1
+maahanmuuttovirasto|Sở di trú|n|B2
+#society
+asukas|cư dân|n|B1
+edunvalvonta|bảo vệ quyền lợi|n|C1
+eriarvoisuus|bất bình đẳng|n|C1
+hyvinvointi|phúc lợi|n|B2
+kansalainen|công dân|n|B1
+kunta|xã, thành phố tự quản|n|B1
+köyhyys|nghèo đói|n|B2
+mielipide|ý kiến|n|B1
+syrjintä|phân biệt đối xử|n|B2
+tasa-arvo|bình đẳng|n|B2
+työttömyys|thất nghiệp|n|B1
+vaalit|bầu cử|n|B1
+vapaaehtoinen|tình nguyện viên|n|B1
+yhteiskunta|xã hội|n|B1
+yhdistys|hội, hiệp hội|n|B1
+#work
+esimies|cấp trên, quản lý|n|B1
+irtisanoutua|xin nghỉ việc|v|B2
+irtisanoa|sa thải, chấm dứt hợp đồng|v|B2
+kokoaikainen|toàn thời gian|a|B1
+lomautus|cho nghỉ việc tạm thời|n|B2
+osa-aikainen|bán thời gian|a|B1
+perehdytys|hướng dẫn nhân viên mới|n|B2
+työehtosopimus|thỏa ước lao động|n|C1
+työnantaja|người sử dụng lao động|n|B1
+työntekijä|người lao động|n|B1
+työsuhde|quan hệ lao động|n|B2
+työtodistus|giấy chứng nhận làm việc|n|B1
+ammattiliitto|công đoàn|n|B2
+eläke|lương hưu|n|B1
+harjoittelu|thực tập|n|B1
+ura|sự nghiệp|n|B1
+#media
+artikkeli|bài báo|n|B1
+haastattelu|phỏng vấn|n|B1
+lähde|nguồn, suối|n|B1
+otsikko|tiêu đề|n|B1
+toimittaja|nhà báo|n|B1
+uutinen|tin tức|n|A2
+mainos|quảng cáo|n|B1
+tiedote|thông cáo|n|B2
+nettisivu|trang web|n|B1
+sähköposti|thư điện tử|n|A2
+#abstract
+ajatus|ý nghĩ|n|B1
+aihe|chủ đề|n|B1
+asenne|thái độ|n|B1
+etu|lợi ích|n|B1
+haitta|bất lợi, tác hại|n|B2
+hyöty|lợi ích|n|B1
+kokemus|kinh nghiệm|n|B1
+kriteeri|tiêu chí|n|B2
+lähtökohta|điểm xuất phát|n|B2
+mahdollisuus|khả năng, cơ hội|n|B1
+menetelmä|phương pháp|n|B2
+ongelma|vấn đề|n|A2
+päämäärä|mục tiêu|n|B2
+seuraus|hậu quả, kết quả|n|B1
+syy|nguyên nhân|n|B1
+tilanne|tình huống|n|A2
+tulos|kết quả|n|B1
+vaihtoehto|lựa chọn thay thế|n|B1
+vaikutus|ảnh hưởng|n|B1
+yhteys|mối liên hệ|n|B1
+#phrases
+ennen kaikkea|trước hết, nhất là|p|B2
+jossain määrin|ở một mức độ nào đó|p|B2
+kaiken kaikkiaan|nhìn chung|p|B2
+lyhyesti sanottuna|nói ngắn gọn|p|B2
+toisaalta|mặt khác|d|B1
+ensinnäkin|trước hết|d|B1
+esimerkiksi|ví dụ|d|B1
+siitä huolimatta|dù vậy|p|B2
+sen sijaan|thay vào đó|p|B2
+muun muassa|trong số khác|p|B1

@@ -1,0 +1,97 @@
+@pack bo-sung-c
+@prefix bc
+@desc Lô B1–C1 theo chuyên đề: pháp luật, khoa học, kỹ thuật, nghệ thuật, lịch sử, tâm lý, kinh tế, đời sống. Do AI soạn, cần rà soát.
+#law
+oikeusministeriö|bộ tư pháp|n|C1
+valtakirja|giấy ủy quyền|n|C1
+ehdollinen|có điều kiện|a|C1
+#science
+laboratorio|phòng thí nghiệm|n|B2
+mittaus|phép đo|n|B2
+ilmakehä|khí quyển|n|B2
+aine|chất, môn học|n|B1
+yhdiste|hợp chất|n|C1
+liuos|dung dịch|n|C1
+evoluutio|tiến hóa|n|C1
+#technical
+latauskaapeli|cáp sạc|n|B2
+asennus|cài đặt|n|B1
+palvelin|máy chủ|n|B2
+verkkoyhteys|kết nối mạng|n|B1
+tulostaa|in|v|B1
+käyttäjätunnus|tên đăng nhập|n|B1
+#arts
+kuvanveisto|điêu khắc|n|C1
+runoilija|nhà thơ|n|B2
+oopperatalo|nhà hát opera|n|B2
+kansanperinne|văn hóa dân gian|n|C1
+#history
+sota-aika|thời chiến|n|C1
+vallankumouksellinen|người cách mạng|n|C2
+raunio|tàn tích|n|C1
+sivilisaatio|nền văn minh|n|C1
+#geography
+pohjoisnapa|Bắc Cực|n|B2
+eteläinen|phía nam|a|B1
+itäinen|phía đông|a|B1
+läntinen|phía tây|a|B1
+valtameri|đại dương|n|B1
+mannermainen|thuộc lục địa|a|C1
+tasanko|đồng bằng|n|B2
+väestötiheys|mật độ dân số|n|C1
+pääkaupunki|thủ đô|n|A2
+rajavartija|lính biên phòng|n|C1
+#psychology
+rentoutua|thư giãn|v|B1
+#relationships
+avoliitto|sống chung|n|B2
+sukulainen|họ hàng|n|B1
+luottamuksellinen|bảo mật, thân tình|a|C1
+#sports
+pesäpallo|bóng chày Phần Lan|n|B1
+uinti|bơi lội|n|A2
+kuntoilu|tập thể dục|n|B1
+tasapeli|hòa|n|B2
+katsomo|khán đài|n|B2
+#cooking
+kuorrut|phủ, vỏ|n|C1
+uunissa|trong lò|a|B1
+mitta-astia|cốc đong|n|B2
+jauhe|bột|n|B2
+jauho|bột mì|n|A2
+#finland
+eduskuntavaalit|bầu cử quốc hội|n|B2
+kotikunta|nơi cư trú|n|B2
+kansaneläke|lương hưu quốc gia|n|C1
+suomalaisuus|bản sắc Phần Lan|n|B2
+ruotsinkielinen|nói tiếng Thụy Điển|a|B2
+saame|tiếng Sami|n|B2
+sisäministeriö|bộ nội vụ|n|C1
+Verohallinto|Cục thuế|n|B2
+#economy
+säästöt|tiền tiết kiệm|n|B1
+kulutusluotto|vay tiêu dùng|n|C1
+asiakaspalvelija|nhân viên chăm sóc khách hàng|n|B1
+veroehdotus|bản dự thảo thuế|n|C1
+#environment
+saastuminen|ô nhiễm|n|B2
+roskaantuminen|xả rác|n|C1
+ilmaston lämpeneminen|nóng lên toàn cầu|n|B2
+elinympäristö|môi trường sống|n|C1
+#daily
+iltapala|bữa ăn tối nhẹ|n|A2
+pyykinpesu|giặt giũ|n|B1
+postilaatikko|hộp thư|n|B1
+avaimenperä|móc chìa khóa|n|B1
+#communication
+vastaanottaja|người nhận|n|B1
+lähettäjä|người gửi|n|B1
+viestintä|truyền thông|n|B2
+tiedustella|hỏi thăm|v|B2
+#emotions
+innostus|sự hào hứng|n|B2
+kateus|ghen tị|n|B2
+kiukku|cơn cáu|n|B2
+vihastua|nổi giận|v|B1
+riemuita|hân hoan|v|C1
+masentunut|chán nản|a|B2

@@ -1,0 +1,630 @@
+{
+ "pack": "bo-sung-c",
+ "description": "Lô B1–C1 theo chuyên đề: pháp luật, khoa học, kỹ thuật, nghệ thuật, lịch sử, tâm lý, kinh tế, đời sống. Do AI soạn, cần rà soát.",
+ "words": [
+  {
+   "id": "bc-001",
+   "fi": "oikeusministeriö",
+   "vi": "bộ tư pháp",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "bc-002",
+   "fi": "valtakirja",
+   "vi": "giấy ủy quyền",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "bc-003",
+   "fi": "ehdollinen",
+   "vi": "có điều kiện",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "law"
+  },
+  {
+   "id": "bc-004",
+   "fi": "laboratorio",
+   "vi": "phòng thí nghiệm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "bc-005",
+   "fi": "mittaus",
+   "vi": "phép đo",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "bc-006",
+   "fi": "ilmakehä",
+   "vi": "khí quyển",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "science"
+  },
+  {
+   "id": "bc-007",
+   "fi": "aine",
+   "vi": "chất, môn học",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "science"
+  },
+  {
+   "id": "bc-008",
+   "fi": "yhdiste",
+   "vi": "hợp chất",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "science"
+  },
+  {
+   "id": "bc-009",
+   "fi": "liuos",
+   "vi": "dung dịch",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "science"
+  },
+  {
+   "id": "bc-010",
+   "fi": "evoluutio",
+   "vi": "tiến hóa",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "science"
+  },
+  {
+   "id": "bc-011",
+   "fi": "latauskaapeli",
+   "vi": "cáp sạc",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "bc-012",
+   "fi": "asennus",
+   "vi": "cài đặt",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "bc-013",
+   "fi": "palvelin",
+   "vi": "máy chủ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "technical"
+  },
+  {
+   "id": "bc-014",
+   "fi": "verkkoyhteys",
+   "vi": "kết nối mạng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "bc-015",
+   "fi": "tulostaa",
+   "vi": "in",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "bc-016",
+   "fi": "käyttäjätunnus",
+   "vi": "tên đăng nhập",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "technical"
+  },
+  {
+   "id": "bc-017",
+   "fi": "kuvanveisto",
+   "vi": "điêu khắc",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "arts"
+  },
+  {
+   "id": "bc-018",
+   "fi": "runoilija",
+   "vi": "nhà thơ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "arts"
+  },
+  {
+   "id": "bc-019",
+   "fi": "oopperatalo",
+   "vi": "nhà hát opera",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "arts"
+  },
+  {
+   "id": "bc-020",
+   "fi": "kansanperinne",
+   "vi": "văn hóa dân gian",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "arts"
+  },
+  {
+   "id": "bc-021",
+   "fi": "sota-aika",
+   "vi": "thời chiến",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "bc-022",
+   "fi": "vallankumouksellinen",
+   "vi": "người cách mạng",
+   "pos": "danh từ",
+   "level": "C2",
+   "topic": "history"
+  },
+  {
+   "id": "bc-023",
+   "fi": "raunio",
+   "vi": "tàn tích",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "bc-024",
+   "fi": "sivilisaatio",
+   "vi": "nền văn minh",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "history"
+  },
+  {
+   "id": "bc-025",
+   "fi": "pohjoisnapa",
+   "vi": "Bắc Cực",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "geography"
+  },
+  {
+   "id": "bc-026",
+   "fi": "eteläinen",
+   "vi": "phía nam",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "bc-027",
+   "fi": "itäinen",
+   "vi": "phía đông",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "bc-028",
+   "fi": "läntinen",
+   "vi": "phía tây",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "bc-029",
+   "fi": "valtameri",
+   "vi": "đại dương",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "geography"
+  },
+  {
+   "id": "bc-030",
+   "fi": "mannermainen",
+   "vi": "thuộc lục địa",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "geography"
+  },
+  {
+   "id": "bc-031",
+   "fi": "tasanko",
+   "vi": "đồng bằng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "geography"
+  },
+  {
+   "id": "bc-032",
+   "fi": "väestötiheys",
+   "vi": "mật độ dân số",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "geography"
+  },
+  {
+   "id": "bc-033",
+   "fi": "pääkaupunki",
+   "vi": "thủ đô",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "geography"
+  },
+  {
+   "id": "bc-034",
+   "fi": "rajavartija",
+   "vi": "lính biên phòng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "geography"
+  },
+  {
+   "id": "bc-035",
+   "fi": "rentoutua",
+   "vi": "thư giãn",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "psychology"
+  },
+  {
+   "id": "bc-036",
+   "fi": "avoliitto",
+   "vi": "sống chung",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "relationships"
+  },
+  {
+   "id": "bc-037",
+   "fi": "sukulainen",
+   "vi": "họ hàng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "relationships"
+  },
+  {
+   "id": "bc-038",
+   "fi": "luottamuksellinen",
+   "vi": "bảo mật, thân tình",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "relationships"
+  },
+  {
+   "id": "bc-039",
+   "fi": "pesäpallo",
+   "vi": "bóng chày Phần Lan",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "sports"
+  },
+  {
+   "id": "bc-040",
+   "fi": "uinti",
+   "vi": "bơi lội",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "sports"
+  },
+  {
+   "id": "bc-041",
+   "fi": "kuntoilu",
+   "vi": "tập thể dục",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "sports"
+  },
+  {
+   "id": "bc-042",
+   "fi": "tasapeli",
+   "vi": "hòa",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "sports"
+  },
+  {
+   "id": "bc-043",
+   "fi": "katsomo",
+   "vi": "khán đài",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "sports"
+  },
+  {
+   "id": "bc-044",
+   "fi": "kuorrut",
+   "vi": "phủ, vỏ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "cooking"
+  },
+  {
+   "id": "bc-045",
+   "fi": "uunissa",
+   "vi": "trong lò",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "cooking"
+  },
+  {
+   "id": "bc-046",
+   "fi": "mitta-astia",
+   "vi": "cốc đong",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "cooking"
+  },
+  {
+   "id": "bc-047",
+   "fi": "jauhe",
+   "vi": "bột",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "cooking"
+  },
+  {
+   "id": "bc-048",
+   "fi": "jauho",
+   "vi": "bột mì",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "cooking"
+  },
+  {
+   "id": "bc-049",
+   "fi": "eduskuntavaalit",
+   "vi": "bầu cử quốc hội",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "finland"
+  },
+  {
+   "id": "bc-050",
+   "fi": "kotikunta",
+   "vi": "nơi cư trú",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "finland"
+  },
+  {
+   "id": "bc-051",
+   "fi": "kansaneläke",
+   "vi": "lương hưu quốc gia",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "finland"
+  },
+  {
+   "id": "bc-052",
+   "fi": "suomalaisuus",
+   "vi": "bản sắc Phần Lan",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "finland"
+  },
+  {
+   "id": "bc-053",
+   "fi": "ruotsinkielinen",
+   "vi": "nói tiếng Thụy Điển",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "finland"
+  },
+  {
+   "id": "bc-054",
+   "fi": "saame",
+   "vi": "tiếng Sami",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "finland"
+  },
+  {
+   "id": "bc-055",
+   "fi": "sisäministeriö",
+   "vi": "bộ nội vụ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "finland"
+  },
+  {
+   "id": "bc-056",
+   "fi": "Verohallinto",
+   "vi": "Cục thuế",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "finland"
+  },
+  {
+   "id": "bc-057",
+   "fi": "säästöt",
+   "vi": "tiền tiết kiệm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "economy"
+  },
+  {
+   "id": "bc-058",
+   "fi": "kulutusluotto",
+   "vi": "vay tiêu dùng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "bc-059",
+   "fi": "asiakaspalvelija",
+   "vi": "nhân viên chăm sóc khách hàng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "economy"
+  },
+  {
+   "id": "bc-060",
+   "fi": "veroehdotus",
+   "vi": "bản dự thảo thuế",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "bc-061",
+   "fi": "saastuminen",
+   "vi": "ô nhiễm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "environment"
+  },
+  {
+   "id": "bc-062",
+   "fi": "roskaantuminen",
+   "vi": "xả rác",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "environment"
+  },
+  {
+   "id": "bc-063",
+   "fi": "ilmaston lämpeneminen",
+   "vi": "nóng lên toàn cầu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "environment"
+  },
+  {
+   "id": "bc-064",
+   "fi": "elinympäristö",
+   "vi": "môi trường sống",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "environment"
+  },
+  {
+   "id": "bc-065",
+   "fi": "iltapala",
+   "vi": "bữa ăn tối nhẹ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "daily"
+  },
+  {
+   "id": "bc-066",
+   "fi": "pyykinpesu",
+   "vi": "giặt giũ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "daily"
+  },
+  {
+   "id": "bc-067",
+   "fi": "postilaatikko",
+   "vi": "hộp thư",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "daily"
+  },
+  {
+   "id": "bc-068",
+   "fi": "avaimenperä",
+   "vi": "móc chìa khóa",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "daily"
+  },
+  {
+   "id": "bc-069",
+   "fi": "vastaanottaja",
+   "vi": "người nhận",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "communication"
+  },
+  {
+   "id": "bc-070",
+   "fi": "lähettäjä",
+   "vi": "người gửi",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "communication"
+  },
+  {
+   "id": "bc-071",
+   "fi": "viestintä",
+   "vi": "truyền thông",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "communication"
+  },
+  {
+   "id": "bc-072",
+   "fi": "tiedustella",
+   "vi": "hỏi thăm",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "communication"
+  },
+  {
+   "id": "bc-073",
+   "fi": "innostus",
+   "vi": "sự hào hứng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "emotions"
+  },
+  {
+   "id": "bc-074",
+   "fi": "kateus",
+   "vi": "ghen tị",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "emotions"
+  },
+  {
+   "id": "bc-075",
+   "fi": "kiukku",
+   "vi": "cơn cáu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "emotions"
+  },
+  {
+   "id": "bc-076",
+   "fi": "vihastua",
+   "vi": "nổi giận",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "emotions"
+  },
+  {
+   "id": "bc-077",
+   "fi": "riemuita",
+   "vi": "hân hoan",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "emotions"
+  },
+  {
+   "id": "bc-078",
+   "fi": "masentunut",
+   "vi": "chán nản",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "emotions"
+  }
+ ]
+}
