@@ -6,7 +6,10 @@ export function isSpeechSupported() {
   return typeof window !== 'undefined' && 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
 }
 
-const LANGS = { fi: 'fi-FI', vi: 'vi-VN' };
+import { currentTts } from './i18n.js';
+
+// 'vi' nghĩa là "ngôn ngữ của người học" (mặc định tiếng Việt, đổi theo ngôn ngữ giao diện).
+const langCode = (lang) => (lang === 'fi' ? 'fi-FI' : currentTts());
 
 /** Điểm chất lượng giọng: ưu tiên giọng mạng/neural/enhanced, tránh giọng tổng hợp thô (espeak, compact). */
 export function voiceScore(v) {
@@ -43,9 +46,9 @@ export function hasFinnishVoice() {
 
 function makeUtterance(text, lang) {
   const utter = new window.SpeechSynthesisUtterance(text);
-  utter.lang = LANGS[lang] || LANG;
+  utter.lang = langCode(lang) || LANG;
   utter.rate = rates[lang] || 0.85;
-  const voice = findVoice(lang);
+  const voice = findVoice(langCode(lang).slice(0, 2).toLowerCase());
   if (voice) utter.voice = voice;
   return utter;
 }

@@ -16,6 +16,7 @@ import {
 import { placementView, placementAction, placementAreaHtml, placementSetPlan, _placementSession } from './placement.js';
 import { coursesView } from './courses.js';
 import { radioView, initRadio } from './radio.js';
+import { initI18n, loadLang, localizeData, applyI18n, mountLangSelect, getLang } from './i18n.js';
 import { loadTracks, practiceHubView, trackView, initTracks } from './tracks.js';
 import { grammarView, loadGrammar, toggleGrammarDone } from './grammar.js';
 import {
@@ -52,6 +53,9 @@ function render(view, navKey) {
 async function buildCtx() {
   const data = await loadData('data/');
   const applied = applyUserWords(data, store.userWords);
+  await loadLang(getLang());
+  const loc = localizeData(data, getLang());
+  if (loc.dropped) data.warnings.push(`Ngôn ngữ này mới có ${loc.kept} từ (${loc.dropped} từ chưa có bản dịch nên tạm ẩn).`);
   if (applied.skipped) data.warnings.push(`${applied.skipped} từ đã nhập bị bỏ qua (trùng ID hoặc không hợp lệ).`);
   try {
     // Hình minh họa (emoji) gắn theo từ Phần Lan; lỗi tải không ảnh hưởng phần còn lại.
@@ -202,6 +206,8 @@ async function start() {
   ];
 
   initSkills(root, () => ctx);
+  initI18n();
+  mountLangSelect(document.querySelector('.topbar'));
   initTracks(root, () => ctx);
   initRadio(root, () => ctx);
   router = createRouter(
@@ -215,6 +221,8 @@ async function start() {
       autoHook();
     }
   );
+
+  applyI18n(document.body);
 
   const refreshStudy = () => {
     const area = document.getElementById('study-area');

@@ -4,6 +4,7 @@
 import { esc, emptyState } from './ui.js';
 import { store } from './store.js';
 import { LEVELS, LEVEL_INFO } from './data.js';
+import { getLang } from './i18n.js';
 import { speakAsync, stopSpeaking, isSpeechSupported, setSpeechRates } from './speech.js';
 
 export const RADIO_KEY = 'radio';
@@ -18,7 +19,7 @@ export function radioGloss(w) {
   const vi = String(w.vi || '').trim();
   const single = vi.split(/\s+/).filter(Boolean).length < 2;
   const pos = POS_SAY[w.pos];
-  return single && pos ? `${vi}, ${pos}` : vi;
+  return single && pos && getLang() === 'vi' ? `${vi}, ${pos}` : vi;
 }
 
 export function radioSettings() {

@@ -87,6 +87,11 @@ js/radio.js, route #/radio. Vòng lặp: giọng fi-FI đọc từ → chờ 2/3
 ## Sửa giọng đọc & nghĩa mơ hồ (v0.29.1)
 speech.js: chọn giọng tốt nhất theo voiceScore (ưu tiên neural/online/Google/Microsoft/Apple, tránh espeak), tốc độ theo ngôn ngữ (setSpeechRates). Radio có chọn tốc độ (mặc định Chậm: fi 0.7, vi 0.65) và đọc nghĩa Việt một từ kèm loại từ (radioGloss, vd "ăn, động từ"). Làm rõ nghĩa 177 dòng từ một chữ dễ nhầm trong tools/wordlists (vd jää → "băng, nước đóng thành đá"); ID không đổi. Giọng vẫn là giọng của thiết bị: muốn tự nhiên hơn cần tải giọng tốt (hướng dẫn trong trang Radio) hoặc dùng file âm thanh thu sẵn.
 
+## Đa ngôn ngữ cho người quốc tế (v0.30)
+Chọn 5 ngôn ngữ ngoài tiếng Việt theo số người nói tiếng mẹ đẻ ở Phần Lan (Tilastokeskus, cuối 2024): Nga 102k, Estonia 50k, Ả Rập 44k, Ukraina 39k (cuối 2025 ~46,7k), Anh 37k. Chưa làm: Somali 27k, Ba Tư 22k, Trung 19k, Albania 19k, Kurd 18k.
+js/i18n.js + data/i18n/{ru,et,ar,uk,en}.json (khoá `ui`: cụm Việt → bản dịch; khoá `words`: từ Phần Lan viết thường → nghĩa). Giao diện viết bằng tiếng Việt và được dịch lúc chạy bằng từ điển cụm (cụm dài thay trước, MutationObserver) nên phần chưa có trong từ điển vẫn là tiếng Việt. Ngôn ngữ lưu ở localStorage `lang`, đổi ở ô chọn trên thanh đầu trang (tải lại trang). Ả Rập đặt dir=rtl. Từ chưa có bản dịch bị ẩn khi học bằng ngôn ngữ đó (hiện mới có A1: 511 từ); câu ví dụ tiếng Việt bị ẩn. Giọng đọc nghĩa dùng mã ngôn ngữ đích (speech.js currentTts).
+Còn tiếng Việt khi chọn ngôn ngữ khác: ngữ pháp, kỹ năng/đề YKI, khoá học, kiểm tra trình độ, bài luyện 3 phút (phần chữ do mã tạo), bản dịch chủ đề (topics), A2 trở lên chưa có nghĩa. Bản dịch do AI soạn, chưa người bản ngữ rà soát. Kiểm thử: tests/test_i18n.mjs, tests/test_ui9.py.
+
 ## Lỗi/hạn chế còn tồn tại
 - **Chưa thử trên thiết bị thật** (iPhone/Safari, Android Chrome): mới kiểm thử Chromium headless. Cần người dùng thử theo HUONG_DAN_CAI_DAT.md và báo lỗi.
 - Phát âm chỉ kiểm thử bằng giả lập; có giọng Phần Lan hay không phụ thuộc thiết bị.
