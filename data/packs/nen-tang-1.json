@@ -197,7 +197,7 @@
   {
    "id": "nt-036",
    "fi": "taas",
-   "vi": "lại",
+   "vi": "lại, lần nữa",
    "pos": "trạng từ",
    "level": "A2",
    "topic": "grammar"
@@ -749,7 +749,7 @@
   {
    "id": "nt-190",
    "fi": "tykätä",
-   "vi": "thích",
+   "vi": "thích, ưa",
    "pos": "động từ",
    "level": "A2",
    "topic": "daily"
@@ -805,7 +805,7 @@
   {
    "id": "nt-237",
    "fi": "seisoa",
-   "vi": "đứng",
+   "vi": "đứng, đứng yên",
    "pos": "động từ",
    "level": "A2",
    "topic": "daily"
@@ -813,7 +813,7 @@
   {
    "id": "nt-238",
    "fi": "maata",
-   "vi": "nằm",
+   "vi": "nằm, nằm xuống",
    "pos": "động từ",
    "level": "A2",
    "topic": "daily"
@@ -853,7 +853,7 @@
   {
    "id": "nt-255",
    "fi": "satama",
-   "vi": "cảng",
+   "vi": "cảng, cảng biển",
    "pos": "danh từ",
    "level": "A2",
    "topic": "places"
@@ -933,7 +933,7 @@
   {
    "id": "nt-317",
    "fi": "kärpänen",
-   "vi": "ruồi",
+   "vi": "ruồi, con ruồi",
    "pos": "danh từ",
    "level": "A2",
    "topic": "animals"
@@ -941,7 +941,7 @@
   {
    "id": "nt-342",
    "fi": "viileä",
-   "vi": "mát",
+   "vi": "mát, mát mẻ",
    "pos": "tính từ",
    "level": "A2",
    "topic": "adjectives"

@@ -216,7 +216,7 @@ fuusio|sự sáp nhập|n|C1
 yritysosto|vụ thâu tóm doanh nghiệp|n|C1
 osinko|cổ tức|n|C1
 pörssi|sàn chứng khoán|n|B2
-pääoma|vốn|n|C1
+pääoma|vốn, tiền vốn đầu tư|n|C1
 riskipääoma|vốn mạo hiểm|n|C1
 kannattavuus|khả năng sinh lời|n|C1
 kannattava|có lãi|a|B2

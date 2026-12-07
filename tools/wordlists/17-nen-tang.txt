@@ -37,13 +37,13 @@ harvoin|hiếm khi|d|A2
 joskus|đôi khi|d|A2
 koskaan|không bao giờ|d|A2
 yleensä|thường thường|d|A2
-taas|lại|d|A2
+taas|lại, lần nữa|d|A2
 vielä|còn, vẫn|d|A1
-liian|quá|d|A2
-melko|khá|d|A2
+liian|quá, quá mức|d|A2
+melko|khá, tương đối|d|A2
 hyvin|rất, tốt|d|A1
 tosi|thật, rất (khẩu ngữ)|d|A2
-vain|chỉ|d|A1
+vain|chỉ, chỉ có|d|A1
 kaikki|tất cả|r|A1
 jokin|một cái gì đó|r|B1
 joku|ai đó|r|A2
@@ -133,7 +133,7 @@ saapas|ủng, bốt|n|A2
 sandaali|dép quai|n|A2
 #home
 asunto|căn hộ|n|A1
-huone|phòng|n|A1
+huone|phòng, phòng trong nhà|n|A1
 vessa|nhà vệ sinh|n|A1
 kylpyhuone|phòng tắm|n|A1
 eteinen|hành lang vào nhà|n|A2
@@ -147,7 +147,7 @@ verho|rèm cửa|n|A2
 matto|thảm|n|A2
 tyyny|gối|n|A2
 peitto|chăn|n|A2
-sähkö|điện|n|A2
+sähkö|điện, dòng điện|n|A2
 vesihana|vòi nước|n|A2
 valaisin|đèn|n|A2
 avain|chìa khóa|n|A1
@@ -198,20 +198,20 @@ tarvita|cần|v|A1
 löytää|tìm thấy|v|A1
 etsiä|tìm kiếm|v|A1
 pitää|giữ, thích, phải|v|A1
-tykätä|thích|v|A2
+tykätä|thích, ưa|v|A2
 rakastaa|yêu|v|A2
-tavata|gặp|v|A1
+tavata|gặp, gặp gỡ|v|A1
 jäädä|ở lại|v|A2
 kutsua|mời|v|A2
 saapua|đến nơi|v|A2
 palata|trở lại|v|A2
-lähettää|gửi|v|A2
+lähettää|gửi, gửi đi|v|A2
 saada|nhận, được|v|A1
 antaa|cho, đưa|v|A1
-ottaa|lấy|v|A1
+ottaa|lấy, cầm lấy|v|A1
 panna|đặt, để|v|A2
 laittaa|đặt, bật, nấu|v|A2
-sulkea|đóng|v|A1
+sulkea|đóng, khép lại|v|A1
 aloittaa|bắt đầu|v|A1
 lopettaa|kết thúc|v|A1
 jatkaa|tiếp tục|v|A2
@@ -222,17 +222,17 @@ kertoa|kể, nói cho biết|v|A1
 kuulla|nghe thấy|v|A1
 katsoa|nhìn, xem|v|A1
 nähdä|thấy|v|A1
-muistaa|nhớ|v|A1
+muistaa|nhớ, ghi nhớ|v|A1
 unohtaa|quên|v|A1
 oppia|học được|v|A1
 opiskella|học (tập)|v|A1
 opettaa|dạy|v|A1
 ymmärtää|hiểu|v|A1
 miettiä|suy nghĩ|v|A2
-ajatella|nghĩ|v|A2
-uskoa|tin|v|A2
+ajatella|nghĩ, suy nghĩ|v|A2
+uskoa|tin, tin tưởng|v|A2
 toivoa|hy vọng|v|A2
-pelätä|sợ|v|A2
+pelätä|sợ, sợ hãi|v|A2
 nauraa|cười|v|A1
 itkeä|khóc|v|A2
 hymyillä|mỉm cười|v|A2
@@ -245,8 +245,8 @@ hiihtää|trượt tuyết|v|A1
 luistella|trượt băng|v|A2
 pyöräillä|đi xe đạp|v|A2
 kävellä|đi bộ|v|A1
-seisoa|đứng|v|A2
-maata|nằm|v|A2
+seisoa|đứng, đứng yên|v|A2
+maata|nằm, nằm xuống|v|A2
 istua|ngồi|v|A1
 tulla takaisin|quay lại|p|A1
 #places
@@ -264,7 +264,7 @@ kioski|quầy bán nhỏ|n|A2
 leipomo|tiệm bánh|n|A2
 rautakauppa|cửa hàng sắt, dụng cụ|n|A2
 asema|nhà ga|n|A1
-satama|cảng|n|A2
+satama|cảng, cảng biển|n|A2
 lentokenttä|sân bay|n|A1
 risteys|ngã tư|n|A2
 silta|cầu|n|A2
@@ -273,22 +273,22 @@ kylä|làng|n|A1
 maaseutu|nông thôn|n|A2
 mökki|nhà nghỉ mùa hè (ở hồ)|n|A1
 #time
-sekunti|giây|n|A1
+sekunti|giây, đơn vị thời gian|n|A1
 minuutti|phút|n|A1
-tunti|giờ|n|A1
+tunti|giờ, một tiếng|n|A1
 puoli tuntia|nửa giờ|p|A1
 vartti|mười lăm phút|n|A2
 aamupäivä|buổi sáng (trước trưa)|n|A2
 keskipäivä|giữa trưa|n|A2
-yö|đêm|n|A1
+yö|đêm, ban đêm|n|A1
 tänään|hôm nay|d|A1
 huomenna|ngày mai|d|A1
 eilen|hôm qua|d|A1
 ylihuomenna|ngày kia|d|A2
 toissa päivänä|hôm kia|p|A2
 viikko|tuần|n|A1
-kuukausi|tháng|n|A1
-vuosi|năm|n|A1
+kuukausi|tháng trong năm|n|A1
+vuosi|năm, mười hai tháng|n|A1
 joka päivä|mỗi ngày|p|A1
 joka viikko|mỗi tuần|p|A2
 vuosisata|thế kỷ|n|B1
@@ -298,7 +298,7 @@ sitten|sau đó|d|A1
 ensin|đầu tiên|d|A1
 lopuksi|cuối cùng|d|A2
 pian|sớm, chẳng bao lâu|d|A2
-kauan|lâu|d|A2
+kauan|lâu, trong thời gian dài|d|A2
 hetki|khoảnh khắc|n|A2
 #nature
 aurinko|mặt trời|n|A1
@@ -329,7 +329,7 @@ sika|lợn|n|A2
 lammas|cừu|n|A2
 kana|gà|n|A1
 hiiri|chuột|n|A2
-kärpänen|ruồi|n|A2
+kärpänen|ruồi, con ruồi|n|A2
 hyttynen|muỗi|n|A2
 perhonen|bướm|n|A2
 orava|sóc|n|A2
@@ -354,12 +354,12 @@ raskas|nặng|a|A2
 kevyt|nhẹ|a|A2
 kova|cứng, mạnh|a|A2
 pehmeä|mềm|a|A2
-kuuma|nóng|a|A1
-viileä|mát|a|A2
+kuuma|nóng, nhiệt độ cao|a|A1
+viileä|mát, mát mẻ|a|A2
 märkä|ướt|a|A2
 kuiva|khô|a|A2
 tyhjä|trống|a|A2
-täysi|đầy|a|A2
+täysi|đầy, đầy ắp|a|A2
 terve|khỏe mạnh|a|A1
 sairas|ốm|a|A1
 väsynyt|mệt|a|A1
@@ -378,7 +378,7 @@ köyhä|nghèo|a|A2
 #shopping
 kauppa|cửa hàng|n|A1
 ostos|món mua|n|A2
-hinta|giá|n|A1
+hinta|giá, giá tiền|n|A1
 euro|euro|n|A1
 sentti|xu|n|A1
 kortti|thẻ|n|A1
@@ -394,9 +394,9 @@ alennus|giảm giá|n|A2
 #health
 kipeä|đau, ốm|a|A1
 kipu|cơn đau|n|A1
-lääke|thuốc|n|A1
+lääke|thuốc, thuốc chữa bệnh|n|A1
 tabletti|viên thuốc|n|A2
-kuume|sốt|n|A1
+kuume|sốt, sốt cao|n|A1
 flunssa|cúm, cảm lạnh|n|A1
 päänsärky|đau đầu|n|A1
 hammassärky|đau răng|n|A2
@@ -426,12 +426,12 @@ opettaja|giáo viên|n|A1
 tehtävä|bài tập, nhiệm vụ|n|A1
 kysymys|câu hỏi|n|A1
 vastaus|câu trả lời|n|A1
-sana|từ|n|A1
-lause|câu|n|A1
+sana|từ, từ ngữ|n|A1
+lause|câu, câu văn|n|A1
 teksti|văn bản|n|A1
-virhe|lỗi|n|A1
-oikein|đúng|d|A1
-väärin|sai|d|A1
+virhe|lỗi, sai sót|n|A1
+oikein|đúng, một cách đúng|d|A1
+väärin|sai, một cách sai|d|A1
 harjoitus|bài luyện tập|n|A2
 sanakirja|từ điển|n|A2
 kynä|bút|n|A1
@@ -464,8 +464,8 @@ kalastaa|câu cá|v|A2
 valokuvata|chụp ảnh|v|A2
 piirtää|vẽ|v|A2
 maalata|sơn, vẽ tranh|v|A2
-neuloa|đan|v|A2
-ommella|may|v|A2
+neuloa|đan, đan len|v|A2
+ommella|may, may vá|v|A2
 leipoa|nướng bánh|v|A2
 puutarhatyö|công việc làm vườn|n|A2
 #finland

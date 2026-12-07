@@ -277,7 +277,7 @@
   {
    "id": "c2b-037",
    "fi": "sarake",
-   "vi": "cột",
+   "vi": "cột trong bảng",
    "pos": "danh từ",
    "level": "B1",
    "topic": "linguistics"
@@ -917,7 +917,7 @@
   {
    "id": "c2b-117",
    "fi": "nivel",
-   "vi": "khớp",
+   "vi": "khớp xương",
    "pos": "danh từ",
    "level": "B1",
    "topic": "health"
@@ -1037,7 +1037,7 @@
   {
    "id": "c2b-132",
    "fi": "kuuro",
-   "vi": "điếc",
+   "vi": "điếc, không nghe thấy",
    "pos": "tính từ",
    "level": "B1",
    "topic": "health"
@@ -1045,7 +1045,7 @@
   {
    "id": "c2b-133",
    "fi": "sokea",
-   "vi": "mù",
+   "vi": "mù, không nhìn thấy",
    "pos": "tính từ",
    "level": "B1",
    "topic": "health"

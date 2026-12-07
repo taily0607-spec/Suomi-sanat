@@ -100,7 +100,7 @@ osakemarkkinat|thị trường chứng khoán|n|C2
 arvopaperi|chứng khoán|n|C2
 sijoittaja|nhà đầu tư|n|C2
 osinko|cổ tức|n|C2
-pääoma|vốn|n|C2
+pääoma|vốn, tiền vốn đầu tư|n|C2
 pääomavirta|dòng vốn|n|C2
 yritysjärjestely|tái cơ cấu doanh nghiệp|n|C2
 konkurssi|phá sản|n|C2

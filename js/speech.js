@@ -8,10 +8,29 @@ export function isSpeechSupported() {
 
 const LANGS = { fi: 'fi-FI', vi: 'vi-VN' };
 
+/** Điểm chất lượng giọng: ưu tiên giọng mạng/neural/enhanced, tránh giọng tổng hợp thô (espeak, compact). */
+export function voiceScore(v) {
+  const n = `${v.name} ${v.voiceURI || ''}`.toLowerCase();
+  let sc = 0;
+  if (/natural|neural|online|premium|enhanced|wavenet|studio/.test(n)) sc += 6;
+  if (/google|microsoft|apple|siri/.test(n)) sc += 3;
+  if (v.localService === false) sc += 2;
+  if (/espeak|compact|festival|mbrola/.test(n)) sc -= 8;
+  return sc;
+}
+
 function findVoice(prefix) {
   if (!isSpeechSupported()) return null;
-  const voices = window.speechSynthesis.getVoices() || [];
-  return voices.find((v) => v.lang.replace('_', '-').toLowerCase().startsWith(prefix)) || null;
+  const voices = (window.speechSynthesis.getVoices() || []).filter((v) => v.lang.replace('_', '-').toLowerCase().startsWith(prefix));
+  if (!voices.length) return null;
+  return voices.reduce((best, v) => (voiceScore(v) > voiceScore(best) ? v : best), voices[0]);
+}
+
+// Tốc độ đọc theo ngôn ngữ (có thể đổi bằng setSpeechRates). Tiếng Việt từ đơn nghe khó nên mặc định chậm hơn.
+const rates = { fi: 0.85, vi: 0.75 };
+export function setSpeechRates(r) {
+  if (r && Number.isFinite(r.fi)) rates.fi = r.fi;
+  if (r && Number.isFinite(r.vi)) rates.vi = r.vi;
 }
 function findFinnishVoice() {
   return findVoice('fi');
@@ -25,7 +44,7 @@ export function hasFinnishVoice() {
 function makeUtterance(text, lang) {
   const utter = new window.SpeechSynthesisUtterance(text);
   utter.lang = LANGS[lang] || LANG;
-  utter.rate = 0.9;
+  utter.rate = rates[lang] || 0.85;
   const voice = findVoice(lang);
   if (voice) utter.voice = voice;
   return utter;

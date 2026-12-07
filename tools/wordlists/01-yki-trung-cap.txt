@@ -7,11 +7,11 @@ sairaala|bệnh viện|n|A1
 terveyskeskus|trạm y tế|n|A2
 apteekki|hiệu thuốc|n|A1
 hammaslääkäri|nha sĩ|n|A2
-lääke|thuốc|n|A1
+lääke|thuốc, thuốc chữa bệnh|n|A1
 resepti|đơn thuốc|n|A2
 kipu|cơn đau|n|A1
-kuume|sốt|n|A1
-yskä|ho|n|A2
+kuume|sốt, sốt cao|n|A1
+yskä|ho, ho khan|n|A2
 flunssa|cảm cúm|n|A1
 päänsärky|đau đầu|n|A1
 vatsakipu|đau bụng|n|A2
@@ -36,7 +36,7 @@ lupa|giấy phép|n|B1
 oleskelulupa|giấy phép cư trú|n|B1
 kansalaisuus|quốc tịch|n|A2
 Kela|Cơ quan Bảo hiểm Xã hội Phần Lan|x|B1
-vero|thuế|n|B1
+vero|thuế, tiền nộp cho nhà nước|n|B1
 henkilötunnus|mã số cá nhân|n|B1
 osoite|địa chỉ|n|A1
 puhelinnumero|số điện thoại|n|A1
@@ -77,21 +77,21 @@ vuokra|tiền thuê nhà|n|A2
 vuokranantaja|chủ nhà|n|B1
 vuokralainen|người thuê nhà|n|B1
 naapuri|hàng xóm|n|A2
-huone|phòng|n|A1
+huone|phòng, phòng trong nhà|n|A1
 keittiö|nhà bếp|n|A1
 kylpyhuone|phòng tắm|n|A1
-sähkö|điện|n|A2
+sähkö|điện, dòng điện|n|A2
 lämmitys|sưởi ấm|n|B1
 muuttaa|chuyển nhà; thay đổi|v|A2
 avain|chìa khóa|n|A1
-kerros|tầng|n|A2
+kerros|tầng, tầng nhà|n|A2
 hissi|thang máy|n|B1
 pyykki|đồ giặt|n|A2
 siivota|dọn dẹp|v|A1
 remontti|việc sửa chữa nhà|n|B1
 isännöitsijä|người quản lý tòa nhà|n|B2
 #shopping
-hinta|giá|n|A1
+hinta|giá, giá tiền|n|A1
 halpa|rẻ|a|A1
 kallis|đắt|a|A1
 alennus|giảm giá|n|A2
@@ -114,7 +114,7 @@ säästää|tiết kiệm|v|B1
 bussi|xe buýt|n|A1
 juna|tàu hỏa|n|A1
 pysäkki|trạm dừng|n|A1
-lippu|vé|n|A1
+lippu|vé (vé xe, vé vào cửa)|n|A1
 aikataulu|lịch trình, thời gian biểu|n|A2
 asema|nhà ga|n|A1
 lentokenttä|sân bay|n|A1
@@ -139,17 +139,17 @@ oppilas|học sinh|n|A1
 tentti|bài thi|n|B1
 koe|bài kiểm tra|n|A2
 kieli|ngôn ngữ|n|A1
-sana|từ|n|A1
-lause|câu|n|A1
+sana|từ, từ ngữ|n|A1
+lause|câu, câu văn|n|A1
 kirjoittaa|viết|v|A1
-lukea|đọc|v|A1
+lukea|đọc, đọc sách|v|A1
 kuunnella|nghe|v|A1
 puhua|nói|v|A1
 ymmärtää|hiểu|v|A1
 harjoitella|luyện tập|v|A2
-virhe|lỗi|n|A1
-oikein|đúng|d|A1
-väärin|sai|d|A1
+virhe|lỗi, sai sót|n|A1
+oikein|đúng, một cách đúng|d|A1
+väärin|sai, một cách sai|d|A1
 tutkinto|bằng cấp|n|B1
 yliopisto|đại học|n|A1
 koulutus|giáo dục, đào tạo|n|B1
@@ -181,13 +181,13 @@ uida|bơi|v|A1
 hiihtää|trượt tuyết|v|A1
 sauna|phòng xông hơi|n|A1
 kutsu|lời mời|n|B1
-tavata|gặp|v|A1
+tavata|gặp, gặp gỡ|v|A1
 #time
 viikko|tuần|n|A1
-kuukausi|tháng|n|A1
-vuosi|năm|n|A1
-päivä|ngày|n|A1
-tunti|giờ|n|A1
+kuukausi|tháng trong năm|n|A1
+vuosi|năm, mười hai tháng|n|A1
+päivä|ngày, ban ngày|n|A1
+tunti|giờ, một tiếng|n|A1
 minuutti|phút|n|A1
 viikonloppu|cuối tuần|n|A1
 huomenna|ngày mai|d|A1
@@ -227,8 +227,8 @@ tuuli|gió|n|A1
 pakkanen|giá rét|n|A2
 aurinko|mặt trời|n|A1
 pilvinen|có mây|a|A2
-lämmin|ấm|a|A1
-kylmä|lạnh|a|A1
+lämmin|ấm, ấm áp|a|A1
+kylmä|lạnh, rét|a|A1
 sääennuste|dự báo thời tiết|n|B1
 liukas|trơn trượt|a|B1
 metsä|rừng|n|A1
@@ -256,9 +256,9 @@ kertoa|kể, cho biết|v|A1
 selittää|giải thích|v|A2
 ilmoittaa|thông báo, báo|v|B1
 ilmoittautua|đăng ký tham gia|v|A2
-peruuttaa|hủy|v|B1
+peruuttaa|hủy, hủy bỏ|v|B1
 varata|đặt trước|v|B1
-muistaa|nhớ|v|A1
+muistaa|nhớ, ghi nhớ|v|A1
 unohtaa|quên|v|A1
 kierrätys|tái chế|n|B1
 verkkosivu|trang web|n|B1

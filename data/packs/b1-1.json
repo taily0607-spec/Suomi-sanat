@@ -165,7 +165,7 @@
   {
    "id": "b1a-021",
    "fi": "lähettää",
-   "vi": "gửi",
+   "vi": "gửi, gửi đi",
    "pos": "động từ",
    "level": "A1",
    "topic": "media"
@@ -1397,7 +1397,7 @@
   {
    "id": "b1a-175",
    "fi": "ryhmä",
-   "vi": "nhóm",
+   "vi": "nhóm, tốp",
    "pos": "danh từ",
    "level": "A2",
    "topic": "society"
@@ -1917,7 +1917,7 @@
   {
    "id": "b1a-240",
    "fi": "harvinainen",
-   "vi": "hiếm",
+   "vi": "hiếm, hiếm có",
    "pos": "tính từ",
    "level": "B1",
    "topic": "abstract"
@@ -2221,7 +2221,7 @@
   {
    "id": "b1a-278",
    "fi": "valita",
-   "vi": "chọn",
+   "vi": "chọn, lựa chọn",
    "pos": "động từ",
    "level": "A2",
    "topic": "verbs"
@@ -2325,7 +2325,7 @@
   {
    "id": "b1a-291",
    "fi": "mitata",
-   "vi": "đo",
+   "vi": "đo, đo lường",
    "pos": "động từ",
    "level": "B1",
    "topic": "verbs"
@@ -2445,7 +2445,7 @@
   {
    "id": "b1a-306",
    "fi": "riittää",
-   "vi": "đủ",
+   "vi": "đủ, là đủ",
    "pos": "động từ",
    "level": "B1",
    "topic": "verbs"
@@ -2661,7 +2661,7 @@
   {
    "id": "b1a-333",
    "fi": "riittävä",
-   "vi": "đủ",
+   "vi": "đủ, đầy đủ",
    "pos": "tính từ",
    "level": "B1",
    "topic": "adjectives"
@@ -2685,7 +2685,7 @@
   {
    "id": "b1a-336",
    "fi": "kypsä",
-   "vi": "chín",
+   "vi": "chín (thức ăn đã nấu chín)",
    "pos": "tính từ",
    "level": "B1",
    "topic": "adjectives"
@@ -2997,7 +2997,7 @@
   {
    "id": "b1a-375",
    "fi": "melko",
-   "vi": "khá",
+   "vi": "khá, tương đối",
    "pos": "trạng từ",
    "level": "A2",
    "topic": "grammar"

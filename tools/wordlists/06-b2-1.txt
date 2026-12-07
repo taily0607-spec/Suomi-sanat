@@ -162,7 +162,7 @@ sitoumus|lời cam kết|n|B2
 luopua|từ bỏ|v|B2
 pidättäytyä|kiềm chế, tránh|v|B2
 väistää|né tránh|v|B2
-välttää|tránh|v|B1
+välttää|tránh, tránh né|v|B1
 välttämättä|nhất thiết|d|B1
 ohjata|hướng dẫn, điều khiển|v|B1
 ohjaus|sự hướng dẫn, điều khiển|n|B2
@@ -243,13 +243,13 @@ kattava|toàn diện|a|B2
 suppea|hạn hẹp, ngắn gọn|a|B2
 laaja|rộng lớn|a|B1
 kapea|hẹp|a|A2
-syvä|sâu|a|B1
+syvä|sâu, nước sâu|a|B1
 matala|nông, thấp|a|B1
 korkea|cao|a|A2
-jyrkkä|dốc|a|B2
+jyrkkä|dốc, dốc đứng|a|B2
 tasainen|bằng phẳng, đều|a|B1
 epätasainen|không bằng phẳng, không đều|a|B2
-sileä|nhẵn|a|B2
+sileä|nhẵn, trơn láng|a|B2
 karkea|thô ráp|a|B2
 terävä|sắc nhọn|a|B1
 kirkas|sáng, trong|a|B1

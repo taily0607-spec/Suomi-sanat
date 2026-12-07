@@ -26,7 +26,7 @@ jakaa|chia sẻ, chia|v|B1
 ladata|tải xuống; sạc|v|B1
 tallentaa|lưu lại|v|B1
 poistaa|xóa, loại bỏ|v|B1
-lähettää|gửi|v|A1
+lähettää|gửi, gửi đi|v|A1
 vastaanottaa|tiếp nhận, nhận|v|B1
 yhteys|sự kết nối, mối liên hệ|n|B1
 verkko|mạng lưới|n|B1
@@ -184,7 +184,7 @@ politiikka|chính trị, chính sách|n|B1
 demokratia|nền dân chủ|n|B1
 #society
 yhteisö|cộng đồng|n|B1
-ryhmä|nhóm|n|A2
+ryhmä|nhóm, tốp|n|A2
 jäsen|thành viên|n|B1
 järjestö|tổ chức|n|B1
 yhdistys|hội, hiệp hội|n|B1
@@ -250,7 +250,7 @@ epävarma|không chắc chắn|a|B1
 selvä|rõ ràng|a|A2
 epäselvä|không rõ ràng|a|B1
 yleinen|phổ biến, chung|a|B1
-harvinainen|hiếm|a|B1
+harvinainen|hiếm, hiếm có|a|B1
 tavallinen|bình thường, thông thường|a|A2
 erityinen|đặc biệt|a|B1
 pääasia|điều chính yếu|n|B1
@@ -289,7 +289,7 @@ suostua|đồng ý, chấp thuận|v|B1
 kieltäytyä|từ chối|v|B1
 hyväksyä|chấp nhận|v|B1
 hylätä|bác bỏ, từ bỏ|v|B1
-valita|chọn|v|A2
+valita|chọn, lựa chọn|v|A2
 harkita|cân nhắc|v|B1
 kannattaa|đáng làm; ủng hộ|v|B1
 vastustaa|phản đối|v|B1
@@ -302,7 +302,7 @@ valmistaa|chuẩn bị, chế tạo|v|B1
 valmistautua|chuẩn bị tinh thần, sẵn sàng|v|B1
 tarkistaa|kiểm tra lại|v|B1
 tarkastaa|kiểm tra, thanh tra|v|B1
-mitata|đo|v|B1
+mitata|đo, đo lường|v|B1
 luoda|tạo ra|v|B1
 suunnitella|lên kế hoạch, thiết kế|v|B1
 muistuttaa|nhắc nhở; giống như|v|B1
@@ -317,7 +317,7 @@ epäröidä|do dự|v|B2
 päästä|đạt được, vào được|v|A2
 pääsy|lối vào, quyền truy cập|n|B1
 selviytyä|sống sót, đối phó được|v|B1
-riittää|đủ|v|B1
+riittää|đủ, là đủ|v|B1
 puuttua|thiếu; can thiệp|v|B1
 tapahtua|xảy ra|v|A2
 sattua|xảy ra tình cờ|v|B1
@@ -345,10 +345,10 @@ mahtava|tuyệt vời, hùng vĩ|a|B1
 upea|lộng lẫy|a|B1
 hieno|tuyệt, đẹp, tinh tế|a|A2
 välttämätön|thiết yếu, bắt buộc|a|B1
-riittävä|đủ|a|B1
+riittävä|đủ, đầy đủ|a|B1
 riittämätön|không đủ|a|B2
 tuore|tươi, mới|a|A2
-kypsä|chín|a|B1
+kypsä|chín (thức ăn đã nấu chín)|a|B1
 raaka|sống, thô|a|A2
 ainoa|duy nhất|a|B1
 viimeinen|cuối cùng|a|A2
@@ -388,7 +388,7 @@ toisaalta|mặt khác|d|B1
 ensinnäkin|trước hết|d|B1
 lopuksi|cuối cùng|d|A2
 yleensä|thường thì, nói chung|d|A2
-melko|khá|d|A2
+melko|khá, tương đối|d|A2
 aika|khá; thời gian|d|A2
 hieman|một chút|d|A2
 täysin|hoàn toàn|d|B1

@@ -216,13 +216,13 @@ rämpiä|lội, lê bước|v|C2
 kahlata|lội qua|v|B2
 ryömiä|bò, trườn|v|B2
 kiivetä|leo trèo|v|B1
-hypätä|nhảy|v|A2
+hypätä|nhảy, nhảy lên|v|A2
 sukeltaa|lặn|v|B1
 kellua|nổi, trôi nổi|v|B2
 upota|chìm|v|B2
 liukua|trượt|v|B2
 singota|phóng, ném mạnh|v|C2
-heittää|ném|v|A2
+heittää|ném, quăng|v|A2
 tarttua|nắm lấy, bám vào|v|B1
 puristaa|siết, ép|v|B1
 pitää kiinni|giữ chặt|p|B1
@@ -232,12 +232,12 @@ solmia|thắt nút, ký kết|v|B2
 solmu|nút thắt|n|B2
 punoa|bện, tết|v|C1
 kutoa|dệt|v|B2
-neuloa|đan|v|A2
-ommella|may|v|A2
+neuloa|đan, đan len|v|A2
+ommella|may, may vá|v|A2
 ommel|đường may, mũi khâu|n|B2
-kangas|vải|n|B1
-villa|len|n|A2
+kangas|vải, vải vóc|n|B1
+villa|len, len cừu|n|A2
 nahka|da thuộc|n|B1
 puuvilla|bông (vải)|n|B1
-silkki|lụa|n|B1
+silkki|lụa, vải lụa|n|B1
 pellava|cây lanh, vải lanh|n|B2

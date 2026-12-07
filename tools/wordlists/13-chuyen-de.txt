@@ -23,14 +23,14 @@ vaahtera|cây phong (maple, cây lá có hình bàn tay)|n|B2
 pihlaja|thanh lương trà|n|B2
 kataja|cây bách xù (juniper, bụi cây có quả xanh dùng làm gia vị)|n|B2
 lehti|lá|n|A1
-oksa|cành|n|B1
+oksa|cành cây|n|B1
 runko|thân cây|n|B1
-juuri|rễ|n|B1
+juuri|rễ cây|n|B1
 siemen|hạt giống|n|B1
 kukka|hoa|n|A1
 terälehti|cánh hoa (petal)|n|B2
 kukinto|cụm hoa|n|C1
-hedelmä|quả|n|A2
+hedelmä|quả, trái cây|n|A2
 marja|quả mọng|n|A2
 mustikka|việt quất|n|A2
 puolukka|quả nam việt|n|B1
@@ -53,7 +53,7 @@ kylvää|gieo|v|B2
 istuttaa|trồng|v|B1
 kastella|tưới|v|B1
 kitkeä|nhổ cỏ|v|B2
-leikata|cắt tỉa|v|A2
+leikata|cắt, cắt ra|v|A2
 lannoittaa|bón phân|v|C1
 kukoistaa|nở rộ|v|C1
 kuihtua|héo|v|C1
@@ -76,7 +76,7 @@ lattia|sàn|n|A2
 ikkunalasi|kính cửa sổ|n|B2
 eriste|vật liệu cách nhiệt|n|C1
 eristys|sự cách nhiệt|n|B2
-putki|ống|n|B1
+putki|ống dẫn|n|B1
 putkimies|thợ ống nước|n|B1
 sähkömies|thợ điện|n|B1
 sähköasentaja|thợ lắp điện|n|B2
@@ -89,7 +89,7 @@ teho|công suất, hiệu quả|n|B2
 koneisto|bộ máy|n|B2
 moottori|động cơ|n|B1
 pyörä|bánh xe, xe đạp|n|A1
-akseli|trục|n|C1
+akseli|trục máy|n|C1
 vaihde|bộ số, hộp số|n|B2
 rengas|lốp xe, vòng|n|B1
 jarru|phanh|n|B1
@@ -124,7 +124,7 @@ sorvata|tiện|v|C1
 teräs|thép|n|B1
 rauta|sắt|n|A2
 alumiini|nhôm|n|B2
-kupari|đồng|n|B2
+kupari|đồng (kim loại)|n|B2
 betoni|bê tông|n|B2
 tiili|gạch|n|B1
 laasti|vữa|n|C1
@@ -156,7 +156,7 @@ laite|thiết bị|n|A2
 automaatio|tự động hóa|n|C1
 robotti|robot|n|B1
 anturi|cảm biến|n|C1
-piiri|mạch|n|C1
+piiri|mạch điện|n|C1
 akku|pin sạc|n|B1
 paristo|pin|n|B1
 laturi|bộ sạc|n|B1
@@ -214,7 +214,7 @@ jauhot|bột mì|n|A2
 sokeri|đường|n|A1
 hiiva|men|n|B1
 leivinjauhe|bột nở|n|B2
-voi|bơ|n|A1
+voi|bơ (thực phẩm)|n|A1
 kerma|kem tươi|n|A2
 smetana|kem chua|n|B1
 juusto|phô mai|n|A1

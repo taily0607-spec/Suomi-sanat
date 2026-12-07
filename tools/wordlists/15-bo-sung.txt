@@ -46,7 +46,7 @@ mauste|gia vị|n|B1
 liemi|nước dùng|n|B1
 paistaa|rán, nướng|v|A2
 keittää|nấu, luộc|v|A2
-leikata|cắt|v|A2
+leikata|cắt, cắt ra|v|A2
 sekoittaa|trộn|v|B1
 maistua|có vị, ngon miệng|v|B1
 kasvisruoka|đồ ăn chay|n|A2
@@ -54,8 +54,8 @@ herkku|món ngon|n|B1
 nälkäinen|đói|a|A1
 jano|cơn khát|n|A2
 #health
-kuume|sốt|n|A2
-yskä|ho|n|A2
+kuume|sốt, sốt cao|n|A2
+yskä|ho, ho khan|n|A2
 nuha|sổ mũi|n|A2
 päänsärky|đau đầu|n|A2
 vatsakipu|đau bụng|n|A2
@@ -110,7 +110,7 @@ palauttaa|trả lại|v|A2
 valittaa|phàn nàn, kêu ca|v|B1
 reklamaatio|khiếu nại hàng hóa|n|B2
 #transport
-lippu|vé|n|A1
+lippu|vé (vé xe, vé vào cửa)|n|A1
 kuukausilippu|vé tháng|n|A2
 aikataulu|lịch trình, thời gian biểu|n|A2
 pysäkki|bến, trạm dừng|n|A1
@@ -175,8 +175,8 @@ tänä aamuna|sáng nay|p|A1
 ensi viikolla|tuần tới|p|A2
 viime kuussa|tháng trước|p|A2
 muutaman päivän kuluttua|vài ngày nữa|p|B1
-aikaisin|sớm|d|A2
-myöhään|muộn|d|A2
+aikaisin|sớm, từ sớm|d|A2
+myöhään|muộn, trễ giờ|d|A2
 heti|ngay lập tức|d|A2
 vihdoin|cuối cùng thì|d|B1
 jo|đã (rồi)|d|A1
@@ -187,7 +187,7 @@ vastata puhelimeen|nghe máy|p|A2
 jättää viesti|để lại lời nhắn|p|A2
 sähköposti|thư điện tử|n|A1
 liite|tệp đính kèm|n|B1
-lähettää|gửi|v|A1
+lähettää|gửi, gửi đi|v|A1
 vastaanottaa|nhận|v|B1
 ilmoitus|thông báo|n|A2
 sopia|thỏa thuận, hẹn|v|A2
@@ -201,7 +201,7 @@ kutsut|bữa tiệc mời khách|n|B1
 syntymäpäivä|sinh nhật|n|A1
 häät|đám cưới|n|A2
 onnitella|chúc mừng|v|A2
-tavata|gặp|v|A1
+tavata|gặp, gặp gỡ|v|A1
 tutustua|làm quen|v|A2
 riidellä|cãi nhau|v|B1
 sopia riita|làm hòa|p|B2
@@ -225,11 +225,11 @@ terveellinen|tốt cho sức khỏe|a|B1
 kallis|đắt|a|A1
 halpa|rẻ|a|A1
 #verbs
-muistaa|nhớ|v|A1
+muistaa|nhớ, ghi nhớ|v|A1
 unohtaa|quên|v|A1
 päättää|quyết định|v|B1
-valita|chọn|v|A2
-kokeilla|thử|v|A2
+valita|chọn, lựa chọn|v|A2
+kokeilla|thử, thử nghiệm|v|A2
 yrittää|cố gắng|v|A2
 onnistua|thành công|v|B1
 epäonnistua|thất bại|v|B1

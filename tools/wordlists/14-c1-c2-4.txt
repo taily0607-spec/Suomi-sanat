@@ -7,7 +7,7 @@ diagnoosi|chẩn đoán|n|C1
 oire|triệu chứng|n|B2
 ennuste|tiên lượng, dự báo|n|C1
 komplikaatio|biến chứng|n|C1
-tulehdus|viêm|n|B2
+tulehdus|viêm, viêm nhiễm|n|B2
 infektio|nhiễm trùng|n|B2
 tartunta|sự lây nhiễm|n|B2
 epidemia|dịch bệnh|n|C1
@@ -195,7 +195,7 @@ salama|tia chớp|n|B1
 tuuli|gió|n|A1
 pakkanen|giá rét|n|A2
 räntä|mưa tuyết|n|B2
-jää|băng|n|A2
+jää|băng, nước đóng thành đá|n|A2
 lumipyry|bão tuyết|n|B2
 sumu|sương mù|n|A2
 huurre|sương muối|n|C1

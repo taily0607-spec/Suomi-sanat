@@ -22,8 +22,8 @@ yhdistää|kết nối, kết hợp|v|B1
 liittää|gắn, đính kèm|v|B1
 irrottaa|tháo ra, gỡ ra|v|B2
 kiinnittää|buộc, gắn chặt|v|B1
-avata|mở|v|A1
-sulkea|đóng|v|A1
+avata|mở, mở ra|v|A1
+sulkea|đóng, khép lại|v|A1
 lukita|khóa|v|B1
 vapauttaa|giải phóng, thả|v|B2
 pysäyttää|dừng lại, chặn|v|B1
@@ -50,7 +50,7 @@ kehittää|phát triển|v|B1
 kehittyä|tiến triển|v|B1
 muuttua|thay đổi, biến đổi|v|B1
 muuttaa|thay đổi, chuyển nhà|v|A2
-kokeilla|thử|v|A2
+kokeilla|thử, thử nghiệm|v|A2
 yrittää|cố gắng|v|A2
 onnistua|thành công|v|B1
 epäonnistua|thất bại|v|B1
@@ -59,7 +59,7 @@ selvitä|vượt qua, xoay xở|v|B1
 selvittää|làm rõ, điều tra|v|B1
 ratkaista|giải quyết|v|B1
 päättää|quyết định, kết thúc|v|A2
-valita|chọn|v|A2
+valita|chọn, lựa chọn|v|A2
 hylätä|từ chối, bỏ rơi|v|B2
 hyväksyä|chấp nhận|v|B1
 kieltäytyä|từ chối|v|B1
@@ -73,7 +73,7 @@ anteeksiantaa|tha thứ|v|B2
 luottaa|tin cậy|v|B1
 epäillä|nghi ngờ|v|B2
 uskaltaa|dám|v|B1
-pelätä|sợ|v|A2
+pelätä|sợ, sợ hãi|v|A2
 hävetä|xấu hổ|v|B2
 ihailla|ngưỡng mộ|v|B2
 kadehtia|ghen tị|v|C1
@@ -82,7 +82,7 @@ ikävöidä|nhớ, mong|v|B2
 kaivata|nhớ, khao khát|v|B2
 nauttia|thưởng thức, tận hưởng|v|B1
 innostua|hứng thú, phấn khích|v|B1
-kyllästyä|chán|v|B2
+kyllästyä|chán, phát chán|v|B2
 rauhoittua|bình tĩnh lại|v|B1
 huolestua|lo lắng|v|B2
 yllättyä|ngạc nhiên|v|B1
@@ -115,8 +115,8 @@ tarkastaa|kiểm tra, soát|v|B2
 vertailla|so sánh|v|B2
 vertailla|so sánh nhiều thứ|v|B2
 arvioida|đánh giá|v|B1
-mitata|đo|v|B1
-punnita|cân|v|B1
+mitata|đo, đo lường|v|B1
+punnita|cân, đo trọng lượng|v|B1
 tutkia|nghiên cứu, khám|v|B1
 perehtyä|tìm hiểu kỹ|v|B2
 omaksua|tiếp thu|v|B2
@@ -219,7 +219,7 @@ kauhea|khủng khiếp|a|B1
 upea|tuyệt đẹp|a|B1
 hieno|tốt đẹp, tuyệt|a|A2
 erinomainen|xuất sắc|a|B1
-heikko|yếu|a|A2
+heikko|yếu, yếu ớt|a|A2
 vahva|mạnh|a|A2
 haavoittuva|dễ bị tổn thương|a|C1
 kestävä|bền, bền vững|a|B2
@@ -229,15 +229,15 @@ jäykkä|cứng nhắc|a|B2
 tiukka|nghiêm ngặt, chặt|a|B1
 löysä|lỏng lẻo|a|B1
 karkea|thô ráp|a|B2
-sileä|nhẵn|a|B2
+sileä|nhẵn, trơn láng|a|B2
 terävä|sắc|a|B1
 tylsä|cùn, chán|a|B1
 kapea|hẹp|a|A2
 leveä|rộng|a|A2
 matala|thấp|a|A2
-syvä|sâu|a|A2
+syvä|sâu, nước sâu|a|A2
 tyhjä|trống|a|A2
-täysi|đầy|a|A2
+täysi|đầy, đầy ắp|a|A2
 kuiva|khô|a|A2
 märkä|ướt|a|A2
 kostea|ẩm|a|B2

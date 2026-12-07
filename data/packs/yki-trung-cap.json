@@ -45,7 +45,7 @@
   {
    "id": "yki-006",
    "fi": "lääke",
-   "vi": "thuốc",
+   "vi": "thuốc, thuốc chữa bệnh",
    "pos": "danh từ",
    "level": "A1",
    "topic": "health"
@@ -69,7 +69,7 @@
   {
    "id": "yki-009",
    "fi": "kuume",
-   "vi": "sốt",
+   "vi": "sốt, sốt cao",
    "pos": "danh từ",
    "level": "A1",
    "topic": "health"
@@ -77,7 +77,7 @@
   {
    "id": "yki-010",
    "fi": "yskä",
-   "vi": "ho",
+   "vi": "ho, ho khan",
    "pos": "danh từ",
    "level": "A2",
    "topic": "health"
@@ -269,7 +269,7 @@
   {
    "id": "yki-034",
    "fi": "vero",
-   "vi": "thuế",
+   "vi": "thuế, tiền nộp cho nhà nước",
    "pos": "danh từ",
    "level": "B1",
    "topic": "authorities"
@@ -581,7 +581,7 @@
   {
    "id": "yki-073",
    "fi": "huone",
-   "vi": "phòng",
+   "vi": "phòng, phòng trong nhà",
    "pos": "danh từ",
    "level": "A1",
    "topic": "home"
@@ -605,7 +605,7 @@
   {
    "id": "yki-076",
    "fi": "sähkö",
-   "vi": "điện",
+   "vi": "điện, dòng điện",
    "pos": "danh từ",
    "level": "A2",
    "topic": "home"
@@ -637,7 +637,7 @@
   {
    "id": "yki-080",
    "fi": "kerros",
-   "vi": "tầng",
+   "vi": "tầng, tầng nhà",
    "pos": "danh từ",
    "level": "A2",
    "topic": "home"
@@ -685,7 +685,7 @@
   {
    "id": "yki-086",
    "fi": "hinta",
-   "vi": "giá",
+   "vi": "giá, giá tiền",
    "pos": "danh từ",
    "level": "A1",
    "topic": "shopping"
@@ -861,7 +861,7 @@
   {
    "id": "yki-108",
    "fi": "lippu",
-   "vi": "vé",
+   "vi": "vé (vé xe, vé vào cửa)",
    "pos": "danh từ",
    "level": "A1",
    "topic": "transport"
@@ -1053,7 +1053,7 @@
   {
    "id": "yki-132",
    "fi": "sana",
-   "vi": "từ",
+   "vi": "từ, từ ngữ",
    "pos": "danh từ",
    "level": "A1",
    "topic": "education"
@@ -1061,7 +1061,7 @@
   {
    "id": "yki-133",
    "fi": "lause",
-   "vi": "câu",
+   "vi": "câu, câu văn",
    "pos": "danh từ",
    "level": "A1",
    "topic": "education"
@@ -1077,7 +1077,7 @@
   {
    "id": "yki-135",
    "fi": "lukea",
-   "vi": "đọc",
+   "vi": "đọc, đọc sách",
    "pos": "động từ",
    "level": "A1",
    "topic": "education"
@@ -1117,7 +1117,7 @@
   {
    "id": "yki-140",
    "fi": "virhe",
-   "vi": "lỗi",
+   "vi": "lỗi, sai sót",
    "pos": "danh từ",
    "level": "A1",
    "topic": "education"
@@ -1125,7 +1125,7 @@
   {
    "id": "yki-141",
    "fi": "oikein",
-   "vi": "đúng",
+   "vi": "đúng, một cách đúng",
    "pos": "trạng từ",
    "level": "A1",
    "topic": "education"
@@ -1133,7 +1133,7 @@
   {
    "id": "yki-142",
    "fi": "väärin",
-   "vi": "sai",
+   "vi": "sai, một cách sai",
    "pos": "trạng từ",
    "level": "A1",
    "topic": "education"
@@ -1373,7 +1373,7 @@
   {
    "id": "yki-172",
    "fi": "tavata",
-   "vi": "gặp",
+   "vi": "gặp, gặp gỡ",
    "pos": "động từ",
    "level": "A1",
    "topic": "freetime"
@@ -1389,7 +1389,7 @@
   {
    "id": "yki-174",
    "fi": "kuukausi",
-   "vi": "tháng",
+   "vi": "tháng trong năm",
    "pos": "danh từ",
    "level": "A1",
    "topic": "time"
@@ -1397,7 +1397,7 @@
   {
    "id": "yki-175",
    "fi": "vuosi",
-   "vi": "năm",
+   "vi": "năm, mười hai tháng",
    "pos": "danh từ",
    "level": "A1",
    "topic": "time"
@@ -1405,7 +1405,7 @@
   {
    "id": "yki-176",
    "fi": "päivä",
-   "vi": "ngày",
+   "vi": "ngày, ban ngày",
    "pos": "danh từ",
    "level": "A1",
    "topic": "time"
@@ -1413,7 +1413,7 @@
   {
    "id": "yki-177",
    "fi": "tunti",
-   "vi": "giờ",
+   "vi": "giờ, một tiếng",
    "pos": "danh từ",
    "level": "A1",
    "topic": "time"
@@ -1717,7 +1717,7 @@
   {
    "id": "yki-215",
    "fi": "lämmin",
-   "vi": "ấm",
+   "vi": "ấm, ấm áp",
    "pos": "tính từ",
    "level": "A1",
    "topic": "nature"
@@ -1725,7 +1725,7 @@
   {
    "id": "yki-216",
    "fi": "kylmä",
-   "vi": "lạnh",
+   "vi": "lạnh, rét",
    "pos": "tính từ",
    "level": "A1",
    "topic": "nature"
@@ -1941,7 +1941,7 @@
   {
    "id": "yki-243",
    "fi": "peruuttaa",
-   "vi": "hủy",
+   "vi": "hủy, hủy bỏ",
    "pos": "động từ",
    "level": "B1",
    "topic": "society"
@@ -1957,7 +1957,7 @@
   {
    "id": "yki-245",
    "fi": "muistaa",
-   "vi": "nhớ",
+   "vi": "nhớ, ghi nhớ",
    "pos": "động từ",
    "level": "A1",
    "topic": "society"

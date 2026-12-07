@@ -53,7 +53,7 @@
   {
    "id": "cd-019",
    "fi": "oksa",
-   "vi": "cành",
+   "vi": "cành cây",
    "pos": "danh từ",
    "level": "B1",
    "topic": "plants"
@@ -69,7 +69,7 @@
   {
    "id": "cd-021",
    "fi": "juuri",
-   "vi": "rễ",
+   "vi": "rễ cây",
    "pos": "danh từ",
    "level": "B1",
    "topic": "plants"
@@ -101,7 +101,7 @@
   {
    "id": "cd-026",
    "fi": "hedelmä",
-   "vi": "quả",
+   "vi": "quả, trái cây",
    "pos": "danh từ",
    "level": "A2",
    "topic": "plants"
@@ -341,7 +341,7 @@
   {
    "id": "cd-071",
    "fi": "putki",
-   "vi": "ống",
+   "vi": "ống dẫn",
    "pos": "danh từ",
    "level": "B1",
    "topic": "technical"
@@ -413,7 +413,7 @@
   {
    "id": "cd-084",
    "fi": "akseli",
-   "vi": "trục",
+   "vi": "trục máy",
    "pos": "danh từ",
    "level": "C1",
    "topic": "technical"
@@ -653,7 +653,7 @@
   {
    "id": "cd-119",
    "fi": "kupari",
-   "vi": "đồng",
+   "vi": "đồng (kim loại)",
    "pos": "danh từ",
    "level": "B2",
    "topic": "technical"
@@ -813,7 +813,7 @@
   {
    "id": "cd-151",
    "fi": "piiri",
-   "vi": "mạch",
+   "vi": "mạch điện",
    "pos": "danh từ",
    "level": "C1",
    "topic": "technical"

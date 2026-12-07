@@ -40,7 +40,7 @@ kappale|đoạn văn; bản nhạc; cái|n|A2
 luku|chương; con số|n|A2
 sivu|trang; bên|n|A1
 rivi|dòng, hàng|n|A2
-sarake|cột|n|B1
+sarake|cột trong bảng|n|B1
 välimerkki|dấu câu|n|B1
 pilkku|dấu phẩy|n|A2
 piste|dấu chấm; điểm|n|A2
@@ -121,7 +121,7 @@ munuainen|thận|n|B1
 haima|tuyến tụy|n|C2
 suolisto|ruột|n|B2
 mahalaukku|dạ dày|n|B2
-nivel|khớp|n|B1
+nivel|khớp xương|n|B1
 lihas|cơ bắp|n|B1
 jänne|gân|n|B2
 nikama|đốt sống|n|C1
@@ -136,8 +136,8 @@ kuulo|thính giác|n|B1
 hajuaisti|khứu giác|n|B2
 makuaisti|vị giác|n|B2
 tuntoaisti|xúc giác|n|B2
-kuuro|điếc|a|B1
-sokea|mù|a|B1
+kuuro|điếc, không nghe thấy|a|B1
+sokea|mù, không nhìn thấy|a|B1
 vammainen|khuyết tật|a|B1
 vamma|khuyết tật; thương tích|n|B1
 esteetön|không có rào cản|a|B2

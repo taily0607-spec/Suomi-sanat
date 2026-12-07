@@ -67,7 +67,7 @@ rento|thư giãn|a|A2
 jännittynyt|căng thẳng, hồi hộp|a|B1
 levoton|bồn chồn|a|B1
 luottaa|tin tưởng|v|B1
-pelätä|sợ|v|A2
+pelätä|sợ, sợ hãi|v|A2
 rakastua|phải lòng, yêu|v|B1
 välittää|quan tâm|v|B1
 ihailla|ngưỡng mộ|v|B1
@@ -92,7 +92,7 @@ valmentaja|huấn luyện viên|n|A2
 joukkue|đội|n|A2
 peli|trận đấu, trò chơi|n|A1
 voittaa|chiến thắng|v|A2
-hävitä|thua|v|A2
+hävitä|thua, bị thua|v|A2
 ottelu|trận đấu|n|A2
 kilpailu|cuộc thi, cuộc đua|n|A2
 pallo|quả bóng|n|A1
@@ -263,21 +263,21 @@ marraskuu|tháng 11|n|A1
 joulukuu|tháng 12|n|A1
 päivämäärä|ngày tháng|n|A2
 kalenteri|quyển lịch|n|A2
-sekunti|giây|n|A1
+sekunti|giây, đơn vị thời gian|n|A1
 hetki|khoảnh khắc|n|A2
 keskipäivä|buổi trưa|n|A2
 keskiyö|nửa đêm|n|A2
-yö|đêm|n|A1
+yö|đêm, ban đêm|n|A1
 iltapäivä|buổi chiều|n|A1
 nyt|bây giờ|d|A1
 silloin|khi đó|d|A2
 myöhemmin|sau này|d|A2
-aikaisin|sớm|d|A2
-myöhään|muộn|d|A2
-kauan|lâu|d|A2
+aikaisin|sớm, từ sớm|d|A2
+myöhään|muộn, trễ giờ|d|A2
+kauan|lâu, trong thời gian dài|d|A2
 äskettäin|gần đây|d|B1
 edelleen|vẫn còn, tiếp tục|d|B1
-yhä|vẫn|d|B1
+yhä|vẫn, vẫn còn|d|B1
 koskaan|bao giờ, từng|d|A2
 ei koskaan|không bao giờ|p|A2
 joka päivä|mỗi ngày|p|A1
@@ -312,7 +312,7 @@ diabetes|bệnh tiểu đường|n|B1
 astma|bệnh hen suyễn|n|B1
 syöpä|bệnh ung thư|n|B1
 infektio|nhiễm trùng|n|B1
-tulehdus|viêm|n|B1
+tulehdus|viêm, viêm nhiễm|n|B1
 leikkaus|phẫu thuật|n|B1
 tutkimus|việc khám, kiểm tra; nghiên cứu|n|B1
 näyte|mẫu xét nghiệm|n|B2

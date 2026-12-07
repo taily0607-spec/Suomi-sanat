@@ -1,5 +1,6 @@
 // Kiểm thử logic Radio từ vựng: lọc theo cấp, chọn ngẫu nhiên tránh lặp.
-import { radioPool, nextWord, GUESS_CHOICES } from '../js/radio.js';
+import { radioPool, nextWord, GUESS_CHOICES, radioGloss } from '../js/radio.js';
+import { voiceScore } from '../js/speech.js';
 let fail = 0;
 const check = (ok, msg) => { if (!ok) { fail++; console.error('LỖI:', msg); } };
 const words = [];
@@ -16,5 +17,8 @@ check(repeat === 0, 'không lặp trong 5 từ gần nhất: ' + repeat);
 check(nextWord([], []) === null, 'pool rỗng trả về null');
 check(nextWord([words[0]], ['A10']).id === 'A10', 'pool 1 từ vẫn trả về từ đó');
 check(GUESS_CHOICES.includes(3), 'có lựa chọn 3 giây');
+check(radioGloss({ vi: 'ăn', pos: 'động từ' }) === 'ăn, động từ', 'nghĩa một từ kèm loại từ');
+check(radioGloss({ vi: 'bơ (thực phẩm)', pos: 'danh từ' }) === 'bơ (thực phẩm)', 'nghĩa nhiều từ giữ nguyên');
+check(voiceScore({ name: 'Google Tiếng Việt', localService: false }) > voiceScore({ name: 'eSpeak vi', localService: true }), 'ưu tiên giọng tốt');
 if (fail) process.exit(1);
 console.log('test_radio: OK');

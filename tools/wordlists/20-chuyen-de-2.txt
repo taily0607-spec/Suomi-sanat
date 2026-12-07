@@ -51,13 +51,13 @@ luottamuksellinen|bảo mật, thân tình|a|C1
 pesäpallo|bóng chày Phần Lan|n|B1
 uinti|bơi lội|n|A2
 kuntoilu|tập thể dục|n|B1
-tasapeli|hòa|n|B2
+tasapeli|hòa, hòa trận|n|B2
 katsomo|khán đài|n|B2
 #cooking
 kuorrut|phủ, vỏ|n|C1
 uunissa|trong lò|a|B1
 mitta-astia|cốc đong|n|B2
-jauhe|bột|n|B2
+jauhe|bột, dạng bột mịn|n|B2
 jauho|bột mì|n|A2
 #finland
 eduskuntavaalit|bầu cử quốc hội|n|B2

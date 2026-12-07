@@ -89,7 +89,7 @@ kunnianhimoinen|tham vọng|a|B2
 luotettava|đáng tin cậy|a|B1
 pakollinen|bắt buộc|a|B1
 rauhoittava|làm dịu|a|B2
-riittävä|đủ|a|B1
+riittävä|đủ, đầy đủ|a|B1
 sopiva|phù hợp|a|B1
 sopimaton|không phù hợp|a|B2
 tuttu|quen thuộc|a|B1
@@ -176,7 +176,7 @@ säästö|tiền tiết kiệm|n|B1
 laina|khoản vay|n|B1
 korko|lãi suất|n|B2
 velka|nợ|n|B1
-vero|thuế|n|B1
+vero|thuế, tiền nộp cho nhà nước|n|B1
 hintataso|mặt bằng giá|n|B2
 kustannus|chi phí|n|B1
 tuotanto|sản xuất|n|B1

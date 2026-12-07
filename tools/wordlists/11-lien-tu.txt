@@ -81,7 +81,7 @@ niin kuin|giống như|p|B1
 ikään kuin|như thể|p|C1
 aivan kuin|y như là|p|B2
 ellei sitten|trừ khi|p|C2
-mutta|nhưng|d|A1
+mutta|nhưng, song|d|A1
 ainoastaan|chỉ|d|B1
 ainakin|ít nhất|d|B1
 korkeintaan|nhiều nhất|d|B2
@@ -97,9 +97,9 @@ luonnollisesti|một cách tự nhiên, dĩ nhiên|d|B2
 oikeastaan|thật ra|d|B1
 itse asiassa|thực ra|p|B1
 pikemminkin|đúng hơn|d|C1
-ennemmin|thà|d|B2
-joko|hoặc|d|B1
-tai|hoặc|d|A1
+ennemmin|thà, thích hơn|d|B2
+joko|hoặc là|d|B1
+tai|hoặc, hay|d|A1
 tahi|hoặc (cổ)|d|C2
 vai|hay là|d|A2
 entä|còn ... thì sao|d|A2

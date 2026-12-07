@@ -39,7 +39,7 @@ lisääntyä|tăng lên|v|B1
 luopua|từ bỏ|v|B2
 lykätä|hoãn|v|B2
 mainita|đề cập|v|B1
-mitata|đo|v|B1
+mitata|đo, đo lường|v|B1
 muistuttaa|nhắc nhở, giống|v|B1
 myöntää|thừa nhận, cấp|v|B2
 neuvotella|thương lượng|v|B2
@@ -75,13 +75,13 @@ vaatia|yêu cầu|v|B1
 vastustaa|phản đối|v|B2
 vahvistaa|xác nhận, tăng cường|v|B2
 vähentää|giảm|v|B1
-välttää|tránh|v|B1
+välttää|tránh, tránh né|v|B1
 yhdistää|kết nối, kết hợp|v|B1
 ylläpitää|duy trì|v|B2
 ylittää|vượt qua|v|B2
 #adjectives
 ajankohtainen|thời sự, đang diễn ra|a|B2
-alhainen|thấp|a|B2
+alhainen|thấp, mức thấp|a|B2
 avoin|cởi mở, mở|a|B1
 edullinen|giá hời, có lợi|a|B1
 ennakoitava|có thể dự đoán|a|C1
@@ -146,7 +146,7 @@ mielenterveys|sức khỏe tâm thần|n|B2
 ravitsemus|dinh dưỡng|n|B2
 #society
 asianajaja|luật sư|n|B2
-laki|luật|n|B1
+laki|luật, pháp luật|n|B1
 oikeus|quyền, tòa án|n|B1
 oikeudenkäynti|phiên tòa|n|C1
 päätös|quyết định|n|B1

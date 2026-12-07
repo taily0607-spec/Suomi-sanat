@@ -4,12 +4,22 @@
 import { esc, emptyState } from './ui.js';
 import { store } from './store.js';
 import { LEVELS, LEVEL_INFO } from './data.js';
-import { speakAsync, stopSpeaking, isSpeechSupported } from './speech.js';
+import { speakAsync, stopSpeaking, isSpeechSupported, setSpeechRates } from './speech.js';
 
 export const RADIO_KEY = 'radio';
 export const GUESS_CHOICES = [2, 3, 5, 8]; // giây chờ để đoán
 export const GAP_MS = 1000;
-const DEFAULTS = { level: 'A1', cumulative: true, guess: 3 };
+export const SPEEDS = { slow: { label: 'Chậm (dễ nghe)', fi: 0.7, vi: 0.65 }, normal: { label: 'Vừa', fi: 0.85, vi: 0.8 } };
+const DEFAULTS = { level: 'A1', cumulative: true, guess: 3, speed: 'slow' };
+const POS_SAY = { 'danh từ': 'danh từ', 'động từ': 'động từ', 'tính từ': 'tính từ', 'trạng từ': 'trạng từ', 'cụm từ': 'cụm từ' };
+
+/** Lời đọc phần nghĩa Việt: nghĩa chỉ một từ thì đọc kèm loại từ để dễ nghe, dễ phân biệt (vd "ăn, động từ"). */
+export function radioGloss(w) {
+  const vi = String(w.vi || '').trim();
+  const single = vi.split(/\s+/).filter(Boolean).length < 2;
+  const pos = POS_SAY[w.pos];
+  return single && pos ? `${vi}, ${pos}` : vi;
+}
 
 export function radioSettings() {
   const v = store.getSetting(RADIO_KEY, {});
@@ -17,6 +27,7 @@ export function radioSettings() {
   if (!LEVELS.includes(s.level)) s.level = DEFAULTS.level;
   if (!GUESS_CHOICES.includes(s.guess)) s.guess = DEFAULTS.guess;
   s.cumulative = Boolean(s.cumulative);
+  if (!SPEEDS[s.speed]) s.speed = DEFAULTS.speed;
   return s;
 }
 const saveSettings = (patch) => store.setSetting(RADIO_KEY, { ...radioSettings(), ...patch });
@@ -64,8 +75,10 @@ export function radioView(ctx) {
           <option value="1"${s.cumulative ? ' selected' : ''}>Từ A1 đến cấp này</option>
           <option value="0"${s.cumulative ? '' : ' selected'}>Chỉ riêng cấp này</option></select></div>
         <div class="field"><label for="radio-guess">Thời gian chờ để đoán</label><select class="select" id="radio-guess" data-radio="guess">${guessOpts}</select></div>
+        <div class="field"><label for="radio-speed">Tốc độ giọng đọc</label><select class="select" id="radio-speed" data-radio="speed">${Object.entries(SPEEDS).map(([k, v]) => `<option value="${k}"${k === s.speed ? ' selected' : ''}>${v.label}</option>`).join('')}</select></div>
         <p class="muted" id="radio-count">${count} từ trong phạm vi này.</p>
       </div>
+      <p class="muted">Giọng đọc do thiết bị của bạn tạo ra. Muốn tự nhiên hơn: Android → Cài đặt › Quản lý chung › Chuyển văn bản thành giọng nói, chọn engine của Google và tải giọng Tiếng Việt và Suomi; iPhone → Cài đặt › Trợ năng › Nội dung được đọc › Giọng nói, tải giọng "Nâng cao/Enhanced"; máy tính → dùng Chrome hoặc Edge.</p>
       <p class="muted">Lưu ý: nhiều điện thoại dừng giọng đọc khi khoá màn hình hoặc chuyển ứng dụng; hãy để màn hình sáng. Giọng Việt và giọng Phần Lan phụ thuộc thiết bị của bạn.</p>`,
   };
 }
@@ -94,6 +107,7 @@ async function loop(root, ctx, my) {
   const recent = [];
   while (token === my) {
     const s = radioSettings();
+    setSpeechRates({ fi: SPEEDS[s.speed].fi, vi: SPEEDS[s.speed].vi });
     const pool = radioPool(ctx.data.words, s.level, s.cumulative);
     const el = root.querySelector('#radio-word');
     if (!el) return stopRadio(null); // đã rời trang
@@ -107,7 +121,7 @@ async function loop(root, ctx, my) {
     if (token !== my) return;
     const vi = root.querySelector('.radio-vi');
     if (vi) { vi.textContent = w.vi; vi.classList.remove('muted'); }
-    await speakAsync(w.vi, 'vi');
+    await speakAsync(radioGloss(w), 'vi');
     if (token !== my) return;
     await sleep(GAP_MS);
   }
@@ -139,6 +153,7 @@ export function initRadio(root, getCtx) {
     if (k === 'level') saveSettings({ level: b.value });
     else if (k === 'cum') saveSettings({ cumulative: b.value === '1' });
     else if (k === 'guess') saveSettings({ guess: Number(b.value) });
+    else if (k === 'speed') saveSettings({ speed: b.value });
     const ctx = getCtx();
     const s = radioSettings();
     const c = root.querySelector('#radio-count');

@@ -84,6 +84,9 @@ js/tracks.js + data/tracks.json (9 bài đọc, 9 bài nghe ngắn; gộp thêm 
 ## Radio từ vựng (v0.29)
 js/radio.js, route #/radio. Vòng lặp: giọng fi-FI đọc từ → chờ 2/3/5/8 giây để đoán → giọng vi-VN đọc nghĩa → nghỉ 1 giây → từ ngẫu nhiên kế tiếp (tránh lặp ~nửa tập từ gần nhất). Chọn cấp (từ A1 đến cấp đó hoặc riêng cấp) và thời gian đoán; cài đặt lưu trong meta `radio`. Dùng speakAsync/stopSpeaking trong speech.js, Wake Lock giữ màn hình sáng. Hạn chế: nhiều điện thoại dừng giọng đọc khi khoá màn hình (Web Speech API); chưa thử trên thiết bị thật. Kiểm thử: tests/test_radio.mjs, tests/test_ui8.py (giọng đọc giả lập).
 
+## Sửa giọng đọc & nghĩa mơ hồ (v0.29.1)
+speech.js: chọn giọng tốt nhất theo voiceScore (ưu tiên neural/online/Google/Microsoft/Apple, tránh espeak), tốc độ theo ngôn ngữ (setSpeechRates). Radio có chọn tốc độ (mặc định Chậm: fi 0.7, vi 0.65) và đọc nghĩa Việt một từ kèm loại từ (radioGloss, vd "ăn, động từ"). Làm rõ nghĩa 177 dòng từ một chữ dễ nhầm trong tools/wordlists (vd jää → "băng, nước đóng thành đá"); ID không đổi. Giọng vẫn là giọng của thiết bị: muốn tự nhiên hơn cần tải giọng tốt (hướng dẫn trong trang Radio) hoặc dùng file âm thanh thu sẵn.
+
 ## Lỗi/hạn chế còn tồn tại
 - **Chưa thử trên thiết bị thật** (iPhone/Safari, Android Chrome): mới kiểm thử Chromium headless. Cần người dùng thử theo HUONG_DAN_CAI_DAT.md và báo lỗi.
 - Phát âm chỉ kiểm thử bằng giả lập; có giọng Phần Lan hay không phụ thuộc thiết bị.

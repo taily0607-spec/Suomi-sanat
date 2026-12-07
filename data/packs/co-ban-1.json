@@ -357,7 +357,7 @@
   {
    "id": "cb-045",
    "fi": "luu",
-   "vi": "xương",
+   "vi": "xương, bộ xương",
    "pos": "danh từ",
    "level": "B1",
    "topic": "body"
@@ -733,7 +733,7 @@
   {
    "id": "cb-092",
    "fi": "voi",
-   "vi": "bơ",
+   "vi": "bơ (thực phẩm)",
    "pos": "danh từ",
    "level": "A1",
    "topic": "food"
@@ -821,7 +821,7 @@
   {
    "id": "cb-103",
    "fi": "tee",
-   "vi": "trà",
+   "vi": "trà (đồ uống)",
    "pos": "danh từ",
    "level": "A1",
    "topic": "food"
@@ -1237,7 +1237,7 @@
   {
    "id": "cb-155",
    "fi": "avata",
-   "vi": "mở",
+   "vi": "mở, mở ra",
    "pos": "động từ",
    "level": "A1",
    "topic": "home"
@@ -1245,7 +1245,7 @@
   {
    "id": "cb-156",
    "fi": "sulkea",
-   "vi": "đóng",
+   "vi": "đóng, khép lại",
    "pos": "động từ",
    "level": "A1",
    "topic": "home"
@@ -1293,7 +1293,7 @@
   {
    "id": "cb-162",
    "fi": "meri",
-   "vi": "biển",
+   "vi": "biển, vùng nước mặn rộng",
    "pos": "danh từ",
    "level": "A1",
    "topic": "nature"
@@ -1389,7 +1389,7 @@
   {
    "id": "cb-174",
    "fi": "jää",
-   "vi": "băng",
+   "vi": "băng, nước đóng thành đá",
    "pos": "danh từ",
    "level": "A2",
    "topic": "nature"
@@ -1965,7 +1965,7 @@
   {
    "id": "cb-246",
    "fi": "ei",
-   "vi": "không",
+   "vi": "không, phủ định",
    "pos": "trạng từ",
    "level": "A1",
    "topic": "greetings"
@@ -2165,7 +2165,7 @@
   {
    "id": "cb-271",
    "fi": "paljon",
-   "vi": "nhiều",
+   "vi": "nhiều, rất nhiều",
    "pos": "trạng từ",
    "level": "A1",
    "topic": "grammar"
@@ -2173,7 +2173,7 @@
   {
    "id": "cb-272",
    "fi": "vähän",
-   "vi": "ít",
+   "vi": "ít, một chút",
    "pos": "trạng từ",
    "level": "A1",
    "topic": "grammar"
@@ -2189,7 +2189,7 @@
   {
    "id": "cb-274",
    "fi": "myös",
-   "vi": "cũng",
+   "vi": "cũng, cả",
    "pos": "trạng từ",
    "level": "A1",
    "topic": "grammar"
@@ -2197,7 +2197,7 @@
   {
    "id": "cb-275",
    "fi": "mutta",
-   "vi": "nhưng",
+   "vi": "nhưng, song",
    "pos": "trạng từ",
    "level": "A1",
    "topic": "grammar"
@@ -2205,7 +2205,7 @@
   {
    "id": "cb-276",
    "fi": "tai",
-   "vi": "hoặc",
+   "vi": "hoặc, hay",
    "pos": "trạng từ",
    "level": "A1",
    "topic": "grammar"
@@ -2221,7 +2221,7 @@
   {
    "id": "cb-278",
    "fi": "jos",
-   "vi": "nếu",
+   "vi": "nếu, giả sử",
    "pos": "trạng từ",
    "level": "A2",
    "topic": "grammar"
@@ -2229,7 +2229,7 @@
   {
    "id": "cb-279",
    "fi": "kun",
-   "vi": "khi",
+   "vi": "khi, lúc",
    "pos": "trạng từ",
    "level": "A2",
    "topic": "grammar"
@@ -2237,7 +2237,7 @@
   {
    "id": "cb-280",
    "fi": "vain",
-   "vi": "chỉ",
+   "vi": "chỉ, chỉ có",
    "pos": "trạng từ",
    "level": "A1",
    "topic": "grammar"
@@ -2253,7 +2253,7 @@
   {
    "id": "cb-282",
    "fi": "liian",
-   "vi": "quá",
+   "vi": "quá, quá mức",
    "pos": "trạng từ",
    "level": "A2",
    "topic": "grammar"
@@ -2293,7 +2293,7 @@
   {
    "id": "cb-287",
    "fi": "tehdä",
-   "vi": "làm",
+   "vi": "làm, thực hiện",
    "pos": "động từ",
    "level": "A1",
    "topic": "verbs"
@@ -2349,7 +2349,7 @@
   {
    "id": "cb-294",
    "fi": "ottaa",
-   "vi": "lấy",
+   "vi": "lấy, cầm lấy",
    "pos": "động từ",
    "level": "A1",
    "topic": "verbs"
@@ -2389,7 +2389,7 @@
   {
    "id": "cb-299",
    "fi": "kysyä",
-   "vi": "hỏi",
+   "vi": "hỏi, đặt câu hỏi",
    "pos": "động từ",
    "level": "A1",
    "topic": "verbs"
@@ -2405,7 +2405,7 @@
   {
    "id": "cb-301",
    "fi": "ajatella",
-   "vi": "nghĩ",
+   "vi": "nghĩ, suy nghĩ",
    "pos": "động từ",
    "level": "A2",
    "topic": "verbs"
@@ -2413,7 +2413,7 @@
   {
    "id": "cb-302",
    "fi": "uskoa",
-   "vi": "tin",
+   "vi": "tin, tin tưởng",
    "pos": "động từ",
    "level": "A2",
    "topic": "verbs"
@@ -2437,7 +2437,7 @@
   {
    "id": "cb-305",
    "fi": "elää",
-   "vi": "sống",
+   "vi": "sống, còn sống",
    "pos": "động từ",
    "level": "A2",
    "topic": "verbs"
@@ -2477,7 +2477,7 @@
   {
    "id": "cb-310",
    "fi": "seistä",
-   "vi": "đứng",
+   "vi": "đứng, đứng yên",
    "pos": "động từ",
    "level": "A2",
    "topic": "verbs"
@@ -2589,7 +2589,7 @@
   {
    "id": "cb-324",
    "fi": "kokeilla",
-   "vi": "thử",
+   "vi": "thử, thử nghiệm",
    "pos": "động từ",
    "level": "A2",
    "topic": "verbs"
@@ -2725,7 +2725,7 @@
   {
    "id": "cb-341",
    "fi": "pudota",
-   "vi": "rơi",
+   "vi": "rơi, rớt",
    "pos": "động từ",
    "level": "B1",
    "topic": "verbs"
@@ -2749,7 +2749,7 @@
   {
    "id": "cb-344",
    "fi": "leikata",
-   "vi": "cắt",
+   "vi": "cắt, cắt ra",
    "pos": "động từ",
    "level": "A2",
    "topic": "verbs"
@@ -2949,7 +2949,7 @@
   {
    "id": "cb-369",
    "fi": "täysi",
-   "vi": "đầy",
+   "vi": "đầy, đầy ắp",
    "pos": "tính từ",
    "level": "A2",
    "topic": "adjectives"
@@ -2965,7 +2965,7 @@
   {
    "id": "cb-371",
    "fi": "kuuma",
-   "vi": "nóng",
+   "vi": "nóng, nhiệt độ cao",
    "pos": "tính từ",
    "level": "A1",
    "topic": "adjectives"
@@ -3053,7 +3053,7 @@
   {
    "id": "cb-382",
    "fi": "tylsä",
-   "vi": "chán",
+   "vi": "chán, tẻ nhạt",
    "pos": "tính từ",
    "level": "A2",
    "topic": "adjectives"
@@ -3117,7 +3117,7 @@
   {
    "id": "cb-390",
    "fi": "väärä",
-   "vi": "sai",
+   "vi": "sai, không đúng",
    "pos": "tính từ",
    "level": "A2",
    "topic": "adjectives"
@@ -3173,7 +3173,7 @@
   {
    "id": "cb-397",
    "fi": "heikko",
-   "vi": "yếu",
+   "vi": "yếu, yếu ớt",
    "pos": "tính từ",
    "level": "A2",
    "topic": "adjectives"
@@ -3565,7 +3565,7 @@
   {
    "id": "cb-446",
    "fi": "raha",
-   "vi": "tiền",
+   "vi": "tiền, tiền bạc",
    "pos": "danh từ",
    "level": "A1",
    "topic": "communication"
@@ -3613,7 +3613,7 @@
   {
    "id": "cb-452",
    "fi": "laki",
-   "vi": "luật",
+   "vi": "luật, pháp luật",
    "pos": "danh từ",
    "level": "B1",
    "topic": "communication"

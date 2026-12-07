@@ -58,7 +58,7 @@ selkä|lưng|n|A1
 vatsa|bụng|n|A1
 sydän|tim|n|A1
 iho|da|n|A2
-luu|xương|n|B1
+luu|xương, bộ xương|n|B1
 veri|máu|n|A2
 #clothes
 vaate|quần áo, trang phục|n|A2
@@ -108,7 +108,7 @@ appelsiini|quả cam|n|A1
 mansikka|dâu tây|n|A1
 marja|quả mọng|n|A2
 muna|quả trứng|n|A1
-voi|bơ|n|A1
+voi|bơ (thực phẩm)|n|A1
 sokeri|đường|n|A1
 suola|muối|n|A1
 pippuri|hạt tiêu|n|A2
@@ -119,7 +119,7 @@ jäätelö|kem|n|A1
 mehu|nước ép|n|A1
 olut|bia|n|A1
 viini|rượu vang|n|A1
-tee|trà|n|A1
+tee|trà (đồ uống)|n|A1
 keitto|món súp|n|A1
 salaatti|món salad|n|A1
 makkara|xúc xích|n|A1
@@ -172,15 +172,15 @@ laatikko|cái hộp, ngăn kéo|n|A2
 tiskata|rửa bát|v|A2
 pestä|rửa, giặt|v|A2
 imuroida|hút bụi|v|A2
-avata|mở|v|A1
-sulkea|đóng|v|A1
+avata|mở, mở ra|v|A1
+sulkea|đóng, khép lại|v|A1
 lukita|khóa lại|v|B1
 #nature
 puu|cái cây|n|A1
 kukka|bông hoa|n|A1
 ruoho|cỏ|n|A2
 järvi|cái hồ|n|A1
-meri|biển|n|A1
+meri|biển, vùng nước mặn rộng|n|A1
 joki|dòng sông|n|A1
 vuori|ngọn núi|n|A2
 saari|hòn đảo|n|A1
@@ -192,7 +192,7 @@ tähti|ngôi sao|n|A1
 pilvi|đám mây|n|A2
 ukkonen|sấm sét|n|A2
 myrsky|cơn bão|n|B1
-jää|băng|n|A2
+jää|băng, nước đóng thành đá|n|A2
 sumu|sương mù|n|A2
 ranta|bờ biển, bãi biển|n|A1
 luonto|thiên nhiên|n|A2
@@ -267,7 +267,7 @@ onnea|chúc may mắn, chúc mừng|d|A1
 hauska tavata|rất vui được gặp|p|A1
 mitä kuuluu|bạn khỏe không|p|A1
 kyllä|vâng, có|d|A1
-ei|không|d|A1
+ei|không, phủ định|d|A1
 ehkä|có lẽ|d|A1
 kippis|cạn ly|d|A1
 hyvää ruokahalua|chúc ngon miệng|p|A1
@@ -293,47 +293,47 @@ miksi|tại sao|r|A1
 miten|như thế nào|r|A1
 kuka|ai|r|A1
 mikä|cái gì|r|A1
-paljon|nhiều|d|A1
-vähän|ít|d|A1
+paljon|nhiều, rất nhiều|d|A1
+vähän|ít, một chút|d|A1
 kaikki|tất cả|r|A1
-myös|cũng|d|A1
-mutta|nhưng|d|A1
-tai|hoặc|d|A1
+myös|cũng, cả|d|A1
+mutta|nhưng, song|d|A1
+tai|hoặc, hay|d|A1
 koska|bởi vì|d|A2
-jos|nếu|d|A2
-kun|khi|d|A2
-vain|chỉ|d|A1
+jos|nếu, giả sử|d|A2
+kun|khi, lúc|d|A2
+vain|chỉ, chỉ có|d|A1
 hyvin|rất, tốt|d|A1
-liian|quá|d|A2
+liian|quá, quá mức|d|A2
 tosi|thật, rất|d|A2
 #verbs
 olla|là, thì, ở|v|A1
 tulla|đến|v|A1
 mennä|đi|v|A1
-tehdä|làm|v|A1
+tehdä|làm, thực hiện|v|A1
 nähdä|nhìn thấy|v|A1
 tietää|biết (thông tin)|v|A1
 haluta|muốn|v|A1
 voida|có thể|v|A1
 täytyä|phải, cần phải|v|A2
 antaa|cho, đưa|v|A1
-ottaa|lấy|v|A1
+ottaa|lấy, cầm lấy|v|A1
 löytää|tìm thấy|v|A1
 etsiä|tìm kiếm|v|A1
 odottaa|chờ đợi|v|A1
 auttaa|giúp đỡ|v|A1
-kysyä|hỏi|v|A1
+kysyä|hỏi, đặt câu hỏi|v|A1
 vastata|trả lời|v|A1
-ajatella|nghĩ|v|A2
-uskoa|tin|v|A2
+ajatella|nghĩ, suy nghĩ|v|A2
+uskoa|tin, tin tưởng|v|A2
 rakastaa|yêu|v|A2
 asua|sống, cư trú|v|A1
-elää|sống|v|A2
+elää|sống, còn sống|v|A2
 nukkua|ngủ|v|A1
 herätä|thức dậy|v|A1
 nousta|đứng dậy, đi lên|v|A1
 istua|ngồi|v|A1
-seistä|đứng|v|A2
+seistä|đứng, đứng yên|v|A2
 kävellä|đi bộ|v|A1
 juosta|chạy|v|A1
 ajaa|lái xe, đi (bằng xe)|v|A1
@@ -347,7 +347,7 @@ palata|quay lại|v|A2
 aloittaa|bắt đầu|v|A1
 lopettaa|kết thúc, dừng|v|A1
 jatkaa|tiếp tục|v|A2
-kokeilla|thử|v|A2
+kokeilla|thử, thử nghiệm|v|A2
 käyttää|sử dụng|v|A2
 tarvita|cần|v|A1
 näyttää|cho xem; trông có vẻ|v|A2
@@ -364,10 +364,10 @@ rakentaa|xây dựng|v|A2
 lainata|mượn, cho mượn|v|A2
 kuolla|chết|v|A2
 syntyä|được sinh ra|v|A2
-pudota|rơi|v|B1
+pudota|rơi, rớt|v|B1
 rikkoa|làm vỡ, phá|v|B1
 korjata|sửa chữa|v|A2
-leikata|cắt|v|A2
+leikata|cắt, cắt ra|v|A2
 lämmittää|làm ấm|v|B1
 #adjectives
 iso|to, lớn|a|A1
@@ -393,9 +393,9 @@ puhdas|sạch|a|A1
 likainen|bẩn|a|A2
 avoin|mở, cởi mở|a|A2
 kiinni|đóng (đang đóng)|d|A1
-täysi|đầy|a|A2
+täysi|đầy, đầy ắp|a|A2
 tyhjä|trống rỗng|a|A2
-kuuma|nóng|a|A1
+kuuma|nóng, nhiệt độ cao|a|A1
 märkä|ướt|a|A2
 kuiva|khô|a|A2
 iloinen|vui vẻ|a|A1
@@ -406,7 +406,7 @@ onnellinen|hạnh phúc|a|A2
 tyytyväinen|hài lòng|a|A2
 yksinäinen|cô đơn|a|B1
 hauska|vui, hài hước|a|A1
-tylsä|chán|a|A2
+tylsä|chán, tẻ nhạt|a|A2
 mielenkiintoinen|thú vị|a|A2
 outo|lạ lùng|a|B1
 tuttu|quen thuộc|a|A2
@@ -414,14 +414,14 @@ oma|của riêng mình|a|A2
 sama|giống nhau, cùng|a|A1
 erilainen|khác nhau|a|A2
 oikea|đúng; bên phải; thật|a|A1
-väärä|sai|a|A2
+väärä|sai, không đúng|a|A2
 valmis|xong, sẵn sàng|a|A2
 vapaa|tự do, rảnh|a|A1
 varattu|bận, đã đặt trước|a|A2
 kiireinen|bận rộn|a|A2
 rauhallinen|yên tĩnh, bình tĩnh|a|A2
 vahva|mạnh mẽ|a|A2
-heikko|yếu|a|A2
+heikko|yếu, yếu ớt|a|A2
 rikas|giàu|a|A2
 köyhä|nghèo|a|A2
 nälkäinen|đói|a|A1
@@ -471,13 +471,13 @@ kuolema|cái chết|n|B1
 rakkaus|tình yêu|n|A2
 rauha|hòa bình, sự yên tĩnh|n|A2
 sota|chiến tranh|n|A2
-raha|tiền|n|A1
+raha|tiền, tiền bạc|n|A1
 yritys|công ty; nỗ lực|n|A2
 tehdas|nhà máy|n|A2
 valtio|nhà nước, quốc gia|n|B1
 hallitus|chính phủ|n|B1
 presidentti|tổng thống|n|A2
-laki|luật|n|B1
+laki|luật, pháp luật|n|B1
 vaalit|cuộc bầu cử|n|B1
 uskonto|tôn giáo|n|B1
 kulttuuri|văn hóa|n|A2
