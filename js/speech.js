@@ -46,5 +46,24 @@ export function speakSeq(parts) {
   return true;
 }
 
+/** Đọc một đoạn và chờ đọc xong (có thời gian chờ tối đa, vì một số trình duyệt không bắn sự kiện kết thúc). */
+export function speakAsync(text, lang = 'fi') {
+  return new Promise((resolve) => {
+    if (!isSpeechSupported() || !text) return resolve(false);
+    const utter = makeUtterance(text, lang);
+    let done = false;
+    const end = (ok) => { if (!done) { done = true; clearTimeout(t); resolve(ok); } };
+    const t = setTimeout(() => end(false), 2500 + text.length * 350);
+    utter.onend = () => end(true);
+    utter.onerror = () => end(false);
+    window.speechSynthesis.speak(utter);
+  });
+}
+
+/** Dừng mọi giọng đang đọc. */
+export function stopSpeaking() {
+  if (isSpeechSupported()) window.speechSynthesis.cancel();
+}
+
 // Một số trình duyệt nạp giọng bất đồng bộ; gọi sớm để danh sách sẵn sàng khi người dùng bấm.
 if (isSpeechSupported()) window.speechSynthesis.getVoices();

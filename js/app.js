@@ -15,6 +15,7 @@ import {
 } from './flashcard.js';
 import { placementView, placementAction, placementAreaHtml, placementSetPlan, _placementSession } from './placement.js';
 import { coursesView } from './courses.js';
+import { radioView, initRadio } from './radio.js';
 import { loadTracks, practiceHubView, trackView, initTracks } from './tracks.js';
 import { grammarView, loadGrammar, toggleGrammarDone } from './grammar.js';
 import {
@@ -175,6 +176,7 @@ async function start() {
     { path: '/typing/:scope/:dir', view: practiceView('typing'), nav: 'study' },
     { path: '/placement', view: placementView, nav: 'study' },
     { path: '/courses', view: coursesView, nav: 'home' },
+    { path: '/radio', view: radioView, nav: 'study' },
     { path: '/practice', view: practiceHubView, nav: 'study' },
     { path: '/practice/:track', view: trackView, nav: 'study' },
     { path: '/practice/:track/:mode', view: trackView, nav: 'study' },
@@ -201,6 +203,7 @@ async function start() {
 
   initSkills(root, () => ctx);
   initTracks(root, () => ctx);
+  initRadio(root, () => ctx);
   router = createRouter(
     routes,
     (route, params) => {

@@ -1,11 +1,11 @@
 {
   "name": "finnish-vocab",
-  "version": "0.28.0",
+  "version": "0.29.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node tests/test_yki.mjs && node tests/test_data.mjs && node tests/test_logic.mjs && node tests/test_core.mjs && node tests/test_placement.mjs && node tests/test_courses.mjs && node tests/test_grammar.mjs && node tests/test_exam.mjs && node tests/test_tracks.mjs",
-    "test:ui": "python3 -I tests/test_ui.py && python3 -I tests/test_ui2.py && python3 -I tests/test_ui3.py && python3 -I tests/test_ui4.py && python3 -I tests/test_ui5.py && python3 -I tests/test_ui6.py && python3 -I tests/test_ui7.py",
+    "test": "node tests/test_yki.mjs && node tests/test_data.mjs && node tests/test_logic.mjs && node tests/test_core.mjs && node tests/test_placement.mjs && node tests/test_courses.mjs && node tests/test_grammar.mjs && node tests/test_exam.mjs && node tests/test_tracks.mjs && node tests/test_radio.mjs",
+    "test:ui": "python3 -I tests/test_ui.py && python3 -I tests/test_ui2.py && python3 -I tests/test_ui3.py && python3 -I tests/test_ui4.py && python3 -I tests/test_ui5.py && python3 -I tests/test_ui6.py && python3 -I tests/test_ui7.py && python3 -I tests/test_ui8.py",
     "release": "python3 tools/release.py"
   }
 }

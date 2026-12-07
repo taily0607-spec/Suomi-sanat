@@ -266,3 +266,8 @@ textarea.sk-write { min-height: 9rem; resize: vertical; }
 .tr-icon { font-size: 1.8rem; }
 .tr-grid { grid-template-columns: 1fr; }
 .list-plain { list-style: none; padding: 0; display: grid; gap: 4px; }
+.radio-card { text-align: center; }
+.radio-now { display: grid; gap: 6px; min-height: 5.5rem; align-content: center; }
+.radio-fi { font-size: 2rem; font-weight: 700; word-break: break-word; }
+.radio-vi { font-size: 1.3rem; }
+.radio-ctrl { display: flex; gap: 8px; justify-content: center; margin: 8px 0 0; }

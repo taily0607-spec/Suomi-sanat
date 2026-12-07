@@ -81,6 +81,9 @@ Thêm lô 19 (bo-sung-b, 41 từ) và 20 (chuyen-de-2, 78 từ) → 3994 từ. N
 ## 4 khoá luyện & test 3 phút (v0.28)
 js/tracks.js + data/tracks.json (9 bài đọc, 9 bài nghe ngắn; gộp thêm bài đọc/nghe của exam.json và 118 câu ngữ pháp từ grammar.json; từ vựng sinh từ bộ từ). Route #/practice (hub), #/practice/:track, #/practice/:track/learn|quick (track = vocab|grammar|reading|listening). Học bài: ~8 câu ngữ pháp hoặc 2–3 bài đọc/nghe, có giải thích/bản dịch; Test 3 phút: đếm ngược 180 giây, tự chuyển câu, lưu 10 kết quả gần nhất. Tiến độ trong meta `tracks` (start/ok/bad/quick), đi theo sao lưu. Đáp án tự xáo khi hiển thị. Kiểm thử: tests/test_tracks.mjs, tests/test_ui7.py. Khoá từ vựng vẫn dùng #/courses và #/review (10 phút).
 
+## Radio từ vựng (v0.29)
+js/radio.js, route #/radio. Vòng lặp: giọng fi-FI đọc từ → chờ 2/3/5/8 giây để đoán → giọng vi-VN đọc nghĩa → nghỉ 1 giây → từ ngẫu nhiên kế tiếp (tránh lặp ~nửa tập từ gần nhất). Chọn cấp (từ A1 đến cấp đó hoặc riêng cấp) và thời gian đoán; cài đặt lưu trong meta `radio`. Dùng speakAsync/stopSpeaking trong speech.js, Wake Lock giữ màn hình sáng. Hạn chế: nhiều điện thoại dừng giọng đọc khi khoá màn hình (Web Speech API); chưa thử trên thiết bị thật. Kiểm thử: tests/test_radio.mjs, tests/test_ui8.py (giọng đọc giả lập).
+
 ## Lỗi/hạn chế còn tồn tại
 - **Chưa thử trên thiết bị thật** (iPhone/Safari, Android Chrome): mới kiểm thử Chromium headless. Cần người dùng thử theo HUONG_DAN_CAI_DAT.md và báo lỗi.
 - Phát âm chỉ kiểm thử bằng giả lập; có giọng Phần Lan hay không phụ thuộc thiết bị.
