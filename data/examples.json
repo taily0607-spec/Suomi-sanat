@@ -1,698 +1,2314 @@
 {
-"talo": {
-"fi": "Meidän talo on iso.",
-"vi": "Nhà của chúng tôi to."
-},
-"koti": {
-"fi": "Menen kotiin.",
-"vi": "Tôi về nhà."
-},
-"koulu": {
-"fi": "Lapset ovat koulussa.",
-"vi": "Bọn trẻ đang ở trường."
-},
-"kauppa": {
-"fi": "Käyn kaupassa joka päivä.",
-"vi": "Ngày nào tôi cũng đi cửa hàng."
-},
-"ruoka": {
-"fi": "Ruoka on hyvää.",
-"vi": "Đồ ăn ngon."
-},
-"vesi": {
-"fi": "Juon vettä.",
-"vi": "Tôi uống nước."
-},
-"kahvi": {
-"fi": "Haluatko kahvia?",
-"vi": "Bạn muốn cà phê không?"
-},
-"maito": {
-"fi": "Ostan maitoa.",
-"vi": "Tôi mua sữa."
-},
-"leipä": {
-"fi": "Syön leipää aamulla.",
-"vi": "Buổi sáng tôi ăn bánh mì."
-},
-"kala": {
-"fi": "En syö kalaa.",
-"vi": "Tôi không ăn cá."
-},
-"kissa": {
-"fi": "Meillä on kissa.",
-"vi": "Nhà chúng tôi có một con mèo."
-},
-"koira": {
-"fi": "Koira juoksee puistossa.",
-"vi": "Con chó chạy trong công viên."
-},
-"auto": {
-"fi": "Minulla ei ole autoa.",
-"vi": "Tôi không có ô tô."
-},
-"bussi": {
-"fi": "Bussi tulee kymmenen minuutin päästä.",
-"vi": "Mười phút nữa xe buýt đến."
-},
-"juna": {
-"fi": "Juna lähtee kello kahdeksan.",
-"vi": "Tàu khởi hành lúc tám giờ."
-},
-"kirja": {
-"fi": "Luen hyvää kirjaa.",
-"vi": "Tôi đang đọc một quyển sách hay."
-},
-"työ": {
-"fi": "Minulla on työ.",
-"vi": "Tôi có việc làm."
-},
-"ystävä": {
-"fi": "Hän on minun ystäväni.",
-"vi": "Anh ấy là bạn của tôi."
-},
-"perhe": {
-"fi": "Perheeni asuu Vietnamissa.",
-"vi": "Gia đình tôi sống ở Việt Nam."
-},
-"äiti": {
-"fi": "Äiti laittaa ruokaa.",
-"vi": "Mẹ nấu ăn."
-},
-"isä": {
-"fi": "Isä on töissä.",
-"vi": "Bố đang đi làm."
-},
-"lapsi": {
-"fi": "Lapsi nukkuu.",
-"vi": "Đứa trẻ đang ngủ."
-},
-"päivä": {
-"fi": "Hyvää päivää!",
-"vi": "Chào buổi trưa!"
-},
-"yö": {
-"fi": "Yö on pitkä.",
-"vi": "Đêm thì dài."
-},
-"aamu": {
-"fi": "Aamulla juon kahvia.",
-"vi": "Buổi sáng tôi uống cà phê."
-},
-"ilta": {
-"fi": "Illalla katson televisiota.",
-"vi": "Buổi tối tôi xem tivi."
-},
-"viikko": {
-"fi": "Viikossa on seitsemän päivää.",
-"vi": "Một tuần có bảy ngày."
-},
-"kuukausi": {
-"fi": "Kuukausi on pitkä aika.",
-"vi": "Một tháng là khoảng thời gian dài."
-},
-"vuosi": {
-"fi": "Asun täällä kaksi vuotta.",
-"vi": "Tôi sống ở đây hai năm."
-},
-"raha": {
-"fi": "Minulla ei ole rahaa.",
-"vi": "Tôi không có tiền."
-},
-"hinta": {
-"fi": "Mikä on hinta?",
-"vi": "Giá bao nhiêu?"
-},
-"puhelin": {
-"fi": "Puhelimeni on pöydällä.",
-"vi": "Điện thoại của tôi ở trên bàn."
-},
-"pöytä": {
-"fi": "Kirja on pöydällä.",
-"vi": "Quyển sách ở trên bàn."
-},
-"tuoli": {
-"fi": "Istu tuolille.",
-"vi": "Hãy ngồi xuống ghế."
-},
-"ovi": {
-"fi": "Avaa ovi, kiitos.",
-"vi": "Làm ơn mở cửa."
-},
-"ikkuna": {
-"fi": "Ikkuna on auki.",
-"vi": "Cửa sổ đang mở."
-},
-"katu": {
-"fi": "Katu on pitkä.",
-"vi": "Con phố dài."
-},
-"kaupunki": {
-"fi": "Helsinki on kaupunki.",
-"vi": "Helsinki là một thành phố."
-},
-"maa": {
-"fi": "Suomi on pieni maa.",
-"vi": "Phần Lan là một đất nước nhỏ."
-},
-"sää": {
-"fi": "Sää on kylmä.",
-"vi": "Thời tiết lạnh."
-},
-"lumi": {
-"fi": "Talvella on paljon lunta.",
-"vi": "Mùa đông có nhiều tuyết."
-},
-"sade": {
-"fi": "Tänään sataa vettä.",
-"vi": "Hôm nay trời mưa."
-},
-"aurinko": {
-"fi": "Aurinko paistaa.",
-"vi": "Mặt trời chiếu sáng."
-},
-"hyvä": {
-"fi": "Tämä on hyvä idea.",
-"vi": "Đây là ý hay."
-},
-"huono": {
-"fi": "Sää on huono.",
-"vi": "Thời tiết xấu."
-},
-"iso": {
-"fi": "Se on iso talo.",
-"vi": "Đó là ngôi nhà lớn."
-},
-"pieni": {
-"fi": "Meillä on pieni asunto.",
-"vi": "Chúng tôi có căn hộ nhỏ."
-},
-"uusi": {
-"fi": "Ostin uuden puhelimen.",
-"vi": "Tôi đã mua điện thoại mới."
-},
-"vanha": {
-"fi": "Auto on vanha.",
-"vi": "Chiếc xe cũ."
-},
-"kylmä": {
-"fi": "Ulkona on kylmä.",
-"vi": "Ngoài trời lạnh."
-},
-"kuuma": {
-"fi": "Kahvi on kuumaa.",
-"vi": "Cà phê nóng."
-},
-"helppo": {
-"fi": "Tehtävä on helppo.",
-"vi": "Bài tập dễ."
-},
-"vaikea": {
-"fi": "Suomen kieli on vaikea.",
-"vi": "Tiếng Phần Lan khó."
-},
-"kallis": {
-"fi": "Tämä on liian kallis.",
-"vi": "Cái này đắt quá."
-},
-"halpa": {
-"fi": "Tämä paita on halpa.",
-"vi": "Cái áo này rẻ."
-},
-"nopea": {
-"fi": "Juna on nopea.",
-"vi": "Tàu nhanh."
-},
-"hidas": {
-"fi": "Puhu hitaasti, kiitos.",
-"vi": "Làm ơn nói chậm thôi."
-},
-"mennä": {
-"fi": "Menen töihin bussilla.",
-"vi": "Tôi đi làm bằng xe buýt."
-},
-"tulla": {
-"fi": "Tulen huomenna.",
-"vi": "Mai tôi đến."
-},
-"syödä": {
-"fi": "Syömme illalla yhdessä.",
-"vi": "Buổi tối chúng tôi ăn cùng nhau."
-},
-"juoda": {
-"fi": "Juon teetä.",
-"vi": "Tôi uống trà."
-},
-"nukkua": {
-"fi": "Lapsi nukkuu sängyssä.",
-"vi": "Đứa trẻ ngủ trên giường."
-},
-"asua": {
-"fi": "Asun Helsingissä.",
-"vi": "Tôi sống ở Helsinki."
-},
-"työskennellä": {
-"fi": "Työskentelen sairaalassa.",
-"vi": "Tôi làm việc ở bệnh viện."
-},
-"opiskella": {
-"fi": "Opiskelen suomea.",
-"vi": "Tôi học tiếng Phần Lan."
-},
-"puhua": {
-"fi": "Puhutko englantia?",
-"vi": "Bạn nói tiếng Anh không?"
-},
-"ymmärtää": {
-"fi": "En ymmärrä.",
-"vi": "Tôi không hiểu."
-},
-"osata": {
-"fi": "Osaan vähän suomea.",
-"vi": "Tôi biết một ít tiếng Phần Lan."
-},
-"haluta": {
-"fi": "Haluan vettä.",
-"vi": "Tôi muốn nước."
-},
-"tietää": {
-"fi": "En tiedä.",
-"vi": "Tôi không biết."
-},
-"ostaa": {
-"fi": "Ostan leipää ja maitoa.",
-"vi": "Tôi mua bánh mì và sữa."
-},
-"maksaa": {
-"fi": "Voinko maksaa kortilla?",
-"vi": "Tôi trả bằng thẻ được không?"
-},
-"auttaa": {
-"fi": "Voitko auttaa minua?",
-"vi": "Bạn giúp tôi được không?"
-},
-"odottaa": {
-"fi": "Odotan bussia.",
-"vi": "Tôi đợi xe buýt."
-},
-"soittaa": {
-"fi": "Soitan sinulle illalla.",
-"vi": "Tối tôi sẽ gọi cho bạn."
-},
-"lukea": {
-"fi": "Luen kirjaa.",
-"vi": "Tôi đọc sách."
-},
-"kirjoittaa": {
-"fi": "Kirjoitan kirjeen.",
-"vi": "Tôi viết một bức thư."
-},
-"katsoa": {
-"fi": "Katson elokuvaa.",
-"vi": "Tôi xem phim."
-},
-"kuunnella": {
-"fi": "Kuuntelen musiikkia.",
-"vi": "Tôi nghe nhạc."
-},
-"rakastaa": {
-"fi": "Rakastan sinua.",
-"vi": "Anh yêu em."
-},
-"pitää": {
-"fi": "Pidän kahvista.",
-"vi": "Tôi thích cà phê."
-},
-"löytää": {
-"fi": "En löydä avaimia.",
-"vi": "Tôi không tìm thấy chìa khóa."
-},
-"avata": {
-"fi": "Voitko avata ikkunan?",
-"vi": "Bạn mở cửa sổ giúp tôi được không?"
-},
-"sulkea": {
-"fi": "Sulje ovi, kiitos.",
-"vi": "Làm ơn đóng cửa."
-},
-"antaa": {
-"fi": "Anna minulle vettä.",
-"vi": "Cho tôi nước."
-},
-"ottaa": {
-"fi": "Otan kahvin.",
-"vi": "Tôi lấy một ly cà phê."
-},
-"laittaa": {
-"fi": "Laitan ruokaa.",
-"vi": "Tôi nấu ăn."
-},
-"käydä": {
-"fi": "Käyn kuntosalilla kahdesti viikossa.",
-"vi": "Tôi đi phòng gym hai lần một tuần."
-},
-"asunto": {
-"fi": "Etsin uutta asuntoa.",
-"vi": "Tôi đang tìm căn hộ mới."
-},
-"vuokra": {
-"fi": "Vuokra on kallis.",
-"vi": "Tiền thuê nhà đắt."
-},
-"lääkäri": {
-"fi": "Minun pitää mennä lääkäriin.",
-"vi": "Tôi phải đi khám bác sĩ."
-},
-"sairaala": {
-"fi": "Hän on sairaalassa.",
-"vi": "Anh ấy đang ở bệnh viện."
-},
-"apteekki": {
-"fi": "Apteekki on kiinni.",
-"vi": "Hiệu thuốc đóng cửa."
-},
-"kipu": {
-"fi": "Minulla on kipua.",
-"vi": "Tôi bị đau."
-},
-"kuume": {
-"fi": "Lapsella on kuume.",
-"vi": "Đứa trẻ bị sốt."
-},
-"päänsärky": {
-"fi": "Minulla on päänsärky.",
-"vi": "Tôi bị đau đầu."
-},
-"tänään": {
-"fi": "Tänään on maanantai.",
-"vi": "Hôm nay là thứ Hai."
-},
-"huomenna": {
-"fi": "Huomenna sataa.",
-"vi": "Ngày mai trời mưa."
-},
-"eilen": {
-"fi": "Eilen olin kotona.",
-"vi": "Hôm qua tôi ở nhà."
-},
-"nyt": {
-"fi": "Minulla on nyt kiire.",
-"vi": "Bây giờ tôi đang bận."
-},
-"aina": {
-"fi": "Hän on aina ajoissa.",
-"vi": "Anh ấy lúc nào cũng đúng giờ."
-},
-"joskus": {
-"fi": "Joskus käyn elokuvissa.",
-"vi": "Thỉnh thoảng tôi đi xem phim."
-},
-"harvoin": {
-"fi": "Syön harvoin lihaa.",
-"vi": "Tôi hiếm khi ăn thịt."
-},
-"kiire": {
-"fi": "Minulla on kiire.",
-"vi": "Tôi đang vội."
-},
-"aika": {
-"fi": "Minulla ei ole aikaa.",
-"vi": "Tôi không có thời gian."
-},
-"paljon": {
-"fi": "Täällä on paljon ihmisiä.",
-"vi": "Ở đây có nhiều người."
-},
-"vähän": {
-"fi": "Puhun vähän suomea.",
-"vi": "Tôi nói một ít tiếng Phần Lan."
-},
-"kiitos": {
-"fi": "Kiitos avusta!",
-"vi": "Cảm ơn đã giúp!"
-},
-"anteeksi": {
-"fi": "Anteeksi, missä on asema?",
-"vi": "Xin lỗi, nhà ga ở đâu?"
-},
-"asema": {
-"fi": "Asema on lähellä.",
-"vi": "Nhà ga ở gần."
-},
-"lippu": {
-"fi": "Yksi lippu, kiitos.",
-"vi": "Cho một vé."
-},
-"posti": {
-"fi": "Posti on kadun toisella puolella.",
-"vi": "Bưu điện ở bên kia đường."
-},
-"pankki": {
-"fi": "Pankki on auki kello yhdeksästä.",
-"vi": "Ngân hàng mở cửa từ chín giờ."
-},
-"ravintola": {
-"fi": "Menemme ravintolaan illalla.",
-"vi": "Tối nay chúng tôi đi nhà hàng."
-},
-"kuuluu": {
-"fi": "Mitä kuuluu?",
-"vi": "Bạn khỏe không?"
-},
-"vapaa-aika": {
-"fi": "Vapaa-ajalla luen kirjoja.",
-"vi": "Lúc rảnh tôi đọc sách."
-},
-"harrastus": {
-"fi": "Mikä on sinun harrastuksesi?",
-"vi": "Sở thích của bạn là gì?"
-},
-"loma": {
-"fi": "Lomalla matkustan Suomeen.",
-"vi": "Trong kỳ nghỉ tôi đi du lịch Phần Lan."
-},
-"viikonloppu": {
-"fi": "Viikonloppuna lepään.",
-"vi": "Cuối tuần tôi nghỉ ngơi."
-},
-"kokous": {
-"fi": "Kokous alkaa kello kymmenen.",
-"vi": "Cuộc họp bắt đầu lúc mười giờ."
-},
-"hakemus": {
-"fi": "Lähetän hakemuksen huomenna.",
-"vi": "Mai tôi sẽ gửi đơn xin."
-},
-"sopimus": {
-"fi": "Allekirjoitin sopimuksen.",
-"vi": "Tôi đã ký hợp đồng."
-},
-"palkka": {
-"fi": "Palkka maksetaan kuukausittain.",
-"vi": "Lương được trả hằng tháng."
-},
-"työpaikka": {
-"fi": "Etsin uutta työpaikkaa.",
-"vi": "Tôi đang tìm nơi làm việc mới."
-},
-"vero": {
-"fi": "Veroja maksetaan palkasta.",
-"vi": "Thuế được trả từ tiền lương."
-},
-"sairausloma": {
-"fi": "Olen sairauslomalla viikon.",
-"vi": "Tôi nghỉ ốm một tuần."
-},
-"rokote": {
-"fi": "Lapsi sai rokotteen.",
-"vi": "Đứa trẻ đã tiêm vắc-xin."
-},
-"oleskelulupa": {
-"fi": "Hain oleskelulupaa.",
-"vi": "Tôi xin giấy phép cư trú."
-},
-"vakuutus": {
-"fi": "Autossa on vakuutus.",
-"vi": "Xe có bảo hiểm."
-},
-"sakko": {
-"fi": "Sain sakon pysäköinnistä.",
-"vi": "Tôi bị phạt vì đỗ xe."
-},
-"työnantaja": {
-"fi": "Työnantaja maksaa palkan.",
-"vi": "Người sử dụng lao động trả lương."
-},
-"työsopimus": {
-"fi": "Allekirjoitin työsopimuksen.",
-"vi": "Tôi đã ký hợp đồng lao động."
-},
-"esimies": {
-"fi": "Puhun esimiehen kanssa.",
-"vi": "Tôi nói chuyện với cấp trên."
-},
-"eläke": {
-"fi": "Isoisä on eläkkeellä.",
-"vi": "Ông nội đã nghỉ hưu."
-},
-"harjoittelu": {
-"fi": "Teen harjoittelun syksyllä.",
-"vi": "Mùa thu tôi thực tập."
-},
-"uutinen": {
-"fi": "Luin uutisen netistä.",
-"vi": "Tôi đọc tin trên mạng."
-},
-"haastattelu": {
-"fi": "Huomenna on työhaastattelu.",
-"vi": "Ngày mai có phỏng vấn xin việc."
-},
-"mielipide": {
-"fi": "Mikä on sinun mielipiteesi?",
-"vi": "Ý kiến của bạn là gì?"
-},
-"ongelma": {
-"fi": "Ei ongelmaa!",
-"vi": "Không vấn đề gì!"
-},
-"tilanne": {
-"fi": "Tilanne on vaikea.",
-"vi": "Tình hình khó khăn."
-},
-"seuraus": {
-"fi": "Seuraus oli odottamaton.",
-"vi": "Hậu quả thật bất ngờ."
-},
-"mahdollisuus": {
-"fi": "Tämä on hyvä mahdollisuus.",
-"vi": "Đây là cơ hội tốt."
-},
-"kokemus": {
-"fi": "Minulla on kokemusta siivoustyöstä.",
-"vi": "Tôi có kinh nghiệm làm vệ sinh."
-},
-"päätös": {
-"fi": "Päätös tulee postissa.",
-"vi": "Quyết định sẽ được gửi qua bưu điện."
-},
-"valitus": {
-"fi": "Tein valituksen kaupungille.",
-"vi": "Tôi đã gửi khiếu nại lên thành phố."
-},
-"kansalainen": {
-"fi": "Hän on Suomen kansalainen.",
-"vi": "Anh ấy là công dân Phần Lan."
-},
-"yhteiskunta": {
-"fi": "Suomalainen yhteiskunta on tasa-arvoinen.",
-"vi": "Xã hội Phần Lan bình đẳng."
-},
-"vapaaehtoinen": {
-"fi": "Olen vapaaehtoinen järjestössä.",
-"vi": "Tôi là tình nguyện viên ở một tổ chức."
-},
-"stressi": {
-"fi": "Minulla on paljon stressiä.",
-"vi": "Tôi bị nhiều căng thẳng."
-},
-"rentoutua": {
-"fi": "Haluan rentoutua saunassa.",
-"vi": "Tôi muốn thư giãn trong phòng xông hơi."
-},
-"keskittyä": {
-"fi": "En voi keskittyä melussa.",
-"vi": "Tôi không thể tập trung khi ồn."
-},
-"muisti": {
-"fi": "Minulla on huono muisti.",
-"vi": "Trí nhớ của tôi kém."
-},
-"puoliso": {
-"fi": "Puolisoni on töissä.",
-"vi": "Vợ/chồng tôi đang đi làm."
-},
-"päiväkoti": {
-"fi": "Lapsi menee päiväkotiin.",
-"vi": "Đứa trẻ đi nhà trẻ."
-},
-"voittaa": {
-"fi": "Joukkue voitti ottelun.",
-"vi": "Đội đã thắng trận."
-},
-"valmentaja": {
-"fi": "Valmentaja kehuu pelaajia.",
-"vi": "Huấn luyện viên khen các cầu thủ."
-},
-"kattila": {
-"fi": "Keitä peruna kattilassa.",
-"vi": "Luộc khoai tây trong nồi."
-},
-"annos": {
-"fi": "Yksi annos, kiitos.",
-"vi": "Cho một suất."
-},
-"sijoittaa": {
-"fi": "Sijoitan rahaa osakkeisiin.",
-"vi": "Tôi đầu tư tiền vào cổ phiếu."
-},
-"budjetti": {
-"fi": "Kuukauden budjetti on pieni.",
-"vi": "Ngân sách tháng nhỏ."
-},
-"säästöt": {
-"fi": "Minulla on vähän säästöjä.",
-"vi": "Tôi có ít tiền tiết kiệm."
-},
-"kierrätys": {
-"fi": "Kierrätys on tärkeää.",
-"vi": "Tái chế là quan trọng."
-},
-"päivitys": {
-"fi": "Puhelimeen tuli päivitys.",
-"vi": "Điện thoại có bản cập nhật."
-},
-"asentaa": {
-"fi": "Asennan uuden sovelluksen.",
-"vi": "Tôi cài ứng dụng mới."
-},
-"tulostin": {
-"fi": "Tulostin ei toimi.",
-"vi": "Máy in không hoạt động."
-},
-"sateenvarjo": {
-"fi": "Ota sateenvarjo mukaan.",
-"vi": "Hãy mang theo ô."
-},
-"aamupala": {
-"fi": "Syön aamupalaa kello seitsemän.",
-"vi": "Tôi ăn sáng lúc bảy giờ."
-},
-"herätyskello": {
-"fi": "Herätyskello soi kuudelta.",
-"vi": "Đồng hồ báo thức reo lúc sáu giờ."
-},
-"kiittää": {
-"fi": "Haluan kiittää sinua.",
-"vi": "Tôi muốn cảm ơn bạn."
-},
-"valittaa": {
-"fi": "En halua valittaa.",
-"vi": "Tôi không muốn phàn nàn."
-},
-"vihastua": {
-"fi": "Älä vihastu minulle.",
-"vi": "Đừng giận tôi."
-},
-"huolestunut": {
-"fi": "Olen huolestunut lapsesta.",
-"vi": "Tôi lo cho đứa trẻ."
-},
-"pääkaupunki": {
-"fi": "Helsinki on Suomen pääkaupunki.",
-"vi": "Helsinki là thủ đô của Phần Lan."
-},
-"rauha": {
-"fi": "Haluan rauhaa.",
-"vi": "Tôi muốn yên tĩnh."
-}
+ "talo": {
+  "fi": "Meidän talo on iso.",
+  "vi": "Nhà của chúng tôi to."
+ },
+ "koti": {
+  "fi": "Menen kotiin.",
+  "vi": "Tôi về nhà."
+ },
+ "koulu": {
+  "fi": "Lapset ovat koulussa.",
+  "vi": "Bọn trẻ đang ở trường."
+ },
+ "kauppa": {
+  "fi": "Käyn kaupassa joka päivä.",
+  "vi": "Ngày nào tôi cũng đi cửa hàng."
+ },
+ "ruoka": {
+  "fi": "Ruoka on hyvää.",
+  "vi": "Đồ ăn ngon."
+ },
+ "vesi": {
+  "fi": "Juon vettä.",
+  "vi": "Tôi uống nước."
+ },
+ "kahvi": {
+  "fi": "Haluatko kahvia?",
+  "vi": "Bạn muốn cà phê không?"
+ },
+ "maito": {
+  "fi": "Ostan maitoa.",
+  "vi": "Tôi mua sữa."
+ },
+ "leipä": {
+  "fi": "Syön leipää aamulla.",
+  "vi": "Buổi sáng tôi ăn bánh mì."
+ },
+ "kala": {
+  "fi": "En syö kalaa.",
+  "vi": "Tôi không ăn cá."
+ },
+ "kissa": {
+  "fi": "Meillä on kissa.",
+  "vi": "Nhà chúng tôi có một con mèo."
+ },
+ "koira": {
+  "fi": "Koira juoksee puistossa.",
+  "vi": "Con chó chạy trong công viên."
+ },
+ "auto": {
+  "fi": "Minulla ei ole autoa.",
+  "vi": "Tôi không có ô tô."
+ },
+ "bussi": {
+  "fi": "Bussi tulee kymmenen minuutin päästä.",
+  "vi": "Mười phút nữa xe buýt đến."
+ },
+ "juna": {
+  "fi": "Juna lähtee kello kahdeksan.",
+  "vi": "Tàu khởi hành lúc tám giờ."
+ },
+ "kirja": {
+  "fi": "Luen hyvää kirjaa.",
+  "vi": "Tôi đang đọc một quyển sách hay."
+ },
+ "työ": {
+  "fi": "Minulla on työ.",
+  "vi": "Tôi có việc làm."
+ },
+ "ystävä": {
+  "fi": "Hän on minun ystäväni.",
+  "vi": "Anh ấy là bạn của tôi."
+ },
+ "perhe": {
+  "fi": "Perheeni asuu Vietnamissa.",
+  "vi": "Gia đình tôi sống ở Việt Nam."
+ },
+ "äiti": {
+  "fi": "Äiti laittaa ruokaa.",
+  "vi": "Mẹ nấu ăn."
+ },
+ "isä": {
+  "fi": "Isä on töissä.",
+  "vi": "Bố đang đi làm."
+ },
+ "lapsi": {
+  "fi": "Lapsi nukkuu.",
+  "vi": "Đứa trẻ đang ngủ."
+ },
+ "päivä": {
+  "fi": "Hyvää päivää!",
+  "vi": "Chào buổi trưa!"
+ },
+ "yö": {
+  "fi": "Yö on pitkä.",
+  "vi": "Đêm thì dài."
+ },
+ "aamu": {
+  "fi": "Aamulla juon kahvia.",
+  "vi": "Buổi sáng tôi uống cà phê."
+ },
+ "ilta": {
+  "fi": "Illalla katson televisiota.",
+  "vi": "Buổi tối tôi xem tivi."
+ },
+ "viikko": {
+  "fi": "Viikossa on seitsemän päivää.",
+  "vi": "Một tuần có bảy ngày."
+ },
+ "kuukausi": {
+  "fi": "Kuukausi on pitkä aika.",
+  "vi": "Một tháng là khoảng thời gian dài."
+ },
+ "vuosi": {
+  "fi": "Asun täällä kaksi vuotta.",
+  "vi": "Tôi sống ở đây hai năm."
+ },
+ "raha": {
+  "fi": "Minulla ei ole rahaa.",
+  "vi": "Tôi không có tiền."
+ },
+ "hinta": {
+  "fi": "Mikä on hinta?",
+  "vi": "Giá bao nhiêu?"
+ },
+ "puhelin": {
+  "fi": "Puhelimeni on pöydällä.",
+  "vi": "Điện thoại của tôi ở trên bàn."
+ },
+ "pöytä": {
+  "fi": "Kirja on pöydällä.",
+  "vi": "Quyển sách ở trên bàn."
+ },
+ "tuoli": {
+  "fi": "Istu tuolille.",
+  "vi": "Hãy ngồi xuống ghế."
+ },
+ "ovi": {
+  "fi": "Avaa ovi, kiitos.",
+  "vi": "Làm ơn mở cửa."
+ },
+ "ikkuna": {
+  "fi": "Ikkuna on auki.",
+  "vi": "Cửa sổ đang mở."
+ },
+ "katu": {
+  "fi": "Katu on pitkä.",
+  "vi": "Con phố dài."
+ },
+ "kaupunki": {
+  "fi": "Helsinki on kaupunki.",
+  "vi": "Helsinki là một thành phố."
+ },
+ "maa": {
+  "fi": "Suomi on pieni maa.",
+  "vi": "Phần Lan là một đất nước nhỏ."
+ },
+ "sää": {
+  "fi": "Sää on kylmä.",
+  "vi": "Thời tiết lạnh."
+ },
+ "lumi": {
+  "fi": "Talvella on paljon lunta.",
+  "vi": "Mùa đông có nhiều tuyết."
+ },
+ "sade": {
+  "fi": "Tänään sataa vettä.",
+  "vi": "Hôm nay trời mưa."
+ },
+ "aurinko": {
+  "fi": "Aurinko paistaa.",
+  "vi": "Mặt trời chiếu sáng."
+ },
+ "hyvä": {
+  "fi": "Tämä on hyvä idea.",
+  "vi": "Đây là ý hay."
+ },
+ "huono": {
+  "fi": "Sää on huono.",
+  "vi": "Thời tiết xấu."
+ },
+ "iso": {
+  "fi": "Se on iso talo.",
+  "vi": "Đó là ngôi nhà lớn."
+ },
+ "pieni": {
+  "fi": "Meillä on pieni asunto.",
+  "vi": "Chúng tôi có căn hộ nhỏ."
+ },
+ "uusi": {
+  "fi": "Ostin uuden puhelimen.",
+  "vi": "Tôi đã mua điện thoại mới."
+ },
+ "vanha": {
+  "fi": "Auto on vanha.",
+  "vi": "Chiếc xe cũ."
+ },
+ "kylmä": {
+  "fi": "Ulkona on kylmä.",
+  "vi": "Ngoài trời lạnh."
+ },
+ "kuuma": {
+  "fi": "Kahvi on kuumaa.",
+  "vi": "Cà phê nóng."
+ },
+ "helppo": {
+  "fi": "Tehtävä on helppo.",
+  "vi": "Bài tập dễ."
+ },
+ "vaikea": {
+  "fi": "Suomen kieli on vaikea.",
+  "vi": "Tiếng Phần Lan khó."
+ },
+ "kallis": {
+  "fi": "Tämä on liian kallis.",
+  "vi": "Cái này đắt quá."
+ },
+ "halpa": {
+  "fi": "Tämä paita on halpa.",
+  "vi": "Cái áo này rẻ."
+ },
+ "nopea": {
+  "fi": "Juna on nopea.",
+  "vi": "Tàu nhanh."
+ },
+ "hidas": {
+  "fi": "Puhu hitaasti, kiitos.",
+  "vi": "Làm ơn nói chậm thôi."
+ },
+ "mennä": {
+  "fi": "Menen töihin bussilla.",
+  "vi": "Tôi đi làm bằng xe buýt."
+ },
+ "tulla": {
+  "fi": "Tulen huomenna.",
+  "vi": "Mai tôi đến."
+ },
+ "syödä": {
+  "fi": "Syömme illalla yhdessä.",
+  "vi": "Buổi tối chúng tôi ăn cùng nhau."
+ },
+ "juoda": {
+  "fi": "Juon teetä.",
+  "vi": "Tôi uống trà."
+ },
+ "nukkua": {
+  "fi": "Lapsi nukkuu sängyssä.",
+  "vi": "Đứa trẻ ngủ trên giường."
+ },
+ "asua": {
+  "fi": "Asun Helsingissä.",
+  "vi": "Tôi sống ở Helsinki."
+ },
+ "työskennellä": {
+  "fi": "Työskentelen sairaalassa.",
+  "vi": "Tôi làm việc ở bệnh viện."
+ },
+ "opiskella": {
+  "fi": "Opiskelen suomea.",
+  "vi": "Tôi học tiếng Phần Lan."
+ },
+ "puhua": {
+  "fi": "Puhutko englantia?",
+  "vi": "Bạn nói tiếng Anh không?"
+ },
+ "ymmärtää": {
+  "fi": "En ymmärrä.",
+  "vi": "Tôi không hiểu."
+ },
+ "osata": {
+  "fi": "Osaan vähän suomea.",
+  "vi": "Tôi biết một ít tiếng Phần Lan."
+ },
+ "haluta": {
+  "fi": "Haluan vettä.",
+  "vi": "Tôi muốn nước."
+ },
+ "tietää": {
+  "fi": "En tiedä.",
+  "vi": "Tôi không biết."
+ },
+ "ostaa": {
+  "fi": "Ostan leipää ja maitoa.",
+  "vi": "Tôi mua bánh mì và sữa."
+ },
+ "maksaa": {
+  "fi": "Voinko maksaa kortilla?",
+  "vi": "Tôi trả bằng thẻ được không?"
+ },
+ "auttaa": {
+  "fi": "Voitko auttaa minua?",
+  "vi": "Bạn giúp tôi được không?"
+ },
+ "odottaa": {
+  "fi": "Odotan bussia.",
+  "vi": "Tôi đợi xe buýt."
+ },
+ "soittaa": {
+  "fi": "Soitan sinulle illalla.",
+  "vi": "Tối tôi sẽ gọi cho bạn."
+ },
+ "lukea": {
+  "fi": "Luen kirjaa.",
+  "vi": "Tôi đọc sách."
+ },
+ "kirjoittaa": {
+  "fi": "Kirjoitan kirjeen.",
+  "vi": "Tôi viết một bức thư."
+ },
+ "katsoa": {
+  "fi": "Katson elokuvaa.",
+  "vi": "Tôi xem phim."
+ },
+ "kuunnella": {
+  "fi": "Kuuntelen musiikkia.",
+  "vi": "Tôi nghe nhạc."
+ },
+ "rakastaa": {
+  "fi": "Rakastan sinua.",
+  "vi": "Anh yêu em."
+ },
+ "pitää": {
+  "fi": "Pidän kahvista.",
+  "vi": "Tôi thích cà phê."
+ },
+ "löytää": {
+  "fi": "En löydä avaimia.",
+  "vi": "Tôi không tìm thấy chìa khóa."
+ },
+ "avata": {
+  "fi": "Voitko avata ikkunan?",
+  "vi": "Bạn mở cửa sổ giúp tôi được không?"
+ },
+ "sulkea": {
+  "fi": "Sulje ovi, kiitos.",
+  "vi": "Làm ơn đóng cửa."
+ },
+ "antaa": {
+  "fi": "Anna minulle vettä.",
+  "vi": "Cho tôi nước."
+ },
+ "ottaa": {
+  "fi": "Otan kahvin.",
+  "vi": "Tôi lấy một ly cà phê."
+ },
+ "laittaa": {
+  "fi": "Laitan ruokaa.",
+  "vi": "Tôi nấu ăn."
+ },
+ "käydä": {
+  "fi": "Käyn kuntosalilla kahdesti viikossa.",
+  "vi": "Tôi đi phòng gym hai lần một tuần."
+ },
+ "asunto": {
+  "fi": "Etsin uutta asuntoa.",
+  "vi": "Tôi đang tìm căn hộ mới."
+ },
+ "vuokra": {
+  "fi": "Vuokra on kallis.",
+  "vi": "Tiền thuê nhà đắt."
+ },
+ "lääkäri": {
+  "fi": "Minun pitää mennä lääkäriin.",
+  "vi": "Tôi phải đi khám bác sĩ."
+ },
+ "sairaala": {
+  "fi": "Hän on sairaalassa.",
+  "vi": "Anh ấy đang ở bệnh viện."
+ },
+ "apteekki": {
+  "fi": "Apteekki on kiinni.",
+  "vi": "Hiệu thuốc đóng cửa."
+ },
+ "kipu": {
+  "fi": "Minulla on kipua.",
+  "vi": "Tôi bị đau."
+ },
+ "kuume": {
+  "fi": "Lapsella on kuume.",
+  "vi": "Đứa trẻ bị sốt."
+ },
+ "päänsärky": {
+  "fi": "Minulla on päänsärky.",
+  "vi": "Tôi bị đau đầu."
+ },
+ "tänään": {
+  "fi": "Tänään on maanantai.",
+  "vi": "Hôm nay là thứ Hai."
+ },
+ "huomenna": {
+  "fi": "Huomenna sataa.",
+  "vi": "Ngày mai trời mưa."
+ },
+ "eilen": {
+  "fi": "Eilen olin kotona.",
+  "vi": "Hôm qua tôi ở nhà."
+ },
+ "nyt": {
+  "fi": "Minulla on nyt kiire.",
+  "vi": "Bây giờ tôi đang bận."
+ },
+ "aina": {
+  "fi": "Hän on aina ajoissa.",
+  "vi": "Anh ấy lúc nào cũng đúng giờ."
+ },
+ "joskus": {
+  "fi": "Joskus käyn elokuvissa.",
+  "vi": "Thỉnh thoảng tôi đi xem phim."
+ },
+ "harvoin": {
+  "fi": "Syön harvoin lihaa.",
+  "vi": "Tôi hiếm khi ăn thịt."
+ },
+ "kiire": {
+  "fi": "Minulla on kiire.",
+  "vi": "Tôi đang vội."
+ },
+ "aika": {
+  "fi": "Minulla ei ole aikaa.",
+  "vi": "Tôi không có thời gian."
+ },
+ "paljon": {
+  "fi": "Täällä on paljon ihmisiä.",
+  "vi": "Ở đây có nhiều người."
+ },
+ "vähän": {
+  "fi": "Puhun vähän suomea.",
+  "vi": "Tôi nói một ít tiếng Phần Lan."
+ },
+ "kiitos": {
+  "fi": "Kiitos avusta!",
+  "vi": "Cảm ơn đã giúp!"
+ },
+ "anteeksi": {
+  "fi": "Anteeksi, missä on asema?",
+  "vi": "Xin lỗi, nhà ga ở đâu?"
+ },
+ "asema": {
+  "fi": "Asema on lähellä.",
+  "vi": "Nhà ga ở gần."
+ },
+ "lippu": {
+  "fi": "Yksi lippu, kiitos.",
+  "vi": "Cho một vé."
+ },
+ "posti": {
+  "fi": "Posti on kadun toisella puolella.",
+  "vi": "Bưu điện ở bên kia đường."
+ },
+ "pankki": {
+  "fi": "Pankki on auki kello yhdeksästä.",
+  "vi": "Ngân hàng mở cửa từ chín giờ."
+ },
+ "ravintola": {
+  "fi": "Menemme ravintolaan illalla.",
+  "vi": "Tối nay chúng tôi đi nhà hàng."
+ },
+ "vapaa-aika": {
+  "fi": "Vapaa-ajalla luen kirjoja.",
+  "vi": "Lúc rảnh tôi đọc sách."
+ },
+ "harrastus": {
+  "fi": "Mikä on sinun harrastuksesi?",
+  "vi": "Sở thích của bạn là gì?"
+ },
+ "loma": {
+  "fi": "Lomalla matkustan Suomeen.",
+  "vi": "Trong kỳ nghỉ tôi đi du lịch Phần Lan."
+ },
+ "viikonloppu": {
+  "fi": "Viikonloppuna lepään.",
+  "vi": "Cuối tuần tôi nghỉ ngơi."
+ },
+ "kokous": {
+  "fi": "Kokous alkaa kello kymmenen.",
+  "vi": "Cuộc họp bắt đầu lúc mười giờ."
+ },
+ "hakemus": {
+  "fi": "Lähetän hakemuksen huomenna.",
+  "vi": "Mai tôi sẽ gửi đơn xin."
+ },
+ "sopimus": {
+  "fi": "Allekirjoitin sopimuksen.",
+  "vi": "Tôi đã ký hợp đồng."
+ },
+ "palkka": {
+  "fi": "Palkka maksetaan kuukausittain.",
+  "vi": "Lương được trả hằng tháng."
+ },
+ "työpaikka": {
+  "fi": "Etsin uutta työpaikkaa.",
+  "vi": "Tôi đang tìm nơi làm việc mới."
+ },
+ "vero": {
+  "fi": "Veroja maksetaan palkasta.",
+  "vi": "Thuế được trả từ tiền lương."
+ },
+ "sairausloma": {
+  "fi": "Olen sairauslomalla viikon.",
+  "vi": "Tôi nghỉ ốm một tuần."
+ },
+ "rokote": {
+  "fi": "Lapsi sai rokotteen.",
+  "vi": "Đứa trẻ đã tiêm vắc-xin."
+ },
+ "oleskelulupa": {
+  "fi": "Hain oleskelulupaa.",
+  "vi": "Tôi xin giấy phép cư trú."
+ },
+ "vakuutus": {
+  "fi": "Autossa on vakuutus.",
+  "vi": "Xe có bảo hiểm."
+ },
+ "sakko": {
+  "fi": "Sain sakon pysäköinnistä.",
+  "vi": "Tôi bị phạt vì đỗ xe."
+ },
+ "työnantaja": {
+  "fi": "Työnantaja maksaa palkan.",
+  "vi": "Người sử dụng lao động trả lương."
+ },
+ "työsopimus": {
+  "fi": "Allekirjoitin työsopimuksen.",
+  "vi": "Tôi đã ký hợp đồng lao động."
+ },
+ "esimies": {
+  "fi": "Puhun esimiehen kanssa.",
+  "vi": "Tôi nói chuyện với cấp trên."
+ },
+ "eläke": {
+  "fi": "Isoisä on eläkkeellä.",
+  "vi": "Ông nội đã nghỉ hưu."
+ },
+ "harjoittelu": {
+  "fi": "Teen harjoittelun syksyllä.",
+  "vi": "Mùa thu tôi thực tập."
+ },
+ "uutinen": {
+  "fi": "Luin uutisen netistä.",
+  "vi": "Tôi đọc tin trên mạng."
+ },
+ "haastattelu": {
+  "fi": "Huomenna on työhaastattelu.",
+  "vi": "Ngày mai có phỏng vấn xin việc."
+ },
+ "mielipide": {
+  "fi": "Mikä on sinun mielipiteesi?",
+  "vi": "Ý kiến của bạn là gì?"
+ },
+ "ongelma": {
+  "fi": "Ei ongelmaa!",
+  "vi": "Không vấn đề gì!"
+ },
+ "tilanne": {
+  "fi": "Tilanne on vaikea.",
+  "vi": "Tình hình khó khăn."
+ },
+ "seuraus": {
+  "fi": "Seuraus oli odottamaton.",
+  "vi": "Hậu quả thật bất ngờ."
+ },
+ "mahdollisuus": {
+  "fi": "Tämä on hyvä mahdollisuus.",
+  "vi": "Đây là cơ hội tốt."
+ },
+ "kokemus": {
+  "fi": "Minulla on kokemusta siivoustyöstä.",
+  "vi": "Tôi có kinh nghiệm làm vệ sinh."
+ },
+ "päätös": {
+  "fi": "Päätös tulee postissa.",
+  "vi": "Quyết định sẽ được gửi qua bưu điện."
+ },
+ "valitus": {
+  "fi": "Tein valituksen kaupungille.",
+  "vi": "Tôi đã gửi khiếu nại lên thành phố."
+ },
+ "kansalainen": {
+  "fi": "Hän on Suomen kansalainen.",
+  "vi": "Anh ấy là công dân Phần Lan."
+ },
+ "yhteiskunta": {
+  "fi": "Suomalainen yhteiskunta on tasa-arvoinen.",
+  "vi": "Xã hội Phần Lan bình đẳng."
+ },
+ "vapaaehtoinen": {
+  "fi": "Olen vapaaehtoinen järjestössä.",
+  "vi": "Tôi là tình nguyện viên ở một tổ chức."
+ },
+ "stressi": {
+  "fi": "Minulla on paljon stressiä.",
+  "vi": "Tôi bị nhiều căng thẳng."
+ },
+ "rentoutua": {
+  "fi": "Haluan rentoutua saunassa.",
+  "vi": "Tôi muốn thư giãn trong phòng xông hơi."
+ },
+ "keskittyä": {
+  "fi": "En voi keskittyä melussa.",
+  "vi": "Tôi không thể tập trung khi ồn."
+ },
+ "muisti": {
+  "fi": "Minulla on huono muisti.",
+  "vi": "Trí nhớ của tôi kém."
+ },
+ "puoliso": {
+  "fi": "Puolisoni on töissä.",
+  "vi": "Vợ/chồng tôi đang đi làm."
+ },
+ "päiväkoti": {
+  "fi": "Lapsi menee päiväkotiin.",
+  "vi": "Đứa trẻ đi nhà trẻ."
+ },
+ "voittaa": {
+  "fi": "Joukkue voitti ottelun.",
+  "vi": "Đội đã thắng trận."
+ },
+ "valmentaja": {
+  "fi": "Valmentaja kehuu pelaajia.",
+  "vi": "Huấn luyện viên khen các cầu thủ."
+ },
+ "kattila": {
+  "fi": "Keitä peruna kattilassa.",
+  "vi": "Luộc khoai tây trong nồi."
+ },
+ "annos": {
+  "fi": "Yksi annos, kiitos.",
+  "vi": "Cho một suất."
+ },
+ "sijoittaa": {
+  "fi": "Sijoitan rahaa osakkeisiin.",
+  "vi": "Tôi đầu tư tiền vào cổ phiếu."
+ },
+ "budjetti": {
+  "fi": "Kuukauden budjetti on pieni.",
+  "vi": "Ngân sách tháng nhỏ."
+ },
+ "säästöt": {
+  "fi": "Minulla on vähän säästöjä.",
+  "vi": "Tôi có ít tiền tiết kiệm."
+ },
+ "kierrätys": {
+  "fi": "Kierrätys on tärkeää.",
+  "vi": "Tái chế là quan trọng."
+ },
+ "päivitys": {
+  "fi": "Puhelimeen tuli päivitys.",
+  "vi": "Điện thoại có bản cập nhật."
+ },
+ "asentaa": {
+  "fi": "Asennan uuden sovelluksen.",
+  "vi": "Tôi cài ứng dụng mới."
+ },
+ "tulostin": {
+  "fi": "Tulostin ei toimi.",
+  "vi": "Máy in không hoạt động."
+ },
+ "sateenvarjo": {
+  "fi": "Ota sateenvarjo mukaan.",
+  "vi": "Hãy mang theo ô."
+ },
+ "aamupala": {
+  "fi": "Syön aamupalaa kello seitsemän.",
+  "vi": "Tôi ăn sáng lúc bảy giờ."
+ },
+ "herätyskello": {
+  "fi": "Herätyskello soi kuudelta.",
+  "vi": "Đồng hồ báo thức reo lúc sáu giờ."
+ },
+ "kiittää": {
+  "fi": "Haluan kiittää sinua.",
+  "vi": "Tôi muốn cảm ơn bạn."
+ },
+ "valittaa": {
+  "fi": "En halua valittaa.",
+  "vi": "Tôi không muốn phàn nàn."
+ },
+ "vihastua": {
+  "fi": "Älä vihastu minulle.",
+  "vi": "Đừng giận tôi."
+ },
+ "huolestunut": {
+  "fi": "Olen huolestunut lapsesta.",
+  "vi": "Tôi lo cho đứa trẻ."
+ },
+ "pääkaupunki": {
+  "fi": "Helsinki on Suomen pääkaupunki.",
+  "vi": "Helsinki là thủ đô của Phần Lan."
+ },
+ "rauha": {
+  "fi": "Haluan rauhaa.",
+  "vi": "Tôi muốn yên tĩnh."
+ },
+ "lähettää": {
+  "fi": "Lähetän sinulle viestin.",
+  "vi": "Tôi gửi cho bạn một tin nhắn."
+ },
+ "aste": {
+  "fi": "Ulkona on kymmenen astetta.",
+  "vi": "Bên ngoài là mười độ."
+ },
+ "yksin": {
+  "fi": "Asun yksin.",
+  "vi": "Tôi sống một mình."
+ },
+ "ruisleipä": {
+  "fi": "Syön ruisleipää aamiaiseksi.",
+  "vi": "Tôi ăn bánh mì lúa mạch đen vào bữa sáng."
+ },
+ "joulupukki": {
+  "fi": "Joulupukki tuo lahjoja.",
+  "vi": "Ông già Noel mang quà đến."
+ },
+ "kinkku": {
+  "fi": "Haluan kinkkua leivän päälle.",
+  "vi": "Tôi muốn giăm bông đặt lên bánh mì."
+ },
+ "pulla": {
+  "fi": "Pulla ja kahvi maistuvat hyvältä.",
+  "vi": "Bánh pulla và cà phê rất ngon."
+ },
+ "voileipä": {
+  "fi": "Teen voileivän.",
+  "vi": "Tôi làm một cái bánh mì kẹp."
+ },
+ "mustikka": {
+  "fi": "Mustikat kasvavat metsässä.",
+  "vi": "Quả việt quất mọc trong rừng."
+ },
+ "sieni": {
+  "fi": "Poimin sieniä metsästä.",
+  "vi": "Tôi hái nấm trong rừng."
+ },
+ "lappi": {
+  "fi": "Lapissa on paljon lunta.",
+  "vi": "Ở Lapland có nhiều tuyết."
+ },
+ "helsinki": {
+  "fi": "Helsinki on Suomen pääkaupunki.",
+  "vi": "Helsinki là thủ đô của Phần Lan."
+ },
+ "ruotsi": {
+  "fi": "Ruotsi on Suomen naapuri.",
+  "vi": "Thụy Điển là nước láng giềng của Phần Lan."
+ },
+ "venäjä": {
+  "fi": "Venäjä on iso maa.",
+  "vi": "Nga là một nước lớn."
+ },
+ "viro": {
+  "fi": "Viro on lähellä Suomea.",
+  "vi": "Estonia ở gần Phần Lan."
+ },
+ "saksa": {
+  "fi": "Hän matkustaa Saksaan.",
+  "vi": "Anh ấy đi du lịch đến Đức."
+ },
+ "englanti": {
+  "fi": "Hän asuu Englannissa.",
+  "vi": "Anh ấy sống ở Anh."
+ },
+ "ranska": {
+  "fi": "Ranska on kaunis maa.",
+  "vi": "Pháp là một đất nước đẹp."
+ },
+ "kiina": {
+  "fi": "Kiina on iso maa.",
+  "vi": "Trung Quốc là một nước lớn."
+ },
+ "japani": {
+  "fi": "Japani on kaukana.",
+  "vi": "Nhật Bản ở xa."
+ },
+ "suomen kieli": {
+  "fi": "Opiskelen suomen kieltä.",
+  "vi": "Tôi học tiếng Phần Lan."
+ },
+ "ruotsin kieli": {
+  "fi": "Ruotsin kieli on toinen kotimainen kieli.",
+  "vi": "Tiếng Thụy Điển là ngôn ngữ chính thức thứ hai."
+ },
+ "englannin kieli": {
+  "fi": "Puhun englannin kieltä työssä.",
+  "vi": "Tôi nói tiếng Anh ở chỗ làm."
+ },
+ "vietnamin kieli": {
+  "fi": "Äidinkieleni on vietnamin kieli.",
+  "vi": "Tiếng mẹ đẻ của tôi là tiếng Việt."
+ },
+ "auki": {
+  "fi": "Pankki on auki kello yhdeksästä neljään.",
+  "vi": "Ngân hàng mở cửa từ 9 giờ đến 4 giờ."
+ },
+ "pestä hampaat": {
+  "fi": "Pesen hampaat aamulla ja illalla.",
+  "vi": "Tôi đánh răng sáng và tối."
+ },
+ "polkupyörä": {
+  "fi": "Menen töihin polkupyörällä.",
+  "vi": "Tôi đi làm bằng xe đạp."
+ },
+ "tänä aamuna": {
+  "fi": "Heräsin tänä aamuna kello seitsemän.",
+  "vi": "Sáng nay tôi thức dậy lúc 7 giờ."
+ },
+ "jo": {
+  "fi": "Olen jo syönyt.",
+  "vi": "Tôi đã ăn rồi."
+ },
+ "sivu": {
+  "fi": "Avaa sivu kymmenen.",
+  "vi": "Hãy mở trang mười."
+ },
+ "kitara": {
+  "fi": "Soitan kitaraa.",
+  "vi": "Tôi chơi guitar."
+ },
+ "piano": {
+  "fi": "Hän soittaa pianoa.",
+  "vi": "Cô ấy chơi piano."
+ },
+ "pasta": {
+  "fi": "Tänään syömme pastaa.",
+  "vi": "Hôm nay chúng ta ăn mì ống."
+ },
+ "yksi": {
+  "fi": "Minulla on yksi kissa.",
+  "vi": "Tôi có một con mèo."
+ },
+ "kaksi": {
+  "fi": "Meillä on kaksi lasta.",
+  "vi": "Chúng tôi có hai đứa con."
+ },
+ "kolme": {
+  "fi": "Odotan kolme minuuttia.",
+  "vi": "Tôi đợi ba phút."
+ },
+ "neljä": {
+  "fi": "Neljä ihmistä istuu pöydässä.",
+  "vi": "Bốn người ngồi ở bàn."
+ },
+ "viisi": {
+  "fi": "Kello on viisi.",
+  "vi": "Bây giờ là năm giờ."
+ },
+ "kuusi": {
+  "fi": "Huoneessa on kuusi tuolia.",
+  "vi": "Trong phòng có sáu cái ghế."
+ },
+ "seitsemän": {
+  "fi": "Viikossa on seitsemän päivää.",
+  "vi": "Một tuần có bảy ngày."
+ },
+ "kahdeksan": {
+  "fi": "Aamulla herään kahdeksalta.",
+  "vi": "Buổi sáng tôi thức dậy lúc tám giờ."
+ },
+ "yhdeksän": {
+  "fi": "Koulu alkaa yhdeksältä.",
+  "vi": "Trường học bắt đầu lúc chín giờ."
+ },
+ "kymmenen": {
+  "fi": "Minulla on kymmenen euroa.",
+  "vi": "Tôi có mười euro."
+ },
+ "sata": {
+  "fi": "Kirja maksaa sata euroa.",
+  "vi": "Quyển sách giá một trăm euro."
+ },
+ "tuhat": {
+  "fi": "Matka on tuhat kilometriä.",
+  "vi": "Chuyến đi dài một nghìn ki-lô-mét."
+ },
+ "nolla": {
+  "fi": "Ulkona on nolla astetta.",
+  "vi": "Bên ngoài là không độ."
+ },
+ "punainen": {
+  "fi": "Minulla on punainen takki.",
+  "vi": "Tôi có một chiếc áo khoác đỏ."
+ },
+ "sininen": {
+  "fi": "Taivas on sininen.",
+  "vi": "Bầu trời màu xanh dương."
+ },
+ "vihreä": {
+  "fi": "Puu on vihreä.",
+  "vi": "Cái cây màu xanh lá."
+ },
+ "keltainen": {
+  "fi": "Banaani on keltainen.",
+  "vi": "Quả chuối màu vàng."
+ },
+ "musta": {
+  "fi": "Kissa on musta.",
+  "vi": "Con mèo màu đen."
+ },
+ "valkoinen": {
+  "fi": "Lumi on valkoista.",
+  "vi": "Tuyết màu trắng."
+ },
+ "harmaa": {
+  "fi": "Pilvi on harmaa.",
+  "vi": "Đám mây màu xám."
+ },
+ "ruskea": {
+  "fi": "Koira on ruskea.",
+  "vi": "Con chó màu nâu."
+ },
+ "oranssi": {
+  "fi": "Appelsiini on oranssi.",
+  "vi": "Quả cam màu cam."
+ },
+ "pää": {
+  "fi": "Minun päätäni särkee.",
+  "vi": "Đầu tôi đau."
+ },
+ "silmä": {
+  "fi": "Hänellä on siniset silmät.",
+  "vi": "Cô ấy có đôi mắt xanh."
+ },
+ "korva": {
+  "fi": "Korvaani sattuu.",
+  "vi": "Tai tôi đau."
+ },
+ "nenä": {
+  "fi": "Nenäni on kylmä.",
+  "vi": "Mũi tôi lạnh."
+ },
+ "suu": {
+  "fi": "Avaa suu.",
+  "vi": "Hãy há miệng ra."
+ },
+ "hammas": {
+  "fi": "Hampaaseeni sattuu.",
+  "vi": "Răng tôi đau."
+ },
+ "hiukset": {
+  "fi": "Hänellä on pitkät hiukset.",
+  "vi": "Cô ấy có mái tóc dài."
+ },
+ "käsi": {
+  "fi": "Pese kädet.",
+  "vi": "Hãy rửa tay."
+ },
+ "sormi": {
+  "fi": "Sormeeni sattuu.",
+  "vi": "Ngón tay tôi đau."
+ },
+ "jalka": {
+  "fi": "Jalkaani sattuu.",
+  "vi": "Chân tôi đau."
+ },
+ "selkä": {
+  "fi": "Selkääni sattuu.",
+  "vi": "Lưng tôi đau."
+ },
+ "vatsa": {
+  "fi": "Vatsaani sattuu.",
+  "vi": "Bụng tôi đau."
+ },
+ "sydän": {
+  "fi": "Sydän lyö nopeasti.",
+  "vi": "Tim đập nhanh."
+ },
+ "paita": {
+  "fi": "Minulla on valkoinen paita.",
+  "vi": "Tôi có một chiếc áo sơ mi trắng."
+ },
+ "housut": {
+  "fi": "Ostan uudet housut.",
+  "vi": "Tôi mua một chiếc quần mới."
+ },
+ "takki": {
+  "fi": "Laita takki päälle.",
+  "vi": "Hãy mặc áo khoác vào."
+ },
+ "mekko": {
+  "fi": "Hänellä on punainen mekko.",
+  "vi": "Cô ấy mặc một chiếc váy liền màu đỏ."
+ },
+ "hame": {
+  "fi": "Hame on lyhyt.",
+  "vi": "Chiếc váy ngắn."
+ },
+ "kenkä": {
+  "fi": "Kengät ovat ovella.",
+  "vi": "Giày ở cạnh cửa."
+ },
+ "sukka": {
+  "fi": "Missä toinen sukka on?",
+  "vi": "Chiếc tất còn lại đâu?"
+ },
+ "hattu": {
+  "fi": "Talvella käytän hattua.",
+  "vi": "Mùa đông tôi đội mũ."
+ },
+ "kello": {
+  "fi": "Paljonko kello on?",
+  "vi": "Bây giờ là mấy giờ?"
+ },
+ "eläin": {
+  "fi": "Koira on eläin.",
+  "vi": "Con chó là một động vật."
+ },
+ "lintu": {
+  "fi": "Lintu laulaa puussa.",
+  "vi": "Con chim hót trên cây."
+ },
+ "hevonen": {
+  "fi": "Hevonen juoksee pellolla.",
+  "vi": "Con ngựa chạy trên cánh đồng."
+ },
+ "lehmä": {
+  "fi": "Lehmä syö ruohoa.",
+  "vi": "Con bò ăn cỏ."
+ },
+ "kana": {
+  "fi": "Kana munii munan.",
+  "vi": "Con gà đẻ một quả trứng."
+ },
+ "karhu": {
+  "fi": "Karhu asuu metsässä.",
+  "vi": "Con gấu sống trong rừng."
+ },
+ "riisi": {
+  "fi": "Syön riisiä ja kanaa.",
+  "vi": "Tôi ăn cơm với thịt gà."
+ },
+ "peruna": {
+  "fi": "Keitän perunoita.",
+  "vi": "Tôi luộc khoai tây."
+ },
+ "tomaatti": {
+  "fi": "Salaatissa on tomaattia.",
+  "vi": "Trong món salad có cà chua."
+ },
+ "sipuli": {
+  "fi": "Leikkaan sipulin.",
+  "vi": "Tôi thái hành tây."
+ },
+ "porkkana": {
+  "fi": "Lapset syövät porkkanaa.",
+  "vi": "Bọn trẻ ăn cà rốt."
+ },
+ "kurkku": {
+  "fi": "Haluan kurkkua salaattiin.",
+  "vi": "Tôi muốn dưa chuột cho món salad."
+ },
+ "banaani": {
+  "fi": "Syön banaanin.",
+  "vi": "Tôi ăn một quả chuối."
+ },
+ "appelsiini": {
+  "fi": "Juon appelsiinimehua.",
+  "vi": "Tôi uống nước cam."
+ },
+ "mansikka": {
+  "fi": "Mansikat ovat makeita.",
+  "vi": "Dâu tây ngọt."
+ },
+ "muna": {
+  "fi": "Keitän kaksi munaa.",
+  "vi": "Tôi luộc hai quả trứng."
+ },
+ "voi": {
+  "fi": "Laitan voita leivän päälle.",
+  "vi": "Tôi phết bơ lên bánh mì."
+ },
+ "sokeri": {
+  "fi": "Haluatko sokeria kahviin?",
+  "vi": "Bạn có muốn đường cho cà phê không?"
+ },
+ "suola": {
+  "fi": "Ruoassa on liikaa suolaa.",
+  "vi": "Món ăn có quá nhiều muối."
+ },
+ "kakku": {
+  "fi": "Syömme kakkua syntymäpäivänä.",
+  "vi": "Chúng tôi ăn bánh ngọt vào ngày sinh nhật."
+ },
+ "suklaa": {
+  "fi": "Lapset rakastavat suklaata.",
+  "vi": "Bọn trẻ yêu sô-cô-la."
+ },
+ "jäätelö": {
+  "fi": "Haluan jäätelöä.",
+  "vi": "Tôi muốn ăn kem."
+ },
+ "mehu": {
+  "fi": "Juon mehua.",
+  "vi": "Tôi uống nước ép."
+ },
+ "olut": {
+  "fi": "Hän juo olutta.",
+  "vi": "Anh ấy uống bia."
+ },
+ "viini": {
+  "fi": "Lasi punaviiniä, kiitos.",
+  "vi": "Cho một ly rượu vang đỏ, cảm ơn."
+ },
+ "tee": {
+  "fi": "Juon teetä illalla.",
+  "vi": "Buổi tối tôi uống trà."
+ },
+ "keitto": {
+  "fi": "Keitto on kuumaa.",
+  "vi": "Súp nóng."
+ },
+ "salaatti": {
+  "fi": "Teen salaattia.",
+  "vi": "Tôi làm món salad."
+ },
+ "makkara": {
+  "fi": "Grillaamme makkaraa.",
+  "vi": "Chúng tôi nướng xúc xích."
+ },
+ "aamiainen": {
+  "fi": "Aamiainen on kello seitsemän.",
+  "vi": "Bữa sáng lúc 7 giờ."
+ },
+ "lounas": {
+  "fi": "Syön lounaan kello kaksitoista.",
+  "vi": "Tôi ăn trưa lúc 12 giờ."
+ },
+ "lasi": {
+  "fi": "Haluan lasin vettä.",
+  "vi": "Tôi muốn một ly nước."
+ },
+ "makea": {
+  "fi": "Kakku on makea.",
+  "vi": "Bánh ngọt thì ngọt."
+ },
+ "suolainen": {
+  "fi": "Keitto on liian suolaista.",
+  "vi": "Súp mặn quá."
+ },
+ "sänky": {
+  "fi": "Sänky on pehmeä.",
+  "vi": "Giường mềm."
+ },
+ "sohva": {
+  "fi": "Istun sohvalla.",
+  "vi": "Tôi ngồi trên ghế sofa."
+ },
+ "olohuone": {
+  "fi": "Olohuoneessa on sohva.",
+  "vi": "Trong phòng khách có ghế sofa."
+ },
+ "makuuhuone": {
+  "fi": "Makuuhuone on pieni.",
+  "vi": "Phòng ngủ nhỏ."
+ },
+ "vessa": {
+  "fi": "Missä vessa on?",
+  "vi": "Nhà vệ sinh ở đâu?"
+ },
+ "suihku": {
+  "fi": "Menen suihkuun.",
+  "vi": "Tôi đi tắm."
+ },
+ "jääkaappi": {
+  "fi": "Maito on jääkaapissa.",
+  "vi": "Sữa ở trong tủ lạnh."
+ },
+ "valo": {
+  "fi": "Sytytä valo.",
+  "vi": "Hãy bật đèn."
+ },
+ "kaappi": {
+  "fi": "Lautaset ovat kaapissa.",
+  "vi": "Đĩa ở trong tủ."
+ },
+ "puu": {
+  "fi": "Puu on korkea.",
+  "vi": "Cái cây cao."
+ },
+ "kukka": {
+  "fi": "Ostan kukan.",
+  "vi": "Tôi mua một bông hoa."
+ },
+ "järvi": {
+  "fi": "Järven vesi on kylmää.",
+  "vi": "Nước hồ lạnh."
+ },
+ "meri": {
+  "fi": "Uin meressä.",
+  "vi": "Tôi bơi ở biển."
+ },
+ "joki": {
+  "fi": "Joki virtaa kaupungin läpi.",
+  "vi": "Dòng sông chảy qua thành phố."
+ },
+ "saari": {
+  "fi": "Saarella on pieni talo.",
+  "vi": "Trên đảo có một ngôi nhà nhỏ."
+ },
+ "tähti": {
+  "fi": "Taivaalla on paljon tähtiä.",
+  "vi": "Trên bầu trời có nhiều ngôi sao."
+ },
+ "ranta": {
+  "fi": "Menemme rannalle.",
+  "vi": "Chúng tôi đi ra bãi biển."
+ },
+ "kesä": {
+  "fi": "Kesällä on lämmin.",
+  "vi": "Mùa hè trời ấm."
+ },
+ "talvi": {
+  "fi": "Talvella sataa lunta.",
+  "vi": "Mùa đông có tuyết rơi."
+ },
+ "kevät": {
+  "fi": "Keväällä lumi sulaa.",
+  "vi": "Mùa xuân tuyết tan."
+ },
+ "syksy": {
+  "fi": "Syksyllä lehdet putoavat.",
+  "vi": "Mùa thu lá rụng."
+ },
+ "sataa": {
+  "fi": "Tänään sataa vettä.",
+  "vi": "Hôm nay trời mưa."
+ },
+ "kylä": {
+  "fi": "Asun pienessä kylässä.",
+  "vi": "Tôi sống ở một ngôi làng nhỏ."
+ },
+ "tori": {
+  "fi": "Ostan kalaa torilta.",
+  "vi": "Tôi mua cá ở chợ."
+ },
+ "puisto": {
+  "fi": "Kävelemme puistossa.",
+  "vi": "Chúng tôi đi dạo trong công viên."
+ },
+ "kirkko": {
+  "fi": "Kirkko on keskustassa.",
+  "vi": "Nhà thờ ở trung tâm."
+ },
+ "poliisi": {
+  "fi": "Soita poliisille.",
+  "vi": "Hãy gọi cảnh sát."
+ },
+ "hotelli": {
+  "fi": "Hotelli on lähellä asemaa.",
+  "vi": "Khách sạn ở gần nhà ga."
+ },
+ "keskusta": {
+  "fi": "Asun keskustassa.",
+  "vi": "Tôi sống ở trung tâm."
+ },
+ "suomi": {
+  "fi": "Asun Suomessa.",
+  "vi": "Tôi sống ở Phần Lan."
+ },
+ "vietnam": {
+  "fi": "Olen kotoisin Vietnamista.",
+  "vi": "Tôi đến từ Việt Nam."
+ },
+ "veli": {
+  "fi": "Veljeni asuu Helsingissä.",
+  "vi": "Anh (em) trai tôi sống ở Helsinki."
+ },
+ "sisko": {
+  "fi": "Siskoni on opettaja.",
+  "vi": "Chị (em) gái tôi là giáo viên."
+ },
+ "poika": {
+  "fi": "Poikani on viisivuotias.",
+  "vi": "Con trai tôi năm tuổi."
+ },
+ "tyttö": {
+  "fi": "Tyttö lukee kirjaa.",
+  "vi": "Cô bé đọc sách."
+ },
+ "mies": {
+  "fi": "Mies istuu penkillä.",
+  "vi": "Người đàn ông ngồi trên ghế dài."
+ },
+ "nainen": {
+  "fi": "Nainen odottaa bussia.",
+  "vi": "Người phụ nữ đợi xe buýt."
+ },
+ "isoäiti": {
+  "fi": "Isoäitini asuu maalla.",
+  "vi": "Bà tôi sống ở quê."
+ },
+ "isoisä": {
+  "fi": "Isoisäni on vanha.",
+  "vi": "Ông tôi đã già."
+ },
+ "vauva": {
+  "fi": "Vauva nukkuu.",
+  "vi": "Em bé đang ngủ."
+ },
+ "opiskelija": {
+  "fi": "Olen opiskelija.",
+  "vi": "Tôi là sinh viên."
+ },
+ "moi": {
+  "fi": "Moi! Mitä kuuluu?",
+  "vi": "Chào! Bạn khỏe không?"
+ },
+ "huomenta": {
+  "fi": "Huomenta, miten nukuit?",
+  "vi": "Chào buổi sáng, bạn ngủ thế nào?"
+ },
+ "hyvää päivää": {
+  "fi": "Hyvää päivää, kuinka voin auttaa?",
+  "vi": "Xin chào, tôi có thể giúp gì?"
+ },
+ "hyvää iltaa": {
+  "fi": "Hyvää iltaa, tervetuloa!",
+  "vi": "Chào buổi tối, chào mừng!"
+ },
+ "hyvää yötä": {
+  "fi": "Hyvää yötä, nähdään huomenna.",
+  "vi": "Chúc ngủ ngon, mai gặp."
+ },
+ "näkemiin": {
+  "fi": "Näkemiin ja kiitos!",
+  "vi": "Tạm biệt và cảm ơn!"
+ },
+ "tervetuloa": {
+  "fi": "Tervetuloa Suomeen!",
+  "vi": "Chào mừng đến Phần Lan!"
+ },
+ "ole hyvä": {
+  "fi": "Ole hyvä, ota kahvia.",
+  "vi": "Xin mời, hãy dùng cà phê."
+ },
+ "onnea": {
+  "fi": "Onnea tenttiin!",
+  "vi": "Chúc may mắn trong kỳ thi!"
+ },
+ "hauska tavata": {
+  "fi": "Hauska tavata, olen Mai.",
+  "vi": "Rất vui được gặp, tôi là Mai."
+ },
+ "mitä kuuluu": {
+  "fi": "Hei, mitä kuuluu?",
+  "vi": "Chào, bạn khỏe không?"
+ },
+ "kyllä": {
+  "fi": "Kyllä, minä tulen.",
+  "vi": "Vâng, tôi sẽ đến."
+ },
+ "ei": {
+  "fi": "Ei, en halua kahvia.",
+  "vi": "Không, tôi không muốn cà phê."
+ },
+ "ehkä": {
+  "fi": "Ehkä menen huomenna.",
+  "vi": "Có lẽ ngày mai tôi sẽ đi."
+ },
+ "kippis": {
+  "fi": "Kippis! Hyvää uutta vuotta!",
+  "vi": "Cạn ly! Chúc mừng năm mới!"
+ },
+ "hyvää ruokahalua": {
+  "fi": "Hyvää ruokahalua! – Kiitos, samoin!",
+  "vi": "Chúc ngon miệng! – Cảm ơn, bạn cũng vậy!"
+ },
+ "oikealla": {
+  "fi": "Pankki on oikealla.",
+  "vi": "Ngân hàng ở bên phải."
+ },
+ "vasemmalla": {
+  "fi": "Kauppa on vasemmalla.",
+  "vi": "Cửa hàng ở bên trái."
+ },
+ "suoraan": {
+  "fi": "Mene suoraan.",
+  "vi": "Hãy đi thẳng."
+ },
+ "lähellä": {
+  "fi": "Asema on lähellä.",
+  "vi": "Nhà ga ở gần."
+ },
+ "kaukana": {
+  "fi": "Koulu on kaukana.",
+  "vi": "Trường học ở xa."
+ },
+ "täällä": {
+  "fi": "Täällä on kylmä.",
+  "vi": "Ở đây lạnh."
+ },
+ "siellä": {
+  "fi": "Siellä on paljon ihmisiä.",
+  "vi": "Ở đó có nhiều người."
+ },
+ "missä": {
+  "fi": "Missä sinä asut?",
+  "vi": "Bạn sống ở đâu?"
+ },
+ "mihin": {
+  "fi": "Mihin sinä menet?",
+  "vi": "Bạn đi đâu?"
+ },
+ "mistä": {
+  "fi": "Mistä sinä olet kotoisin?",
+  "vi": "Bạn đến từ đâu?"
+ },
+ "milloin": {
+  "fi": "Milloin sinä tulet?",
+  "vi": "Khi nào bạn đến?"
+ },
+ "miksi": {
+  "fi": "Miksi sinä itket?",
+  "vi": "Tại sao bạn khóc?"
+ },
+ "miten": {
+  "fi": "Miten tämä toimii?",
+  "vi": "Cái này hoạt động thế nào?"
+ },
+ "kuka": {
+  "fi": "Kuka tuo on?",
+  "vi": "Đó là ai?"
+ },
+ "mikä": {
+  "fi": "Mikä tämä on?",
+  "vi": "Đây là cái gì?"
+ },
+ "kaikki": {
+  "fi": "Kaikki ovat täällä.",
+  "vi": "Mọi người đều ở đây."
+ },
+ "myös": {
+  "fi": "Tulen myös.",
+  "vi": "Tôi cũng đến."
+ },
+ "mutta": {
+  "fi": "Haluan tulla, mutta minulla on työtä.",
+  "vi": "Tôi muốn đến nhưng tôi có việc."
+ },
+ "tai": {
+  "fi": "Otan teetä tai kahvia.",
+  "vi": "Tôi lấy trà hoặc cà phê."
+ },
+ "vain": {
+  "fi": "Minulla on vain kymmenen euroa.",
+  "vi": "Tôi chỉ có mười euro."
+ },
+ "hyvin": {
+  "fi": "Puhut suomea hyvin.",
+  "vi": "Bạn nói tiếng Phần Lan giỏi."
+ },
+ "olla": {
+  "fi": "Olen kotona.",
+  "vi": "Tôi đang ở nhà."
+ },
+ "tehdä": {
+  "fi": "Mitä sinä teet?",
+  "vi": "Bạn đang làm gì?"
+ },
+ "nähdä": {
+  "fi": "Näen sinut huomenna.",
+  "vi": "Mai tôi sẽ gặp bạn."
+ },
+ "voida": {
+  "fi": "Voinko auttaa?",
+  "vi": "Tôi có thể giúp không?"
+ },
+ "etsiä": {
+  "fi": "Etsin avaimia.",
+  "vi": "Tôi đang tìm chìa khóa."
+ },
+ "kysyä": {
+  "fi": "Voinko kysyä jotain?",
+  "vi": "Tôi hỏi một điều được không?"
+ },
+ "vastata": {
+  "fi": "Vastaa kysymykseen.",
+  "vi": "Hãy trả lời câu hỏi."
+ },
+ "herätä": {
+  "fi": "Herään aamulla kello kuusi.",
+  "vi": "Tôi thức dậy lúc 6 giờ sáng."
+ },
+ "nousta": {
+  "fi": "Nousen sängystä.",
+  "vi": "Tôi ra khỏi giường."
+ },
+ "istua": {
+  "fi": "Istu tähän.",
+  "vi": "Hãy ngồi vào đây."
+ },
+ "kävellä": {
+  "fi": "Kävelen kouluun.",
+  "vi": "Tôi đi bộ đến trường."
+ },
+ "juosta": {
+  "fi": "Juoksen puistossa.",
+  "vi": "Tôi chạy trong công viên."
+ },
+ "ajaa": {
+  "fi": "Ajan autolla töihin.",
+  "vi": "Tôi lái xe đi làm."
+ },
+ "aloittaa": {
+  "fi": "Aloitan työn huomenna.",
+  "vi": "Ngày mai tôi bắt đầu công việc."
+ },
+ "lopettaa": {
+  "fi": "Lopetan työt kello neljä.",
+  "vi": "Tôi tan làm lúc 4 giờ."
+ },
+ "tarvita": {
+  "fi": "Tarvitsen apua.",
+  "vi": "Tôi cần giúp đỡ."
+ },
+ "kuulla": {
+  "fi": "En kuule sinua.",
+  "vi": "Tôi không nghe thấy bạn."
+ },
+ "opettaa": {
+  "fi": "Hän opettaa suomea.",
+  "vi": "Cô ấy dạy tiếng Phần Lan."
+ },
+ "laulaa": {
+  "fi": "Hän laulaa kauniisti.",
+  "vi": "Cô ấy hát rất hay."
+ },
+ "tanssia": {
+  "fi": "Tanssimme lauantaina.",
+  "vi": "Chúng tôi nhảy vào thứ Bảy."
+ },
+ "pelata": {
+  "fi": "Pelaamme jalkapalloa.",
+  "vi": "Chúng tôi chơi bóng đá."
+ },
+ "nauraa": {
+  "fi": "Lapsi nauraa.",
+  "vi": "Đứa trẻ cười."
+ },
+ "kaunis": {
+  "fi": "Tämä on kaunis kuva.",
+  "vi": "Đây là một bức ảnh đẹp."
+ },
+ "pitkä": {
+  "fi": "Hän on pitkä.",
+  "vi": "Anh ấy cao."
+ },
+ "lyhyt": {
+  "fi": "Matka on lyhyt.",
+  "vi": "Quãng đường ngắn."
+ },
+ "puhdas": {
+  "fi": "Huone on puhdas.",
+  "vi": "Căn phòng sạch."
+ },
+ "kiinni": {
+  "fi": "Kauppa on kiinni.",
+  "vi": "Cửa hàng đã đóng cửa."
+ },
+ "iloinen": {
+  "fi": "Olen iloinen.",
+  "vi": "Tôi vui."
+ },
+ "surullinen": {
+  "fi": "Hän on surullinen.",
+  "vi": "Cô ấy buồn."
+ },
+ "väsynyt": {
+  "fi": "Olen väsynyt.",
+  "vi": "Tôi mệt."
+ },
+ "hauska": {
+  "fi": "Elokuva oli hauska.",
+  "vi": "Bộ phim rất vui."
+ },
+ "sama": {
+  "fi": "Meillä on sama opettaja.",
+  "vi": "Chúng tôi có cùng một giáo viên."
+ },
+ "oikea": {
+  "fi": "Tämä on oikea vastaus.",
+  "vi": "Đây là đáp án đúng."
+ },
+ "vapaa": {
+  "fi": "Onko tämä paikka vapaa?",
+  "vi": "Chỗ này còn trống không?"
+ },
+ "nälkäinen": {
+  "fi": "Olen nälkäinen.",
+  "vi": "Tôi đói."
+ },
+ "netti": {
+  "fi": "Netti ei toimi.",
+  "vi": "Mạng không hoạt động."
+ },
+ "kuva": {
+  "fi": "Katso tätä kuvaa.",
+  "vi": "Hãy xem bức ảnh này."
+ },
+ "lehti": {
+  "fi": "Luen lehteä.",
+  "vi": "Tôi đọc báo."
+ },
+ "teksti": {
+  "fi": "Luen tekstin.",
+  "vi": "Tôi đọc văn bản."
+ },
+ "kysymys": {
+  "fi": "Minulla on kysymys.",
+  "vi": "Tôi có một câu hỏi."
+ },
+ "vastaus": {
+  "fi": "Tiedätkö vastauksen?",
+  "vi": "Bạn có biết câu trả lời không?"
+ },
+ "numero": {
+  "fi": "Mikä sinun numerosi on?",
+  "vi": "Số của bạn là gì?"
+ },
+ "nimi": {
+  "fi": "Minun nimeni on Mai.",
+  "vi": "Tên tôi là Mai."
+ },
+ "ikä": {
+  "fi": "Minkä ikäinen sinä olet?",
+  "vi": "Bạn bao nhiêu tuổi?"
+ },
+ "paperi": {
+  "fi": "Tarvitsen paperia.",
+  "vi": "Tôi cần giấy."
+ },
+ "kynä": {
+  "fi": "Onko sinulla kynää?",
+  "vi": "Bạn có bút không?"
+ },
+ "vihko": {
+  "fi": "Kirjoitan vihkoon.",
+  "vi": "Tôi viết vào vở."
+ },
+ "televisio": {
+  "fi": "Katson televisiota.",
+  "vi": "Tôi xem tivi."
+ },
+ "radio": {
+  "fi": "Kuuntelen radiota.",
+  "vi": "Tôi nghe đài."
+ },
+ "lahja": {
+  "fi": "Ostan lahjan äidille.",
+  "vi": "Tôi mua một món quà cho mẹ."
+ },
+ "kortti": {
+  "fi": "Maksan kortilla.",
+  "vi": "Tôi trả bằng thẻ."
+ },
+ "urheilu": {
+  "fi": "Pidän urheilusta.",
+  "vi": "Tôi thích thể thao."
+ },
+ "jalkapallo": {
+  "fi": "Pelaan jalkapalloa.",
+  "vi": "Tôi chơi bóng đá."
+ },
+ "tennis": {
+  "fi": "Hän pelaa tennistä.",
+  "vi": "Cô ấy chơi quần vợt."
+ },
+ "peli": {
+  "fi": "Peli alkaa kello seitsemän.",
+  "vi": "Trận đấu bắt đầu lúc 7 giờ."
+ },
+ "pallo": {
+  "fi": "Potkaise palloa.",
+  "vi": "Hãy đá quả bóng."
+ },
+ "jooga": {
+  "fi": "Teen joogaa aamuisin.",
+  "vi": "Tôi tập yoga vào các buổi sáng."
+ },
+ "myyjä": {
+  "fi": "Myyjä auttaa asiakasta.",
+  "vi": "Người bán hàng giúp khách."
+ },
+ "mökki": {
+  "fi": "Menemme mökille kesällä.",
+  "vi": "Mùa hè chúng tôi đi nhà gỗ nghỉ dưỡng."
+ },
+ "lentokone": {
+  "fi": "Lentokone lähtee kello kymmenen.",
+  "vi": "Máy bay cất cánh lúc 10 giờ."
+ },
+ "laiva": {
+  "fi": "Laiva menee Tukholmaan.",
+  "vi": "Con tàu đi đến Stockholm."
+ },
+ "taksi": {
+  "fi": "Tilaan taksin.",
+  "vi": "Tôi gọi một chiếc taxi."
+ },
+ "metro": {
+  "fi": "Menen metrolla töihin.",
+  "vi": "Tôi đi làm bằng tàu điện ngầm."
+ },
+ "vaatekauppa": {
+  "fi": "Vaatekauppa on kiinni.",
+  "vi": "Cửa hàng quần áo đóng cửa."
+ },
+ "ruokakauppa": {
+  "fi": "Ruokakauppa on lähellä.",
+  "vi": "Cửa hàng thực phẩm ở gần."
+ },
+ "euro": {
+  "fi": "Kahvi maksaa kolme euroa.",
+  "vi": "Cà phê giá ba euro."
+ },
+ "sentti": {
+  "fi": "Hinta on viisikymmentä senttiä.",
+  "vi": "Giá là năm mươi xu."
+ },
+ "maanantai": {
+  "fi": "Maanantaina menen töihin.",
+  "vi": "Thứ Hai tôi đi làm."
+ },
+ "tiistai": {
+  "fi": "Tiistaina opiskelen suomea.",
+  "vi": "Thứ Ba tôi học tiếng Phần Lan."
+ },
+ "keskiviikko": {
+  "fi": "Keskiviikkona menen kauppaan.",
+  "vi": "Thứ Tư tôi đi cửa hàng."
+ },
+ "torstai": {
+  "fi": "Torstaina on kokous.",
+  "vi": "Thứ Năm có cuộc họp."
+ },
+ "perjantai": {
+  "fi": "Perjantaina menen saunaan.",
+  "vi": "Thứ Sáu tôi đi xông hơi."
+ },
+ "lauantai": {
+  "fi": "Lauantaina nukun pitkään.",
+  "vi": "Thứ Bảy tôi ngủ nướng."
+ },
+ "sunnuntai": {
+  "fi": "Sunnuntaina lepään.",
+  "vi": "Chủ nhật tôi nghỉ ngơi."
+ },
+ "tammikuu": {
+  "fi": "Tammikuussa on kylmä.",
+  "vi": "Tháng Giêng trời lạnh."
+ },
+ "helmikuu": {
+  "fi": "Helmikuussa sataa lunta.",
+  "vi": "Tháng 2 có tuyết rơi."
+ },
+ "maaliskuu": {
+  "fi": "Maaliskuussa päivät pitenevät.",
+  "vi": "Tháng 3 ngày dài ra."
+ },
+ "huhtikuu": {
+  "fi": "Huhtikuussa lumi sulaa.",
+  "vi": "Tháng 4 tuyết tan."
+ },
+ "toukokuu": {
+  "fi": "Toukokuussa on kaunista.",
+  "vi": "Tháng 5 trời đẹp."
+ },
+ "kesäkuu": {
+  "fi": "Kesäkuussa on juhannus.",
+  "vi": "Tháng 6 có lễ Hạ chí."
+ },
+ "heinäkuu": {
+  "fi": "Heinäkuussa on loma.",
+  "vi": "Tháng 7 là kỳ nghỉ."
+ },
+ "elokuu": {
+  "fi": "Elokuussa koulu alkaa.",
+  "vi": "Tháng 8 trường học bắt đầu."
+ },
+ "syyskuu": {
+  "fi": "Syyskuussa lehdet putoavat.",
+  "vi": "Tháng 9 lá rụng."
+ },
+ "lokakuu": {
+  "fi": "Lokakuussa sataa paljon.",
+  "vi": "Tháng 10 mưa nhiều."
+ },
+ "marraskuu": {
+  "fi": "Marraskuussa sataa räntää.",
+  "vi": "Tháng 11 có mưa tuyết."
+ },
+ "joulukuu": {
+  "fi": "Joulukuussa on joulu.",
+  "vi": "Tháng 12 có Giáng sinh."
+ },
+ "sekunti": {
+  "fi": "Odota yksi sekunti.",
+  "vi": "Hãy đợi một giây."
+ },
+ "iltapäivä": {
+  "fi": "Iltapäivällä menen kauppaan.",
+  "vi": "Buổi chiều tôi đi cửa hàng."
+ },
+ "joka päivä": {
+  "fi": "Juon kahvia joka päivä.",
+  "vi": "Tôi uống cà phê mỗi ngày."
+ },
+ "syntymäpäivä": {
+  "fi": "Huomenna on syntymäpäiväni.",
+  "vi": "Ngày mai là sinh nhật của tôi."
+ },
+ "joulu": {
+  "fi": "Joulu on joulukuussa.",
+  "vi": "Giáng sinh vào tháng 12."
+ },
+ "juhannus": {
+  "fi": "Juhannuksena menemme mökille.",
+  "vi": "Vào lễ Hạ chí chúng tôi đi nhà gỗ."
+ },
+ "uusi vuosi": {
+  "fi": "Uusi vuosi alkaa tammikuussa.",
+  "vi": "Năm mới bắt đầu vào tháng Giêng."
+ },
+ "luokka": {
+  "fi": "Luokassa on kaksikymmentä oppilasta.",
+  "vi": "Trong lớp có hai mươi học sinh."
+ },
+ "kirjain": {
+  "fi": "Tämä on kirjain A.",
+  "vi": "Đây là chữ cái A."
+ },
+ "toimisto": {
+  "fi": "Toimisto on toisessa kerroksessa.",
+  "vi": "Văn phòng ở tầng hai."
+ },
+ "tehdä töitä": {
+  "fi": "Teen töitä joka päivä.",
+  "vi": "Tôi làm việc mỗi ngày."
+ },
+ "ei se mitään.": {
+  "fi": "Anteeksi! – Ei se mitään.",
+  "vi": "Xin lỗi! – Không sao đâu."
+ },
+ "ja": {
+  "fi": "Minä ja sinä.",
+  "vi": "Tôi và bạn."
+ },
+ "että": {
+  "fi": "Luulen, että hän tulee.",
+  "vi": "Tôi nghĩ rằng anh ấy sẽ đến."
+ },
+ "niin": {
+  "fi": "Tämä on niin hyvä idea!",
+  "vi": "Đây thật là một ý hay!"
+ },
+ "sitten": {
+  "fi": "Syön ja sitten nukun.",
+  "vi": "Tôi ăn rồi sau đó ngủ."
+ },
+ "minä": {
+  "fi": "Minä olen opiskelija.",
+  "vi": "Tôi là sinh viên."
+ },
+ "sinä": {
+  "fi": "Sinä olet ystäväni.",
+  "vi": "Bạn là bạn của tôi."
+ },
+ "hän": {
+  "fi": "Hän on opettaja.",
+  "vi": "Anh ấy là giáo viên."
+ },
+ "me": {
+  "fi": "Me asumme Helsingissä.",
+  "vi": "Chúng tôi sống ở Helsinki."
+ },
+ "te": {
+  "fi": "Te puhutte hyvin suomea.",
+  "vi": "Các bạn nói tiếng Phần Lan giỏi."
+ },
+ "he": {
+  "fi": "He ovat kotona.",
+  "vi": "Họ đang ở nhà."
+ },
+ "se": {
+  "fi": "Se on iso talo.",
+  "vi": "Đó là một ngôi nhà lớn."
+ },
+ "ne": {
+  "fi": "Ne ovat kalliita.",
+  "vi": "Chúng đắt."
+ },
+ "tämä": {
+  "fi": "Tämä on minun kirjani.",
+  "vi": "Đây là sách của tôi."
+ },
+ "tuo": {
+  "fi": "Tuo on sinun laukkusi.",
+  "vi": "Kia là túi của bạn."
+ },
+ "tuolla": {
+  "fi": "Pankki on tuolla.",
+  "vi": "Ngân hàng ở kia."
+ },
+ "kuinka": {
+  "fi": "Kuinka vanha sinä olet?",
+  "vi": "Bạn bao nhiêu tuổi?"
+ },
+ "kuinka paljon": {
+  "fi": "Kuinka paljon se maksaa?",
+  "vi": "Cái đó giá bao nhiêu?"
+ },
+ "paljonko": {
+  "fi": "Paljonko kahvi maksaa?",
+  "vi": "Cà phê giá bao nhiêu?"
+ },
+ "kanssa": {
+  "fi": "Menen kauppaan äidin kanssa.",
+  "vi": "Tôi đi cửa hàng với mẹ."
+ },
+ "toinen": {
+  "fi": "Minulla on toinen kysymys.",
+  "vi": "Tôi có một câu hỏi khác."
+ },
+ "yksitoista": {
+  "fi": "Kello on yksitoista.",
+  "vi": "Bây giờ là 11 giờ."
+ },
+ "kaksitoista": {
+  "fi": "Syön lounaan kello kaksitoista.",
+  "vi": "Tôi ăn trưa lúc 12 giờ."
+ },
+ "kolmetoista": {
+  "fi": "Poika on kolmetoista vuotta vanha.",
+  "vi": "Cậu bé 13 tuổi."
+ },
+ "neljätoista": {
+  "fi": "Tyttö on neljätoista vuotta vanha.",
+  "vi": "Cô bé 14 tuổi."
+ },
+ "viisitoista": {
+  "fi": "Matka kestää viisitoista minuuttia.",
+  "vi": "Chuyến đi mất 15 phút."
+ },
+ "kuusitoista": {
+  "fi": "Hän on kuusitoista vuotta vanha.",
+  "vi": "Cô ấy 16 tuổi."
+ },
+ "seitsemäntoista": {
+  "fi": "Luokassa on seitsemäntoista oppilasta.",
+  "vi": "Trong lớp có 17 học sinh."
+ },
+ "kahdeksantoista": {
+  "fi": "Hän täyttää kahdeksantoista vuotta.",
+  "vi": "Cô ấy tròn 18 tuổi."
+ },
+ "yhdeksäntoista": {
+  "fi": "Meillä on yhdeksäntoista euroa.",
+  "vi": "Chúng tôi có 19 euro."
+ },
+ "kaksikymmentä": {
+  "fi": "Kirja maksaa kaksikymmentä euroa.",
+  "vi": "Quyển sách giá 20 euro."
+ },
+ "kolmekymmentä": {
+  "fi": "Odotan kolmekymmentä minuuttia.",
+  "vi": "Tôi đợi 30 phút."
+ },
+ "neljäkymmentä": {
+  "fi": "Hän on neljäkymmentä vuotta vanha.",
+  "vi": "Anh ấy 40 tuổi."
+ },
+ "viisikymmentä": {
+  "fi": "Lippu maksaa viisikymmentä euroa.",
+  "vi": "Vé giá 50 euro."
+ },
+ "kuusikymmentä": {
+  "fi": "Tunnissa on kuusikymmentä minuuttia.",
+  "vi": "Một giờ có 60 phút."
+ },
+ "seitsemänkymmentä": {
+  "fi": "Isoisä on seitsemänkymmentä vuotta vanha.",
+  "vi": "Ông 70 tuổi."
+ },
+ "kahdeksankymmentä": {
+  "fi": "Isoäiti on kahdeksankymmentä vuotta vanha.",
+  "vi": "Bà 80 tuổi."
+ },
+ "yhdeksänkymmentä": {
+  "fi": "Talo on yhdeksänkymmentä vuotta vanha.",
+  "vi": "Ngôi nhà 90 tuổi."
+ },
+ "tytär": {
+  "fi": "Tyttäreni opiskelee yliopistossa.",
+  "vi": "Con gái tôi học đại học."
+ },
+ "farkut": {
+  "fi": "Käytän farkkuja.",
+  "vi": "Tôi mặc quần jeans."
+ },
+ "kananmuna": {
+  "fi": "Syön kananmunan aamiaiseksi.",
+  "vi": "Tôi ăn một quả trứng gà vào bữa sáng."
+ },
+ "päärynä": {
+  "fi": "Päärynä on makea.",
+  "vi": "Quả lê ngọt."
+ },
+ "syödä aamupalaa": {
+  "fi": "Syön aamupalaa kello seitsemän.",
+  "vi": "Tôi ăn sáng lúc 7 giờ."
+ },
+ "lähteä töihin": {
+  "fi": "Lähden töihin kello kahdeksan.",
+  "vi": "Tôi đi làm lúc 8 giờ."
+ },
+ "tulla kotiin": {
+  "fi": "Tulen kotiin kello viisi.",
+  "vi": "Tôi về nhà lúc 5 giờ."
+ },
+ "mennä nukkumaan": {
+  "fi": "Menen nukkumaan kello kymmenen.",
+  "vi": "Tôi đi ngủ lúc 10 giờ."
+ },
+ "katsoa televisiota": {
+  "fi": "Illalla katson televisiota.",
+  "vi": "Buổi tối tôi xem tivi."
+ },
+ "kuunnella musiikkia": {
+  "fi": "Kuuntelen musiikkia bussissa.",
+  "vi": "Tôi nghe nhạc trên xe buýt."
+ },
+ "laittaa ruokaa": {
+  "fi": "Laitan ruokaa illalla.",
+  "vi": "Buổi tối tôi nấu ăn."
+ },
+ "käydä kaupassa": {
+  "fi": "Käyn kaupassa joka lauantai.",
+  "vi": "Thứ Bảy nào tôi cũng đi mua đồ."
+ },
+ "saada": {
+  "fi": "Saan palkan perjantaina.",
+  "vi": "Tôi nhận lương vào thứ Sáu."
+ },
+ "sanoa": {
+  "fi": "Mitä sinä sanoit?",
+  "vi": "Bạn đã nói gì?"
+ },
+ "tulla takaisin": {
+  "fi": "Tulen takaisin huomenna.",
+  "vi": "Ngày mai tôi quay lại."
+ },
+ "puoli tuntia": {
+  "fi": "Odotan puoli tuntia.",
+  "vi": "Tôi đợi nửa giờ."
+ },
+ "ensin": {
+  "fi": "Ensin syön, sitten menen töihin.",
+  "vi": "Trước tiên tôi ăn, rồi đi làm."
+ },
+ "väri": {
+  "fi": "Mikä sinun lempivärisi on?",
+  "vi": "Màu yêu thích của bạn là gì?"
+ },
+ "kipeä": {
+  "fi": "Kurkkuni on kipeä.",
+  "vi": "Họng tôi đau."
+ },
+ "tarvitsen apua": {
+  "fi": "Anteeksi, tarvitsen apua.",
+  "vi": "Xin lỗi, tôi cần giúp đỡ."
+ },
+ "soita ambulanssi!": {
+  "fi": "Soita ambulanssi, hän on sairas!",
+  "vi": "Hãy gọi cấp cứu, anh ấy bị bệnh!"
+ },
+ "internet": {
+  "fi": "Internet ei toimi.",
+  "vi": "Internet không hoạt động."
+ },
+ "työpäivä": {
+  "fi": "Työpäivä alkaa kello kahdeksan.",
+  "vi": "Ngày làm việc bắt đầu lúc 8 giờ."
+ },
+ "tauko": {
+  "fi": "Pidämme tauon.",
+  "vi": "Chúng ta nghỉ giải lao."
+ },
+ "lääke": {
+  "fi": "Otan lääkettä.",
+  "vi": "Tôi uống thuốc."
+ },
+ "flunssa": {
+  "fi": "Minulla on flunssa.",
+  "vi": "Tôi bị cảm cúm."
+ },
+ "sairas": {
+  "fi": "Lapsi on sairas.",
+  "vi": "Đứa trẻ bị ốm."
+ },
+ "terve": {
+  "fi": "Olen terve.",
+  "vi": "Tôi khỏe mạnh."
+ },
+ "osoite": {
+  "fi": "Mikä sinun osoitteesi on?",
+  "vi": "Địa chỉ của bạn là gì?"
+ },
+ "puhelinnumero": {
+  "fi": "Mikä sinun puhelinnumerosi on?",
+  "vi": "Số điện thoại của bạn là gì?"
+ },
+ "asiakas": {
+  "fi": "Asiakas odottaa.",
+  "vi": "Khách hàng đang đợi."
+ },
+ "ammatti": {
+  "fi": "Mikä sinun ammattisi on?",
+  "vi": "Nghề của bạn là gì?"
+ },
+ "tehtävä": {
+  "fi": "Teen tehtävän kotona.",
+  "vi": "Tôi làm bài tập ở nhà."
+ },
+ "huone": {
+  "fi": "Huone on pieni.",
+  "vi": "Căn phòng nhỏ."
+ },
+ "keittiö": {
+  "fi": "Keittiössä on pöytä.",
+  "vi": "Trong bếp có cái bàn."
+ },
+ "kylpyhuone": {
+  "fi": "Kylpyhuone on pieni.",
+  "vi": "Phòng tắm nhỏ."
+ },
+ "avain": {
+  "fi": "Missä avain on?",
+  "vi": "Chìa khóa ở đâu?"
+ },
+ "siivota": {
+  "fi": "Siivoan huoneen.",
+  "vi": "Tôi dọn phòng."
+ },
+ "pysäkki": {
+  "fi": "Bussipysäkki on tuolla.",
+  "vi": "Trạm xe buýt ở kia."
+ },
+ "lentokenttä": {
+  "fi": "Lentokenttä on kaukana.",
+  "vi": "Sân bay ở xa."
+ },
+ "pyörä": {
+  "fi": "Pyörä on pihalla.",
+  "vi": "Xe đạp ở ngoài sân."
+ },
+ "tie": {
+  "fi": "Tie on pitkä.",
+  "vi": "Con đường dài."
+ },
+ "oppia": {
+  "fi": "Opin uusia sanoja.",
+  "vi": "Tôi học được từ mới."
+ },
+ "kurssi": {
+  "fi": "Käyn suomen kurssilla.",
+  "vi": "Tôi học khóa tiếng Phần Lan."
+ },
+ "opettaja": {
+  "fi": "Opettaja on ystävällinen.",
+  "vi": "Giáo viên thân thiện."
+ },
+ "oppilas": {
+  "fi": "Oppilas lukee kirjaa.",
+  "vi": "Học sinh đọc sách."
+ },
+ "kieli": {
+  "fi": "Mitä kieltä sinä puhut?",
+  "vi": "Bạn nói ngôn ngữ nào?"
+ },
+ "sana": {
+  "fi": "Mikä tämä sana on?",
+  "vi": "Đây là từ gì?"
+ },
+ "lause": {
+  "fi": "Kirjoita lause.",
+  "vi": "Hãy viết một câu."
+ },
+ "virhe": {
+  "fi": "Tässä on virhe.",
+  "vi": "Ở đây có một lỗi."
+ },
+ "oikein": {
+  "fi": "Vastasit oikein.",
+  "vi": "Bạn đã trả lời đúng."
+ },
+ "väärin": {
+  "fi": "Vastaus on väärin.",
+  "vi": "Câu trả lời sai."
+ },
+ "yliopisto": {
+  "fi": "Opiskelen yliopistossa.",
+  "vi": "Tôi học ở đại học."
+ },
+ "liha": {
+  "fi": "En syö lihaa.",
+  "vi": "Tôi không ăn thịt."
+ },
+ "juusto": {
+  "fi": "Haluan juustoa.",
+  "vi": "Tôi muốn phô mai."
+ },
+ "omena": {
+  "fi": "Syön omenan.",
+  "vi": "Tôi ăn một quả táo."
+ },
+ "elokuva": {
+  "fi": "Katsomme elokuvan.",
+  "vi": "Chúng tôi xem một bộ phim."
+ },
+ "musiikki": {
+  "fi": "Pidän musiikista.",
+  "vi": "Tôi thích âm nhạc."
+ },
+ "kirjasto": {
+  "fi": "Menen kirjastoon.",
+  "vi": "Tôi đi đến thư viện."
+ },
+ "matkustaa": {
+  "fi": "Matkustan Suomeen.",
+  "vi": "Tôi đi du lịch đến Phần Lan."
+ },
+ "uida": {
+  "fi": "Osaan uida.",
+  "vi": "Tôi biết bơi."
+ },
+ "hiihtää": {
+  "fi": "Talvella hiihdän.",
+  "vi": "Mùa đông tôi trượt tuyết."
+ },
+ "sauna": {
+  "fi": "Sauna on kuuma.",
+  "vi": "Phòng xông hơi nóng."
+ },
+ "tavata": {
+  "fi": "Tapaan ystävän huomenna.",
+  "vi": "Ngày mai tôi gặp một người bạn."
+ },
+ "tunti": {
+  "fi": "Odotan tunnin.",
+  "vi": "Tôi đợi một tiếng."
+ },
+ "minuutti": {
+  "fi": "Odota minuutti.",
+  "vi": "Hãy đợi một phút."
+ },
+ "usein": {
+  "fi": "Käyn usein kirjastossa.",
+  "vi": "Tôi thường đến thư viện."
+ },
+ "vielä": {
+  "fi": "Olen vielä töissä.",
+  "vi": "Tôi vẫn đang làm việc."
+ },
+ "vaimo": {
+  "fi": "Vaimoni on lääkäri.",
+  "vi": "Vợ tôi là bác sĩ."
+ },
+ "nuori": {
+  "fi": "Hän on nuori.",
+  "vi": "Anh ấy còn trẻ."
+ },
+ "suomalainen": {
+  "fi": "Hän on suomalainen.",
+  "vi": "Anh ấy là người Phần Lan."
+ },
+ "tuuli": {
+  "fi": "Tänään on kova tuuli.",
+  "vi": "Hôm nay gió mạnh."
+ },
+ "lämmin": {
+  "fi": "Vesi on lämmintä.",
+  "vi": "Nước ấm."
+ },
+ "metsä": {
+  "fi": "Kävelemme metsässä.",
+  "vi": "Chúng tôi đi dạo trong rừng."
+ },
+ "tärkeä": {
+  "fi": "Tämä on tärkeä asia.",
+  "vi": "Đây là việc quan trọng."
+ },
+ "kertoa": {
+  "fi": "Kerro minulle.",
+  "vi": "Hãy kể cho tôi."
+ },
+ "muistaa": {
+  "fi": "Muistan sinut.",
+  "vi": "Tôi nhớ bạn."
+ },
+ "unohtaa": {
+  "fi": "En unohda sitä.",
+  "vi": "Tôi sẽ không quên điều đó."
+ },
+ "sähköposti": {
+  "fi": "Lähetän sähköpostin.",
+  "vi": "Tôi gửi một thư điện tử."
+ },
+ "viesti": {
+  "fi": "Sain viestin.",
+  "vi": "Tôi nhận được một tin nhắn."
+ },
+ "tietokone": {
+  "fi": "Tietokone on pöydällä.",
+  "vi": "Máy tính ở trên bàn."
+ }
 }

@@ -1,6 +1,6 @@
 # PROJECT_STATE.md — Ứng dụng học từ vựng Phần Lan – Việt
 
-Cập nhật: 2026-12-06 · Phiên bản **0.26.0** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
+Cập nhật: 2026-12-06 · Phiên bản **0.30.1** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
 
 ## Công nghệ
 HTML + CSS + JavaScript thuần (ES modules), không thư viện, không bước build. Hash-router (chạy được trên GitHub Pages). IndexedDB cho tiến độ. Service worker + manifest cho PWA/offline. Chi phí 0 EUR.
@@ -91,6 +91,9 @@ speech.js: chọn giọng tốt nhất theo voiceScore (ưu tiên neural/online/
 Chọn 5 ngôn ngữ ngoài tiếng Việt theo số người nói tiếng mẹ đẻ ở Phần Lan (Tilastokeskus, cuối 2024): Nga 102k, Estonia 50k, Ả Rập 44k, Ukraina 39k (cuối 2025 ~46,7k), Anh 37k. Chưa làm: Somali 27k, Ba Tư 22k, Trung 19k, Albania 19k, Kurd 18k.
 js/i18n.js + data/i18n/{ru,et,ar,uk,en}.json (khoá `ui`: cụm Việt → bản dịch; khoá `words`: từ Phần Lan viết thường → nghĩa). Giao diện viết bằng tiếng Việt và được dịch lúc chạy bằng từ điển cụm (cụm dài thay trước, MutationObserver) nên phần chưa có trong từ điển vẫn là tiếng Việt. Ngôn ngữ lưu ở localStorage `lang`, đổi ở ô chọn trên thanh đầu trang (tải lại trang). Ả Rập đặt dir=rtl. Từ chưa có bản dịch bị ẩn khi học bằng ngôn ngữ đó (hiện mới có A1: 511 từ); câu ví dụ tiếng Việt bị ẩn. Giọng đọc nghĩa dùng mã ngôn ngữ đích (speech.js currentTts).
 Còn tiếng Việt khi chọn ngôn ngữ khác: ngữ pháp, kỹ năng/đề YKI, khoá học, kiểm tra trình độ, bài luyện 3 phút (phần chữ do mã tạo), bản dịch chủ đề (topics), A2 trở lên chưa có nghĩa. Bản dịch do AI soạn, chưa người bản ngữ rà soát. Kiểm thử: tests/test_i18n.mjs, tests/test_ui9.py.
+
+## Bổ sung câu ví dụ A1 (v0.30.1)
+Rà soát như giáo viên: cấu trúc dữ liệu sạch (0 từ trùng, 0 thiếu nghĩa), nhưng câu ví dụ rất thiếu (trước đó A1 106/511, A2 28/723, B1 42/1091, B2 6/881, C1 5/582, C2 5/206). Đã thêm 405 câu cho toàn bộ A1 còn thiếu → data/examples.json 579 câu (A1 đủ 511/511). Việc tiếp theo ưu tiên: câu ví dụ cho A2 (còn ~695 từ), rồi B1. Kiểm thử mới: tests/test_examples.mjs (khóa phải khớp một từ trong kho, đủ fi/vi). Câu do AI soạn, cần người bản ngữ rà soát.
 
 ## Lỗi/hạn chế còn tồn tại
 - **Chưa thử trên thiết bị thật** (iPhone/Safari, Android Chrome): mới kiểm thử Chromium headless. Cần người dùng thử theo HUONG_DAN_CAI_DAT.md và báo lỗi.
