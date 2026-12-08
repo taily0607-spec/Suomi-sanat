@@ -1,6 +1,6 @@
 # PROJECT_STATE.md — Ứng dụng học từ vựng Phần Lan – Việt
 
-Cập nhật: 2026-12-06 · Phiên bản **0.30.1** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
+Cập nhật: 2026-12-06 · Phiên bản **0.30.2** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
 
 ## Công nghệ
 HTML + CSS + JavaScript thuần (ES modules), không thư viện, không bước build. Hash-router (chạy được trên GitHub Pages). IndexedDB cho tiến độ. Service worker + manifest cho PWA/offline. Chi phí 0 EUR.
@@ -94,6 +94,9 @@ Còn tiếng Việt khi chọn ngôn ngữ khác: ngữ pháp, kỹ năng/đề 
 
 ## Bổ sung câu ví dụ A1 (v0.30.1)
 Rà soát như giáo viên: cấu trúc dữ liệu sạch (0 từ trùng, 0 thiếu nghĩa), nhưng câu ví dụ rất thiếu (trước đó A1 106/511, A2 28/723, B1 42/1091, B2 6/881, C1 5/582, C2 5/206). Đã thêm 405 câu cho toàn bộ A1 còn thiếu → data/examples.json 579 câu (A1 đủ 511/511). Việc tiếp theo ưu tiên: câu ví dụ cho A2 (còn ~695 từ), rồi B1. Kiểm thử mới: tests/test_examples.mjs (khóa phải khớp một từ trong kho, đủ fi/vi). Câu do AI soạn, cần người bản ngữ rà soát.
+
+## Câu ví dụ A2 (v0.30.2)
+Thêm 695 câu cho toàn bộ A2 → data/examples.json 1273 câu (A1 và A2 đủ 100%). Còn thiếu: B1 ~1050 từ, B2 ~875, C1 ~577, C2 ~201. Việc tiếp theo: B1.
 
 ## Lỗi/hạn chế còn tồn tại
 - **Chưa thử trên thiết bị thật** (iPhone/Safari, Android Chrome): mới kiểm thử Chromium headless. Cần người dùng thử theo HUONG_DAN_CAI_DAT.md và báo lỗi.
