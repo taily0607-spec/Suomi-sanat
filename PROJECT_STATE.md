@@ -1,6 +1,6 @@
 # PROJECT_STATE.md — Ứng dụng học từ vựng Phần Lan – Việt
 
-Cập nhật: 2026-12-09 · Phiên bản **0.30.5** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
+Cập nhật: 2026-12-09 · Phiên bản **0.30.6** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
 
 ## Công nghệ
 HTML + CSS + JavaScript thuần (ES modules), không thư viện, không bước build. Hash-router (chạy được trên GitHub Pages). IndexedDB cho tiến độ. Service worker + manifest cho PWA/offline. Chi phí 0 EUR.
@@ -106,6 +106,12 @@ Thêm 338 câu cho từ B1 ở co-ban-2, c2-2, chuyen-de, c2-1 → data/examples
 
 ## Chuẩn hoá đa ngôn ngữ, phần 1 (v0.30.5)
 Thêm 26 cụm giao diện học (thẻ ghi nhớ, trắc nghiệm, tìm kiếm, yêu thích, thông báo) vào 5 tệp data/i18n/*.json → 150 cụm mỗi ngôn ngữ. Định dạng tệp i18n: json.dump(..., indent=0) (mỗi khóa một dòng, không thụt lề) để diff gọn. Kiểm kê còn thiếu (~180 cụm trong mã): js/skills.js ~75, views.js ~33 (hướng dẫn cài đặt, cài đặt, sao lưu), placement.js ~19, app.js ~18, tracks.js ~17, grammar.js ~14, practice.js, courses.js. Chưa dịch: nghĩa từ A2 trở lên (719+), tên chủ đề, ngữ pháp. Việc tiếp theo: dịch cụm trong views.js (cài đặt, sao lưu), rồi placement/courses/tracks; sau đó nghĩa từ A2. Nhãn hướng thẻ "Tiếng Việt" ở flashcard.js chưa theo ngôn ngữ đích.
+
+## QUY TẮC ĐA NGÔN NGỮ (bắt buộc từ v0.30.6)
+Người dùng yêu cầu: mọi phát triển về sau phải làm cho TẤT CẢ phiên bản ngôn ngữ (vi, ru, et, ar, uk, en), không chỉ tiếng Việt. Cụ thể: (1) chuỗi giao diện mới viết bằng tiếng Việt → thêm cụm tương ứng vào data/i18n/{ru,et,ar,uk,en}.json (khóa ui, định dạng json.dump indent=0); (2) từ vựng mới → thêm nghĩa vào khóa words của cả 5 tệp (hiện mới phủ A1); (3) nội dung mới (ngữ pháp, bài luyện, đề) phải có bản dịch hoặc ghi rõ phần chưa dịch; (4) `node tests/test_i18n_coverage.mjs` sẽ thất bại nếu có chuỗi Việt mới chưa dịch; tests/i18n_baseline.json là danh sách cũ chưa dịch (chỉ được giảm; sau khi dịch thêm chạy `node tests/test_i18n_coverage.mjs --update`).
+
+## Chuẩn hoá đa ngôn ngữ, phần 2 (v0.30.6)
+Thêm 21 cụm (cài đặt, sao lưu, thống kê, radio, trắc nghiệm) → 171 cụm mỗi ngôn ngữ; thêm bài test_i18n_coverage. Việc tiếp theo: dịch các cụm còn trong tests/i18n_baseline.json (skills.js, placement.js, tracks.js, grammar.js, courses.js…), rồi nghĩa từ A2 trở lên, tên chủ đề, ngữ pháp.
 
 ## Lỗi/hạn chế còn tồn tại
 - **Chưa thử trên thiết bị thật** (iPhone/Safari, Android Chrome): mới kiểm thử Chromium headless. Cần người dùng thử theo HUONG_DAN_CAI_DAT.md và báo lỗi.
