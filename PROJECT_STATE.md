@@ -5,10 +5,10 @@
 - Người dùng: nói tiếng Việt, không biết lập trình, muốn Claude tự làm không hỏi lại, tiết kiệm hạn mức (làm lô nhỏ ~300–400 mục mỗi lượt).
 - QUY TẮC: mọi phát triển phải đủ tất cả ngôn ngữ (vi, ru, et, ar, uk, en) — xem mục "QUY TẮC ĐA NGÔN NGỮ". Giữ nguyên ID từ, chỉ THÊM vào cuối tệp wordlists.
 - Mỗi lần sửa: `python3 tools/release.py` rồi `npm test` (+ `npm run test:ui` khi đổi giao diện); sau đó sửa PROJECT_STATE.md, commit, push. Không commit tests/*.png đổi do kiểm thử.
-- Việc tiếp theo (theo thứ tự): (1) dịch các cụm trong tests/i18n_baseline.json (skills.js, placement.js, tracks.js, grammar.js, courses.js…) rồi chạy `node tests/test_i18n_coverage.mjs --update`; (2) câu ví dụ cho B1 còn 335 từ, rồi B2 875, C1 577, C2 201 (data/examples.json, khóa = từ Phần Lan viết thường); (3) nghĩa từ A2 trở lên cho 5 ngôn ngữ (data/i18n/*.json, khóa words); (4) thêm từ vựng hướng tới 6000.
+- Việc tiếp theo (theo thứ tự): (1) nghĩa từ A2 trở lên cho 5 ngôn ngữ (data/i18n/*.json, khóa words; hiện mới phủ A1 511 từ; làm lô ~300–400 từ/lượt, bắt đầu từ A2); (2) dịch các chuỗi có `${…}` và chuỗi chứa cụm ngắn đã có khóa (test_i18n_coverage không bắt được; ví dụ placement.js "Coi N từ … là đã biết?", practice.js, app.js) bằng cách thêm khóa theo đoạn văn bản; (3) dịch tên chủ đề (data/topics.json), ngữ pháp (data/grammar.json), đề thi (data/exam.json), bài luyện (tracks) — hiện còn tiếng Việt khi chọn ngôn ngữ khác; (4) câu ví dụ cho B1 còn 335 từ, rồi B2 875, C1 577, C2 201 (data/examples.json, khóa = từ Phần Lan viết thường); (5) thêm từ vựng hướng tới 6000.
 - Phiên bản hiện tại: xem dòng "Cập nhật" ngay bên dưới.
 
-Cập nhật: 2026-12-09 · Phiên bản **0.30.6** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
+Cập nhật: 2026-12-09 · Phiên bản **0.30.7** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
 
 ## Công nghệ
 HTML + CSS + JavaScript thuần (ES modules), không thư viện, không bước build. Hash-router (chạy được trên GitHub Pages). IndexedDB cho tiến độ. Service worker + manifest cho PWA/offline. Chi phí 0 EUR.
@@ -120,6 +120,9 @@ Người dùng yêu cầu: mọi phát triển về sau phải làm cho TẤT C�
 
 ## Chuẩn hoá đa ngôn ngữ, phần 2 (v0.30.6)
 Thêm 21 cụm (cài đặt, sao lưu, thống kê, radio, trắc nghiệm) → 171 cụm mỗi ngôn ngữ; thêm bài test_i18n_coverage. Việc tiếp theo: dịch các cụm còn trong tests/i18n_baseline.json (skills.js, placement.js, tracks.js, grammar.js, courses.js…), rồi nghĩa từ A2 trở lên, tên chủ đề, ngữ pháp.
+
+## Chuẩn hoá đa ngôn ngữ, phần 3 (v0.30.7)
+Dịch toàn bộ cụm trong tests/i18n_baseline.json sang 5 ngôn ngữ (155 cụm mới → 326 cụm ui mỗi ngôn ngữ): kỹ năng nghe/nói/đọc/viết, đề YKI, kiểm tra trình độ, khoá học, thông báo lỗi, hướng dẫn cài lên màn hình chính, tên cấp độ (Mới bắt đầu…Thành thạo), Bật/Tắt, Sáng/Tối. Khóa "Tiếng Việt" được dịch thành TÊN NGÔN NGỮ ĐÍCH (nhãn mặt thẻ nghĩa và nội dung hướng dẫn giọng đọc) vì nghĩa đã chuyển sang ngôn ngữ người học; ô chọn ngôn ngữ có data-no-i18n nên không bị ảnh hưởng. Thêm vài khóa đoạn văn bản (Bạn nên bắt đầu từ đầu, cấp / chủ điểm đã học / Cài đặt ứng dụng / Từ cần ôn lại) vì câu gốc bị thẻ HTML hoặc ${…} cắt ra. Baseline còn 4 mục chỉ là chú thích mã nguồn (logic thuần, thẻ tiến độ, ngôn ngữ của người học, đơn vị) — bỏ qua có chủ đích. Lưu ý: test_i18n_coverage bỏ qua chuỗi có `${` hoặc chứa khóa ngắn đã có ("Học", "Tìm", "còn"…) nên chưa bắt hết chuỗi chưa dịch; nên siết kiểm tra này khi làm mục (2). Mẹo cho người Việt trong ngữ pháp vẫn là tiếng Việt (nhãn đã dịch "Tips for Vietnamese speakers"). Bản dịch do AI soạn, chưa người bản ngữ rà soát (đặc biệt et, ar, uk).
 
 ## Lỗi/hạn chế còn tồn tại
 - **Chưa thử trên thiết bị thật** (iPhone/Safari, Android Chrome): mới kiểm thử Chromium headless. Cần người dùng thử theo HUONG_DAN_CAI_DAT.md và báo lỗi.
