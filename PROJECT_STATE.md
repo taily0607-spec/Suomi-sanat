@@ -1,6 +1,6 @@
 # PROJECT_STATE.md — Ứng dụng học từ vựng Phần Lan – Việt
 
-Cập nhật: 2026-12-08 · Phiên bản **0.30.3** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
+Cập nhật: 2026-12-09 · Phiên bản **0.30.4** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
 
 ## Công nghệ
 HTML + CSS + JavaScript thuần (ES modules), không thư viện, không bước build. Hash-router (chạy được trên GitHub Pages). IndexedDB cho tiến độ. Service worker + manifest cho PWA/offline. Chi phí 0 EUR.
@@ -100,6 +100,9 @@ Thêm 695 câu cho toàn bộ A2 → data/examples.json 1273 câu (A1 và A2 đ�
 
 ## Câu ví dụ B1 (v0.30.3)
 Thêm 376 câu cho từ B1 trong lô b1-1 (266) và b1-2 (110) → data/examples.json 1649 câu. Còn thiếu B1 khoảng 673 từ nằm ở các pack khác (co-ban-2 152, c2-2 73, chuyen-de 61, c2-1 52, yki-trung-cap 51, b2-1 48, bo-sung-1 37, dong-tinh-tu 36, co-ban-1 35 và các pack nhỏ), rồi B2, C1, C2. Cách lấy danh sách từ thiếu: duyệt data/packs/*.json, từ có level B1 mà khóa chữ thường chưa có trong examples.json. Việc tiếp theo: nốt B1 còn lại, rồi B2.
+
+## Câu ví dụ B1 đợt 2 (v0.30.4)
+Thêm 338 câu cho từ B1 ở co-ban-2, c2-2, chuyen-de, c2-1 → data/examples.json 1987 câu. Còn thiếu: B1 335 từ (yki-trung-cap, b2-1, bo-sung-1, dong-tinh-tu, co-ban-1, mo-rong-b, cum-tu-1, bo-sung-c, lien-tu, c1-1, bo-sung-b, c1-c2-4, nen-tang-1), B2 875, C1 577, C2 201. Việc tiếp theo: nốt B1 335 từ, rồi B2.
 
 ## Lỗi/hạn chế còn tồn tại
 - **Chưa thử trên thiết bị thật** (iPhone/Safari, Android Chrome): mới kiểm thử Chromium headless. Cần người dùng thử theo HUONG_DAN_CAI_DAT.md và báo lỗi.
