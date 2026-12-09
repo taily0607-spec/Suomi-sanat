@@ -325,7 +325,15 @@
 "🔊 Nghe từ": "🔊 Listen to the word",
 "🔊 Nghe đoạn văn": "🔊 Listen to the passage",
 "🔊 Nghe đề": "🔊 Listen to the prompt",
-"🗣️ Nói": "🗣️ Speaking"
+"🗣️ Nói": "🗣️ Speaking",
+"🎲 Học tổng hợp": "🎲 Mixed study",
+"Học tổng hợp": "Mixed study",
+"Bắt đầu học tổng hợp": "Start mixed study",
+"Tổng hợp": "Mixed",
+"🎲 Tổng hợp (ngẫu nhiên)": "🎲 Mixed (random)",
+"Trộn ngẫu nhiên thẻ ghi nhớ, trắc nghiệm, nhập từ và nghe chép trong cùng một lượt.": "Randomly mixes flashcards, multiple choice, typing and listen-and-type in one round.",
+"Nghĩa tiếng Việt": "Meaning",
+"Từ tiếng Phần Lan": "Finnish word"
 },
 "words": {
 "lähettää": "to send",

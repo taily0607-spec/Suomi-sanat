@@ -325,7 +325,15 @@
 "🔊 Nghe từ": "🔊 Kuula sõna",
 "🔊 Nghe đoạn văn": "🔊 Kuula teksti",
 "🔊 Nghe đề": "🔊 Kuula ülesannet",
-"🗣️ Nói": "🗣️ Rääkimine"
+"🗣️ Nói": "🗣️ Rääkimine",
+"🎲 Học tổng hợp": "🎲 Segaõpe",
+"Học tổng hợp": "Segaõpe",
+"Bắt đầu học tổng hợp": "Alusta segaõpet",
+"Tổng hợp": "Segatud",
+"🎲 Tổng hợp (ngẫu nhiên)": "🎲 Segatud (juhuslik)",
+"Trộn ngẫu nhiên thẻ ghi nhớ, trắc nghiệm, nhập từ và nghe chép trong cùng một lượt.": "Segab ühes voorus juhuslikult kaardid, valikvastused, sisestamise ja kuulamise järgi kirjutamise.",
+"Nghĩa tiếng Việt": "Tähendus",
+"Từ tiếng Phần Lan": "Soome sõna"
 },
 "words": {
 "lähettää": "saatma",

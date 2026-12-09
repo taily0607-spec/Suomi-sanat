@@ -47,7 +47,7 @@ function scopeLabel(scope, topicsById) {
 }
 
 // ----- Màn hình chọn phạm vi -----
-export const MODES = { flashcard: '🃏 Flashcard', quiz: '✅ Trắc nghiệm', typing: '⌨️ Nhập từ' };
+export const MODES = { flashcard: '🃏 Flashcard', quiz: '✅ Trắc nghiệm', typing: '⌨️ Nhập từ', mixed: '🎲 Tổng hợp (ngẫu nhiên)' };
 
 export function studyChooserView({ data }) {
   const favCount = data.words.filter((w) => store.isFavorite(w.id)).length;
@@ -78,6 +78,11 @@ export function studyChooserView({ data }) {
         <strong>🔁 Ôn tập ngắt quãng</strong>
         <p class="muted">${q.all.length ? `${q.due.length} từ đến hạn · ${q.fresh.length} từ mới` : 'Hôm nay không còn từ cần ôn 🎉'}</p>
         ${q.all.length ? '<a class="btn" href="#/review">Bắt đầu ôn tập</a>' : ''}
+      </section>
+      <section class="today card">
+        <strong>🎲 Học tổng hợp</strong>
+        <p class="muted">Trộn ngẫu nhiên thẻ ghi nhớ, trắc nghiệm, nhập từ và nghe chép trong cùng một lượt.</p>
+        <a class="btn" href="#/mixed/all/mix">Bắt đầu học tổng hợp</a>
       </section>
       <section>
         <strong>Hoặc tự chọn bài</strong>

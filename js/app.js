@@ -178,6 +178,7 @@ async function start() {
     { path: '/study/:scope/:dir', view: studyView, nav: 'study' },
     { path: '/quiz/:scope/:dir', view: practiceView('quiz'), nav: 'study' },
     { path: '/typing/:scope/:dir', view: practiceView('typing'), nav: 'study' },
+    { path: '/mixed/:scope/:dir', view: practiceView('mixed'), nav: 'study' },
     { path: '/placement', view: placementView, nav: 'study' },
     { path: '/courses', view: coursesView, nav: 'home' },
     { path: '/radio', view: radioView, nav: 'study' },
@@ -263,7 +264,7 @@ async function start() {
       if (!s || s.state === 'done') return;
       const item = s.items[s.i];
       if (s.state === 'asking') {
-        if (autoSpeakOn()) speakFront(item.word, item.dir);
+        if (autoSpeakOn()) (item.kind === 'listen' ? speak(item.word.fi, 'fi') : speakFront(item.word, item.dir));
       } else {
         if (autoSpeakOn()) speakBoth(item.word);
         if (autoNextOn()) {
@@ -349,7 +350,7 @@ async function start() {
         const scope = document.getElementById('study-scope').value;
         const dir = document.querySelector('input[name="study-dir"]:checked').value;
         const mode = document.querySelector('input[name="study-mode"]:checked')?.value || 'flashcard';
-        const base = { flashcard: 'study', quiz: 'quiz', typing: 'typing' }[mode];
+        const base = { flashcard: 'study', quiz: 'quiz', typing: 'typing', mixed: 'mixed' }[mode];
         location.hash = `#/${base}/${scope}/${dir}`;
         return;
       }
@@ -441,7 +442,7 @@ async function start() {
         e.preventDefault();
         refreshStudy();
       }
-    } else if (/^#\/(quiz|typing)\//.test(h)) {
+    } else if (/^#\/(quiz|typing|mixed)\//.test(h)) {
       const k = practiceKeyToAction(e.key);
       if (k && practiceAction(k.action, k.payload)) {
         e.preventDefault();
