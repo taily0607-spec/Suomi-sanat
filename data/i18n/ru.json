@@ -333,7 +333,19 @@
 "🎲 Tổng hợp (ngẫu nhiên)": "🎲 Смешанный (случайно)",
 "Trộn ngẫu nhiên thẻ ghi nhớ, trắc nghiệm, nhập từ và nghe chép trong cùng một lượt.": "Случайно смешивает карточки, тесты, ввод слов и диктант на слух в одном занятии.",
 "Nghĩa tiếng Việt": "Значение",
-"Từ tiếng Phần Lan": "Финское слово"
+"Từ tiếng Phần Lan": "Финское слово",
+"📘 Ngữ pháp theo giáo trình Suomen mestari": "📘 Грамматика по учебнику Suomen mestari",
+"Nội dung do AI soạn theo phạm vi ngữ pháp của từng quyển, không sao chép sách. Hãy đối chiếu với giáo trình của bạn.": "Материал составлен ИИ в соответствии с грамматическим содержанием каждой книги и не копирует учебник. Сверяйте его со своим учебником.",
+"Đang soạn thêm.": "Материал дополняется.",
+"💡 Mẹo:": "💡 Совет:",
+"Thiếu danh sách books": "Отсутствует список books",
+"Kiểm tra nhanh:": "Быстрая проверка:",
+"Từ vựng liên quan:": "Связанные слова:",
+"Câu 2:": "Вопрос 2:",
+"Câu 3:": "Вопрос 3:",
+"Câu 4:": "Вопрос 4:",
+"Câu 5:": "Вопрос 5:",
+"Câu 6:": "Вопрос 6:"
 },
 "words": {
 "lähettää": "отправлять",

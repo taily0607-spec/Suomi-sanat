@@ -333,7 +333,19 @@
 "🎲 Tổng hợp (ngẫu nhiên)": "🎲 Segatud (juhuslik)",
 "Trộn ngẫu nhiên thẻ ghi nhớ, trắc nghiệm, nhập từ và nghe chép trong cùng một lượt.": "Segab ühes voorus juhuslikult kaardid, valikvastused, sisestamise ja kuulamise järgi kirjutamise.",
 "Nghĩa tiếng Việt": "Tähendus",
-"Từ tiếng Phần Lan": "Soome sõna"
+"Từ tiếng Phần Lan": "Soome sõna",
+"📘 Ngữ pháp theo giáo trình Suomen mestari": "📘 Grammatika Suomen mestari õpiku järgi",
+"Nội dung do AI soạn theo phạm vi ngữ pháp của từng quyển, không sao chép sách. Hãy đối chiếu với giáo trình của bạn.": "Sisu on koostanud tehisintellekt iga raamatu grammatikamahu järgi ega kopeeri õpikut. Võrdle seda oma õpikuga.",
+"Đang soạn thêm.": "Lisandub veel.",
+"💡 Mẹo:": "💡 Nipp:",
+"Thiếu danh sách books": "Puudub books-loend",
+"Kiểm tra nhanh:": "Kiirkontroll:",
+"Từ vựng liên quan:": "Seotud sõnad:",
+"Câu 2:": "Küsimus 2:",
+"Câu 3:": "Küsimus 3:",
+"Câu 4:": "Küsimus 4:",
+"Câu 5:": "Küsimus 5:",
+"Câu 6:": "Küsimus 6:"
 },
 "words": {
 "lähettää": "saatma",
