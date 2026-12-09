@@ -18,7 +18,7 @@ import { coursesView } from './courses.js';
 import { radioView, initRadio } from './radio.js';
 import { initI18n, loadLang, localizeData, applyI18n, mountLangSelect, getLang } from './i18n.js';
 import { loadTracks, practiceHubView, trackView, initTracks } from './tracks.js';
-import { grammarView, loadGrammar, toggleGrammarDone, loadMestari, mestariView } from './grammar.js';
+import { toggleGrammarDone, loadMestari, mestariView } from './grammar.js';
 import {
   skillsView, readView, listenView, speakView, writeView, examListView, examView, loadExam, initSkills,
 } from './skills.js';
@@ -83,11 +83,10 @@ async function buildCtx() {
   } catch (err) {
     console.warn('Không tải được câu ví dụ:', err);
   }
-  const grammar = await loadGrammar('data/');
   const mestari = await loadMestari('data/');
   const exam = await loadExam('data/');
   const tracks = await loadTracks('data/');
-  return { data, grammar, mestari, exam, tracks, topicsById: new Map(data.topics.map((t) => [t.id, t])) };
+  return { data, mestari, exam, tracks, topicsById: new Map(data.topics.map((t) => [t.id, t])) };
 }
 
 // ---------- Tiện ích tệp ----------
@@ -198,8 +197,7 @@ async function start() {
     { path: '/write', view: writeView, nav: 'study' },
     { path: '/exam', view: examListView, nav: 'study' },
     { path: '/exam/:id', view: examView, nav: 'study' },
-    { path: '/grammar', view: grammarView, nav: 'levels' },
-    { path: '/grammar/:id', view: grammarView, nav: 'levels' },
+    { path: '/grammar', view: mestariView, nav: 'levels' },
     { path: '/mestari', view: mestariView, nav: 'levels' },
     { path: '/mestari/:id', view: mestariView, nav: 'levels' },
     { path: '/topics', view: topicsView, nav: 'topics' },

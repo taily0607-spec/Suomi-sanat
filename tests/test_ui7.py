@@ -45,7 +45,7 @@ with sync_playwright() as p:
     check("Tự chuyển sang câu mới", page.locator(".tr-q").count() == 0 or page.locator(".tr-q").inner_text() != first)
     check("Không cuộn ngang 390px", page.evaluate("document.documentElement.scrollWidth <= 390"))
     # Đổi cấp bắt đầu
-    page.goto(BASE + "#/practice/grammar"); page.wait_for_selector(".segmented .seg")
+    page.goto(BASE + "#/practice/vocab"); page.wait_for_selector(".segmented .seg")
     page.click(".segmented .seg >> nth=2")
     page.wait_for_selector(".segmented .seg.active")
     check("Đổi cấp bắt đầu", "active" in page.locator(".segmented .seg >> nth=2").get_attribute("class"))

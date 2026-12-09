@@ -70,10 +70,12 @@ export async function loadTracks(base = 'data/') {
 export function buildBank(track, ctx) {
   const out = [];
   if (track === 'grammar') {
-    for (const lv of ctx.grammar?.levels || []) {
-      for (const t of lv.topics) {
+    // Mỗi quyển Mestari tương ứng một cấp luyện: 1 → A1, 2 → A2, 3 → B1.
+    for (const b of ctx.mestari?.books || []) {
+      const level = { 1: 'A1', 2: 'A2', 3: 'B1' }[b.id] || 'A1';
+      for (const t of b.topics) {
         [t.quiz, ...(t.more || [])].forEach((q, i) => {
-          out.push({ id: `g:${t.id}:${i}`, level: lv.id, title: t.title, explain: t.explain, questions: [q] });
+          out.push({ id: `g:${t.id}:${i}`, level, title: t.title, explain: t.explain, questions: [q] });
         });
       }
     }

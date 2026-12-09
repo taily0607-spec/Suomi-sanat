@@ -82,7 +82,7 @@ export function homeView({ data }) {
         <a class="card" href="#/courses">📘 Khoá học</a>
         <a class="card" href="#/radio">📻 Radio từ vựng</a>
         <a class="card" href="#/practice">⏱ 4 khoá luyện &amp; test 3 phút</a>
-        <a class="card" href="#/grammar">📖 Ngữ pháp A0–C2</a>
+        <a class="card" href="#/mestari">📘 Ngữ pháp theo giáo trình Suomen mestari</a>
         <a class="card" href="#/skills">🎧 Luyện kỹ năng &amp; đề YKI</a>
         <a class="card" href="#/stats">📊 Tiến độ</a>
       </div>
@@ -111,7 +111,7 @@ export function levelsView({ data }) {
         <span aria-hidden="true">›</span>
       </a></li>`
   ).join('');
-  return { title: 'Cấp độ', html: `<h1>Cấp độ</h1><p><a class="btn btn-ghost" href="#/placement">🎯 Không biết bắt đầu từ đâu? Làm bài kiểm tra trình độ</a> <a class="btn btn-ghost" href="#/grammar">📖 Ngữ pháp A0–C2</a></p><ul class="list">${items}</ul>` };
+  return { title: 'Cấp độ', html: `<h1>Cấp độ</h1><p><a class="btn btn-ghost" href="#/placement">🎯 Không biết bắt đầu từ đâu? Làm bài kiểm tra trình độ</a> <a class="btn btn-ghost" href="#/mestari">📘 Ngữ pháp theo giáo trình Suomen mestari</a></p><ul class="list">${items}</ul>` };
 }
 
 export function levelView(ctx, { id }) {
