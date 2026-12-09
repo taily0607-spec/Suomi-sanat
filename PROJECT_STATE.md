@@ -1,5 +1,13 @@
 # PROJECT_STATE.md — Ứng dụng học từ vựng Phần Lan – Việt
 
+## BẮT ĐẦU NHANH (chat mới chỉ cần đọc mục này, đọc thêm bên dưới khi cần)
+- Kho: github.com/taily0607-spec/Suomi-sanat (add_repo + clone --depth 1, push lên main). Web: taily0607-spec.github.io/Suomi-sanat. HTML/CSS/JS thuần, không build.
+- Người dùng: nói tiếng Việt, không biết lập trình, muốn Claude tự làm không hỏi lại, tiết kiệm hạn mức (làm lô nhỏ ~300–400 mục mỗi lượt).
+- QUY TẮC: mọi phát triển phải đủ tất cả ngôn ngữ (vi, ru, et, ar, uk, en) — xem mục "QUY TẮC ĐA NGÔN NGỮ". Giữ nguyên ID từ, chỉ THÊM vào cuối tệp wordlists.
+- Mỗi lần sửa: `python3 tools/release.py` rồi `npm test` (+ `npm run test:ui` khi đổi giao diện); sau đó sửa PROJECT_STATE.md, commit, push. Không commit tests/*.png đổi do kiểm thử.
+- Việc tiếp theo (theo thứ tự): (1) dịch các cụm trong tests/i18n_baseline.json (skills.js, placement.js, tracks.js, grammar.js, courses.js…) rồi chạy `node tests/test_i18n_coverage.mjs --update`; (2) câu ví dụ cho B1 còn 335 từ, rồi B2 875, C1 577, C2 201 (data/examples.json, khóa = từ Phần Lan viết thường); (3) nghĩa từ A2 trở lên cho 5 ngôn ngữ (data/i18n/*.json, khóa words); (4) thêm từ vựng hướng tới 6000.
+- Phiên bản hiện tại: xem dòng "Cập nhật" ngay bên dưới.
+
 Cập nhật: 2026-12-09 · Phiên bản **0.30.6** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
 
 ## Công nghệ
