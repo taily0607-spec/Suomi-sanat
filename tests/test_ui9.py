@@ -27,7 +27,9 @@ with sync_playwright() as p:
     nav = page.locator("#nav").inner_text()
     check("Điều hướng đã dịch sang tiếng Nga", "Главная" in nav and "Trang chủ" not in nav)
     check("Trang chủ đã dịch", "Повторение на сегодня" in page.locator("#view").inner_text())
-    check("Từ vựng chỉ hiện từ có bản dịch (~500)", 400 <= int(page.evaluate("document.querySelector('.hero-stat strong').textContent")) <= 700)
+    import json
+    n_tr = len(json.load(open("data/i18n/ru.json", encoding="utf8"))["words"])  # số từ đã có nghĩa tiếng Nga
+    check(f"Từ vựng chỉ hiện từ có bản dịch ({n_tr})", int(page.evaluate("document.querySelector('.hero-stat strong').textContent")) == n_tr)
     page.goto(BASE + "#/level/A1"); page.wait_for_selector(".word")
     page.wait_for_timeout(300)
     check("Nghĩa từ bằng tiếng Nga", "собака" in page.locator("#view").inner_text() or "вода" in page.locator("#view").inner_text())

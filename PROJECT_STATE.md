@@ -5,10 +5,10 @@
 - Người dùng: nói tiếng Việt, không biết lập trình, muốn Claude tự làm không hỏi lại, tiết kiệm hạn mức (làm lô nhỏ ~300–400 mục mỗi lượt).
 - QUY TẮC: mọi phát triển phải đủ tất cả ngôn ngữ (vi, ru, et, ar, uk, en) — xem mục "QUY TẮC ĐA NGÔN NGỮ". Giữ nguyên ID từ, chỉ THÊM vào cuối tệp wordlists.
 - Mỗi lần sửa: `python3 tools/release.py` rồi `npm test` (+ `npm run test:ui` khi đổi giao diện); sau đó sửa PROJECT_STATE.md, commit, push. Không commit tests/*.png đổi do kiểm thử.
-- Việc tiếp theo (theo thứ tự): (1) nghĩa từ A2 trở lên cho 5 ngôn ngữ (data/i18n/*.json, khóa words; hiện mới phủ A1 511 từ; làm lô ~300–400 từ/lượt, bắt đầu từ A2); (2) dịch các chuỗi có `${…}` và chuỗi chứa cụm ngắn đã có khóa (test_i18n_coverage không bắt được; ví dụ placement.js "Coi N từ … là đã biết?", practice.js, app.js) bằng cách thêm khóa theo đoạn văn bản; (3) dịch tên chủ đề (data/topics.json), ngữ pháp (data/grammar.json), đề thi (data/exam.json), bài luyện (tracks) — hiện còn tiếng Việt khi chọn ngôn ngữ khác; (4) câu ví dụ cho B1 còn 335 từ, rồi B2 875, C1 577, C2 201 (data/examples.json, khóa = từ Phần Lan viết thường); (5) thêm từ vựng hướng tới 6000.
+- Việc tiếp theo (theo thứ tự): (1) nghĩa từ cho 5 ngôn ngữ: A2 còn 423 từ (đã 300/723), rồi B1 1091, B2, C1, C2. Quy trình: `python3 tools/add_word_meanings.py --missing A2 300` in danh sách fi|vi → soạn tệp tạm mỗi dòng `fi|en|ru|et|ar|uk` → `python3 tools/add_word_meanings.py tệp.txt` (tự kiểm tra khóa, không ghi đè); làm lô ~300 từ/lượt; (2) dịch các chuỗi có `${…}` và chuỗi chứa cụm ngắn đã có khóa (test_i18n_coverage không bắt được; ví dụ placement.js "Coi N từ … là đã biết?", practice.js, app.js) bằng cách thêm khóa theo đoạn văn bản; (3) dịch tên chủ đề (data/topics.json), ngữ pháp (data/grammar.json), đề thi (data/exam.json), bài luyện (tracks) — hiện còn tiếng Việt khi chọn ngôn ngữ khác; (4) câu ví dụ cho B1 còn 335 từ, rồi B2 875, C1 577, C2 201 (data/examples.json, khóa = từ Phần Lan viết thường); (5) thêm từ vựng hướng tới 6000.
 - Phiên bản hiện tại: xem dòng "Cập nhật" ngay bên dưới.
 
-Cập nhật: 2026-12-09 · Phiên bản **0.31.0** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
+Cập nhật: 2026-12-09 · Phiên bản **0.31.1** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
 
 ## Công nghệ
 HTML + CSS + JavaScript thuần (ES modules), không thư viện, không bước build. Hash-router (chạy được trên GitHub Pages). IndexedDB cho tiến độ. Service worker + manifest cho PWA/offline. Chi phí 0 EUR.
@@ -126,6 +126,9 @@ Dịch toàn bộ cụm trong tests/i18n_baseline.json sang 5 ngôn ngữ (155 c
 
 ## Học tổng hợp (v0.31.0)
 Chế độ mới `#/mixed/<scope>/<dir>` (nút "🎲 Học tổng hợp" ở đầu trang Học, và lựa chọn thứ 4 "Tổng hợp" trong phần tự chọn bài): trộn ngẫu nhiên 4 dạng bài trong một lượt — thẻ ghi nhớ (lật rồi chấm Nhớ/Chưa nhớ), trắc nghiệm, nhập nghĩa/từ, nghe chép (máy đọc từ Phần Lan, gõ lại). Code ở js/practice.js: mode "mixed", mỗi mục có `kind` (flash|quiz|typing|listen); assignKinds chia theo khối xáo trộn nên đủ đều các dạng và không lặp liền nhau; mixKinds bỏ trắc nghiệm nếu <2 từ và bỏ nghe chép nếu thiết bị không có giọng đọc; từ sai được đưa lại cuối phiên bằng DẠNG BÀI KHÁC. Dùng chung SRS, độ dài lượt (cài đặt quizLength), phạm vi và chiều học như trắc nghiệm/nhập từ; tự đọc và tự chuyển câu dùng lại autoHook. Thêm 8 cụm dịch (334 cụm ui mỗi ngôn ngữ). Kiểm thử: tests/test_mixed.mjs (đã vào npm test); test:ui cũ vẫn đạt, chưa có kiểm thử giao diện riêng cho màn hình tổng hợp. Ý tưởng sau: thêm dạng bài điền chỗ trống từ câu ví dụ và xếp từ thành câu; cho chọn dạng bài nào được trộn.
+
+## Nghĩa từ đa ngôn ngữ A2, lô 1 (v0.31.1)
+Thêm nghĩa en/ru/et/ar/uk cho 300 từ A2 đầu tiên (811 từ có nghĩa mỗi ngôn ngữ = 511 A1 + 300 A2; khi đổi sang ngôn ngữ khác chỉ hiện từ đã có nghĩa, nên số từ hiển thị tăng dần). Công cụ mới tools/add_word_meanings.py (xem Việc tiếp theo). test_i18n.mjs kiểm thêm: mọi khóa phải có trong kho, 5 tệp cùng số từ, không còn chữ Việt; tests/test_ui9.py so số từ hiển thị với số nghĩa trong ru.json (trước đây cứng 400–700). Nghĩa do AI soạn, chưa người bản ngữ rà soát; từ nhiều nghĩa dùng dấu ; ngăn các nghĩa, cụm câu hỏi giữ dạng lịch sự.
 
 ## Lỗi/hạn chế còn tồn tại
 - **Chưa thử trên thiết bị thật** (iPhone/Safari, Android Chrome): mới kiểm thử Chromium headless. Cần người dùng thử theo HUONG_DAN_CAI_DAT.md và báo lỗi.
