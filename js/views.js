@@ -289,6 +289,10 @@ export function settingsView({ data }) {
         <p class="muted">Cột CSV: id (tùy chọn), fi, vi, pos, level (A1–C2), topic, example_fi, example_vi.</p>
       </section>
       <section>
+        <h2>Nguồn gốc nội dung</h2>
+        <p class="muted">Từ vựng, câu ví dụ, bài ngữ pháp và đề luyện đều do AI soạn riêng cho ứng dụng này, không sao chép từ giáo trình, từ điển hay đề thi nào, và chưa có người bản ngữ rà soát. Tên Suomen mestari và YKI chỉ dùng để chỉ phạm vi kiến thức; ứng dụng không liên kết với nhà xuất bản hay cơ quan nào. Dữ liệu học chỉ lưu trên thiết bị của bạn.</p>
+      </section>
+      <section>
         <h2>Sao lưu tiến độ</h2>
         ${storageWarn}
         <p><button type="button" class="btn btn-ghost" data-action="export-backup">💾 Tải bản sao lưu</button></p>
