@@ -20,7 +20,7 @@ import { initI18n, loadLang, localizeData, applyI18n, mountLangSelect, getLang }
 import { loadTracks, practiceHubView, trackView, initTracks } from './tracks.js';
 import { toggleGrammarDone, loadMestari, mestariView } from './grammar.js';
 import {
-  skillsView, readView, listenView, speakView, writeView, examListView, examView, loadExam, initSkills,
+  skillsView, ykiGuideView, readView, listenView, speakView, writeView, examListView, examView, loadExam, initSkills,
 } from './skills.js';
 import { practiceView, practiceAreaHtml, practiceAction, practiceKeyToAction, _practiceSession } from './practice.js';
 import {
@@ -195,6 +195,7 @@ async function start() {
     { path: '/listen', view: listenView, nav: 'study' },
     { path: '/speak', view: speakView, nav: 'study' },
     { path: '/write', view: writeView, nav: 'study' },
+    { path: '/yki', view: ykiGuideView, nav: 'study' },
     { path: '/exam', view: examListView, nav: 'study' },
     { path: '/exam/:id', view: examView, nav: 'study' },
     { path: '/grammar', view: mestariView, nav: 'levels' },

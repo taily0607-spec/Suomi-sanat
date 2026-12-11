@@ -157,7 +157,8 @@ export function skillsView() {
         ${card('#/speak', '🗣️', 'Nói', 'Nhại phát âm, ghi âm trả lời đề nói')}
         ${card('#/read', '📖', 'Đọc hiểu', 'Đọc văn bản ngắn và trả lời câu hỏi')}
         ${card('#/write', '✍️', 'Viết', 'Đề viết kiểu YKI kèm bài mẫu và bảng tự chấm')}
-        ${card('#/exam', '📝', 'Đề thi mô phỏng YKI', 'Làm trọn bộ 4 phần theo cấp A2, B1, B2')}
+        ${card('#/yki', '🧭', 'Hướng dẫn kỳ thi YKI', 'Cấu trúc kỳ thi, mẹo từng phần, câu mẫu và kế hoạch ôn 4 tuần')}
+        ${card('#/exam', '📝', 'Đề thi mô phỏng YKI', 'Làm trọn bộ 4 phần theo cấp A2, B1, B2, C1')}
       </ul>
       <p class="muted">Đề do AI soạn theo cấu trúc YKI, không phải đề chính thức.</p>`,
   };
@@ -193,16 +194,19 @@ export function writeView(ctx) {
 export function examListView(ctx) {
   if (!ctx.exam) return noExam('Đề thi mô phỏng');
   const results = store.getSetting(EXAM_KEY, {}) || {};
-  const rows = ctx.exam.sets
-    .map((s) => {
+  const rowOf = (s) => {
+    {
       const r = results[s.id];
       const last = r ? `Lần gần nhất: đọc ${r.reading[0]}/${r.reading[1]}, nghe ${r.listening[0]}/${r.listening[1]}` : 'Chưa làm';
       const mins = Object.values(s.minutes || {}).reduce((a, b) => a + b, 0);
       return `<li><a class="card row-card" href="#/exam/${esc(s.id)}"><span class="level-code">${esc(s.level)}</span>
         <span class="row-text"><strong>${esc(s.title)}</strong><span class="muted">Khoảng ${mins} phút · ${last}</span></span><span aria-hidden="true">›</span></a></li>`;
-    })
+    }
+  };
+  const rows = [...new Set(ctx.exam.sets.map((s) => s.level))]
+    .map((lv) => `<h2>${esc(lv)}</h2><ul class="list">${ctx.exam.sets.filter((s) => s.level === lv).map(rowOf).join('')}</ul>`)
     .join('');
-  return { title: 'Đề thi mô phỏng', html: `${back}<h1>📝 Đề thi mô phỏng YKI</h1><p class="muted">${esc(ctx.exam.note)}</p><ul class="list">${rows}</ul>` };
+  return { title: 'Đề thi mô phỏng', html: `${back}<h1>📝 Đề thi mô phỏng YKI</h1><p class="muted">${esc(ctx.exam.note)}</p><p><a class="btn btn-ghost" href="#/yki">Hướng dẫn kỳ thi YKI</a></p>${rows}` };
 }
 export function examView(ctx, { id }) {
   if (!ctx.exam) return noExam('Đề thi mô phỏng');
@@ -214,6 +218,8 @@ export function examView(ctx, { id }) {
     title: s.title,
     html: `<a class="back" href="#/exam">‹ Đề thi</a><h1>${esc(s.title)}</h1>${voiceNote()}
       <p class="muted">Làm lần lượt 4 phần, rồi bấm “Nộp bài” ở cuối để xem kết quả. Phần nghe chỉ được phát 2 lần. Thời gian gợi ý: đọc ${m.reading}′, nghe ${m.listening}′, nói ${m.speaking}′, viết ${m.writing}′.</p>
+      <p class="sk-timer"><button type="button" class="btn btn-ghost" data-skill="timer" data-total="${(m.reading || 0) + (m.listening || 0) + (m.speaking || 0) + (m.writing || 0)}">▶ Bắt đầu bấm giờ</button>
+        <span class="muted">Thời gian đã dùng:</span> <strong class="sk-time" aria-live="off">00:00</strong></p>
       <div data-mode="exam" data-set="${esc(s.id)}">
         <h2>1. Đọc hiểu</h2>${tag(s.reading).map(readingHtml).join('')}
         <h2>2. Nghe hiểu</h2>${tag(s.listening).map((it) => listeningHtml(it, true)).join('')}
@@ -362,6 +368,84 @@ function submitExam(scope) {
   scope.querySelector('#exam-result').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
+// ---------- Bấm giờ làm đề ----------
+let timer = null;
+function toggleTimer(btn) {
+  const out = btn.parentElement.querySelector('.sk-time');
+  if (timer && timer.btn === btn) {
+    clearInterval(timer.id);
+    timer = null;
+    btn.textContent = '▶ Tiếp tục bấm giờ';
+    return;
+  }
+  if (timer) clearInterval(timer.id);
+  const base = Number(btn.dataset.elapsed || 0);
+  const t0 = Date.now() - base * 1000;
+  const total = Number(btn.dataset.total || 0) * 60;
+  const tick = () => {
+    const sec = Math.floor((Date.now() - t0) / 1000);
+    btn.dataset.elapsed = String(sec);
+    out.textContent = String(Math.floor(sec / 60)).padStart(2, '0') + ':' + String(sec % 60).padStart(2, '0');
+    out.classList.toggle('sk-over', total > 0 && sec > total);
+  };
+  timer = { btn, id: setInterval(tick, 1000) };
+  btn.textContent = '⏸ Tạm dừng';
+  tick();
+}
+
+// ---------- Hướng dẫn kỳ thi YKI ----------
+const YKI_TIPS = [
+  ['📖 Đọc hiểu', ['Đọc câu hỏi trước, rồi mới đọc bài để biết cần tìm gì.', 'Không cần hiểu từng từ: tìm từ khoá, số, ngày và tên trong bài.', 'Đáp án sai thường có từ giống bài nhưng nghĩa khác; hãy so sánh kỹ ý nghĩa.']],
+  ['🎧 Nghe hiểu', ['Đọc các câu hỏi trong thời gian chờ trước khi nghe.', 'Ghi nhanh số, giờ và tên khi nghe; đừng dừng lại ở một từ chưa hiểu.', 'Ở lần nghe thứ hai, chỉ kiểm tra các câu bạn chưa chắc.']],
+  ['🗣️ Nói', ['Trả lời đủ ý và nói tiếp tục, ngắt nghỉ ngắn còn hơn im lặng lâu.', 'Dùng khung: ý kiến, lý do, ví dụ, kết luận.', 'Nói câu đơn giản và đúng tốt hơn câu dài và sai; nếu nói sai hãy tự sửa rồi đi tiếp.']],
+  ['✍️ Viết', ['Đọc kỹ đề: người nhận là ai, cần nêu những ý nào, cần bao nhiêu từ.', 'Mở đầu và kết thư phù hợp với người nhận (thân mật hoặc trang trọng).', 'Dành vài phút cuối đọc lại: chữ đôi, ä, ö, đuôi cách và dấu phẩy.']],
+];
+const YKI_PHRASES = [
+  ['Mở thư trang trọng', 'Hyvä vastaanottaja, / Arvoisa toimitus,'],
+  ['Mở thư thân mật', 'Hei Mari! / Moi!'],
+  ['Nêu lý do viết thư', 'Kirjoitan, koska haluaisin kysyä / Otan yhteyttä asiassa …'],
+  ['Nêu ý kiến', 'Mielestäni … / Minusta … / Olen sitä mieltä, että …'],
+  ['Đưa lý do', 'Ensinnäkin … Toiseksi … Lisäksi …'],
+  ['Nêu đối lập', 'Toisaalta … Toisaalta … / Kuitenkin … / Vaikka …'],
+  ['Kết luận', 'Yhteenvetona voi sanoa, että … / Kaiken kaikkiaan …'],
+  ['Yêu cầu lịch sự', 'Voisitteko … / Pyydän, että … / Olisin kiitollinen, jos …'],
+  ['Xin lỗi', 'Pahoittelen vaivaa. / Olen pahoillani asiasta.'],
+  ['Kết thư trang trọng', 'Ystävällisin terveisin, / Kunnioittaen,'],
+  ['Kết thư thân mật', 'Terveisin, / Nähdään pian! / Halaus,'],
+  ['Nhờ nhắc lại khi nói', 'Anteeksi, voitko toistaa? / Tarkoitatko, että …?'],
+  ['Câu kéo dài thời gian khi nói', 'Hmm, mietitäänpä … / Se on hyvä kysymys. / Toisin sanoen …'],
+];
+const YKI_PLAN = [
+  ['Tuần 1', 'Làm một đề A2 hoặc B1 để biết trình độ; ôn ngữ pháp cơ bản và từ vựng từng ngày.'],
+  ['Tuần 2', 'Tập trung đọc và nghe: mỗi ngày 2 bài, ghi lại câu sai và nguyên nhân.'],
+  ['Tuần 3', 'Tập trung nói và viết: ghi âm đề nói, viết một bài mỗi ngày rồi so với bài mẫu.'],
+  ['Tuần 4', 'Làm trọn bộ đề mô phỏng có bấm giờ, rồi ôn lại các lỗi hay gặp.'],
+];
+export function ykiGuideView() {
+  const list = (items) => `<ul>${items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
+  return {
+    title: 'Hướng dẫn kỳ thi YKI',
+    html: `${back}<h1>🧭 Hướng dẫn kỳ thi YKI</h1>
+      <p class="muted">YKI là kỳ thi tiếng Phần Lan phổ thông gồm 4 phần: nói, nghe hiểu, đọc hiểu và viết.</p>
+      <p class="muted">Đây là hướng dẫn chung do AI soạn. Hãy kiểm tra lệ phí, lịch thi và quy định mới nhất trên trang chính thức của Opetushallitus (oph.fi).</p>
+      <h2>Các cấp thi</h2>
+      <div class="gram-table-wrap"><table class="gram-table"><thead><tr><th>Cấp thi</th><th>Tương đương</th><th>Dành cho</th></tr></thead><tbody>
+        <tr><td>Perustaso (1–2)</td><td>A1–A2</td><td>Giao tiếp cơ bản trong đời sống hằng ngày</td></tr>
+        <tr><td>Keskitaso (3–4)</td><td>B1–B2</td><td>Công việc, học tập và nhiều hồ sơ cư trú, quốc tịch</td></tr>
+        <tr><td>Ylin taso (5–6)</td><td>C1–C2</td><td>Công việc chuyên môn và học thuật</td></tr>
+      </tbody></table></div>
+      <h2>Mẹo cho từng phần</h2>
+      ${YKI_TIPS.map(([h, items]) => `<section class="card"><h3>${esc(h)}</h3>${list(items)}</section>`).join('')}
+      <h2>Câu mẫu hữu ích</h2>
+      <div class="gram-table-wrap"><table class="gram-table"><thead><tr><th>Mục đích</th><th>Câu mẫu</th></tr></thead><tbody>
+        ${YKI_PHRASES.map(([k, v]) => `<tr><td>${esc(k)}</td><td lang="fi">${esc(v)}</td></tr>`).join('')}
+      </tbody></table></div>
+      <h2>Kế hoạch ôn 4 tuần</h2>
+      <ul class="list">${YKI_PLAN.map(([k, v]) => `<li class="card"><strong>${esc(k)}</strong><p>${esc(v)}</p></li>`).join('')}</ul>
+      <p><a class="btn" href="#/exam">Làm đề mô phỏng</a> <a class="btn btn-ghost" href="#/skills">Luyện kỹ năng</a></p>`,
+  };
+}
+
 // ---------- Xử lý sự kiện ----------
 export function initSkills(root, getCtx) {
   const area = (id, html) => {
@@ -401,6 +485,9 @@ export function initSkills(root, getCtx) {
       }
       case 'speak-text':
         speak(b.dataset.text);
+        return;
+      case 'timer':
+        toggleTimer(b);
         return;
       case 'rec':
         toggleRecord(b);

@@ -8,7 +8,7 @@
 - Việc tiếp theo (theo thứ tự): (0) NGỮ PHÁP SUOMEN MESTARI: ĐÃ ĐỦ 31 chủ điểm (quyển 1: 13, quyển 2: 10, quyển 3: 8 — xem data/mestari.json), đủ 6 ngôn ngữ. Quy tắc: bảng và câu hỏi trắc nghiệm CHỈ tiếng Phần Lan/Anh (test_mestari cấm chữ Việt trong bảng/câu hỏi). Thêm chủ điểm: `python3 tools/add_mestari.py QUYỂN tệp.json`. Còn lại: rà soát chính xác dạng từ Phần Lan bởi người bản ngữ; có thể thêm chủ điểm ôn tổng hợp. Kho CHƯA có LICENSE (người dùng cần chọn giấy phép); nội dung do AI soạn, chưa người bản ngữ duyệt (đã ghi trong Cài đặt); (1) nghĩa từ cho 5 ngôn ngữ: A2 còn 423 từ (đã 300/723), rồi B1 1091, B2, C1, C2. Quy trình: `python3 tools/add_word_meanings.py --missing A2 300` in danh sách fi|vi → soạn tệp tạm mỗi dòng `fi|en|ru|et|ar|uk` → `python3 tools/add_word_meanings.py tệp.txt` (tự kiểm tra khóa, không ghi đè); làm lô ~300 từ/lượt; (2) dịch các chuỗi có `${…}` và chuỗi chứa cụm ngắn đã có khóa (test_i18n_coverage không bắt được; ví dụ placement.js "Coi N từ … là đã biết?", practice.js, app.js) bằng cách thêm khóa theo đoạn văn bản; (3) dịch tên chủ đề (data/topics.json), ngữ pháp (data/grammar.json), đề thi (data/exam.json), bài luyện (tracks) — hiện còn tiếng Việt khi chọn ngôn ngữ khác; (4) câu ví dụ cho B1 còn 335 từ, rồi B2 875, C1 577, C2 201 (data/examples.json, khóa = từ Phần Lan viết thường); (5) thêm từ vựng hướng tới 6000.
 - Phiên bản hiện tại: xem dòng "Cập nhật" ngay bên dưới.
 
-Cập nhật: 2026-12-10 · Phiên bản **0.37.0** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
+Cập nhật: 2026-12-10 · Phiên bản **0.38.0** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
 
 ## Công nghệ
 HTML + CSS + JavaScript thuần (ES modules), không thư viện, không bước build. Hash-router (chạy được trên GitHub Pages). IndexedDB cho tiến độ. Service worker + manifest cho PWA/offline. Chi phí 0 EUR.
@@ -166,3 +166,6 @@ Quy ước: sau mỗi thay đổi mã/dữ liệu chạy `python3 tools/release.
 
 ## v0.37.0
 Hoàn thành ngữ pháp Suomen mestari: 31 chủ điểm (m1 13, m2 10, m3 8) gồm thêm adjektiivit, tarve-ja-kyky, rektio-lisaa, sivulauseet. 6 ngôn ngữ, kiểm thử đạt.
+
+## v0.38.0
+Luyện YKI: đề mô phỏng 3→10 (A2×3, B1×3, B2×3, C1×1; tổng 90 bài, đủ đọc/nghe/nói/viết), danh sách đề nhóm theo cấp, bấm giờ khi làm đề (tuyến #/exam/:id), trang "Hướng dẫn kỳ thi YKI" (#/yki: cấu trúc, mẹo từng phần, câu mẫu, kế hoạch 4 tuần). 58 cụm UI mới đủ 6 ngôn ngữ. test_exam yêu cầu ≥3 đề mỗi cấp A2/B1/B2 và có C1. Còn thiếu: nội dung đề chưa dịch sang ngôn ngữ khác (chỉ tóm tắt tiếng Việt), chưa người bản ngữ duyệt, chưa có đề C2.

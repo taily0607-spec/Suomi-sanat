@@ -273,3 +273,4 @@ textarea.sk-write { min-height: 9rem; resize: vertical; }
 .radio-ctrl { display: flex; gap: 8px; justify-content: center; margin: 8px 0 0; }
 .lang-select { max-width: 8.5rem; padding: 4px 6px; margin: 0; font-size: .85rem; }
 :root[dir="rtl"] .back, :root[dir="rtl"] .row-card { text-align: right; }
+.sk-over{color:var(--bad,#b3261e);font-weight:700}.sk-timer{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}

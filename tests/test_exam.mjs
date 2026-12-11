@@ -7,7 +7,7 @@ let fail = 0;
 const check = (ok, msg) => { if (!ok) { fail++; console.error('LỖI:', msg); } };
 const errs = validateExam(e);
 check(errs.length === 0, 'validateExam: ' + errs.join('; '));
-check(e.sets.map((s) => s.level).join(',') === 'A2,B1,B2', 'các cấp: ' + e.sets.map((s) => s.level));
+const lv = e.sets.map((s) => s.level); check(['A2', 'B1', 'B2', 'C1'].every((l) => lv.filter((x) => x === l).length >= (l === 'C1' ? 1 : 3)), 'mỗi cấp A2/B1/B2 cần >= 3 đề và có C1: ' + lv);
 check(e.speakingChecklist.length >= 3 && e.writingChecklist.length >= 3, 'thiếu bảng tự đánh giá');
 check(e.sets.every((s) => s.reading.length >= 2 && s.listening.length >= 2), 'mỗi đề cần >= 2 bài đọc và 2 bài nghe');
 check(e.sets.every((s) => s.writing.every((w) => w.minWords >= 40)), 'đề viết cần minWords >= 40');
