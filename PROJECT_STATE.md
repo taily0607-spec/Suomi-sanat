@@ -206,3 +206,6 @@ Thêm pack `mo-rong-yki-1` (tools/wordlists/21-mo-rong-yki-1.txt, 630 từ A2–
 
 ## v0.51.0
 - Nghĩa 5 ngôn ngữ cho 278 từ B1 cuối cùng: toàn bộ từ B1 đã đủ nghĩa en/ru/et/ar/uk. Sửa 'résumé' (chữ é làm test_i18n lỗi) trong v0.50.0. Việc tiếp theo mục (2): B2 (`python3 tools/add_word_meanings.py --missing B2 200`). QUY TẮC PUSH: dùng `set -e` hoặc chuỗi && liền mạch; chỉ push khi npm test đạt.
+
+## v0.52.0
+- Nghĩa 5 ngôn ngữ cho 200 từ B2 đầu (dữ liệu, môi trường, kinh tế, pháp luật, xã hội, việc làm, khoa học, tâm lý). Còn 874 từ B2 thiếu nghĩa: `python3 tools/add_word_meanings.py --missing B2 200`. Lưu ý: kiểm tra lẫn chữ Latin trong bản dịch ru/uk. Chỉ push khi npm test đạt (set -e).
