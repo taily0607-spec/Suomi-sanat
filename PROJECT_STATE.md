@@ -221,3 +221,6 @@ Thêm pack `mo-rong-yki-1` (tools/wordlists/21-mo-rong-yki-1.txt, 630 từ A2–
 
 ## v0.56.0
 - Nghĩa 5 ngôn ngữ cho 300 từ C1 (pháp luật, chính trị, kinh tế, tính cách, từ trừu tượng). Còn 331 từ C1 và 206 từ C2 thiếu nghĩa: `python3 tools/add_word_meanings.py --missing C1 300`. Chỉ push khi npm test đạt (set -e).
+
+## v0.57.0
+- Thêm nghĩa 5 ngôn ngữ cho 331 từ C1 cuối cùng (C1 xong 100%). Còn thiếu: ~206 từ C2.
