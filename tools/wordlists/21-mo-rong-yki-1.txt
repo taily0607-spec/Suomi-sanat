@@ -1,0 +1,659 @@
+@pack mo-rong-yki-1
+@prefix my
+@desc Lô mở rộng cho YKI: cơ thể, quần áo, nhà ở, hành chính, sức khỏe, việc làm, động từ, tính từ, xã hội, truyền thông, môi trường, văn hóa Phần Lan, giáo dục. Do AI soạn, cần rà soát.
+#body
+leuka|cằm|n|A2
+kulmakarva|lông mày|n|B1
+ripsi|lông mi|n|B1
+niska|gáy|n|A2
+rinta|ngực|n|A2
+kyynärpää|khuỷu tay|n|B1
+ranne|cổ tay|n|B1
+peukalo|ngón cái|n|B1
+kynsi|móng|n|A2
+reisi|đùi|n|B1
+nilkka|mắt cá chân|n|B1
+jalkaterä|bàn chân|n|B1
+#clothes
+hanska|găng tay|n|A2
+lakki|mũ lưỡi trai|n|A2
+kaulahuivi|khăn choàng cổ|n|B1
+pyjama|đồ ngủ|n|A2
+alusvaatteet|đồ lót|n|B1
+neule|đồ đan|n|B1
+shortsit|quần short|n|A2
+sadetakki|áo mưa|n|A2
+talvitakki|áo khoác mùa đông|n|A2
+kauluspaita|áo sơ mi có cổ|n|B1
+solmio|cà vạt|n|B1
+puku|bộ vest|n|B1
+nappi|cái nút|n|A2
+vetoketju|khóa kéo|n|B1
+tasku|túi áo|n|A2
+#home
+ullakko|gác mái|n|B1
+nojatuoli|ghế bành|n|A2
+lipasto|tủ ngăn kéo|n|B1
+lakana|ga trải giường|n|B1
+pesukone|máy giặt|n|A2
+imuri|máy hút bụi|n|A2
+silitysrauta|bàn là|n|B1
+patteri|lò sưởi|n|A2
+portaat|cầu thang|n|A2
+#food
+jälkiruoka|món tráng miệng|n|A2
+naudanliha|thịt bò|n|A2
+jogurtti|sữa chua|n|A2
+mausteet|gia vị|n|A2
+öljy|dầu ăn|n|A2
+etikka|giấm|n|B1
+hunaja|mật ong|n|A2
+kuoria|gọt vỏ|v|B1
+#places
+kahvila|quán cà phê|n|A2
+teatteri|nhà hát|n|A2
+urheilukenttä|sân thể thao|n|A2
+poliisiasema|đồn cảnh sát|n|A2
+palokunta|đội cứu hỏa|n|B1
+tunneli|đường hầm|n|B1
+kulma|góc|n|A2
+#jobs
+rakennusmies|công nhân xây dựng|n|A2
+parturi|thợ cắt tóc nam|n|A2
+juristi|luật sư, chuyên viên pháp lý|n|B1
+vahtimestari|bảo vệ, nhân viên trực|n|B1
+#animals
+vuohi|dê|n|B1
+rotta|chuột cống|n|B1
+kani|thỏ|n|A2
+siili|nhím|n|B1
+#colors
+turkoosi|xanh ngọc|a|B1
+beige|be|a|B1
+kultainen|vàng kim|a|B1
+hopeinen|bạc|a|B1
+#health
+selkäkipu|đau lưng|n|A2
+korvatulehdus|viêm tai|n|B1
+migreeni|đau nửa đầu|n|B1
+oksentaa|nôn|v|B1
+ummetus|táo bón|n|B2
+venähdys|bong gân, căng cơ|n|B2
+reikä|lỗ (sâu răng)|n|B1
+paikata|trám, vá|v|B1
+juurihoito|điều trị tủy răng|n|B2
+särkylääke|thuốc giảm đau|n|A2
+rokottaa|tiêm chủng|v|B1
+röntgenkuva|phim chụp X-quang|n|B1
+burnout|kiệt sức vì công việc|n|B2
+univaikeudet|khó ngủ|n|B2
+painonhallinta|kiểm soát cân nặng|n|B2
+kivennäisaine|khoáng chất|n|B2
+ravintolisä|thực phẩm bổ sung|n|B2
+tupakointi|việc hút thuốc|n|B1
+päihteet|chất gây nghiện|n|B2
+hätäkeskus|trung tâm cấp cứu|n|B1
+ambulanssi|xe cứu thương|n|A2
+vuodeosasto|khoa nội trú|n|B2
+vastaanotto|phòng khám, buổi khám|n|B1
+sairauspäiväraha|trợ cấp ốm đau|n|B2
+hammashoito|chăm sóc răng miệng|n|B1
+piilolinssit|kính áp tròng|n|B1
+kuulolaite|máy trợ thính|n|B2
+kyynärsauva|nạng|n|B2
+tartuntatauti|bệnh truyền nhiễm|n|B2
+hoitosuunnitelma|kế hoạch điều trị|n|B2
+kapseli|viên nang|n|B1
+tippa|giọt (thuốc)|n|B1
+voide|thuốc mỡ, kem|n|B1
+laastari|băng dán|n|A2
+side|băng gạc|n|B1
+kuumemittari|nhiệt kế|n|B1
+verenpainemittari|máy đo huyết áp|n|B2
+#work
+työharjoittelu|thực tập|n|B1
+kesätyö|việc làm mùa hè|n|A2
+osa-aikatyö|việc làm bán thời gian|n|B1
+kokoaikatyö|việc làm toàn thời gian|n|B1
+vuorotyö|làm việc theo ca|n|B1
+yötyö|làm đêm|n|B1
+työvuoro|ca làm việc|n|A2
+lomauttaa|cho nghỉ việc tạm thời|v|B2
+työnvälitys|dịch vụ giới thiệu việc làm|n|B2
+palkanlaskenta|tính lương|n|B2
+palkkakuitti|phiếu lương|n|B1
+ennakonpidätys|thuế khấu trừ trước|n|B2
+lomaraha|tiền phụ cấp nghỉ phép|n|B2
+vanhempainvapaa|nghỉ chăm con của cha mẹ|n|B1
+työsuojelu|an toàn lao động|n|B2
+alainen|cấp dưới|n|B2
+esihenkilö|cấp trên trực tiếp|n|B1
+palaveri|cuộc họp ngắn|n|B1
+suoriutuminen|việc hoàn thành, hiệu suất|n|B2
+ammattitutkinto|chứng chỉ nghề|n|B1
+työnkuvaus|mô tả công việc|n|B2
+logistiikka|hậu cần|n|B2
+laskutus|lập hóa đơn|n|B2
+yrittäjyys|tinh thần kinh doanh|n|B2
+toiminimi|doanh nghiệp tư nhân|n|B2
+osakeyhtiö|công ty cổ phần|n|B2
+#authorities
+oleskelukortti|thẻ cư trú|n|B1
+maistraatti|cơ quan đăng ký dân sự|n|B2
+muuttoilmoitus|thông báo chuyển nơi ở|n|B1
+perustoimeentulotuki|trợ cấp sinh hoạt cơ bản|n|B2
+kotihoidontuki|trợ cấp chăm con tại nhà|n|B2
+työttömyyspäiväraha|trợ cấp thất nghiệp|n|B1
+sairausvakuutus|bảo hiểm y tế|n|B1
+vakuutusyhtiö|công ty bảo hiểm|n|B1
+vahvistus|sự xác nhận|n|B1
+mobiilivarmenne|chứng thực điện thoại|n|B2
+jonotusnumero|số thứ tự chờ|n|B1
+oikaisu|đính chính, khiếu nại|n|B2
+tulkkaus|việc phiên dịch|n|B1
+kotoutumissuunnitelma|kế hoạch hội nhập|n|B2
+kielikoulutus|đào tạo ngôn ngữ|n|B1
+kielitutkinto|kỳ thi ngôn ngữ|n|B1
+tutkintotodistus|giấy chứng nhận bằng cấp|n|B1
+tutkinnon tunnustaminen|công nhận bằng cấp|p|B2
+viranomainen|cơ quan chức năng|n|B1
+rekisteröityminen|việc đăng ký|n|B2
+voimassaolo|thời hạn hiệu lực|n|B2
+umpeutua|hết hạn|v|B2
+uusia|gia hạn, làm mới|v|B1
+käsittelyaika|thời gian xử lý hồ sơ|n|B1
+#services
+vuokrata|thuê, cho thuê|v|A2
+vuokra-asunto|nhà thuê|n|A2
+omistusasunto|nhà sở hữu|n|B1
+asumisoikeusasunto|nhà quyền cư trú|n|B2
+hoitovastike|phí quản lý chung cư|n|B2
+rahoitusvastike|phí tài chính chung cư|n|B2
+asukasilta|buổi họp cư dân|n|B1
+järjestyssäännöt|nội quy|n|B1
+hiljaisuus|sự yên tĩnh|n|A2
+melu|tiếng ồn|n|A2
+huoneisto|căn hộ|n|B1
+paritalo|nhà song lập|n|B1
+yksiö|căn hộ một phòng|n|A2
+kaksio|căn hộ hai phòng|n|A2
+kolmio|căn hộ ba phòng|n|A2
+neliö|mét vuông, hình vuông|n|A2
+kalustettu|có nội thất|a|B1
+kalustamaton|không có nội thất|a|B1
+putkiremontti|sửa chữa đường ống|n|B2
+kunnostus|việc sửa sang|n|B2
+kosteusvaurio|hư hại do ẩm|n|B2
+home|nấm mốc|n|B1
+vuoto|chỗ rò rỉ|n|B1
+sähkösopimus|hợp đồng điện|n|B1
+sähköyhtiö|công ty điện|n|B1
+internetliittymä|đường truyền internet|n|B1
+jäteastia|thùng rác|n|A2
+lajitella|phân loại|v|B1
+pyörävarasto|kho xe đạp|n|B1
+pesutupa|phòng giặt chung|n|A2
+ovikoodi|mã cửa|n|B1
+muutto|việc chuyển nhà|n|A2
+muuttolaatikko|thùng chuyển nhà|n|B1
+muuttofirma|công ty chuyển nhà|n|B1
+kauppakirja|hợp đồng mua bán|n|B2
+asuntokauppa|mua bán nhà|n|B2
+välittäjä|người môi giới|n|B2
+asuntonäyttö|buổi xem nhà|n|B2
+kauppahinta|giá mua bán|n|B2
+#communication
+soittopyyntö|yêu cầu gọi lại|n|B1
+vastaa|trả lời|v|A2
+tiedottaa|thông báo|v|B1
+puhe|bài phát biểu, lời nói|n|A2
+ehdotus|đề xuất|n|B1
+kiistellä|tranh cãi|v|B2
+erimielisyys|bất đồng ý kiến|n|B2
+anteeksipyyntö|lời xin lỗi|n|B1
+kohteliaisuus|sự lịch sự|n|B1
+tervehdys|lời chào|n|A2
+#verbs
+aavistaa|linh cảm|v|B2
+anella|nài nỉ|v|C1
+arvata|đoán|v|A2
+asettua|ổn định, định cư|v|B2
+ehtiä|kịp|v|A2
+elvyttää|làm hồi sinh|v|C1
+hallita|điều hành, làm chủ|v|B2
+harrastaa|theo đuổi sở thích|v|A2
+ilmaista|bày tỏ|v|B1
+ilmestyä|xuất hiện|v|B1
+jättää|để lại, bỏ|v|A2
+katsella|ngắm nhìn|v|A2
+kaventaa|thu hẹp|v|C1
+kestää|chịu đựng, kéo dài|v|B1
+kiirehtiä|vội vã|v|B2
+kilpailla|cạnh tranh, thi đấu|v|B1
+kohdata|gặp phải, đối mặt|v|B2
+kokoontua|tụ họp|v|B1
+kyetä|có khả năng|v|B2
+käyttäytyä|cư xử|v|B1
+laatia|soạn thảo|v|B2
+laiminlyödä|bỏ bê|v|C1
+lakata|ngừng|v|B2
+lausua|đọc, phát âm, tuyên bố|v|B2
+leimata|đóng dấu, gán mác|v|C1
+lupautua|hứa sẽ tham gia|v|B2
+lähestyä|tiến gần|v|B1
+löytyä|được tìm thấy|v|B1
+mieltää|coi là, hiểu là|v|C1
+murehtia|lo lắng|v|B2
+otaksua|giả định|v|C1
+panostaa|đầu tư công sức|v|B2
+pohtia|suy ngẫm|v|B2
+ruveta|bắt đầu|v|B2
+sääliä|thương hại|v|B2
+toistaa|lặp lại|v|B1
+totella|vâng lời|v|B2
+tyytyä|bằng lòng với|v|B2
+täsmentää|làm rõ|v|C1
+verrata|so sánh|v|B1
+vetäytyä|rút lui|v|B2
+viivästyä|bị trì hoãn|v|B2
+vilkuilla|liếc nhìn|v|C1
+ällistyä|sững sờ|v|C1
+#adjectives
+ahdas|chật hẹp|a|B1
+haitallinen|có hại|a|B2
+hyvinvoiva|khá giả, khỏe mạnh|a|B2
+häiritsevä|gây phiền nhiễu|a|B2
+inhottava|ghê tởm|a|B1
+kallisarvoinen|quý giá|a|C1
+kehno|tồi tệ|a|B2
+kireä|căng, chặt|a|B2
+kokenut|có kinh nghiệm|a|B1
+lempeä|dịu dàng|a|B2
+loistava|tuyệt vời|a|B1
+löyhä|lỏng lẻo|a|B2
+mukava|dễ chịu, tử tế|a|A2
+murheellinen|buồn rầu|a|C1
+napakka|dứt khoát, gọn|a|C1
+ongelmallinen|có vấn đề|a|B2
+ontto|rỗng|a|B2
+ovela|láu cá|a|B2
+pitkäveteinen|tẻ nhạt|a|C1
+pulska|mập mạp, to khỏe|a|C1
+reipas|hoạt bát|a|B2
+räikeä|chói, lòe loẹt|a|C1
+salainen|bí mật|a|B1
+sujuva|trôi chảy|a|B1
+sääntöjenvastainen|trái quy định|a|C1
+taitava|khéo léo, giỏi|a|B1
+tiivis|đặc, chặt, súc tích|a|B2
+tyyni|bình thản|a|B2
+tähdellinen|thiết yếu|a|C1
+täydellinen|hoàn hảo|a|B1
+uskollinen|trung thành|a|B2
+uuvuttava|kiệt sức|a|B2
+vilkas|sôi động|a|B2
+yllättävä|bất ngờ|a|B1
+ärtynyt|cáu kỉnh|a|B2
+älykäs|thông minh|a|B1
+#grammar
+aivan|hoàn toàn, khá|d|A2
+alun perin|ban đầu|p|B2
+aluksi|lúc đầu|d|A2
+ennen pitkää|chẳng bao lâu nữa|p|C1
+hitaasti|chậm rãi|d|A2
+hiukan|một chút|d|B1
+huomattavasti|đáng kể|d|B2
+jotenkin|bằng cách nào đó|d|B1
+jälleen|lần nữa|d|B1
+kohta|sắp, một lát nữa|d|A2
+lopulta|cuối cùng|d|B1
+melkein|gần như|d|A2
+mieluummin|thích hơn|d|B1
+niin ikään|cũng vậy|p|C1
+nopeasti|nhanh chóng|d|A2
+nykyään|ngày nay|d|A2
+ollenkaan|chút nào (phủ định)|d|B1
+onneksi|may mắn thay|d|A2
+poikkeuksellisesti|một cách ngoại lệ|d|C1
+rauhassa|thong thả, yên ổn|d|B1
+sillä välin|trong lúc đó|p|B2
+tavallisesti|thông thường|d|B1
+vaikkapa|chẳng hạn như|d|B2
+vasta|mới (chỉ), mãi mới|d|B1
+yhtäkkiä|đột nhiên|d|B1
+ylipäätään|nói chung|d|C1
+kunhan|miễn là|d|B2
+mitä tulee|còn về, về phần|p|B2
+mitä enemmän|càng nhiều|p|B2
+olen sitä mieltä|tôi cho rằng|p|B1
+kannatan|tôi ủng hộ|p|B1
+vastustan|tôi phản đối|p|B1
+kumpikaan|cả hai đều không|r|B1
+molemmat|cả hai|r|A2
+ei vain|không chỉ|p|B1
+#society
+asukasluku|dân số|n|B1
+kunnanvaltuusto|hội đồng xã|n|B2
+kunnallisvaalit|bầu cử địa phương|n|B2
+presidentinvaalit|bầu cử tổng thống|n|B1
+äänestysikä|độ tuổi bầu cử|n|B2
+äänestyspaikka|điểm bỏ phiếu|n|B1
+lakialoite|dự luật đề xuất|n|C1
+mielipidekysely|khảo sát ý kiến|n|B2
+yhdenvertaisuus|bình đẳng đối xử|n|B2
+monikulttuurisuus|đa văn hóa|n|B2
+kantaväestö|dân bản địa|n|C1
+turvapaikanhakija|người xin tị nạn|n|B2
+kiintiöpakolainen|người tị nạn theo hạn ngạch|n|C1
+vastaanottokeskus|trung tâm tiếp nhận|n|B2
+osallisuus|sự tham gia, hòa nhập|n|C1
+tuloerot|chênh lệch thu nhập|n|B2
+vanhustenhuolto|chăm sóc người cao tuổi|n|B2
+palvelukoti|nhà dưỡng lão có hỗ trợ|n|B2
+kotipalvelu|dịch vụ chăm sóc tại nhà|n|B2
+vammaispalvelut|dịch vụ cho người khuyết tật|n|C1
+asunnottomuus|tình trạng vô gia cư|n|C1
+päihdehoito|điều trị nghiện|n|C1
+rikollisuus|tội phạm (nói chung)|n|B2
+puolustaja|luật sư bào chữa, hậu vệ|n|C1
+järjestyshäiriö|rối loạn trật tự|n|C1
+murto|vụ đột nhập|n|B2
+kansalaisjärjestö|tổ chức dân sự|n|B2
+säätiö|quỹ, tổ chức|n|B2
+hyväntekeväisyys|từ thiện|n|B2
+lahjoitus|khoản quyên góp|n|B1
+talkoot|việc chung làm tình nguyện|n|B1
+#media
+uutislähetys|bản tin|n|B1
+aikakauslehti|tạp chí|n|B1
+lukijankirje|thư bạn đọc|n|B2
+kolumni|chuyên mục|n|B2
+kuvateksti|chú thích ảnh|n|B2
+ingressi|đoạn dẫn đầu bài|n|C1
+tilaaja|người đặt mua|n|B1
+mainonta|quảng cáo (hoạt động)|n|B2
+ohjelmatiedot|thông tin chương trình|n|B1
+jakso|tập phim, giai đoạn|n|B1
+ajankohtaisohjelma|chương trình thời sự|n|C1
+luotettava lähde|nguồn đáng tin|p|B2
+lehdistönvapaus|tự do báo chí|n|C1
+evästeet|cookie|n|B1
+kirjautua ulos|đăng xuất|v|B1
+lataus|việc tải về|n|B1
+hakukone|công cụ tìm kiếm|n|B1
+hakusana|từ khóa tìm kiếm|n|B1
+linkki|liên kết|n|A2
+painike|nút bấm|n|B1
+valikko|menu|n|A2
+asetukset|cài đặt|n|A2
+ilmoitukset|thông báo (app)|n|B1
+seuraaja|người theo dõi|n|B1
+julkaisu|bài đăng, ấn phẩm|n|B1
+striimata|phát trực tuyến|v|B2
+kassalle|đến quầy thanh toán|p|A2
+#environment
+kasvihuonekaasu|khí nhà kính|n|B2
+hiilidioksidi|khí CO2|n|B2
+aurinkopaneeli|tấm pin mặt trời|n|B2
+vesivoima|thủy điện|n|B2
+energiansäästö|tiết kiệm năng lượng|n|B2
+energiatehokkuus|hiệu quả năng lượng|n|B2
+ilmansaaste|ô nhiễm không khí|n|B2
+rehevöityminen|phú dưỡng hóa|n|C1
+roskaaminen|xả rác|n|B1
+muovijäte|rác nhựa|n|B1
+kompostointi|ủ phân hữu cơ|n|B2
+biojäte|rác hữu cơ|n|B1
+vaarallinen jäte|rác nguy hại|p|B2
+ongelmajäte|chất thải độc hại|n|B2
+luonnonsuojelualue|khu bảo tồn thiên nhiên|n|B2
+sukupuutto|tuyệt chủng|n|C1
+luonnon monimuotoisuus|đa dạng sinh học|p|C1
+metsänhoito|quản lý rừng|n|B2
+avohakkuu|khai thác rừng trắng|n|C1
+kaupunkiluonto|thiên nhiên đô thị|n|B2
+kaupunkimetsä|rừng đô thị|n|B2
+luontopolku|đường mòn thiên nhiên|n|B1
+retkeily|đi dã ngoại|n|A2
+laavu|lều trú ven đường mòn|n|B1
+nuotiopaikka|chỗ đốt lửa trại|n|B1
+marjastus|hái quả mọng|n|B1
+kalastus|đánh cá, câu cá|n|A2
+metsästys|đi săn|n|B1
+ympäristötietoisuus|ý thức môi trường|n|C1
+hävikki|lãng phí, hao hụt|n|B2
+ruokahävikki|lãng phí thực phẩm|n|B2
+#finland
+pikkujoulut|tiệc trước Giáng sinh|n|B1
+joulupöytä|bàn tiệc Giáng sinh|n|B1
+riisipuuro|cháo gạo|n|A2
+jouluaatto|đêm Giáng sinh|n|A2
+uudenvuodenyö|đêm giao thừa|n|A2
+korvapuusti|bánh cuộn quế|n|B1
+kalakukko|bánh nướng nhân cá|n|C1
+poronkäristys|món thịt tuần lộc xào|n|B2
+mustikkapiirakka|bánh việt quất|n|B1
+pannukakku|bánh kếp nướng|n|A2
+kiisseli|món tráng miệng sệt trái cây|n|B2
+vihta|chùm cành bạch dương tắm hơi|n|B2
+pulkka|xe trượt tuyết nhỏ|n|A2
+mölkky|trò chơi ném gậy mölkky|n|B2
+rantasauna|sauna ven hồ|n|B1
+järvimaisema|cảnh hồ|n|B1
+ruska|lá mùa thu đổi màu|n|B1
+keskiyön aurinko|mặt trời nửa đêm|p|B1
+valkoiset yöt|đêm trắng|p|B2
+jäätyä|đóng băng|v|A2
+sulaa|tan chảy|v|A2
+liukas keli|đường trơn|p|B1
+#education
+oppivelvollisuus|nghĩa vụ học tập|n|B2
+kandidaatti|cử nhân|n|B2
+maisteri|thạc sĩ|n|B1
+luento|bài giảng|n|B1
+seminaari|hội thảo chuyên đề|n|B2
+hakukohde|ngành đăng ký|n|B2
+yhteishaku|đợt tuyển sinh chung|n|B2
+pääsykoe|kỳ thi tuyển sinh|n|B2
+opinto-ohjaaja|cố vấn học tập|n|B1
+rehtori|hiệu trưởng|n|A2
+välitunti|giờ ra chơi|n|A2
+lukujärjestys|thời khóa biểu|n|A2
+viivoitin|thước kẻ|n|A2
+laskin|máy tính bỏ túi|n|A2
+projektori|máy chiếu|n|B1
+taulu|bảng|n|A2
+liitutaulu|bảng phấn|n|A2
+työpari|bạn học cùng làm|n|B1
+plagiointi|đạo văn|n|C1
+projektityö|bài làm theo dự án|n|B2
+opintoretki|chuyến tham quan học tập|n|B1
+iltapäiväkerho|câu lạc bộ sau giờ học|n|B1
+lukukausi|học kỳ|n|B1
+lukuvuosi|năm học|n|B1
+hiihtoloma|kỳ nghỉ trượt tuyết (nghỉ đông)|n|B1
+syysloma|kỳ nghỉ thu|n|B1
+joululoma|kỳ nghỉ Giáng sinh|n|A2
+#economy
+tilinumero|số tài khoản|n|A2
+tilinomistaja|chủ tài khoản|n|B1
+maksukortti|thẻ thanh toán|n|A2
+luottokortti|thẻ tín dụng|n|A2
+saldo|số dư|n|B1
+tilinylitys|thấu chi|n|B2
+nosto|việc rút tiền|n|B1
+tallettaa|gửi tiền|v|B1
+talletus|khoản tiền gửi|n|B1
+säästötili|tài khoản tiết kiệm|n|B1
+rahasto|quỹ đầu tư|n|B2
+korkotuotto|lãi suất thu được|n|B2
+luottotiedot|thông tin tín dụng|n|B2
+perintä|thu hồi nợ|n|B2
+velkaantua|lâm vào nợ nần|v|B2
+maksuaika|thời hạn thanh toán|n|B1
+eräpäivä|ngày đến hạn|n|B1
+viivästyskorko|lãi phạt trả chậm|n|B2
+muistutuslasku|hóa đơn nhắc nợ|n|B2
+e-lasku|hóa đơn điện tử|n|B1
+suoraveloitus|ghi nợ trực tiếp|n|B2
+vakiotoimeksianto|lệnh thanh toán định kỳ|n|C1
+vaihtokurssi|tỷ giá hối đoái|n|B2
+elinkustannukset|chi phí sinh hoạt|n|B2
+kulutustottumukset|thói quen chi tiêu|n|B2
+takuuaika|thời hạn bảo hành|n|B1
+kuluttajaneuvonta|tư vấn người tiêu dùng|n|B2
+alennusmyynti|đợt bán giảm giá|n|B1
+tarjoushinta|giá khuyến mãi|n|A2
+#travel
+kertalippu|vé lượt|n|A2
+kausilippu|vé tháng|n|B1
+vyöhyke|vùng (giá vé)|n|B1
+lähtöaika|giờ khởi hành|n|A2
+saapumisaika|giờ đến|n|A2
+raide|đường ray|n|A2
+vaihtaminen|việc đổi, chuyển tuyến|n|B1
+vaihtoyhteys|chuyến nối tiếp|n|B1
+myöhästyminen|sự trễ|n|B1
+peruutus|việc hủy|n|B1
+lentolippu|vé máy bay|n|A2
+matkatavara|hành lý|n|A2
+käsimatkatavara|hành lý xách tay|n|B1
+ylipaino|quá cân|n|B1
+passintarkastus|kiểm tra hộ chiếu|n|B1
+maahantulo|việc nhập cảnh|n|B2
+välilasku|điểm dừng giữa chặng|n|B1
+suoralento|chuyến bay thẳng|n|B1
+hotellihuone|phòng khách sạn|n|A2
+yöpyminen|việc ở qua đêm|n|B1
+varausvahvistus|xác nhận đặt chỗ|n|B1
+huonepalvelu|dịch vụ phòng|n|B2
+retkikohde|điểm tham quan|n|B1
+opastettu kierros|chuyến tham quan có hướng dẫn|p|B1
+matkaopas|hướng dẫn viên du lịch|n|B1
+turisti|khách du lịch|n|A2
+matkamuisto|quà lưu niệm|n|B1
+vuokra-auto|xe thuê|n|A2
+tankkaus|việc đổ xăng|n|B1
+moottoritie|đường cao tốc|n|A2
+tietulli|phí cầu đường|n|B2
+kiertotie|đường vòng|n|B1
+tietyö|công trình đường|n|B1
+ohitus|việc vượt xe|n|B1
+ylinopeus|quá tốc độ|n|B1
+pysäköintisakko|phạt đỗ xe|n|B1
+pysäköintikiekko|đĩa đỗ xe|n|B2
+parkkimaksu|phí đỗ xe|n|B1
+talvirengas|lốp mùa đông|n|B1
+katsastus|đăng kiểm xe|n|B2
+#freetime
+jäsenmaksu|phí hội viên|n|B1
+pelaaja|cầu thủ, người chơi|n|A2
+pistemäärä|số điểm|n|B1
+sarjataulukko|bảng xếp hạng giải đấu|n|B2
+mestaruus|chức vô địch|n|B1
+jumppa|thể dục nhịp điệu|n|A2
+joogatunti|buổi học yoga|n|B1
+juoksulenkki|buổi chạy bộ|n|A2
+pyöräretki|chuyến đạp xe|n|A2
+patikointi|đi bộ đường dài|n|B1
+vaellus|chuyến đi bộ xuyên rừng|n|B1
+hiihtolatu|đường trượt tuyết|n|A2
+luistinrata|sân trượt băng|n|B1
+jäähalli|sân băng trong nhà|n|B1
+uimaranta|bãi tắm|n|A2
+melonta|chèo thuyền kayak|n|B1
+purjehdus|chèo thuyền buồm|n|B2
+onkia|câu cá bằng cần|v|B1
+sulkapallo|cầu lông|n|A2
+lentopallo|bóng chuyền|n|A2
+golf|golf|n|A2
+kiipeily|leo núi|n|B1
+ratsastus|cưỡi ngựa|n|B1
+tanssi|khiêu vũ|n|A2
+laulukuoro|dàn hợp xướng|n|B1
+valokuvaus|nhiếp ảnh|n|B1
+neulominen|việc đan len|n|B1
+virkkaus|việc móc len|n|B2
+ompelu|việc may vá|n|B1
+puutyö|nghề mộc|n|B2
+puutarhanhoito|làm vườn|n|B1
+kasvimaa|vườn rau|n|B1
+kukkapenkki|luống hoa|n|B1
+lukeminen|việc đọc|n|A2
+sarjakuva|truyện tranh|n|A2
+lautapeli|trò chơi bàn cờ|n|B1
+palapeli|trò chơi ghép hình|n|B1
+korttipeli|trò chơi bài|n|B1
+shakki|cờ vua|n|A2
+festivaali|lễ hội âm nhạc|n|B1
+ooppera|nhạc kịch opera|n|B1
+baletti|ba lê|n|B2
+#emotions
+huumori|sự hài hước|n|B1
+onnellisuus|hạnh phúc|n|B1
+hermostuneisuus|sự căng thẳng, bồn chồn|n|B2
+rauhallisuus|sự bình tĩnh|n|B2
+epäluottamus|sự không tin tưởng|n|B2
+mustasukkaisuus|sự ghen tuông|n|B2
+katkeruus|sự cay đắng|n|C1
+nöyryys|sự khiêm nhường|n|C1
+ihastus|sự phải lòng|n|B1
+kaipuu|nỗi khao khát|n|C1
+toivottomuus|sự tuyệt vọng|n|C1
+kyllästyminen|sự chán ngấy|n|B2
+tylsistyminen|sự buồn chán|n|B2
+yllätys|sự bất ngờ|n|A2
+hämmästys|sự ngạc nhiên|n|B1
+kauhistus|nỗi kinh hoàng|n|C1
+helpotus|sự nhẹ nhõm|n|B1
+mielihyvä|niềm vui thích|n|B2
+tyytymättömyys|sự bất mãn|n|B2
+tyytyväisyys|sự hài lòng|n|B1
+hermostunut|căng thẳng|a|B1
+kiukkuinen|gắt gỏng|a|B2
+mustasukkainen|ghen tuông|a|B2
+kyllästynyt|chán ngấy|a|B2
+hämmästynyt|ngạc nhiên|a|B1
+tyytymätön|không hài lòng|a|B1
+pelokas|nhút nhát, hay sợ|a|B2
+itsevarma|tự tin|a|B1
+#people
+isovanhemmat|ông bà|n|A2
+sisarukset|anh chị em ruột|n|A2
+sisarpuoli|chị/em gái cùng cha khác mẹ|n|B1
+velipuoli|anh/em trai cùng cha khác mẹ|n|B1
+äitipuoli|mẹ kế|n|B1
+isäpuoli|cha dượng|n|B1
+appi|bố chồng/vợ|n|B1
+anoppi|mẹ chồng/vợ|n|B1
+miniä|con dâu|n|B2
+vävy|con rể|n|B2
+lanko|anh rể, em rể|n|C1
+käly|chị dâu, em dâu|n|C1
+kummi|cha/mẹ đỡ đầu|n|B1
+kummilapsi|con đỡ đầu|n|B2
+eronnut|đã ly hôn|a|A2
+leski|người góa|n|B2
+naimaton|chưa kết hôn|a|B1
+kihlautua|đính hôn|v|B1
+kihlat|lễ đính hôn|n|B1
+taapero|trẻ mới biết đi|n|B2
+ikäihminen|người cao tuổi|n|B2
+nuoruus|tuổi trẻ|n|B1
+syntymä|sự ra đời|n|A2
+nimipäivä|ngày lễ tên|n|B1
+muistotilaisuus|lễ tưởng niệm|n|B2
+lapsen etu|lợi ích của trẻ|p|B2
+sijaisperhe|gia đình nuôi dưỡng|n|B2
+hoitopaikka|nơi gửi trông trẻ|n|B1
+päivähoito|chăm sóc trẻ ban ngày|n|B1
+esikoulu|lớp mẫu giáo lớn|n|B1
+leikkipuisto|công viên vui chơi|n|A2
+leikkikaveri|bạn chơi|n|B1
+nukkuminen|việc ngủ|n|A2
+päiväunet|giấc ngủ trưa|n|B1
+vaippa|tã|n|B1
+tutti|núm vú giả|n|B2
+rattaat|xe đẩy em bé|n|B1
+turvaistuin|ghế an toàn cho trẻ|n|B2
+lastenvaunut|xe nôi|n|B1

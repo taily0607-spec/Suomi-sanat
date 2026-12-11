@@ -2,7 +2,7 @@
  * Khối GENERATED do `python3 tools/release.py` tạo; ĐỪNG sửa tay. Mỗi lần sửa mã nguồn, chạy lại lệnh đó. */
 
 // BEGIN-GENERATED
-const VERSION = 'fv-3d373eacdf';
+const VERSION = 'fv-027f0c1fe4';
 const CORE = [
   'index.html',
   'manifest.webmanifest',
@@ -37,6 +37,7 @@ const CORE = [
   'data/packs/dong-tinh-tu.json',
   'data/packs/lien-tu.json',
   'data/packs/mo-rong-b.json',
+  'data/packs/mo-rong-yki-1.json',
   'data/packs/nen-tang-1.json',
   'data/packs/sample-30.json',
   'data/packs/yki-trung-cap.json',

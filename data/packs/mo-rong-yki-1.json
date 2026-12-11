@@ -1,0 +1,5046 @@
+{
+ "pack": "mo-rong-yki-1",
+ "description": "Lô mở rộng cho YKI: cơ thể, quần áo, nhà ở, hành chính, sức khỏe, việc làm, động từ, tính từ, xã hội, truyền thông, môi trường, văn hóa Phần Lan, giáo dục. Do AI soạn, cần rà soát.",
+ "words": [
+  {
+   "id": "my-001",
+   "fi": "leuka",
+   "vi": "cằm",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "body"
+  },
+  {
+   "id": "my-002",
+   "fi": "kulmakarva",
+   "vi": "lông mày",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "body"
+  },
+  {
+   "id": "my-003",
+   "fi": "ripsi",
+   "vi": "lông mi",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "body"
+  },
+  {
+   "id": "my-004",
+   "fi": "niska",
+   "vi": "gáy",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "body"
+  },
+  {
+   "id": "my-005",
+   "fi": "rinta",
+   "vi": "ngực",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "body"
+  },
+  {
+   "id": "my-006",
+   "fi": "kyynärpää",
+   "vi": "khuỷu tay",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "body"
+  },
+  {
+   "id": "my-007",
+   "fi": "ranne",
+   "vi": "cổ tay",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "body"
+  },
+  {
+   "id": "my-008",
+   "fi": "peukalo",
+   "vi": "ngón cái",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "body"
+  },
+  {
+   "id": "my-009",
+   "fi": "kynsi",
+   "vi": "móng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "body"
+  },
+  {
+   "id": "my-010",
+   "fi": "reisi",
+   "vi": "đùi",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "body"
+  },
+  {
+   "id": "my-011",
+   "fi": "nilkka",
+   "vi": "mắt cá chân",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "body"
+  },
+  {
+   "id": "my-012",
+   "fi": "jalkaterä",
+   "vi": "bàn chân",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "body"
+  },
+  {
+   "id": "my-013",
+   "fi": "hanska",
+   "vi": "găng tay",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "clothes"
+  },
+  {
+   "id": "my-014",
+   "fi": "lakki",
+   "vi": "mũ lưỡi trai",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "clothes"
+  },
+  {
+   "id": "my-015",
+   "fi": "kaulahuivi",
+   "vi": "khăn choàng cổ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "clothes"
+  },
+  {
+   "id": "my-016",
+   "fi": "pyjama",
+   "vi": "đồ ngủ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "clothes"
+  },
+  {
+   "id": "my-017",
+   "fi": "alusvaatteet",
+   "vi": "đồ lót",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "clothes"
+  },
+  {
+   "id": "my-018",
+   "fi": "neule",
+   "vi": "đồ đan",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "clothes"
+  },
+  {
+   "id": "my-019",
+   "fi": "shortsit",
+   "vi": "quần short",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "clothes"
+  },
+  {
+   "id": "my-020",
+   "fi": "sadetakki",
+   "vi": "áo mưa",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "clothes"
+  },
+  {
+   "id": "my-021",
+   "fi": "talvitakki",
+   "vi": "áo khoác mùa đông",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "clothes"
+  },
+  {
+   "id": "my-022",
+   "fi": "kauluspaita",
+   "vi": "áo sơ mi có cổ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "clothes"
+  },
+  {
+   "id": "my-023",
+   "fi": "solmio",
+   "vi": "cà vạt",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "clothes"
+  },
+  {
+   "id": "my-024",
+   "fi": "puku",
+   "vi": "bộ vest",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "clothes"
+  },
+  {
+   "id": "my-025",
+   "fi": "nappi",
+   "vi": "cái nút",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "clothes"
+  },
+  {
+   "id": "my-026",
+   "fi": "vetoketju",
+   "vi": "khóa kéo",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "clothes"
+  },
+  {
+   "id": "my-027",
+   "fi": "tasku",
+   "vi": "túi áo",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "clothes"
+  },
+  {
+   "id": "my-028",
+   "fi": "ullakko",
+   "vi": "gác mái",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "home"
+  },
+  {
+   "id": "my-029",
+   "fi": "nojatuoli",
+   "vi": "ghế bành",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "my-030",
+   "fi": "lipasto",
+   "vi": "tủ ngăn kéo",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "home"
+  },
+  {
+   "id": "my-031",
+   "fi": "lakana",
+   "vi": "ga trải giường",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "home"
+  },
+  {
+   "id": "my-032",
+   "fi": "pesukone",
+   "vi": "máy giặt",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "my-033",
+   "fi": "imuri",
+   "vi": "máy hút bụi",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "my-034",
+   "fi": "silitysrauta",
+   "vi": "bàn là",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "home"
+  },
+  {
+   "id": "my-035",
+   "fi": "patteri",
+   "vi": "lò sưởi",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "my-036",
+   "fi": "portaat",
+   "vi": "cầu thang",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "home"
+  },
+  {
+   "id": "my-037",
+   "fi": "jälkiruoka",
+   "vi": "món tráng miệng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "my-038",
+   "fi": "naudanliha",
+   "vi": "thịt bò",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "my-039",
+   "fi": "jogurtti",
+   "vi": "sữa chua",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "my-040",
+   "fi": "mausteet",
+   "vi": "gia vị",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "my-041",
+   "fi": "öljy",
+   "vi": "dầu ăn",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "my-042",
+   "fi": "etikka",
+   "vi": "giấm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "food"
+  },
+  {
+   "id": "my-043",
+   "fi": "hunaja",
+   "vi": "mật ong",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "food"
+  },
+  {
+   "id": "my-044",
+   "fi": "kuoria",
+   "vi": "gọt vỏ",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "food"
+  },
+  {
+   "id": "my-045",
+   "fi": "kahvila",
+   "vi": "quán cà phê",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "places"
+  },
+  {
+   "id": "my-046",
+   "fi": "teatteri",
+   "vi": "nhà hát",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "places"
+  },
+  {
+   "id": "my-047",
+   "fi": "urheilukenttä",
+   "vi": "sân thể thao",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "places"
+  },
+  {
+   "id": "my-048",
+   "fi": "poliisiasema",
+   "vi": "đồn cảnh sát",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "places"
+  },
+  {
+   "id": "my-049",
+   "fi": "palokunta",
+   "vi": "đội cứu hỏa",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "places"
+  },
+  {
+   "id": "my-050",
+   "fi": "tunneli",
+   "vi": "đường hầm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "places"
+  },
+  {
+   "id": "my-051",
+   "fi": "kulma",
+   "vi": "góc",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "places"
+  },
+  {
+   "id": "my-052",
+   "fi": "rakennusmies",
+   "vi": "công nhân xây dựng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "jobs"
+  },
+  {
+   "id": "my-053",
+   "fi": "parturi",
+   "vi": "thợ cắt tóc nam",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "jobs"
+  },
+  {
+   "id": "my-054",
+   "fi": "juristi",
+   "vi": "luật sư, chuyên viên pháp lý",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "jobs"
+  },
+  {
+   "id": "my-055",
+   "fi": "vahtimestari",
+   "vi": "bảo vệ, nhân viên trực",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "jobs"
+  },
+  {
+   "id": "my-056",
+   "fi": "vuohi",
+   "vi": "dê",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "animals"
+  },
+  {
+   "id": "my-057",
+   "fi": "rotta",
+   "vi": "chuột cống",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "animals"
+  },
+  {
+   "id": "my-058",
+   "fi": "kani",
+   "vi": "thỏ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "animals"
+  },
+  {
+   "id": "my-059",
+   "fi": "siili",
+   "vi": "nhím",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "animals"
+  },
+  {
+   "id": "my-060",
+   "fi": "turkoosi",
+   "vi": "xanh ngọc",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "colors"
+  },
+  {
+   "id": "my-061",
+   "fi": "beige",
+   "vi": "be",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "colors"
+  },
+  {
+   "id": "my-062",
+   "fi": "kultainen",
+   "vi": "vàng kim",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "colors"
+  },
+  {
+   "id": "my-063",
+   "fi": "hopeinen",
+   "vi": "bạc",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "colors"
+  },
+  {
+   "id": "my-064",
+   "fi": "selkäkipu",
+   "vi": "đau lưng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "health"
+  },
+  {
+   "id": "my-065",
+   "fi": "korvatulehdus",
+   "vi": "viêm tai",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "my-066",
+   "fi": "migreeni",
+   "vi": "đau nửa đầu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "my-067",
+   "fi": "oksentaa",
+   "vi": "nôn",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "my-068",
+   "fi": "ummetus",
+   "vi": "táo bón",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "my-069",
+   "fi": "venähdys",
+   "vi": "bong gân, căng cơ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "my-070",
+   "fi": "reikä",
+   "vi": "lỗ (sâu răng)",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "my-071",
+   "fi": "paikata",
+   "vi": "trám, vá",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "my-072",
+   "fi": "juurihoito",
+   "vi": "điều trị tủy răng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "my-073",
+   "fi": "särkylääke",
+   "vi": "thuốc giảm đau",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "health"
+  },
+  {
+   "id": "my-074",
+   "fi": "rokottaa",
+   "vi": "tiêm chủng",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "my-075",
+   "fi": "röntgenkuva",
+   "vi": "phim chụp X-quang",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "my-076",
+   "fi": "burnout",
+   "vi": "kiệt sức vì công việc",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "my-077",
+   "fi": "univaikeudet",
+   "vi": "khó ngủ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "my-078",
+   "fi": "painonhallinta",
+   "vi": "kiểm soát cân nặng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "my-079",
+   "fi": "kivennäisaine",
+   "vi": "khoáng chất",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "my-080",
+   "fi": "ravintolisä",
+   "vi": "thực phẩm bổ sung",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "my-081",
+   "fi": "tupakointi",
+   "vi": "việc hút thuốc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "my-082",
+   "fi": "päihteet",
+   "vi": "chất gây nghiện",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "my-083",
+   "fi": "hätäkeskus",
+   "vi": "trung tâm cấp cứu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "my-084",
+   "fi": "ambulanssi",
+   "vi": "xe cứu thương",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "health"
+  },
+  {
+   "id": "my-085",
+   "fi": "vuodeosasto",
+   "vi": "khoa nội trú",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "my-086",
+   "fi": "vastaanotto",
+   "vi": "phòng khám, buổi khám",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "my-087",
+   "fi": "sairauspäiväraha",
+   "vi": "trợ cấp ốm đau",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "my-088",
+   "fi": "hammashoito",
+   "vi": "chăm sóc răng miệng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "my-089",
+   "fi": "piilolinssit",
+   "vi": "kính áp tròng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "my-090",
+   "fi": "kuulolaite",
+   "vi": "máy trợ thính",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "my-091",
+   "fi": "kyynärsauva",
+   "vi": "nạng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "my-092",
+   "fi": "tartuntatauti",
+   "vi": "bệnh truyền nhiễm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "my-093",
+   "fi": "hoitosuunnitelma",
+   "vi": "kế hoạch điều trị",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "my-094",
+   "fi": "kapseli",
+   "vi": "viên nang",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "my-095",
+   "fi": "tippa",
+   "vi": "giọt (thuốc)",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "my-096",
+   "fi": "voide",
+   "vi": "thuốc mỡ, kem",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "my-097",
+   "fi": "laastari",
+   "vi": "băng dán",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "health"
+  },
+  {
+   "id": "my-098",
+   "fi": "side",
+   "vi": "băng gạc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "my-099",
+   "fi": "kuumemittari",
+   "vi": "nhiệt kế",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "my-100",
+   "fi": "verenpainemittari",
+   "vi": "máy đo huyết áp",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "health"
+  },
+  {
+   "id": "my-101",
+   "fi": "työharjoittelu",
+   "vi": "thực tập",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "my-102",
+   "fi": "kesätyö",
+   "vi": "việc làm mùa hè",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "work"
+  },
+  {
+   "id": "my-103",
+   "fi": "osa-aikatyö",
+   "vi": "việc làm bán thời gian",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "my-104",
+   "fi": "kokoaikatyö",
+   "vi": "việc làm toàn thời gian",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "my-105",
+   "fi": "vuorotyö",
+   "vi": "làm việc theo ca",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "my-106",
+   "fi": "yötyö",
+   "vi": "làm đêm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "my-107",
+   "fi": "työvuoro",
+   "vi": "ca làm việc",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "work"
+  },
+  {
+   "id": "my-108",
+   "fi": "lomauttaa",
+   "vi": "cho nghỉ việc tạm thời",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "my-109",
+   "fi": "työnvälitys",
+   "vi": "dịch vụ giới thiệu việc làm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "my-110",
+   "fi": "palkanlaskenta",
+   "vi": "tính lương",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "my-111",
+   "fi": "palkkakuitti",
+   "vi": "phiếu lương",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "my-112",
+   "fi": "ennakonpidätys",
+   "vi": "thuế khấu trừ trước",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "my-113",
+   "fi": "lomaraha",
+   "vi": "tiền phụ cấp nghỉ phép",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "my-114",
+   "fi": "vanhempainvapaa",
+   "vi": "nghỉ chăm con của cha mẹ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "my-115",
+   "fi": "työsuojelu",
+   "vi": "an toàn lao động",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "my-116",
+   "fi": "alainen",
+   "vi": "cấp dưới",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "my-117",
+   "fi": "esihenkilö",
+   "vi": "cấp trên trực tiếp",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "my-118",
+   "fi": "palaveri",
+   "vi": "cuộc họp ngắn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "my-119",
+   "fi": "suoriutuminen",
+   "vi": "việc hoàn thành, hiệu suất",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "my-120",
+   "fi": "ammattitutkinto",
+   "vi": "chứng chỉ nghề",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "my-121",
+   "fi": "työnkuvaus",
+   "vi": "mô tả công việc",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "my-122",
+   "fi": "logistiikka",
+   "vi": "hậu cần",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "my-123",
+   "fi": "laskutus",
+   "vi": "lập hóa đơn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "my-124",
+   "fi": "yrittäjyys",
+   "vi": "tinh thần kinh doanh",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "my-125",
+   "fi": "toiminimi",
+   "vi": "doanh nghiệp tư nhân",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "my-126",
+   "fi": "osakeyhtiö",
+   "vi": "công ty cổ phần",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "my-127",
+   "fi": "oleskelukortti",
+   "vi": "thẻ cư trú",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-128",
+   "fi": "maistraatti",
+   "vi": "cơ quan đăng ký dân sự",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-129",
+   "fi": "muuttoilmoitus",
+   "vi": "thông báo chuyển nơi ở",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-130",
+   "fi": "perustoimeentulotuki",
+   "vi": "trợ cấp sinh hoạt cơ bản",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-131",
+   "fi": "kotihoidontuki",
+   "vi": "trợ cấp chăm con tại nhà",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-132",
+   "fi": "työttömyyspäiväraha",
+   "vi": "trợ cấp thất nghiệp",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-133",
+   "fi": "sairausvakuutus",
+   "vi": "bảo hiểm y tế",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-134",
+   "fi": "vakuutusyhtiö",
+   "vi": "công ty bảo hiểm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-135",
+   "fi": "vahvistus",
+   "vi": "sự xác nhận",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-136",
+   "fi": "mobiilivarmenne",
+   "vi": "chứng thực điện thoại",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-137",
+   "fi": "jonotusnumero",
+   "vi": "số thứ tự chờ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-138",
+   "fi": "oikaisu",
+   "vi": "đính chính, khiếu nại",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-139",
+   "fi": "tulkkaus",
+   "vi": "việc phiên dịch",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-140",
+   "fi": "kotoutumissuunnitelma",
+   "vi": "kế hoạch hội nhập",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-141",
+   "fi": "kielikoulutus",
+   "vi": "đào tạo ngôn ngữ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-142",
+   "fi": "kielitutkinto",
+   "vi": "kỳ thi ngôn ngữ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-143",
+   "fi": "tutkintotodistus",
+   "vi": "giấy chứng nhận bằng cấp",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-144",
+   "fi": "tutkinnon tunnustaminen",
+   "vi": "công nhận bằng cấp",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-145",
+   "fi": "viranomainen",
+   "vi": "cơ quan chức năng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-146",
+   "fi": "rekisteröityminen",
+   "vi": "việc đăng ký",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-147",
+   "fi": "voimassaolo",
+   "vi": "thời hạn hiệu lực",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-148",
+   "fi": "umpeutua",
+   "vi": "hết hạn",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-149",
+   "fi": "uusia",
+   "vi": "gia hạn, làm mới",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-150",
+   "fi": "käsittelyaika",
+   "vi": "thời gian xử lý hồ sơ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "authorities"
+  },
+  {
+   "id": "my-151",
+   "fi": "vuokrata",
+   "vi": "thuê, cho thuê",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "my-152",
+   "fi": "vuokra-asunto",
+   "vi": "nhà thuê",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "my-153",
+   "fi": "omistusasunto",
+   "vi": "nhà sở hữu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "my-154",
+   "fi": "asumisoikeusasunto",
+   "vi": "nhà quyền cư trú",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "my-155",
+   "fi": "hoitovastike",
+   "vi": "phí quản lý chung cư",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "my-156",
+   "fi": "rahoitusvastike",
+   "vi": "phí tài chính chung cư",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "my-157",
+   "fi": "asukasilta",
+   "vi": "buổi họp cư dân",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "my-158",
+   "fi": "järjestyssäännöt",
+   "vi": "nội quy",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "my-159",
+   "fi": "hiljaisuus",
+   "vi": "sự yên tĩnh",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "my-160",
+   "fi": "melu",
+   "vi": "tiếng ồn",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "my-161",
+   "fi": "huoneisto",
+   "vi": "căn hộ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "my-162",
+   "fi": "paritalo",
+   "vi": "nhà song lập",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "my-163",
+   "fi": "yksiö",
+   "vi": "căn hộ một phòng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "my-164",
+   "fi": "kaksio",
+   "vi": "căn hộ hai phòng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "my-165",
+   "fi": "kolmio",
+   "vi": "căn hộ ba phòng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "my-166",
+   "fi": "neliö",
+   "vi": "mét vuông, hình vuông",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "my-167",
+   "fi": "kalustettu",
+   "vi": "có nội thất",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "my-168",
+   "fi": "kalustamaton",
+   "vi": "không có nội thất",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "my-169",
+   "fi": "putkiremontti",
+   "vi": "sửa chữa đường ống",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "my-170",
+   "fi": "kunnostus",
+   "vi": "việc sửa sang",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "my-171",
+   "fi": "kosteusvaurio",
+   "vi": "hư hại do ẩm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "my-172",
+   "fi": "home",
+   "vi": "nấm mốc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "my-173",
+   "fi": "vuoto",
+   "vi": "chỗ rò rỉ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "my-174",
+   "fi": "sähkösopimus",
+   "vi": "hợp đồng điện",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "my-175",
+   "fi": "sähköyhtiö",
+   "vi": "công ty điện",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "my-176",
+   "fi": "internetliittymä",
+   "vi": "đường truyền internet",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "my-177",
+   "fi": "jäteastia",
+   "vi": "thùng rác",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "my-178",
+   "fi": "lajitella",
+   "vi": "phân loại",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "my-179",
+   "fi": "pyörävarasto",
+   "vi": "kho xe đạp",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "my-180",
+   "fi": "pesutupa",
+   "vi": "phòng giặt chung",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "my-181",
+   "fi": "ovikoodi",
+   "vi": "mã cửa",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "my-182",
+   "fi": "muutto",
+   "vi": "việc chuyển nhà",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "services"
+  },
+  {
+   "id": "my-183",
+   "fi": "muuttolaatikko",
+   "vi": "thùng chuyển nhà",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "my-184",
+   "fi": "muuttofirma",
+   "vi": "công ty chuyển nhà",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "services"
+  },
+  {
+   "id": "my-185",
+   "fi": "kauppakirja",
+   "vi": "hợp đồng mua bán",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "my-186",
+   "fi": "asuntokauppa",
+   "vi": "mua bán nhà",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "my-187",
+   "fi": "välittäjä",
+   "vi": "người môi giới",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "my-188",
+   "fi": "asuntonäyttö",
+   "vi": "buổi xem nhà",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "my-189",
+   "fi": "kauppahinta",
+   "vi": "giá mua bán",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "services"
+  },
+  {
+   "id": "my-190",
+   "fi": "soittopyyntö",
+   "vi": "yêu cầu gọi lại",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "communication"
+  },
+  {
+   "id": "my-191",
+   "fi": "vastaa",
+   "vi": "trả lời",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "communication"
+  },
+  {
+   "id": "my-192",
+   "fi": "tiedottaa",
+   "vi": "thông báo",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "communication"
+  },
+  {
+   "id": "my-193",
+   "fi": "puhe",
+   "vi": "bài phát biểu, lời nói",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "communication"
+  },
+  {
+   "id": "my-194",
+   "fi": "ehdotus",
+   "vi": "đề xuất",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "communication"
+  },
+  {
+   "id": "my-195",
+   "fi": "kiistellä",
+   "vi": "tranh cãi",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "communication"
+  },
+  {
+   "id": "my-196",
+   "fi": "erimielisyys",
+   "vi": "bất đồng ý kiến",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "communication"
+  },
+  {
+   "id": "my-197",
+   "fi": "anteeksipyyntö",
+   "vi": "lời xin lỗi",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "communication"
+  },
+  {
+   "id": "my-198",
+   "fi": "kohteliaisuus",
+   "vi": "sự lịch sự",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "communication"
+  },
+  {
+   "id": "my-199",
+   "fi": "tervehdys",
+   "vi": "lời chào",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "communication"
+  },
+  {
+   "id": "my-200",
+   "fi": "aavistaa",
+   "vi": "linh cảm",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-201",
+   "fi": "anella",
+   "vi": "nài nỉ",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-202",
+   "fi": "arvata",
+   "vi": "đoán",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-203",
+   "fi": "asettua",
+   "vi": "ổn định, định cư",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-204",
+   "fi": "ehtiä",
+   "vi": "kịp",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-205",
+   "fi": "elvyttää",
+   "vi": "làm hồi sinh",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-206",
+   "fi": "hallita",
+   "vi": "điều hành, làm chủ",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-207",
+   "fi": "harrastaa",
+   "vi": "theo đuổi sở thích",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-208",
+   "fi": "ilmaista",
+   "vi": "bày tỏ",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-209",
+   "fi": "ilmestyä",
+   "vi": "xuất hiện",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-210",
+   "fi": "jättää",
+   "vi": "để lại, bỏ",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-211",
+   "fi": "katsella",
+   "vi": "ngắm nhìn",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-212",
+   "fi": "kaventaa",
+   "vi": "thu hẹp",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-213",
+   "fi": "kestää",
+   "vi": "chịu đựng, kéo dài",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-214",
+   "fi": "kiirehtiä",
+   "vi": "vội vã",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-215",
+   "fi": "kilpailla",
+   "vi": "cạnh tranh, thi đấu",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-216",
+   "fi": "kohdata",
+   "vi": "gặp phải, đối mặt",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-217",
+   "fi": "kokoontua",
+   "vi": "tụ họp",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-218",
+   "fi": "kyetä",
+   "vi": "có khả năng",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-219",
+   "fi": "käyttäytyä",
+   "vi": "cư xử",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-220",
+   "fi": "laatia",
+   "vi": "soạn thảo",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-221",
+   "fi": "laiminlyödä",
+   "vi": "bỏ bê",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-222",
+   "fi": "lakata",
+   "vi": "ngừng",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-223",
+   "fi": "lausua",
+   "vi": "đọc, phát âm, tuyên bố",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-224",
+   "fi": "leimata",
+   "vi": "đóng dấu, gán mác",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-225",
+   "fi": "lupautua",
+   "vi": "hứa sẽ tham gia",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-226",
+   "fi": "lähestyä",
+   "vi": "tiến gần",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-227",
+   "fi": "löytyä",
+   "vi": "được tìm thấy",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-228",
+   "fi": "mieltää",
+   "vi": "coi là, hiểu là",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-229",
+   "fi": "murehtia",
+   "vi": "lo lắng",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-230",
+   "fi": "otaksua",
+   "vi": "giả định",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-231",
+   "fi": "panostaa",
+   "vi": "đầu tư công sức",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-232",
+   "fi": "pohtia",
+   "vi": "suy ngẫm",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-233",
+   "fi": "ruveta",
+   "vi": "bắt đầu",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-234",
+   "fi": "sääliä",
+   "vi": "thương hại",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-235",
+   "fi": "toistaa",
+   "vi": "lặp lại",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-236",
+   "fi": "totella",
+   "vi": "vâng lời",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-237",
+   "fi": "tyytyä",
+   "vi": "bằng lòng với",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-238",
+   "fi": "täsmentää",
+   "vi": "làm rõ",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-239",
+   "fi": "verrata",
+   "vi": "so sánh",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-240",
+   "fi": "vetäytyä",
+   "vi": "rút lui",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-241",
+   "fi": "viivästyä",
+   "vi": "bị trì hoãn",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-242",
+   "fi": "vilkuilla",
+   "vi": "liếc nhìn",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-243",
+   "fi": "ällistyä",
+   "vi": "sững sờ",
+   "pos": "động từ",
+   "level": "C1",
+   "topic": "verbs"
+  },
+  {
+   "id": "my-244",
+   "fi": "ahdas",
+   "vi": "chật hẹp",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-245",
+   "fi": "haitallinen",
+   "vi": "có hại",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-246",
+   "fi": "hyvinvoiva",
+   "vi": "khá giả, khỏe mạnh",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-247",
+   "fi": "häiritsevä",
+   "vi": "gây phiền nhiễu",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-248",
+   "fi": "inhottava",
+   "vi": "ghê tởm",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-249",
+   "fi": "kallisarvoinen",
+   "vi": "quý giá",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-250",
+   "fi": "kehno",
+   "vi": "tồi tệ",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-251",
+   "fi": "kireä",
+   "vi": "căng, chặt",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-252",
+   "fi": "kokenut",
+   "vi": "có kinh nghiệm",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-253",
+   "fi": "lempeä",
+   "vi": "dịu dàng",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-254",
+   "fi": "loistava",
+   "vi": "tuyệt vời",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-255",
+   "fi": "löyhä",
+   "vi": "lỏng lẻo",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-256",
+   "fi": "mukava",
+   "vi": "dễ chịu, tử tế",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-257",
+   "fi": "murheellinen",
+   "vi": "buồn rầu",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-258",
+   "fi": "napakka",
+   "vi": "dứt khoát, gọn",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-259",
+   "fi": "ongelmallinen",
+   "vi": "có vấn đề",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-260",
+   "fi": "ontto",
+   "vi": "rỗng",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-261",
+   "fi": "ovela",
+   "vi": "láu cá",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-262",
+   "fi": "pitkäveteinen",
+   "vi": "tẻ nhạt",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-263",
+   "fi": "pulska",
+   "vi": "mập mạp, to khỏe",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-264",
+   "fi": "reipas",
+   "vi": "hoạt bát",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-265",
+   "fi": "räikeä",
+   "vi": "chói, lòe loẹt",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-266",
+   "fi": "salainen",
+   "vi": "bí mật",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-267",
+   "fi": "sujuva",
+   "vi": "trôi chảy",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-268",
+   "fi": "sääntöjenvastainen",
+   "vi": "trái quy định",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-269",
+   "fi": "taitava",
+   "vi": "khéo léo, giỏi",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-270",
+   "fi": "tiivis",
+   "vi": "đặc, chặt, súc tích",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-271",
+   "fi": "tyyni",
+   "vi": "bình thản",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-272",
+   "fi": "tähdellinen",
+   "vi": "thiết yếu",
+   "pos": "tính từ",
+   "level": "C1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-273",
+   "fi": "täydellinen",
+   "vi": "hoàn hảo",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-274",
+   "fi": "uskollinen",
+   "vi": "trung thành",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-275",
+   "fi": "uuvuttava",
+   "vi": "kiệt sức",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-276",
+   "fi": "vilkas",
+   "vi": "sôi động",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-277",
+   "fi": "yllättävä",
+   "vi": "bất ngờ",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-278",
+   "fi": "ärtynyt",
+   "vi": "cáu kỉnh",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-279",
+   "fi": "älykäs",
+   "vi": "thông minh",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "adjectives"
+  },
+  {
+   "id": "my-280",
+   "fi": "aivan",
+   "vi": "hoàn toàn, khá",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-281",
+   "fi": "alun perin",
+   "vi": "ban đầu",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-282",
+   "fi": "aluksi",
+   "vi": "lúc đầu",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-283",
+   "fi": "ennen pitkää",
+   "vi": "chẳng bao lâu nữa",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-284",
+   "fi": "hitaasti",
+   "vi": "chậm rãi",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-285",
+   "fi": "hiukan",
+   "vi": "một chút",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-286",
+   "fi": "huomattavasti",
+   "vi": "đáng kể",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-287",
+   "fi": "jotenkin",
+   "vi": "bằng cách nào đó",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-288",
+   "fi": "jälleen",
+   "vi": "lần nữa",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-289",
+   "fi": "kohta",
+   "vi": "sắp, một lát nữa",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-290",
+   "fi": "lopulta",
+   "vi": "cuối cùng",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-291",
+   "fi": "melkein",
+   "vi": "gần như",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-292",
+   "fi": "mieluummin",
+   "vi": "thích hơn",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-293",
+   "fi": "niin ikään",
+   "vi": "cũng vậy",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-294",
+   "fi": "nopeasti",
+   "vi": "nhanh chóng",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-295",
+   "fi": "nykyään",
+   "vi": "ngày nay",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-296",
+   "fi": "ollenkaan",
+   "vi": "chút nào (phủ định)",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-297",
+   "fi": "onneksi",
+   "vi": "may mắn thay",
+   "pos": "trạng từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-298",
+   "fi": "poikkeuksellisesti",
+   "vi": "một cách ngoại lệ",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-299",
+   "fi": "rauhassa",
+   "vi": "thong thả, yên ổn",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-300",
+   "fi": "sillä välin",
+   "vi": "trong lúc đó",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-301",
+   "fi": "tavallisesti",
+   "vi": "thông thường",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-302",
+   "fi": "vaikkapa",
+   "vi": "chẳng hạn như",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-303",
+   "fi": "vasta",
+   "vi": "mới (chỉ), mãi mới",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-304",
+   "fi": "yhtäkkiä",
+   "vi": "đột nhiên",
+   "pos": "trạng từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-305",
+   "fi": "ylipäätään",
+   "vi": "nói chung",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-306",
+   "fi": "kunhan",
+   "vi": "miễn là",
+   "pos": "trạng từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-307",
+   "fi": "mitä tulee",
+   "vi": "còn về, về phần",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-308",
+   "fi": "mitä enemmän",
+   "vi": "càng nhiều",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-309",
+   "fi": "olen sitä mieltä",
+   "vi": "tôi cho rằng",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-310",
+   "fi": "kannatan",
+   "vi": "tôi ủng hộ",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-311",
+   "fi": "vastustan",
+   "vi": "tôi phản đối",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-312",
+   "fi": "kumpikaan",
+   "vi": "cả hai đều không",
+   "pos": "đại từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-313",
+   "fi": "molemmat",
+   "vi": "cả hai",
+   "pos": "đại từ",
+   "level": "A2",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-314",
+   "fi": "ei vain",
+   "vi": "không chỉ",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "grammar"
+  },
+  {
+   "id": "my-315",
+   "fi": "asukasluku",
+   "vi": "dân số",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "my-316",
+   "fi": "kunnanvaltuusto",
+   "vi": "hội đồng xã",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "my-317",
+   "fi": "kunnallisvaalit",
+   "vi": "bầu cử địa phương",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "my-318",
+   "fi": "presidentinvaalit",
+   "vi": "bầu cử tổng thống",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "my-319",
+   "fi": "äänestysikä",
+   "vi": "độ tuổi bầu cử",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "my-320",
+   "fi": "äänestyspaikka",
+   "vi": "điểm bỏ phiếu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "my-321",
+   "fi": "lakialoite",
+   "vi": "dự luật đề xuất",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "my-322",
+   "fi": "mielipidekysely",
+   "vi": "khảo sát ý kiến",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "my-323",
+   "fi": "yhdenvertaisuus",
+   "vi": "bình đẳng đối xử",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "my-324",
+   "fi": "monikulttuurisuus",
+   "vi": "đa văn hóa",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "my-325",
+   "fi": "kantaväestö",
+   "vi": "dân bản địa",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "my-326",
+   "fi": "turvapaikanhakija",
+   "vi": "người xin tị nạn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "my-327",
+   "fi": "kiintiöpakolainen",
+   "vi": "người tị nạn theo hạn ngạch",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "my-328",
+   "fi": "vastaanottokeskus",
+   "vi": "trung tâm tiếp nhận",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "my-329",
+   "fi": "osallisuus",
+   "vi": "sự tham gia, hòa nhập",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "my-330",
+   "fi": "tuloerot",
+   "vi": "chênh lệch thu nhập",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "my-331",
+   "fi": "vanhustenhuolto",
+   "vi": "chăm sóc người cao tuổi",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "my-332",
+   "fi": "palvelukoti",
+   "vi": "nhà dưỡng lão có hỗ trợ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "my-333",
+   "fi": "kotipalvelu",
+   "vi": "dịch vụ chăm sóc tại nhà",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "my-334",
+   "fi": "vammaispalvelut",
+   "vi": "dịch vụ cho người khuyết tật",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "my-335",
+   "fi": "asunnottomuus",
+   "vi": "tình trạng vô gia cư",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "my-336",
+   "fi": "päihdehoito",
+   "vi": "điều trị nghiện",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "my-337",
+   "fi": "rikollisuus",
+   "vi": "tội phạm (nói chung)",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "my-338",
+   "fi": "puolustaja",
+   "vi": "luật sư bào chữa, hậu vệ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "my-339",
+   "fi": "järjestyshäiriö",
+   "vi": "rối loạn trật tự",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "my-340",
+   "fi": "murto",
+   "vi": "vụ đột nhập",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "my-341",
+   "fi": "kansalaisjärjestö",
+   "vi": "tổ chức dân sự",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "my-342",
+   "fi": "säätiö",
+   "vi": "quỹ, tổ chức",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "my-343",
+   "fi": "hyväntekeväisyys",
+   "vi": "từ thiện",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "my-344",
+   "fi": "lahjoitus",
+   "vi": "khoản quyên góp",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "my-345",
+   "fi": "talkoot",
+   "vi": "việc chung làm tình nguyện",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "society"
+  },
+  {
+   "id": "my-346",
+   "fi": "uutislähetys",
+   "vi": "bản tin",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "media"
+  },
+  {
+   "id": "my-347",
+   "fi": "aikakauslehti",
+   "vi": "tạp chí",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "media"
+  },
+  {
+   "id": "my-348",
+   "fi": "lukijankirje",
+   "vi": "thư bạn đọc",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "media"
+  },
+  {
+   "id": "my-349",
+   "fi": "kolumni",
+   "vi": "chuyên mục",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "media"
+  },
+  {
+   "id": "my-350",
+   "fi": "kuvateksti",
+   "vi": "chú thích ảnh",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "media"
+  },
+  {
+   "id": "my-351",
+   "fi": "ingressi",
+   "vi": "đoạn dẫn đầu bài",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "media"
+  },
+  {
+   "id": "my-352",
+   "fi": "tilaaja",
+   "vi": "người đặt mua",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "media"
+  },
+  {
+   "id": "my-353",
+   "fi": "mainonta",
+   "vi": "quảng cáo (hoạt động)",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "media"
+  },
+  {
+   "id": "my-354",
+   "fi": "ohjelmatiedot",
+   "vi": "thông tin chương trình",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "media"
+  },
+  {
+   "id": "my-355",
+   "fi": "jakso",
+   "vi": "tập phim, giai đoạn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "media"
+  },
+  {
+   "id": "my-356",
+   "fi": "ajankohtaisohjelma",
+   "vi": "chương trình thời sự",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "media"
+  },
+  {
+   "id": "my-357",
+   "fi": "luotettava lähde",
+   "vi": "nguồn đáng tin",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "media"
+  },
+  {
+   "id": "my-358",
+   "fi": "lehdistönvapaus",
+   "vi": "tự do báo chí",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "media"
+  },
+  {
+   "id": "my-359",
+   "fi": "evästeet",
+   "vi": "cookie",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "media"
+  },
+  {
+   "id": "my-360",
+   "fi": "kirjautua ulos",
+   "vi": "đăng xuất",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "media"
+  },
+  {
+   "id": "my-361",
+   "fi": "lataus",
+   "vi": "việc tải về",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "media"
+  },
+  {
+   "id": "my-362",
+   "fi": "hakukone",
+   "vi": "công cụ tìm kiếm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "media"
+  },
+  {
+   "id": "my-363",
+   "fi": "hakusana",
+   "vi": "từ khóa tìm kiếm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "media"
+  },
+  {
+   "id": "my-364",
+   "fi": "linkki",
+   "vi": "liên kết",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "media"
+  },
+  {
+   "id": "my-365",
+   "fi": "painike",
+   "vi": "nút bấm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "media"
+  },
+  {
+   "id": "my-366",
+   "fi": "valikko",
+   "vi": "menu",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "media"
+  },
+  {
+   "id": "my-367",
+   "fi": "asetukset",
+   "vi": "cài đặt",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "media"
+  },
+  {
+   "id": "my-368",
+   "fi": "ilmoitukset",
+   "vi": "thông báo (app)",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "media"
+  },
+  {
+   "id": "my-369",
+   "fi": "seuraaja",
+   "vi": "người theo dõi",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "media"
+  },
+  {
+   "id": "my-370",
+   "fi": "julkaisu",
+   "vi": "bài đăng, ấn phẩm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "media"
+  },
+  {
+   "id": "my-371",
+   "fi": "striimata",
+   "vi": "phát trực tuyến",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "media"
+  },
+  {
+   "id": "my-372",
+   "fi": "kassalle",
+   "vi": "đến quầy thanh toán",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "media"
+  },
+  {
+   "id": "my-373",
+   "fi": "kasvihuonekaasu",
+   "vi": "khí nhà kính",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "environment"
+  },
+  {
+   "id": "my-374",
+   "fi": "hiilidioksidi",
+   "vi": "khí CO2",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "environment"
+  },
+  {
+   "id": "my-375",
+   "fi": "aurinkopaneeli",
+   "vi": "tấm pin mặt trời",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "environment"
+  },
+  {
+   "id": "my-376",
+   "fi": "vesivoima",
+   "vi": "thủy điện",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "environment"
+  },
+  {
+   "id": "my-377",
+   "fi": "energiansäästö",
+   "vi": "tiết kiệm năng lượng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "environment"
+  },
+  {
+   "id": "my-378",
+   "fi": "energiatehokkuus",
+   "vi": "hiệu quả năng lượng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "environment"
+  },
+  {
+   "id": "my-379",
+   "fi": "ilmansaaste",
+   "vi": "ô nhiễm không khí",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "environment"
+  },
+  {
+   "id": "my-380",
+   "fi": "rehevöityminen",
+   "vi": "phú dưỡng hóa",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "environment"
+  },
+  {
+   "id": "my-381",
+   "fi": "roskaaminen",
+   "vi": "xả rác",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "environment"
+  },
+  {
+   "id": "my-382",
+   "fi": "muovijäte",
+   "vi": "rác nhựa",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "environment"
+  },
+  {
+   "id": "my-383",
+   "fi": "kompostointi",
+   "vi": "ủ phân hữu cơ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "environment"
+  },
+  {
+   "id": "my-384",
+   "fi": "biojäte",
+   "vi": "rác hữu cơ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "environment"
+  },
+  {
+   "id": "my-385",
+   "fi": "vaarallinen jäte",
+   "vi": "rác nguy hại",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "environment"
+  },
+  {
+   "id": "my-386",
+   "fi": "ongelmajäte",
+   "vi": "chất thải độc hại",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "environment"
+  },
+  {
+   "id": "my-387",
+   "fi": "luonnonsuojelualue",
+   "vi": "khu bảo tồn thiên nhiên",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "environment"
+  },
+  {
+   "id": "my-388",
+   "fi": "sukupuutto",
+   "vi": "tuyệt chủng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "environment"
+  },
+  {
+   "id": "my-389",
+   "fi": "luonnon monimuotoisuus",
+   "vi": "đa dạng sinh học",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "environment"
+  },
+  {
+   "id": "my-390",
+   "fi": "metsänhoito",
+   "vi": "quản lý rừng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "environment"
+  },
+  {
+   "id": "my-391",
+   "fi": "avohakkuu",
+   "vi": "khai thác rừng trắng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "environment"
+  },
+  {
+   "id": "my-392",
+   "fi": "kaupunkiluonto",
+   "vi": "thiên nhiên đô thị",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "environment"
+  },
+  {
+   "id": "my-393",
+   "fi": "kaupunkimetsä",
+   "vi": "rừng đô thị",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "environment"
+  },
+  {
+   "id": "my-394",
+   "fi": "luontopolku",
+   "vi": "đường mòn thiên nhiên",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "environment"
+  },
+  {
+   "id": "my-395",
+   "fi": "retkeily",
+   "vi": "đi dã ngoại",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "environment"
+  },
+  {
+   "id": "my-396",
+   "fi": "laavu",
+   "vi": "lều trú ven đường mòn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "environment"
+  },
+  {
+   "id": "my-397",
+   "fi": "nuotiopaikka",
+   "vi": "chỗ đốt lửa trại",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "environment"
+  },
+  {
+   "id": "my-398",
+   "fi": "marjastus",
+   "vi": "hái quả mọng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "environment"
+  },
+  {
+   "id": "my-399",
+   "fi": "kalastus",
+   "vi": "đánh cá, câu cá",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "environment"
+  },
+  {
+   "id": "my-400",
+   "fi": "metsästys",
+   "vi": "đi săn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "environment"
+  },
+  {
+   "id": "my-401",
+   "fi": "ympäristötietoisuus",
+   "vi": "ý thức môi trường",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "environment"
+  },
+  {
+   "id": "my-402",
+   "fi": "hävikki",
+   "vi": "lãng phí, hao hụt",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "environment"
+  },
+  {
+   "id": "my-403",
+   "fi": "ruokahävikki",
+   "vi": "lãng phí thực phẩm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "environment"
+  },
+  {
+   "id": "my-404",
+   "fi": "pikkujoulut",
+   "vi": "tiệc trước Giáng sinh",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "my-405",
+   "fi": "joulupöytä",
+   "vi": "bàn tiệc Giáng sinh",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "my-406",
+   "fi": "riisipuuro",
+   "vi": "cháo gạo",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "my-407",
+   "fi": "jouluaatto",
+   "vi": "đêm Giáng sinh",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "my-408",
+   "fi": "uudenvuodenyö",
+   "vi": "đêm giao thừa",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "my-409",
+   "fi": "korvapuusti",
+   "vi": "bánh cuộn quế",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "my-410",
+   "fi": "kalakukko",
+   "vi": "bánh nướng nhân cá",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "finland"
+  },
+  {
+   "id": "my-411",
+   "fi": "poronkäristys",
+   "vi": "món thịt tuần lộc xào",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "finland"
+  },
+  {
+   "id": "my-412",
+   "fi": "mustikkapiirakka",
+   "vi": "bánh việt quất",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "my-413",
+   "fi": "pannukakku",
+   "vi": "bánh kếp nướng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "my-414",
+   "fi": "kiisseli",
+   "vi": "món tráng miệng sệt trái cây",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "finland"
+  },
+  {
+   "id": "my-415",
+   "fi": "vihta",
+   "vi": "chùm cành bạch dương tắm hơi",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "finland"
+  },
+  {
+   "id": "my-416",
+   "fi": "pulkka",
+   "vi": "xe trượt tuyết nhỏ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "my-417",
+   "fi": "mölkky",
+   "vi": "trò chơi ném gậy mölkky",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "finland"
+  },
+  {
+   "id": "my-418",
+   "fi": "rantasauna",
+   "vi": "sauna ven hồ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "my-419",
+   "fi": "järvimaisema",
+   "vi": "cảnh hồ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "my-420",
+   "fi": "ruska",
+   "vi": "lá mùa thu đổi màu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "my-421",
+   "fi": "keskiyön aurinko",
+   "vi": "mặt trời nửa đêm",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "my-422",
+   "fi": "valkoiset yöt",
+   "vi": "đêm trắng",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "finland"
+  },
+  {
+   "id": "my-423",
+   "fi": "jäätyä",
+   "vi": "đóng băng",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "my-424",
+   "fi": "sulaa",
+   "vi": "tan chảy",
+   "pos": "động từ",
+   "level": "A2",
+   "topic": "finland"
+  },
+  {
+   "id": "my-425",
+   "fi": "liukas keli",
+   "vi": "đường trơn",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "finland"
+  },
+  {
+   "id": "my-426",
+   "fi": "oppivelvollisuus",
+   "vi": "nghĩa vụ học tập",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "education"
+  },
+  {
+   "id": "my-427",
+   "fi": "kandidaatti",
+   "vi": "cử nhân",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "education"
+  },
+  {
+   "id": "my-428",
+   "fi": "maisteri",
+   "vi": "thạc sĩ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "my-429",
+   "fi": "luento",
+   "vi": "bài giảng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "my-430",
+   "fi": "seminaari",
+   "vi": "hội thảo chuyên đề",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "education"
+  },
+  {
+   "id": "my-431",
+   "fi": "hakukohde",
+   "vi": "ngành đăng ký",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "education"
+  },
+  {
+   "id": "my-432",
+   "fi": "yhteishaku",
+   "vi": "đợt tuyển sinh chung",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "education"
+  },
+  {
+   "id": "my-433",
+   "fi": "pääsykoe",
+   "vi": "kỳ thi tuyển sinh",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "education"
+  },
+  {
+   "id": "my-434",
+   "fi": "opinto-ohjaaja",
+   "vi": "cố vấn học tập",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "my-435",
+   "fi": "rehtori",
+   "vi": "hiệu trưởng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "my-436",
+   "fi": "välitunti",
+   "vi": "giờ ra chơi",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "my-437",
+   "fi": "lukujärjestys",
+   "vi": "thời khóa biểu",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "my-438",
+   "fi": "viivoitin",
+   "vi": "thước kẻ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "my-439",
+   "fi": "laskin",
+   "vi": "máy tính bỏ túi",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "my-440",
+   "fi": "projektori",
+   "vi": "máy chiếu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "my-441",
+   "fi": "taulu",
+   "vi": "bảng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "my-442",
+   "fi": "liitutaulu",
+   "vi": "bảng phấn",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "my-443",
+   "fi": "työpari",
+   "vi": "bạn học cùng làm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "my-444",
+   "fi": "plagiointi",
+   "vi": "đạo văn",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "education"
+  },
+  {
+   "id": "my-445",
+   "fi": "projektityö",
+   "vi": "bài làm theo dự án",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "education"
+  },
+  {
+   "id": "my-446",
+   "fi": "opintoretki",
+   "vi": "chuyến tham quan học tập",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "my-447",
+   "fi": "iltapäiväkerho",
+   "vi": "câu lạc bộ sau giờ học",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "my-448",
+   "fi": "lukukausi",
+   "vi": "học kỳ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "my-449",
+   "fi": "lukuvuosi",
+   "vi": "năm học",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "my-450",
+   "fi": "hiihtoloma",
+   "vi": "kỳ nghỉ trượt tuyết (nghỉ đông)",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "my-451",
+   "fi": "syysloma",
+   "vi": "kỳ nghỉ thu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "education"
+  },
+  {
+   "id": "my-452",
+   "fi": "joululoma",
+   "vi": "kỳ nghỉ Giáng sinh",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "education"
+  },
+  {
+   "id": "my-453",
+   "fi": "tilinumero",
+   "vi": "số tài khoản",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "economy"
+  },
+  {
+   "id": "my-454",
+   "fi": "tilinomistaja",
+   "vi": "chủ tài khoản",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "economy"
+  },
+  {
+   "id": "my-455",
+   "fi": "maksukortti",
+   "vi": "thẻ thanh toán",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "economy"
+  },
+  {
+   "id": "my-456",
+   "fi": "luottokortti",
+   "vi": "thẻ tín dụng",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "economy"
+  },
+  {
+   "id": "my-457",
+   "fi": "saldo",
+   "vi": "số dư",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "economy"
+  },
+  {
+   "id": "my-458",
+   "fi": "tilinylitys",
+   "vi": "thấu chi",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "my-459",
+   "fi": "nosto",
+   "vi": "việc rút tiền",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "economy"
+  },
+  {
+   "id": "my-460",
+   "fi": "tallettaa",
+   "vi": "gửi tiền",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "economy"
+  },
+  {
+   "id": "my-461",
+   "fi": "talletus",
+   "vi": "khoản tiền gửi",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "economy"
+  },
+  {
+   "id": "my-462",
+   "fi": "säästötili",
+   "vi": "tài khoản tiết kiệm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "economy"
+  },
+  {
+   "id": "my-463",
+   "fi": "rahasto",
+   "vi": "quỹ đầu tư",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "my-464",
+   "fi": "korkotuotto",
+   "vi": "lãi suất thu được",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "my-465",
+   "fi": "luottotiedot",
+   "vi": "thông tin tín dụng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "my-466",
+   "fi": "perintä",
+   "vi": "thu hồi nợ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "my-467",
+   "fi": "velkaantua",
+   "vi": "lâm vào nợ nần",
+   "pos": "động từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "my-468",
+   "fi": "maksuaika",
+   "vi": "thời hạn thanh toán",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "economy"
+  },
+  {
+   "id": "my-469",
+   "fi": "eräpäivä",
+   "vi": "ngày đến hạn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "economy"
+  },
+  {
+   "id": "my-470",
+   "fi": "viivästyskorko",
+   "vi": "lãi phạt trả chậm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "my-471",
+   "fi": "muistutuslasku",
+   "vi": "hóa đơn nhắc nợ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "my-472",
+   "fi": "e-lasku",
+   "vi": "hóa đơn điện tử",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "economy"
+  },
+  {
+   "id": "my-473",
+   "fi": "suoraveloitus",
+   "vi": "ghi nợ trực tiếp",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "my-474",
+   "fi": "vakiotoimeksianto",
+   "vi": "lệnh thanh toán định kỳ",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "economy"
+  },
+  {
+   "id": "my-475",
+   "fi": "vaihtokurssi",
+   "vi": "tỷ giá hối đoái",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "my-476",
+   "fi": "elinkustannukset",
+   "vi": "chi phí sinh hoạt",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "my-477",
+   "fi": "kulutustottumukset",
+   "vi": "thói quen chi tiêu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "my-478",
+   "fi": "takuuaika",
+   "vi": "thời hạn bảo hành",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "economy"
+  },
+  {
+   "id": "my-479",
+   "fi": "kuluttajaneuvonta",
+   "vi": "tư vấn người tiêu dùng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "economy"
+  },
+  {
+   "id": "my-480",
+   "fi": "alennusmyynti",
+   "vi": "đợt bán giảm giá",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "economy"
+  },
+  {
+   "id": "my-481",
+   "fi": "tarjoushinta",
+   "vi": "giá khuyến mãi",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "economy"
+  },
+  {
+   "id": "my-482",
+   "fi": "kertalippu",
+   "vi": "vé lượt",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "travel"
+  },
+  {
+   "id": "my-483",
+   "fi": "kausilippu",
+   "vi": "vé tháng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-484",
+   "fi": "vyöhyke",
+   "vi": "vùng (giá vé)",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-485",
+   "fi": "lähtöaika",
+   "vi": "giờ khởi hành",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "travel"
+  },
+  {
+   "id": "my-486",
+   "fi": "saapumisaika",
+   "vi": "giờ đến",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "travel"
+  },
+  {
+   "id": "my-487",
+   "fi": "raide",
+   "vi": "đường ray",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "travel"
+  },
+  {
+   "id": "my-488",
+   "fi": "vaihtaminen",
+   "vi": "việc đổi, chuyển tuyến",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-489",
+   "fi": "vaihtoyhteys",
+   "vi": "chuyến nối tiếp",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-490",
+   "fi": "myöhästyminen",
+   "vi": "sự trễ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-491",
+   "fi": "peruutus",
+   "vi": "việc hủy",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-492",
+   "fi": "lentolippu",
+   "vi": "vé máy bay",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "travel"
+  },
+  {
+   "id": "my-493",
+   "fi": "matkatavara",
+   "vi": "hành lý",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "travel"
+  },
+  {
+   "id": "my-494",
+   "fi": "käsimatkatavara",
+   "vi": "hành lý xách tay",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-495",
+   "fi": "ylipaino",
+   "vi": "quá cân",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-496",
+   "fi": "passintarkastus",
+   "vi": "kiểm tra hộ chiếu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-497",
+   "fi": "maahantulo",
+   "vi": "việc nhập cảnh",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "travel"
+  },
+  {
+   "id": "my-498",
+   "fi": "välilasku",
+   "vi": "điểm dừng giữa chặng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-499",
+   "fi": "suoralento",
+   "vi": "chuyến bay thẳng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-500",
+   "fi": "hotellihuone",
+   "vi": "phòng khách sạn",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "travel"
+  },
+  {
+   "id": "my-501",
+   "fi": "yöpyminen",
+   "vi": "việc ở qua đêm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-502",
+   "fi": "varausvahvistus",
+   "vi": "xác nhận đặt chỗ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-503",
+   "fi": "huonepalvelu",
+   "vi": "dịch vụ phòng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "travel"
+  },
+  {
+   "id": "my-504",
+   "fi": "retkikohde",
+   "vi": "điểm tham quan",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-505",
+   "fi": "opastettu kierros",
+   "vi": "chuyến tham quan có hướng dẫn",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-506",
+   "fi": "matkaopas",
+   "vi": "hướng dẫn viên du lịch",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-507",
+   "fi": "turisti",
+   "vi": "khách du lịch",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "travel"
+  },
+  {
+   "id": "my-508",
+   "fi": "matkamuisto",
+   "vi": "quà lưu niệm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-509",
+   "fi": "vuokra-auto",
+   "vi": "xe thuê",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "travel"
+  },
+  {
+   "id": "my-510",
+   "fi": "tankkaus",
+   "vi": "việc đổ xăng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-511",
+   "fi": "moottoritie",
+   "vi": "đường cao tốc",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "travel"
+  },
+  {
+   "id": "my-512",
+   "fi": "tietulli",
+   "vi": "phí cầu đường",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "travel"
+  },
+  {
+   "id": "my-513",
+   "fi": "kiertotie",
+   "vi": "đường vòng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-514",
+   "fi": "tietyö",
+   "vi": "công trình đường",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-515",
+   "fi": "ohitus",
+   "vi": "việc vượt xe",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-516",
+   "fi": "ylinopeus",
+   "vi": "quá tốc độ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-517",
+   "fi": "pysäköintisakko",
+   "vi": "phạt đỗ xe",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-518",
+   "fi": "pysäköintikiekko",
+   "vi": "đĩa đỗ xe",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "travel"
+  },
+  {
+   "id": "my-519",
+   "fi": "parkkimaksu",
+   "vi": "phí đỗ xe",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-520",
+   "fi": "talvirengas",
+   "vi": "lốp mùa đông",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "travel"
+  },
+  {
+   "id": "my-521",
+   "fi": "katsastus",
+   "vi": "đăng kiểm xe",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "travel"
+  },
+  {
+   "id": "my-522",
+   "fi": "jäsenmaksu",
+   "vi": "phí hội viên",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-523",
+   "fi": "pelaaja",
+   "vi": "cầu thủ, người chơi",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-524",
+   "fi": "pistemäärä",
+   "vi": "số điểm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-525",
+   "fi": "sarjataulukko",
+   "vi": "bảng xếp hạng giải đấu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-526",
+   "fi": "mestaruus",
+   "vi": "chức vô địch",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-527",
+   "fi": "jumppa",
+   "vi": "thể dục nhịp điệu",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-528",
+   "fi": "joogatunti",
+   "vi": "buổi học yoga",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-529",
+   "fi": "juoksulenkki",
+   "vi": "buổi chạy bộ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-530",
+   "fi": "pyöräretki",
+   "vi": "chuyến đạp xe",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-531",
+   "fi": "patikointi",
+   "vi": "đi bộ đường dài",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-532",
+   "fi": "vaellus",
+   "vi": "chuyến đi bộ xuyên rừng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-533",
+   "fi": "hiihtolatu",
+   "vi": "đường trượt tuyết",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-534",
+   "fi": "luistinrata",
+   "vi": "sân trượt băng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-535",
+   "fi": "jäähalli",
+   "vi": "sân băng trong nhà",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-536",
+   "fi": "uimaranta",
+   "vi": "bãi tắm",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-537",
+   "fi": "melonta",
+   "vi": "chèo thuyền kayak",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-538",
+   "fi": "purjehdus",
+   "vi": "chèo thuyền buồm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-539",
+   "fi": "onkia",
+   "vi": "câu cá bằng cần",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-540",
+   "fi": "sulkapallo",
+   "vi": "cầu lông",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-541",
+   "fi": "lentopallo",
+   "vi": "bóng chuyền",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-542",
+   "fi": "golf",
+   "vi": "golf",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-543",
+   "fi": "kiipeily",
+   "vi": "leo núi",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-544",
+   "fi": "ratsastus",
+   "vi": "cưỡi ngựa",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-545",
+   "fi": "tanssi",
+   "vi": "khiêu vũ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-546",
+   "fi": "laulukuoro",
+   "vi": "dàn hợp xướng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-547",
+   "fi": "valokuvaus",
+   "vi": "nhiếp ảnh",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-548",
+   "fi": "neulominen",
+   "vi": "việc đan len",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-549",
+   "fi": "virkkaus",
+   "vi": "việc móc len",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-550",
+   "fi": "ompelu",
+   "vi": "việc may vá",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-551",
+   "fi": "puutyö",
+   "vi": "nghề mộc",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-552",
+   "fi": "puutarhanhoito",
+   "vi": "làm vườn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-553",
+   "fi": "kasvimaa",
+   "vi": "vườn rau",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-554",
+   "fi": "kukkapenkki",
+   "vi": "luống hoa",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-555",
+   "fi": "lukeminen",
+   "vi": "việc đọc",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-556",
+   "fi": "sarjakuva",
+   "vi": "truyện tranh",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-557",
+   "fi": "lautapeli",
+   "vi": "trò chơi bàn cờ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-558",
+   "fi": "palapeli",
+   "vi": "trò chơi ghép hình",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-559",
+   "fi": "korttipeli",
+   "vi": "trò chơi bài",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-560",
+   "fi": "shakki",
+   "vi": "cờ vua",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-561",
+   "fi": "festivaali",
+   "vi": "lễ hội âm nhạc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-562",
+   "fi": "ooppera",
+   "vi": "nhạc kịch opera",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-563",
+   "fi": "baletti",
+   "vi": "ba lê",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "freetime"
+  },
+  {
+   "id": "my-564",
+   "fi": "huumori",
+   "vi": "sự hài hước",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-565",
+   "fi": "onnellisuus",
+   "vi": "hạnh phúc",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-566",
+   "fi": "hermostuneisuus",
+   "vi": "sự căng thẳng, bồn chồn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-567",
+   "fi": "rauhallisuus",
+   "vi": "sự bình tĩnh",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-568",
+   "fi": "epäluottamus",
+   "vi": "sự không tin tưởng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-569",
+   "fi": "mustasukkaisuus",
+   "vi": "sự ghen tuông",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-570",
+   "fi": "katkeruus",
+   "vi": "sự cay đắng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-571",
+   "fi": "nöyryys",
+   "vi": "sự khiêm nhường",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-572",
+   "fi": "ihastus",
+   "vi": "sự phải lòng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-573",
+   "fi": "kaipuu",
+   "vi": "nỗi khao khát",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-574",
+   "fi": "toivottomuus",
+   "vi": "sự tuyệt vọng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-575",
+   "fi": "kyllästyminen",
+   "vi": "sự chán ngấy",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-576",
+   "fi": "tylsistyminen",
+   "vi": "sự buồn chán",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-577",
+   "fi": "yllätys",
+   "vi": "sự bất ngờ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-578",
+   "fi": "hämmästys",
+   "vi": "sự ngạc nhiên",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-579",
+   "fi": "kauhistus",
+   "vi": "nỗi kinh hoàng",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-580",
+   "fi": "helpotus",
+   "vi": "sự nhẹ nhõm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-581",
+   "fi": "mielihyvä",
+   "vi": "niềm vui thích",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-582",
+   "fi": "tyytymättömyys",
+   "vi": "sự bất mãn",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-583",
+   "fi": "tyytyväisyys",
+   "vi": "sự hài lòng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-584",
+   "fi": "hermostunut",
+   "vi": "căng thẳng",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-585",
+   "fi": "kiukkuinen",
+   "vi": "gắt gỏng",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-586",
+   "fi": "mustasukkainen",
+   "vi": "ghen tuông",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-587",
+   "fi": "kyllästynyt",
+   "vi": "chán ngấy",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-588",
+   "fi": "hämmästynyt",
+   "vi": "ngạc nhiên",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-589",
+   "fi": "tyytymätön",
+   "vi": "không hài lòng",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-590",
+   "fi": "pelokas",
+   "vi": "nhút nhát, hay sợ",
+   "pos": "tính từ",
+   "level": "B2",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-591",
+   "fi": "itsevarma",
+   "vi": "tự tin",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "emotions"
+  },
+  {
+   "id": "my-592",
+   "fi": "isovanhemmat",
+   "vi": "ông bà",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "people"
+  },
+  {
+   "id": "my-593",
+   "fi": "sisarukset",
+   "vi": "anh chị em ruột",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "people"
+  },
+  {
+   "id": "my-594",
+   "fi": "sisarpuoli",
+   "vi": "chị/em gái cùng cha khác mẹ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "my-595",
+   "fi": "velipuoli",
+   "vi": "anh/em trai cùng cha khác mẹ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "my-596",
+   "fi": "äitipuoli",
+   "vi": "mẹ kế",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "my-597",
+   "fi": "isäpuoli",
+   "vi": "cha dượng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "my-598",
+   "fi": "appi",
+   "vi": "bố chồng/vợ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "my-599",
+   "fi": "anoppi",
+   "vi": "mẹ chồng/vợ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "my-600",
+   "fi": "miniä",
+   "vi": "con dâu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "people"
+  },
+  {
+   "id": "my-601",
+   "fi": "vävy",
+   "vi": "con rể",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "people"
+  },
+  {
+   "id": "my-602",
+   "fi": "lanko",
+   "vi": "anh rể, em rể",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "people"
+  },
+  {
+   "id": "my-603",
+   "fi": "käly",
+   "vi": "chị dâu, em dâu",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "people"
+  },
+  {
+   "id": "my-604",
+   "fi": "kummi",
+   "vi": "cha/mẹ đỡ đầu",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "my-605",
+   "fi": "kummilapsi",
+   "vi": "con đỡ đầu",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "people"
+  },
+  {
+   "id": "my-606",
+   "fi": "eronnut",
+   "vi": "đã ly hôn",
+   "pos": "tính từ",
+   "level": "A2",
+   "topic": "people"
+  },
+  {
+   "id": "my-607",
+   "fi": "leski",
+   "vi": "người góa",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "people"
+  },
+  {
+   "id": "my-608",
+   "fi": "naimaton",
+   "vi": "chưa kết hôn",
+   "pos": "tính từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "my-609",
+   "fi": "kihlautua",
+   "vi": "đính hôn",
+   "pos": "động từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "my-610",
+   "fi": "kihlat",
+   "vi": "lễ đính hôn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "my-611",
+   "fi": "taapero",
+   "vi": "trẻ mới biết đi",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "people"
+  },
+  {
+   "id": "my-612",
+   "fi": "ikäihminen",
+   "vi": "người cao tuổi",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "people"
+  },
+  {
+   "id": "my-613",
+   "fi": "nuoruus",
+   "vi": "tuổi trẻ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "my-614",
+   "fi": "syntymä",
+   "vi": "sự ra đời",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "people"
+  },
+  {
+   "id": "my-615",
+   "fi": "nimipäivä",
+   "vi": "ngày lễ tên",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "my-616",
+   "fi": "muistotilaisuus",
+   "vi": "lễ tưởng niệm",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "people"
+  },
+  {
+   "id": "my-617",
+   "fi": "lapsen etu",
+   "vi": "lợi ích của trẻ",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "people"
+  },
+  {
+   "id": "my-618",
+   "fi": "sijaisperhe",
+   "vi": "gia đình nuôi dưỡng",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "people"
+  },
+  {
+   "id": "my-619",
+   "fi": "hoitopaikka",
+   "vi": "nơi gửi trông trẻ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "my-620",
+   "fi": "päivähoito",
+   "vi": "chăm sóc trẻ ban ngày",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "my-621",
+   "fi": "esikoulu",
+   "vi": "lớp mẫu giáo lớn",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "my-622",
+   "fi": "leikkipuisto",
+   "vi": "công viên vui chơi",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "people"
+  },
+  {
+   "id": "my-623",
+   "fi": "leikkikaveri",
+   "vi": "bạn chơi",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "my-624",
+   "fi": "nukkuminen",
+   "vi": "việc ngủ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "people"
+  },
+  {
+   "id": "my-625",
+   "fi": "päiväunet",
+   "vi": "giấc ngủ trưa",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "my-626",
+   "fi": "vaippa",
+   "vi": "tã",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "my-627",
+   "fi": "tutti",
+   "vi": "núm vú giả",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "people"
+  },
+  {
+   "id": "my-628",
+   "fi": "rattaat",
+   "vi": "xe đẩy em bé",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  },
+  {
+   "id": "my-629",
+   "fi": "turvaistuin",
+   "vi": "ghế an toàn cho trẻ",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "people"
+  },
+  {
+   "id": "my-630",
+   "fi": "lastenvaunut",
+   "vi": "xe nôi",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "people"
+  }
+ ]
+}
