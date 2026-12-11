@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Thêm chủ điểm vào data/mestari.json (ngữ pháp theo giáo trình Suomen mestari).
-Dùng: python3 tools/add_mestari.py BOOK batch.json   (BOOK = 1, 2 hoặc 3; batch.json là mảng chủ điểm)
+Dùng: python3 tools/add_mestari.py BOOK batch.json   (BOOK = 1, 2, 3 hoặc 4; batch.json là mảng chủ điểm)
 Chủ điểm đã có (trùng id) bị bỏ qua. Cấu trúc chủ điểm: xem validateMestari trong js/grammar.js."""
 import json, os, sys
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
@@ -24,6 +24,12 @@ BOOKS = [
           et=dict(desc='Tingiv kõneviis, passiiv, translatiiv ja essiiv, võrdlus, transitiivsus, tundeverbid'),
           ar=dict(desc='الشرط، المبني للمجهول، حالتا translatiivi وessiivi، المقارنة، تعدّي الفعل، أفعال المشاعر'),
           uk=dict(desc='Умовний спосіб, пасив, транслатив і ессив, порівняння, перехідність, дієслова почуттів'))),
+ dict(id='4', level='B1.2–B2', desc='Phân từ, mệnh đề rút gọn, mệnh đề quan hệ, văn viết trang trọng',
+  tr=dict(en=dict(desc='Participles, reduced clauses, relative clauses, formal written style'),
+          ru=dict(desc='Причастия, сокращённые придаточные, относительные придаточные, официальный письменный стиль'),
+          et=dict(desc='Kesksõnad, lühendatud lauseosad, siduslaused, ametlik kirjakeel'),
+          ar=dict(desc='الصفات الفعلية، اختصار الجمل الفرعية، جمل الصلة، الأسلوب الكتابي الرسمي'),
+          uk=dict(desc='Дієприкметники, скорочені підрядні, означальні підрядні, офіційний писемний стиль'))),
 ]
 NOTE = ('Ngữ pháp bám theo phạm vi ngữ pháp từng quyển của giáo trình Suomen mestari (Finn Lectura). '
         'Mục lục chi tiết từng bài không công bố nên các chủ điểm được sắp theo phạm vi của quyển; nội dung do AI soạn, không sao chép sách.')
@@ -47,6 +53,8 @@ def dump(m):
 
 if __name__ == '__main__':
     m = load()
+    for b in BOOKS:
+        if not any(x['id'] == b['id'] for x in m['books']): m['books'].append(dict(b, topics=[]))
     if len(sys.argv) == 3:
         book = next(b for b in m['books'] if b['id'] == sys.argv[1])
         have = {t['id'] for b in m['books'] for t in b['topics']}

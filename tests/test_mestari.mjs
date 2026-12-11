@@ -10,7 +10,7 @@ const VI = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếề�
 const walk = (v, out = []) => { if (typeof v === 'string') out.push(v); else if (v && typeof v === 'object') Object.values(v).forEach((x) => walk(x, out)); return out; };
 
 check(validateMestari(m).length === 0, 'validateMestari: ' + validateMestari(m).join('; '));
-check(m.books.map((b) => b.id).join() === '1,2,3', 'ba quyển 1,2,3');
+check(m.books.map((b) => b.id).join() === '1,2,3,4', 'bốn quyển 1,2,3,4');
 check(validateMestari({}).length > 0, 'phải báo lỗi với dữ liệu rỗng');
 const topics = m.books.flatMap((b) => b.topics);
 check(topics.length >= 3, 'số chủ điểm: ' + topics.length);

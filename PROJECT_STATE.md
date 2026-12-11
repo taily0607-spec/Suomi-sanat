@@ -227,3 +227,7 @@ Thêm pack `mo-rong-yki-1` (tools/wordlists/21-mo-rong-yki-1.txt, 630 từ A2–
 
 ## v0.58.0
 - Thêm nghĩa 5 ngôn ngữ cho 206 từ C2 cuối cùng: 4691/4691 từ đã có nghĩa đủ 5 ngôn ngữ. Việc tiếp: mở rộng kho tới 6000 từ (B2-C1 ít gặp, tránh trùng), rồi ngữ pháp Mestari.
+
+## v0.59.0
+- Ngữ pháp: thêm quyển 4 (B1.2–B2, tự soạn, không sao chép sách) với 3 chủ điểm: m4-partisiipit, m4-lauseenvastikkeet, m4-relatiivilauseet; đủ 6 ngôn ngữ. Khoá luyện Ngữ pháp: quyển 4 → B2. add_mestari.py tự tạo quyển 4/5 nếu thiếu (quyển 5 chưa khai báo).
+- Việc tiếp cho ngữ pháp: quyển 4 còn infinitiivi 3–4 nâng cao, tiểu từ -han/-pa/-kin/-kaan, potentiaali, liên từ nâng cao, thứ tự từ/nhấn mạnh; rồi quyển 5 (C1–C2: văn phong, passiivi hiếm, kết cấu tuyệt đối, khẩu ngữ so với văn viết). Quy trình soạn: tệp lib.py/ b*.py (hàm T) nằm ngoài kho; cấu trúc như m1-genetiivi.
