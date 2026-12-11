@@ -224,3 +224,6 @@ Thêm pack `mo-rong-yki-1` (tools/wordlists/21-mo-rong-yki-1.txt, 630 từ A2–
 
 ## v0.57.0
 - Thêm nghĩa 5 ngôn ngữ cho 331 từ C1 cuối cùng (C1 xong 100%). Còn thiếu: ~206 từ C2.
+
+## v0.58.0
+- Thêm nghĩa 5 ngôn ngữ cho 206 từ C2 cuối cùng: 4691/4691 từ đã có nghĩa đủ 5 ngôn ngữ. Việc tiếp: mở rộng kho tới 6000 từ (B2-C1 ít gặp, tránh trùng), rồi ngữ pháp Mestari.
