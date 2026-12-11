@@ -1,0 +1,542 @@
+{
+ "pack": "mo-rong-yki-2",
+ "description": "Lô mở rộng YKI số 2: danh từ ghép, động từ + cách, cụm từ và thành ngữ thông dụng. Do AI soạn, cần rà soát.",
+ "words": [
+  {
+   "id": "mz-002",
+   "fi": "juhlapäivä",
+   "vi": "ngày lễ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "daily"
+  },
+  {
+   "id": "mz-003",
+   "fi": "syntymäpäivälahja",
+   "vi": "quà sinh nhật",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "daily"
+  },
+  {
+   "id": "mz-004",
+   "fi": "kotiaskareet",
+   "vi": "việc nhà",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "daily"
+  },
+  {
+   "id": "mz-007",
+   "fi": "pölynimuri",
+   "vi": "máy hút bụi",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "daily"
+  },
+  {
+   "id": "mz-010",
+   "fi": "kauppalista",
+   "vi": "danh sách đi chợ",
+   "pos": "danh từ",
+   "level": "A2",
+   "topic": "daily"
+  },
+  {
+   "id": "mz-012",
+   "fi": "kassajono",
+   "vi": "hàng chờ thanh toán",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "daily"
+  },
+  {
+   "id": "mz-014",
+   "fi": "takuukortti",
+   "vi": "phiếu bảo hành",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "daily"
+  },
+  {
+   "id": "mz-042",
+   "fi": "työterveyshuolto",
+   "vi": "y tế lao động",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "mz-043",
+   "fi": "työpaikkakiusaaminen",
+   "vi": "bắt nạt nơi làm việc",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "work"
+  },
+  {
+   "id": "mz-049",
+   "fi": "tehtävänkuva",
+   "vi": "mô tả công việc",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "mz-051",
+   "fi": "sijainen",
+   "vi": "người làm thay",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "work"
+  },
+  {
+   "id": "mz-054",
+   "fi": "työttömyysturva",
+   "vi": "trợ cấp thất nghiệp",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "work"
+  },
+  {
+   "id": "mz-072",
+   "fi": "lastenneuvola",
+   "vi": "trạm tư vấn sức khỏe trẻ em",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "authorities"
+  },
+  {
+   "id": "mz-075",
+   "fi": "olla huolissaan jostakin",
+   "vi": "lo lắng về điều gì",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-076",
+   "fi": "pitää jostakin",
+   "vi": "thích điều gì",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-077",
+   "fi": "kiinnostua jostakin",
+   "vi": "trở nên quan tâm đến điều gì",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-078",
+   "fi": "riippua jostakin",
+   "vi": "phụ thuộc vào điều gì",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-079",
+   "fi": "selvitä jostakin",
+   "vi": "vượt qua điều gì",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-080",
+   "fi": "tottua johonkin",
+   "vi": "quen với điều gì",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-081",
+   "fi": "osallistua johonkin",
+   "vi": "tham gia vào điều gì",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-082",
+   "fi": "vastata johonkin",
+   "vi": "trả lời điều gì",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-083",
+   "fi": "luottaa johonkin",
+   "vi": "tin tưởng vào điều gì",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-084",
+   "fi": "kuulua johonkin",
+   "vi": "thuộc về điều gì",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-085",
+   "fi": "ihastua johonkin",
+   "vi": "phải lòng điều gì",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-086",
+   "fi": "suhtautua johonkin",
+   "vi": "có thái độ đối với điều gì",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-087",
+   "fi": "keskittyä johonkin",
+   "vi": "tập trung vào điều gì",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-088",
+   "fi": "valmistautua johonkin",
+   "vi": "chuẩn bị cho điều gì",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-089",
+   "fi": "erota jostakin",
+   "vi": "khác với, tách khỏi điều gì",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-090",
+   "fi": "huolehtia jostakin",
+   "vi": "chăm lo điều gì",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-091",
+   "fi": "kärsiä jostakin",
+   "vi": "chịu đựng điều gì",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-092",
+   "fi": "nauttia jostakin",
+   "vi": "tận hưởng điều gì",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-093",
+   "fi": "puhua jostakin",
+   "vi": "nói về điều gì",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-094",
+   "fi": "pelätä jotakin",
+   "vi": "sợ điều gì",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-095",
+   "fi": "odottaa jotakin",
+   "vi": "chờ đợi điều gì",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-103",
+   "fi": "pitää lupaus",
+   "vi": "giữ lời hứa",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-107",
+   "fi": "päästä eroon jostakin",
+   "vi": "thoát khỏi điều gì",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-110",
+   "fi": "joutua tekemään jotakin",
+   "vi": "buộc phải làm điều gì",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-111",
+   "fi": "kannattaa tehdä jotakin",
+   "vi": "nên làm, đáng làm điều gì",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-112",
+   "fi": "on pakko",
+   "vi": "bắt buộc phải",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-113",
+   "fi": "ei haittaa",
+   "vi": "không sao, không phiền",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-114",
+   "fi": "ei kannata",
+   "vi": "không đáng, đừng nên",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-126",
+   "fi": "mitä tulee johonkin",
+   "vi": "còn về điều gì",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-129",
+   "fi": "pohjimmiltaan",
+   "vi": "về căn bản",
+   "pos": "trạng từ",
+   "level": "C1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-130",
+   "fi": "nukkua yön yli",
+   "vi": "ngủ một đêm rồi quyết định",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-131",
+   "fi": "pitää peukkuja",
+   "vi": "cầu chúc may mắn",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-132",
+   "fi": "olla kuin kotonaan",
+   "vi": "cảm thấy như ở nhà",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-133",
+   "fi": "olla ihan sekaisin",
+   "vi": "rối tung cả lên",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-134",
+   "fi": "tulla kuin tilauksesta",
+   "vi": "đến đúng lúc",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-136",
+   "fi": "kantaa vettä kaivoon",
+   "vi": "làm việc vô ích",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-137",
+   "fi": "lyödä korttinsa pöytään",
+   "vi": "bày bài ngửa",
+   "pos": "cụm từ",
+   "level": "C1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-138",
+   "fi": "pitää suunsa kiinni",
+   "vi": "giữ im lặng",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-140",
+   "fi": "vetää johtopäätös",
+   "vi": "rút ra kết luận",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-142",
+   "fi": "olla samaa mieltä",
+   "vi": "đồng ý",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-143",
+   "fi": "olla eri mieltä",
+   "vi": "không đồng ý",
+   "pos": "cụm từ",
+   "level": "A2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-144",
+   "fi": "kaikki hyvin",
+   "vi": "mọi thứ ổn",
+   "pos": "cụm từ",
+   "level": "A1",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-145",
+   "fi": "yhtä hyvin",
+   "vi": "cũng như vậy",
+   "pos": "cụm từ",
+   "level": "B2",
+   "topic": "phrases"
+  },
+  {
+   "id": "mz-146",
+   "fi": "kansalaisaloite",
+   "vi": "sáng kiến công dân",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "mz-148",
+   "fi": "kuntavaalit",
+   "vi": "bầu cử địa phương",
+   "pos": "danh từ",
+   "level": "B2",
+   "topic": "society"
+  },
+  {
+   "id": "mz-149",
+   "fi": "äänestysaktiivisuus",
+   "vi": "tỷ lệ đi bầu",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "mz-160",
+   "fi": "eläkejärjestelmä",
+   "vi": "hệ thống lương hưu",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "mz-161",
+   "fi": "asuntopula",
+   "vi": "tình trạng thiếu nhà ở",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "society"
+  },
+  {
+   "id": "mz-169",
+   "fi": "lukijakirje",
+   "vi": "thư bạn đọc",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "media"
+  },
+  {
+   "id": "mz-177",
+   "fi": "päästövähennys",
+   "vi": "giảm phát thải",
+   "pos": "danh từ",
+   "level": "C1",
+   "topic": "environment"
+  },
+  {
+   "id": "mz-183",
+   "fi": "jätteiden lajittelu",
+   "vi": "phân loại rác",
+   "pos": "cụm từ",
+   "level": "B1",
+   "topic": "environment"
+  },
+  {
+   "id": "mz-186",
+   "fi": "terveydenhoitaja",
+   "vi": "y tá công cộng",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "mz-187",
+   "fi": "lääkärintodistus",
+   "vi": "giấy chứng nhận của bác sĩ",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  },
+  {
+   "id": "mz-188",
+   "fi": "sairauspoissaolo",
+   "vi": "nghỉ ốm",
+   "pos": "danh từ",
+   "level": "B1",
+   "topic": "health"
+  }
+ ]
+}

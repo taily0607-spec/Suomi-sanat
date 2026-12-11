@@ -1,0 +1,207 @@
+@pack mo-rong-yki-2
+@prefix mz
+@desc Lô mở rộng YKI số 2: danh từ ghép, động từ + cách, cụm từ và thành ngữ thông dụng. Do AI soạn, cần rà soát.
+#daily
+arkipäivä|ngày thường|n|A2
+juhlapäivä|ngày lễ|n|A2
+syntymäpäivälahja|quà sinh nhật|n|B1
+kotiaskareet|việc nhà|n|B1
+pyykinpesu|việc giặt đồ|n|B1
+tiskikone|máy rửa bát|n|A2
+pölynimuri|máy hút bụi|n|A2
+jääkaappi|tủ lạnh|n|A2
+ruokakauppa|cửa hàng thực phẩm|n|A2
+kauppalista|danh sách đi chợ|n|A2
+ostoskori|giỏ mua hàng|n|A2
+kassajono|hàng chờ thanh toán|n|B1
+alennusmyynti|đợt giảm giá|n|B1
+takuukortti|phiếu bảo hành|n|B2
+kuitti|hóa đơn, biên lai|n|A2
+palautusoikeus|quyền trả hàng|n|B2
+postilaatikko|hộp thư|n|A2
+postimerkki|tem thư|n|A2
+paketti|bưu kiện|n|A2
+osoitteenmuutos|thay đổi địa chỉ|n|B1
+naapuri|hàng xóm|n|A2
+taloyhtiö|hội đồng chung cư|n|B1
+isännöitsijä|người quản lý tòa nhà|n|B2
+vuokranantaja|chủ nhà cho thuê|n|B1
+vuokralainen|người thuê nhà|n|B1
+vuokrasopimus|hợp đồng thuê nhà|n|B1
+vastike|phí quản lý chung cư|n|B2
+jätehuolto|thu gom rác|n|B1
+kierrätyspiste|điểm tái chế|n|B1
+pullonpalautus|trả vỏ chai|n|B1
+#work
+työhaastattelu|phỏng vấn xin việc|n|B1
+työhakemus|đơn xin việc|n|B1
+ansioluettelo|sơ yếu lý lịch|n|B1
+työsopimus|hợp đồng lao động|n|B1
+koeaika|thời gian thử việc|n|B1
+irtisanomisaika|thời hạn báo trước nghỉ việc|n|B2
+palkkakuitti|phiếu lương|n|B1
+lomaraha|tiền nghỉ phép|n|B2
+ylityö|làm thêm giờ|n|B1
+vuorotyö|làm việc theo ca|n|B1
+etätyö|làm việc từ xa|n|B1
+työterveyshuolto|y tế lao động|n|B2
+työpaikkakiusaaminen|bắt nạt nơi làm việc|n|C1
+työkaveri|đồng nghiệp|n|A2
+esimies|cấp trên|n|B1
+alainen|cấp dưới|n|B2
+kokous|cuộc họp|n|B1
+määräaika|hạn chót|n|B1
+tehtävänkuva|mô tả công việc|n|B2
+työkokemus|kinh nghiệm làm việc|n|B1
+sijainen|người làm thay|n|B1
+harjoittelija|thực tập sinh|n|B1
+yrittäjä|doanh nhân, người kinh doanh|n|B1
+työttömyysturva|trợ cấp thất nghiệp|n|B2
+#authorities
+oleskelulupa|giấy phép cư trú|n|B1
+verokortti|thẻ thuế|n|B1
+veroilmoitus|tờ khai thuế|n|B1
+henkilötunnus|mã số cá nhân|n|A2
+väestörekisteri|sổ đăng ký dân cư|n|B2
+asiointi|việc giao dịch với cơ quan|n|B2
+lomake|mẫu đơn|n|A2
+liite|tài liệu đính kèm|n|B1
+päätös|quyết định|n|B1
+valitus|khiếu nại|n|B1
+hakemus|đơn đề nghị|n|B1
+käsittelyaika|thời gian xử lý|n|B2
+ajanvaraus|đặt lịch hẹn|n|A2
+asiakaspalvelu|dịch vụ khách hàng|n|B1
+kansalaisuus|quốc tịch|n|B1
+perhevapaa|nghỉ gia đình|n|B2
+päivähoito|chăm sóc trẻ ban ngày|n|B1
+lastenneuvola|trạm tư vấn sức khỏe trẻ em|n|B2
+terveyskeskus|trung tâm y tế|n|A2
+reseptilääke|thuốc kê đơn|n|B1
+#phrases
+olla huolissaan jostakin|lo lắng về điều gì|p|B1
+pitää jostakin|thích điều gì|p|A2
+kiinnostua jostakin|trở nên quan tâm đến điều gì|p|B1
+riippua jostakin|phụ thuộc vào điều gì|p|B1
+selvitä jostakin|vượt qua điều gì|p|B2
+tottua johonkin|quen với điều gì|p|B1
+osallistua johonkin|tham gia vào điều gì|p|B1
+vastata johonkin|trả lời điều gì|p|B1
+luottaa johonkin|tin tưởng vào điều gì|p|B1
+kuulua johonkin|thuộc về điều gì|p|B1
+ihastua johonkin|phải lòng điều gì|p|B2
+suhtautua johonkin|có thái độ đối với điều gì|p|B2
+keskittyä johonkin|tập trung vào điều gì|p|B1
+valmistautua johonkin|chuẩn bị cho điều gì|p|B1
+erota jostakin|khác với, tách khỏi điều gì|p|B2
+huolehtia jostakin|chăm lo điều gì|p|B1
+kärsiä jostakin|chịu đựng điều gì|p|B2
+nauttia jostakin|tận hưởng điều gì|p|B1
+puhua jostakin|nói về điều gì|p|A2
+pelätä jotakin|sợ điều gì|p|A2
+odottaa jotakin|chờ đợi điều gì|p|A2
+ottaa huomioon|tính đến, lưu ý|p|B1
+ottaa selvää|tìm hiểu cho rõ|p|B2
+ottaa vastuu|nhận trách nhiệm|p|B1
+tehdä päätös|đưa ra quyết định|p|B1
+tehdä töitä|làm việc|p|A2
+pitää kiirettä|bận rộn, vội|p|B1
+pitää huolta|chăm sóc|p|B1
+pitää lupaus|giữ lời hứa|p|B2
+jäädä eläkkeelle|nghỉ hưu|p|B1
+jäädä kiinni|bị bắt gặp|p|B2
+päästä perille|đến nơi|p|A2
+päästä eroon jostakin|thoát khỏi điều gì|p|B2
+tulla toimeen|xoay xở, hòa thuận|p|B1
+tulla kysymykseen|có thể xét đến|p|C1
+joutua tekemään jotakin|buộc phải làm điều gì|p|B1
+kannattaa tehdä jotakin|nên làm, đáng làm điều gì|p|B1
+on pakko|bắt buộc phải|p|A2
+ei haittaa|không sao, không phiền|p|A2
+ei kannata|không đáng, đừng nên|p|B1
+mielestäni|theo tôi|d|A2
+minun mielestäni|theo ý kiến của tôi|p|A2
+toisaalta|mặt khác|d|B1
+ensinnäkin|trước hết|d|B1
+lopuksi|cuối cùng, để kết luận|d|B1
+esimerkiksi|ví dụ|d|A2
+nimittäin|bởi vì, cụ thể là|d|B2
+kuitenkin|tuy nhiên|d|B1
+sen sijaan|thay vào đó|p|B2
+sen vuoksi|vì lẽ đó|p|B1
+siitä huolimatta|dù vậy|p|B2
+mitä tulee johonkin|còn về điều gì|p|B2
+sen lisäksi|ngoài ra|p|B1
+toisin sanoen|nói cách khác|p|B2
+pohjimmiltaan|về căn bản|d|C1
+#phrases
+nukkua yön yli|ngủ một đêm rồi quyết định|p|B2
+pitää peukkuja|cầu chúc may mắn|p|B1
+olla kuin kotonaan|cảm thấy như ở nhà|p|B2
+olla ihan sekaisin|rối tung cả lên|p|B2
+tulla kuin tilauksesta|đến đúng lúc|p|C1
+mennä metsään|đi chệch hướng, sai lầm|p|C1
+kantaa vettä kaivoon|làm việc vô ích|p|C1
+lyödä korttinsa pöytään|bày bài ngửa|p|C1
+pitää suunsa kiinni|giữ im lặng|p|B2
+ottaa kantaa|bày tỏ lập trường|p|B2
+vetää johtopäätös|rút ra kết luận|p|B2
+kantaa vastuuta|gánh trách nhiệm|p|B2
+olla samaa mieltä|đồng ý|p|A2
+olla eri mieltä|không đồng ý|p|A2
+kaikki hyvin|mọi thứ ổn|p|A1
+yhtä hyvin|cũng như vậy|p|B2
+#society
+kansalaisaloite|sáng kiến công dân|n|C1
+eduskuntavaalit|bầu cử quốc hội|n|B2
+kuntavaalit|bầu cử địa phương|n|B2
+äänestysaktiivisuus|tỷ lệ đi bầu|n|C1
+vähemmistö|nhóm thiểu số|n|B2
+syrjintä|sự phân biệt đối xử|n|B2
+tasa-arvo|bình đẳng|n|B1
+yhdenvertaisuus|sự bình đẳng đối xử|n|C1
+kotoutuminen|hội nhập|n|B2
+maahanmuuttaja|người nhập cư|n|B1
+vapaaehtoistyö|công việc tình nguyện|n|B1
+kansalaisjärjestö|tổ chức dân sự|n|C1
+sosiaaliturva|an sinh xã hội|n|B2
+toimeentulotuki|trợ cấp sinh hoạt|n|B2
+eläkejärjestelmä|hệ thống lương hưu|n|C1
+asuntopula|tình trạng thiếu nhà ở|n|C1
+tuloerot|chênh lệch thu nhập|n|C1
+syrjäytyminen|sự bị gạt ra ngoài lề xã hội|n|C1
+yksinäisyys|sự cô đơn|n|B2
+ikääntyminen|sự già hóa|n|B2
+#media
+uutislähetys|bản tin|n|B1
+pääkirjoitus|bài xã luận|n|C1
+mielipidekirjoitus|bài ý kiến|n|C1
+lukijakirje|thư bạn đọc|n|C1
+tilaaja|người đặt mua dài hạn|n|B2
+sosiaalinen media|mạng xã hội|p|B1
+valeuutinen|tin giả|n|B2
+lähdekritiikki|phê phán nguồn tin|n|C1
+otsikko|tiêu đề|n|B1
+haastattelu|cuộc phỏng vấn|n|B1
+#environment
+ilmastonmuutos|biến đổi khí hậu|n|B1
+päästövähennys|giảm phát thải|n|C1
+uusiutuva energia|năng lượng tái tạo|p|B2
+tuulivoima|điện gió|n|B2
+aurinkoenergia|năng lượng mặt trời|n|B2
+kestävä kehitys|phát triển bền vững|p|B2
+luonnonsuojelu|bảo vệ thiên nhiên|n|B2
+jätteiden lajittelu|phân loại rác|p|B1
+ympäristöystävällinen|thân thiện với môi trường|a|B1
+saastuminen|sự ô nhiễm|n|B2
+#health
+terveydenhoitaja|y tá công cộng|n|B1
+lääkärintodistus|giấy chứng nhận của bác sĩ|n|B1
+sairauspoissaolo|nghỉ ốm|n|B1
+rokotus|tiêm chủng|n|B1
+unettomuus|chứng mất ngủ|n|B2
+stressi|căng thẳng|n|A2
+uupumus|kiệt sức|n|B2
+mielenterveys|sức khỏe tâm thần|n|B2
+kuntoutus|phục hồi chức năng|n|B2
+hammaslääkäri|nha sĩ|n|A2
