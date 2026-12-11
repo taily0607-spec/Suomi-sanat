@@ -8,7 +8,7 @@
 - Việc tiếp theo (theo thứ tự): (1) TỪ VỰNG: kho 4691 từ, mục tiêu 6000; còn ~1300 từ (tệp kế tiếp: 23-…, tiền tố ID chưa dùng; tệp 22 đã dùng mz; lưu ý ~65% từ soạn mới bị trùng, nên chọn từ ít phổ biến hơn: danh từ ghép chuyên đề, động từ + cách hiếm, từ B2–C1) (ưu tiên B1–B2 cho YKI: danh từ ghép, động từ + cách, cụm từ, thành ngữ). Quy trình: soạn danh sách tiếng Phần Lan thuần → lọc trùng với data/packs (từ đã có ~75%) → gán nghĩa `fi|vi|loại|cấp` rồi THÊM vào cuối tools/wordlists/21-mo-rong-yki-1.txt (hoặc tệp 22-…) → `python3 tools/build_packs.py`; từ mới xếp từ A2 trở lên (A1 bắt buộc có nghĩa 5 ngôn ngữ); (2) nghĩa 5 ngôn ngữ cho từ A2+ (A2 đã đủ nghĩa 5 ngôn ngữ sau v0.45; tiếp theo B1 còn ~1091: rồi B1 1091…): `python3 tools/add_word_meanings.py --missing A2 300` → soạn `fi|en|ru|et|ar|uk` → `python3 tools/add_word_meanings.py tệp.txt`; (3) luyện YKI: dịch nội dung đề/bài (data/exam.json, chỉ có tóm tắt tiếng Việt), thêm bài C2 và chủ đề; (4) dịch tên chủ đề (data/topics.json), data/grammar.json, tracks; (5) câu ví dụ B1 335 từ, B2 875, C1 577, C2 201 (data/examples.json); (6) chọn giấy phép LICENSE cho kho (người dùng quyết định); nội dung toàn bộ do AI soạn, chưa người bản ngữ duyệt. ĐÃ XONG: ngữ pháp Suomen mestari 31 chủ điểm đủ 3 quyển (v0.37); luyện YKI: 10 đề mô phỏng A2–C1, bấm giờ, trang hướng dẫn #/yki (v0.38), ngân hàng 64 bài nghe/nói/đọc/viết theo chủ đề (v0.39); 630 từ mới (v0.40); 67 từ mới (cụm động từ + cách, thành ngữ, từ ghép đời sống/việc làm) đủ 6 ngôn ngữ (v0.41).
 - Phiên bản hiện tại: xem dòng "Cập nhật" ngay bên dưới.
 
-Cập nhật: 2026-12-11 · Phiên bản **0.48.0** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
+Cập nhật: 2026-12-11 · Phiên bản **0.49.0** · Giai đoạn 1–9 đã hoàn thành ở mức mã nguồn; còn việc cần người dùng làm (xem cuối).
 
 ## Công nghệ
 HTML + CSS + JavaScript thuần (ES modules), không thư viện, không bước build. Hash-router (chạy được trên GitHub Pages). IndexedDB cho tiến độ. Service worker + manifest cho PWA/offline. Chi phí 0 EUR.
@@ -200,3 +200,6 @@ Thêm pack `mo-rong-yki-1` (tools/wordlists/21-mo-rong-yki-1.txt, 630 từ A2–
 
 ## v0.48.0
 - Nghĩa 5 ngôn ngữ cho thêm 200 từ B1 (phương pháp, tính cách, mẫu thư/ý kiến, thiên nhiên, động vật, động từ cử động, tôn giáo, địa lý). Còn 778 từ B1 thiếu nghĩa: `python3 tools/add_word_meanings.py --missing B1 200`. Chỉ push khi npm test đạt.
+
+## v0.49.0
+- Nghĩa 5 ngôn ngữ cho thêm 200 từ B1 (thuật ngữ ngữ pháp, cơ thể và y tế, âm nhạc, nghệ thuật, làm vườn, dụng cụ, nấu ăn, cảm xúc). Còn 578 từ B1 thiếu nghĩa: `python3 tools/add_word_meanings.py --missing B1 200`. Chỉ push khi npm test đạt.
