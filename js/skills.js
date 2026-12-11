@@ -42,6 +42,17 @@ export function validateExam(e) {
       if (!Array.isArray(s[kind]) || !s[kind].length) errors.push(`${s.id}: thiếu phần ${kind}`);
     }
   }
+  for (const kind of ['reading', 'listening', 'speaking', 'writing']) {
+    for (const it of e.bank?.[kind] || []) {
+      if (!it.id || ids.has(it.id)) errors.push(`ID thiếu hoặc trùng: ${it.id}`);
+      ids.add(it.id);
+      if (!it.topic || !LEVELS.includes(it.level)) errors.push(`${it.id}: thiếu chủ đề hoặc cấp`);
+      if (kind === 'reading' || kind === 'listening') {
+        if (!it.title || !(it.text || it.script)) errors.push(`${it.id}: thiếu nội dung`);
+        qcheck(it.id, it.questions);
+      } else if (!it.prompt || !it.model) errors.push(`${it.id}: thiếu đề hoặc bài mẫu`);
+    }
+  }
   return errors;
 }
 
@@ -74,7 +85,8 @@ const countWords = (t) => t.trim().split(/\s+/).filter(Boolean).length;
 function allItems(ctx, kind) {
   const out = [];
   for (const s of ctx.exam.sets) for (const it of s[kind] || []) out.push({ ...it, level: s.level, setId: s.id });
-  return out;
+  for (const it of ctx.exam.bank?.[kind] || []) out.push({ ...it });
+  return out.sort((a, b) => LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level));
 }
 function findItem(ctx, kind, id) {
   return allItems(ctx, kind).find((x) => x.id === id);
@@ -97,14 +109,15 @@ const voiceNote = () =>
     : !hasFinnishVoice()
       ? '<p class="muted">Nếu nghe không ra tiếng Phần Lan: hãy cài giọng “Suomi / fi-FI” trong cài đặt giọng nói của thiết bị.</p>'
       : '';
+const topicBadge = (it) => (it.topic ? ` <span class="badge">${esc(it.topic)}</span>` : '');
 const viBox = (vi) => (vi ? `<details class="sk-after" hidden><summary>Tóm tắt nội dung bằng tiếng Việt</summary><p>${esc(vi)}</p></details>` : '');
 
 function readingHtml(it) {
-  return `<details class="card gram-topic sk-item" data-kind="reading"><summary>${esc(it.title)} <span class="badge badge-level">${esc(it.level)}</span></summary>
+  return `<details class="card gram-topic sk-item" data-kind="reading"><summary>${esc(it.title)} <span class="badge badge-level">${esc(it.level)}</span>${topicBadge(it)}</summary>
     <div class="gram-body"><p lang="fi" class="sk-text">${esc(it.text)}</p>${questionsHtml(it.questions)}${viBox(it.vi)}</div></details>`;
 }
 function listeningHtml(it, exam) {
-  return `<details class="card gram-topic sk-item" data-kind="listening"><summary>${esc(it.title)} <span class="badge badge-level">${esc(it.level)}</span></summary>
+  return `<details class="card gram-topic sk-item" data-kind="listening"><summary>${esc(it.title)} <span class="badge badge-level">${esc(it.level)}</span>${topicBadge(it)}</summary>
     <div class="gram-body"><p><button type="button" class="btn" data-skill="play" data-id="${esc(it.id)}">🔊 Nghe</button>
       <span class="muted sk-plays">${exam ? 'Nghe tối đa 2 lần, như trong kỳ thi.' : 'Nghe bao nhiêu lần cũng được.'}</span></p>
       ${questionsHtml(it.questions)}
@@ -120,7 +133,7 @@ function checklistHtml(items) {
     .join('')}</fieldset>`;
 }
 function speakingHtml(it, ctx) {
-  return `<details class="card gram-topic sk-item" data-kind="speaking"><summary>${esc(it.prompt)} <span class="badge badge-level">${esc(it.level)}</span></summary>
+  return `<details class="card gram-topic sk-item" data-kind="speaking"><summary>${esc(it.prompt)} <span class="badge badge-level">${esc(it.level)}</span>${topicBadge(it)}</summary>
     <div class="gram-body"><p lang="fi"><strong>${esc(it.prompt)}</strong></p><p class="muted">${esc(it.vi)} · chuẩn bị ${it.prepare}s, nói khoảng ${it.seconds}s.</p>
       <p><button type="button" class="btn btn-ghost" data-skill="speak-text" data-text="${esc(it.prompt)}">🔊 Nghe đề</button></p>
       ${recorderHtml()}${checklistHtml(ctx.exam.speakingChecklist)}
@@ -128,7 +141,7 @@ function speakingHtml(it, ctx) {
         <p><button type="button" class="btn btn-ghost" data-skill="speak-text" data-text="${esc(it.model)}">🔊 Nghe bài mẫu</button></p></details></div></details>`;
 }
 function writingHtml(it, ctx) {
-  return `<details class="card gram-topic sk-item" data-kind="writing"><summary>${esc(it.prompt.slice(0, 70))}… <span class="badge badge-level">${esc(it.level)}</span></summary>
+  return `<details class="card gram-topic sk-item" data-kind="writing"><summary>${esc(it.prompt.slice(0, 70))}… <span class="badge badge-level">${esc(it.level)}</span>${topicBadge(it)}</summary>
     <div class="gram-body"><p lang="fi"><strong>${esc(it.prompt)}</strong></p><p class="muted">${esc(it.vi)} · tối thiểu ${it.minWords} từ.</p>
       <textarea class="search sk-write" rows="8" lang="fi" aria-label="Bài viết của bạn" data-min="${it.minWords}"></textarea>
       <p class="muted sk-count">0 / ${it.minWords} từ</p>${checklistHtml(ctx.exam.writingChecklist)}

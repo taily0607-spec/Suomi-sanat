@@ -16,6 +16,8 @@ check(validateExam({}).length > 0, 'validateExam phải báo lỗi với dữ li
 const bad = structuredClone(e);
 bad.sets[0].reading[0].questions[0].answer = 9;
 check(validateExam(bad).length > 0, 'phải bắt đáp án ngoài phạm vi');
+for (const k of ['reading', 'listening', 'speaking', 'writing']) check((e.bank?.[k] || []).length >= 12, 'ngân hàng bài luyện ' + k + ' cần >= 12 bài');
+check(['A1', 'A2', 'B1', 'B2', 'C1'].every((l) => ['reading', 'listening', 'speaking', 'writing'].every((k) => e.bank[k].some((x) => x.level === l))), 'ngân hàng cần đủ cấp A1–C1 cho mỗi kỹ năng');
 if (fail) process.exit(1);
 const n = e.sets.reduce((a, s) => a + s.reading.length + s.listening.length + s.speaking.length + s.writing.length, 0);
 console.log(`test_exam: OK (${e.sets.length} đề, ${n} bài)`);

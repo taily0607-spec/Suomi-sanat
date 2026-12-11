@@ -2286,5 +2286,1512 @@
     }
    ]
   }
- ]
+ ],
+ "bank": {
+  "reading": [
+   {
+    "id": "k-r-terveys",
+    "title": "Terveyskeskuksen ajanvaraus",
+    "text": "Terveyskeskukseen voi soittaa arkisin kello 8–10 ja pyytää aikaa lääkärille tai hoitajalle. Kiireettömän ajan saa usein vasta muutaman päivän päästä. Jos oireet ovat vakavia, esimerkiksi rintakipu tai hengitysvaikeudet, älä odota vaan soita hätänumeroon 112. Ota vastaanotolle mukaan Kela-kortti ja henkilöllisyystodistus.",
+    "vi": "Gọi trạm y tế ngày thường 8–10 giờ để hẹn bác sĩ hoặc y tá; lịch không gấp thường sau vài ngày. Triệu chứng nặng như đau ngực, khó thở thì gọi 112. Mang thẻ Kela và giấy tờ tùy thân.",
+    "questions": [
+     {
+      "q": "Milloin terveyskeskukseen voi soittaa?",
+      "options": [
+       "Arkisin kello 8–10",
+       "Joka ilta",
+       "Vain maanantaisin"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mitä tehdä vakavissa oireissa?",
+      "options": [
+       "Soittaa numeroon 112",
+       "Odottaa muutaman päivän",
+       "Varata aika netissä"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mitä vastaanotolle otetaan mukaan?",
+      "options": [
+       "Kela-kortti ja henkilöllisyystodistus",
+       "Ruokaa",
+       "Vuokrasopimus"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Sức khỏe",
+    "level": "A2"
+   },
+   {
+    "id": "k-r-asuminen",
+    "title": "Vuokrasopimuksen ehdot",
+    "text": "Vuokrasopimus tehdään yleensä toistaiseksi voimassa olevaksi, mikä tarkoittaa, että sopimus jatkuu, kunnes jompikumpi osapuoli irtisanoo sen. Vuokralaisen irtisanomisaika on yleensä yksi kuukausi, vuokranantajan kuusi kuukautta. Vuokravakuus on tavallisesti kahden tai kolmen kuukauden vuokra, ja se palautetaan, kun asunto on luovutettu kunnossa. Vuokra voi nousta vain sopimuksessa mainituin perustein.",
+    "vi": "Hợp đồng thuê thường không kỳ hạn, tiếp tục đến khi một bên chấm dứt. Người thuê báo trước 1 tháng, chủ nhà 6 tháng. Tiền đặt cọc thường 2–3 tháng tiền thuê, trả lại nếu nhà trả đúng tình trạng. Tiền thuê chỉ tăng theo căn cứ ghi trong hợp đồng.",
+    "questions": [
+     {
+      "q": "Mitä toistaiseksi voimassa oleva sopimus tarkoittaa?",
+      "options": [
+       "Se jatkuu, kunnes se irtisanotaan",
+       "Se päättyy vuoden päästä",
+       "Se ei ole voimassa"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Kuinka pitkä vuokralaisen irtisanomisaika on yleensä?",
+      "options": [
+       "Yksi kuukausi",
+       "Kuusi kuukautta",
+       "Yksi viikko"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Milloin vuokravakuus palautetaan?",
+      "options": [
+       "Kun asunto on luovutettu kunnossa",
+       "Heti sopimuksen jälkeen",
+       "Ei koskaan"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Nhà ở",
+    "level": "B1"
+   },
+   {
+    "id": "k-r-kauppa",
+    "title": "Tarjoukset tällä viikolla",
+    "text": "Viikon tarjouksia: banaanit 1,29 euroa kilo, maito 0,99 euroa litra, pakastepizza 2 kappaletta 5 euroa. Hedelmät ja vihannekset ovat tarjouksessa torstaihin asti. Asiakaskortilla saat lisäksi kymmenen prosentin alennuksen leivästä. Kauppa on auki arkisin kello 7–22 ja sunnuntaisin kello 12–20.",
+    "vi": "Khuyến mãi tuần: chuối 1,29€/kg, sữa 0,99€/lít, 2 pizza đông lạnh 5€. Rau quả giảm giá đến thứ Năm. Có thẻ khách hàng giảm thêm 10% bánh mì. Cửa hàng mở ngày thường 7–22, Chủ nhật 12–20.",
+    "questions": [
+     {
+      "q": "Paljonko maito maksaa?",
+      "options": [
+       "0,99 euroa litra",
+       "1,29 euroa litra",
+       "5 euroa litra"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mihin asti hedelmät ovat tarjouksessa?",
+      "options": [
+       "Torstaihin",
+       "Sunnuntaihin",
+       "Keskiviikkoon"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mitä asiakaskortilla saa?",
+      "options": [
+       "Alennuksen leivästä",
+       "Ilmaisen kahvin",
+       "Kassin"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Mua sắm",
+    "level": "A2"
+   },
+   {
+    "id": "k-r-matka",
+    "title": "Junamatkustajan opas",
+    "text": "VR:n junalippuja kannattaa ostaa etukäteen, sillä ennakkoliput ovat usein halvempia. Lipun voi ostaa verkkokaupasta, sovelluksesta tai automaatista asemalla. Paikkavaraus on pakollinen pitkän matkan junissa. Myöhästymistapauksessa matkustaja voi saada korvauksen, jos juna on yli tunnin myöhässä. Lemmikkien kanssa saa matkustaa tietyissä vaunuissa.",
+    "vi": "Nên mua vé tàu VR trước vì vé sớm rẻ hơn; mua online, ứng dụng hoặc máy bán vé. Tàu đường dài bắt buộc đặt chỗ. Tàu trễ trên 1 giờ có thể được bồi thường. Thú cưng chỉ được ở một số toa.",
+    "questions": [
+     {
+      "q": "Miksi lippu kannattaa ostaa etukäteen?",
+      "options": [
+       "Ennakkoliput ovat usein halvempia",
+       "Muuten juna ei lähde",
+       "Se on pakollista aina"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Missä paikkavaraus on pakollinen?",
+      "options": [
+       "Pitkän matkan junissa",
+       "Lähijunissa",
+       "Bussissa"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Milloin korvausta voi saada?",
+      "options": [
+       "Jos juna on yli tunnin myöhässä",
+       "Jos juna on täynnä",
+       "Jos sataa"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Giao thông và du lịch",
+    "level": "B1"
+   },
+   {
+    "id": "k-r-tyo",
+    "title": "Työsopimuksen perusasiat",
+    "text": "Työsopimuksessa sovitaan työtehtävistä, palkasta ja työajasta. Sopimus voi olla toistaiseksi voimassa oleva tai määräaikainen. Alussa on usein koeaika, jonka aikana sopimuksen voi purkaa helpommin. Työntekijällä on oikeus vuosilomaan, ja palkallista lomaa kertyy yleensä kaksi tai kaksi ja puoli päivää kuukaudessa. Jos epäilet, ettei työnantaja noudata lakia, voit ottaa yhteyttä ammattiliittoon tai työsuojeluviranomaiseen.",
+    "vi": "Hợp đồng lao động ghi rõ công việc, lương, giờ làm; có thể không thời hạn hoặc có thời hạn. Thường có thời gian thử việc, dễ chấm dứt hơn. Người lao động có quyền nghỉ phép, tích lũy 2–2,5 ngày/tháng. Nghi ngờ chủ vi phạm luật thì liên hệ công đoàn hoặc cơ quan an toàn lao động.",
+    "questions": [
+     {
+      "q": "Mitä työsopimuksessa sovitaan?",
+      "options": [
+       "Tehtävistä, palkasta ja työajasta",
+       "Vain palkasta",
+       "Vain lomista"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mikä on koeaika?",
+      "options": [
+       "Alkuvaihe, jolloin sopimuksen voi purkaa helpommin",
+       "Ylimääräinen loma",
+       "Koulutusjakso"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Keneen voi ottaa yhteyttä, jos työnantaja rikkoo lakia?",
+      "options": [
+       "Ammattiliittoon tai työsuojeluviranomaiseen",
+       "Naapuriin",
+       "Pankkiin"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Việc làm",
+    "level": "B1"
+   },
+   {
+    "id": "k-r-opiskelu",
+    "title": "Suomen kielen kurssi",
+    "text": "Aikuisten suomen kurssi alkaa syyskuussa ja kestää kolme kuukautta. Opetus on kolme kertaa viikossa kello 17–19.30. Kurssi on tarkoitettu aloittelijoille. Ilmoittautuminen tehdään verkossa 15. elokuuta mennessä. Kurssimaksu on 60 euroa, ja siihen kuuluvat oppikirja ja materiaalit. Työttömät saavat osallistua ilmaiseksi.",
+    "vi": "Khóa tiếng Phần Lan cho người lớn bắt đầu tháng 9, kéo dài 3 tháng, học 3 buổi/tuần 17–19 giờ 30, dành cho người mới. Đăng ký online trước 15/8. Học phí 60€ gồm sách và tài liệu; người thất nghiệp học miễn phí.",
+    "questions": [
+     {
+      "q": "Kuinka kauan kurssi kestää?",
+      "options": [
+       "Kolme kuukautta",
+       "Kolme viikkoa",
+       "Vuoden"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Kenelle kurssi on tarkoitettu?",
+      "options": [
+       "Aloittelijoille",
+       "Edistyneille",
+       "Lapsille"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Kuka saa osallistua ilmaiseksi?",
+      "options": [
+       "Työttömät",
+       "Opiskelijat",
+       "Eläkeläiset"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Học tập",
+    "level": "A2"
+   },
+   {
+    "id": "k-r-lapset",
+    "title": "Neuvolan tehtävät",
+    "text": "Neuvola seuraa odottavan äidin ja vauvan terveyttä sekä lapsen kasvua kouluikään asti. Neuvolassa lapsi saa rokotukset ja terveystarkastukset. Terveydenhoitaja neuvoo myös ruokailussa, nukkumisessa ja vanhemmuudessa. Palvelut ovat maksuttomia. Jos vanhemmalla on huolia lapsen kehityksestä, hän voi varata ylimääräisen ajan.",
+    "vi": "Neuvola theo dõi sức khỏe thai phụ, em bé và sự phát triển của trẻ đến tuổi đi học; tiêm chủng, khám sức khỏe. Y tá tư vấn ăn uống, giấc ngủ, nuôi dạy; dịch vụ miễn phí. Có lo ngại về phát triển thì đặt thêm lịch.",
+    "questions": [
+     {
+      "q": "Mitä neuvola seuraa?",
+      "options": [
+       "Äidin ja lapsen terveyttä ja lapsen kasvua",
+       "Vain vauvan ruokaa",
+       "Koulumenestystä"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Paljonko palvelut maksavat?",
+      "options": [
+       "Ne ovat maksuttomia",
+       "50 euroa",
+       "Kymmenen euroa kerta"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mitä vanhempi voi tehdä, jos on huolissaan?",
+      "options": [
+       "Varata ylimääräisen ajan",
+       "Odottaa kouluikään",
+       "Vaihtaa kaupunkia"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Gia đình và trẻ em",
+    "level": "B1"
+   },
+   {
+    "id": "k-r-saa",
+    "title": "Sääennuste",
+    "text": "Huomenna on pilvistä, ja iltapäivällä alkaa sataa lunta. Lämpötila on noin miinus kaksi astetta. Tuuli on heikkoa, mutta illalla se voimistuu. Torstaina sää kirkastuu, ja pakkanen kiristyy miinus kymmeneen asteeseen. Viikonloppuna on aurinkoista, mutta tienpinnat voivat olla liukkaita.",
+    "vi": "Ngày mai nhiều mây, chiều có tuyết, khoảng −2 độ, gió nhẹ nhưng tối mạnh lên. Thứ Năm quang đãng, lạnh −10 độ. Cuối tuần nắng nhưng mặt đường có thể trơn.",
+    "questions": [
+     {
+      "q": "Millainen sää on huomenna?",
+      "options": [
+       "Pilvistä ja iltapäivällä sataa lunta",
+       "Aurinkoista",
+       "Sateista"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mikä on lämpötila torstaina?",
+      "options": [
+       "Noin miinus kymmenen astetta",
+       "Plus kaksi astetta",
+       "Nolla astetta"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mikä voi olla ongelma viikonloppuna?",
+      "options": [
+       "Tienpinnat voivat olla liukkaita",
+       "Kova helle",
+       "Tulva"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Thời tiết và thiên nhiên",
+    "level": "A2"
+   },
+   {
+    "id": "k-r-viranomainen",
+    "title": "Kelan etuudet",
+    "text": "Kela maksaa monenlaisia etuuksia, kuten lapsilisää, asumistukea ja työttömyysetuutta. Etuutta haetaan yleensä verkossa Kelan asiointipalvelussa. Hakemukseen tarvitaan tulotiedot ja tiedot asumismenoista. Kela käsittelee hakemuksen yleensä kuukauden kuluessa. Jos hakemus hylätään, päätökseen voi hakea oikaisua kolmenkymmenen päivän kuluessa.",
+    "vi": "Kela chi trả nhiều phúc lợi: trợ cấp nuôi con, trợ cấp nhà ở, thất nghiệp. Thường nộp online, cần thông tin thu nhập và chi phí nhà ở. Xử lý khoảng một tháng; bị từ chối thì khiếu nại trong 30 ngày.",
+    "questions": [
+     {
+      "q": "Mitä etuuksia Kela maksaa?",
+      "options": [
+       "Lapsilisää, asumistukea ja työttömyysetuutta",
+       "Vain eläkkeitä",
+       "Vain palkkoja"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Missä etuutta haetaan yleensä?",
+      "options": [
+       "Verkossa asiointipalvelussa",
+       "Postissa",
+       "Poliisilaitoksella"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Kuinka pian hylkäyspäätökseen voi hakea oikaisua?",
+      "options": [
+       "Kolmenkymmenen päivän kuluessa",
+       "Vuoden kuluessa",
+       "Ei voi"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Cơ quan và dịch vụ công",
+    "level": "B1"
+   },
+   {
+    "id": "k-r-ruoka",
+    "title": "Resepti: kaalilaatikko",
+    "text": "Kaalilaatikkoon tarvitaan valkokaalia, jauhelihaa, riisiä ja sipulia. Kuullota ensin sipuli ja kaali. Lisää sitten jauheliha ja riisi ja mausta suolalla ja pippurilla. Laita seos uunivuokaan ja paista uunissa 175 asteessa noin kaksi tuntia. Tarjoile puolukkahillon kanssa.",
+    "vi": "Món cải bắp nướng cần cải bắp trắng, thịt xay, gạo, hành. Xào hành và cải, thêm thịt và gạo, nêm muối tiêu, cho vào khay, nướng 175 độ khoảng 2 giờ; ăn với mứt lingonberry.",
+    "questions": [
+     {
+      "q": "Mitä kaalilaatikkoon tarvitaan?",
+      "options": [
+       "Kaalia, jauhelihaa, riisiä ja sipulia",
+       "Kalaa ja perunaa",
+       "Pastaa ja juustoa"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Kuinka kauan se paistetaan?",
+      "options": [
+       "Noin kaksi tuntia",
+       "Kaksi minuuttia",
+       "Kaksi päivää"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mitä kanssa tarjoillaan?",
+      "options": [
+       "Puolukkahilloa",
+       "Kermaa",
+       "Mehua"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Ăn uống",
+    "level": "A2"
+   },
+   {
+    "id": "k-r-juhlat",
+    "title": "Juhannus",
+    "text": "Juhannus on yksi Suomen tärkeimmistä juhlista. Sitä vietetään kesäkuun lopussa, ja moni lähtee kaupungista mökille. Perinteisiin kuuluvat kokko, sauna ja juhannussavut. Monet syövät uusia perunoita ja silakkaa. Koska yöt ovat valoisia, juhlia voi pitkälle yöhön. Samaan aikaan liikenteessä tapahtuu paljon onnettomuuksia, joten kannattaa olla varovainen.",
+    "vi": "Juhannus là lễ lớn ở Phần Lan, cuối tháng 6; nhiều người rời thành phố về nhà gỗ ven hồ. Truyền thống: lửa trại, sauna, khoai tây mới và cá trích. Đêm sáng nên tiệc kéo dài; tai nạn giao thông nhiều nên cần cẩn thận.",
+    "questions": [
+     {
+      "q": "Milloin juhannusta vietetään?",
+      "options": [
+       "Kesäkuun lopussa",
+       "Joulukuussa",
+       "Maaliskuussa"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Minne moni lähtee juhannuksena?",
+      "options": [
+       "Mökille",
+       "Ulkomaille",
+       "Kouluun"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Miksi pitää olla varovainen?",
+      "options": [
+       "Liikenteessä on paljon onnettomuuksia",
+       "Sää on kylmä",
+       "Kaupat ovat kiinni aina"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Văn hóa và lễ hội",
+    "level": "B1"
+   },
+   {
+    "id": "k-r-tekniikka",
+    "title": "Verkkopetokset",
+    "text": "Verkkopetokset ovat yleistyneet, ja huijarit käyttävät yhä uskottavampia viestejä. Tavallinen tapa on lähettää tekstiviesti, jossa väitetään paketin odottavan noutoa ja pyydetään klikkaamaan linkkiä. Pankit muistuttavat, etteivät ne koskaan pyydä tunnuslukuja viestillä tai puhelimessa. Jos epäilet petosta, älä klikkaa linkkiä, vaan ota yhteys pankkiin ja ilmoita asiasta poliisille. Mitä nopeammin toimit, sitä paremmin vahingot voidaan rajoittaa.",
+    "vi": "Lừa đảo mạng ngày càng phổ biến với tin nhắn đáng tin hơn, ví dụ tin báo có bưu kiện chờ và yêu cầu bấm link. Ngân hàng không bao giờ hỏi mã đăng nhập qua tin nhắn hay điện thoại. Nghi ngờ thì đừng bấm link, liên hệ ngân hàng và báo cảnh sát; càng nhanh càng hạn chế thiệt hại.",
+    "questions": [
+     {
+      "q": "Millainen viesti on yleinen huijaus?",
+      "options": [
+       "Viesti, joka väittää paketin odottavan noutoa",
+       "Pankin vuosikertomus",
+       "Uutiskirje"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mitä pankit eivät koskaan pyydä?",
+      "options": [
+       "Tunnuslukuja viestillä tai puhelimessa",
+       "Henkilön nimeä",
+       "Tilinumeroa"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mitä pitää tehdä, jos epäilee petosta?",
+      "options": [
+       "Ottaa yhteys pankkiin ja ilmoittaa poliisille",
+       "Klikata linkkiä",
+       "Odottaa viikon"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Công nghệ và mạng",
+    "level": "B2"
+   },
+   {
+    "id": "k-r-esittely",
+    "title": "Uusi naapuri",
+    "text": "Hei! Minun nimeni on Anna. Olen 28-vuotias. Asun tässä talossa, huoneistossa 4. Olen opettaja ja työskentelen koulussa. Minulla on kissa. Sen nimi on Musti. Tervetuloa taloon!",
+    "vi": "Chào! Tôi là Anna, 28 tuổi, sống ở căn hộ số 4, là giáo viên làm ở trường, có một con mèo tên Musti. Chào mừng đến tòa nhà!",
+    "questions": [
+     {
+      "q": "Kuinka vanha Anna on?",
+      "options": [
+       "28-vuotias",
+       "18-vuotias",
+       "48-vuotias"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mikä Annan ammatti on?",
+      "options": [
+       "Opettaja",
+       "Lääkäri",
+       "Kokki"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mikä kissan nimi on?",
+      "options": [
+       "Musti",
+       "Mimmi",
+       "Anna"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Chào hỏi và giới thiệu",
+    "level": "A1"
+   },
+   {
+    "id": "k-r-aika",
+    "title": "Kaupan aukioloajat",
+    "text": "Kauppa on auki maanantaista perjantaihin kello 8–20. Lauantaina kauppa on auki kello 9–18. Sunnuntaina kauppa on kiinni. Kassa sulkeutuu viisi minuuttia ennen kiinniaikaa.",
+    "vi": "Cửa hàng mở thứ Hai–thứ Sáu 8–20 giờ, thứ Bảy 9–18 giờ, Chủ nhật đóng cửa. Quầy thanh toán đóng 5 phút trước giờ đóng cửa.",
+    "questions": [
+     {
+      "q": "Milloin kauppa on auki lauantaina?",
+      "options": [
+       "Kello 9–18",
+       "Kello 8–20",
+       "Kello 12–16"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Milloin kauppa on kiinni?",
+      "options": [
+       "Sunnuntaina",
+       "Lauantaina",
+       "Maanantaina"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Milloin kassa sulkeutuu?",
+      "options": [
+       "Viisi minuuttia ennen kiinniaikaa",
+       "Tunti ennen",
+       "Aamulla"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Số, giờ và ngày",
+    "level": "A1"
+   },
+   {
+    "id": "k-r-yhteiskunta",
+    "title": "Vapaaehtoisuuden arvo",
+    "text": "Vapaaehtoistyön merkitys yhteiskunnalle on suuri, vaikka sitä on vaikea mitata rahassa. Suomessa miljoonat ihmiset tekevät vapaaehtoistyötä esimerkiksi urheiluseuroissa, järjestöissä ja naapuriavun muodossa. Tutkimusten mukaan vapaaehtoistoiminta lisää yhteisöllisyyttä ja ehkäisee yksinäisyyttä. Toisaalta kriitikot huomauttavat, ettei vapaaehtoistyön pitäisi korvata julkisia palveluja. Ratkaisevaa on, että vapaaehtoisuus pysyy aitona valintana eikä muutu pakoksi.",
+    "vi": "Tình nguyện có giá trị lớn dù khó đo bằng tiền; hàng triệu người Phần Lan tham gia ở câu lạc bộ thể thao, tổ chức, giúp hàng xóm. Nó tăng gắn kết và giảm cô đơn. Người phê bình nói không nên thay thế dịch vụ công; điều quan trọng là tình nguyện vẫn là lựa chọn thật sự, không thành bắt buộc.",
+    "questions": [
+     {
+      "q": "Mitä vapaaehtoistyö lisää tutkimusten mukaan?",
+      "options": [
+       "Yhteisöllisyyttä",
+       "Veroja",
+       "Työttömyyttä"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mitä kriitikot huomauttavat?",
+      "options": [
+       "Vapaaehtoistyön ei pitäisi korvata julkisia palveluja",
+       "Vapaaehtoistyö on turhaa",
+       "Vapaaehtoisia on liikaa"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mikä on ratkaisevaa?",
+      "options": [
+       "Että vapaaehtoisuus pysyy aitona valintana",
+       "Että siitä maksetaan palkka",
+       "Että se on pakollista"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Xã hội và ý kiến",
+    "level": "B2"
+   },
+   {
+    "id": "k-r-tiede",
+    "title": "Tutkimus ja luottamus",
+    "text": "Tieteen yhteiskunnallinen merkitys perustuu luottamukseen: kansalaiset hyväksyvät tutkimustulokset vain, jos he uskovat tutkijoiden toimivan avoimesti ja riippumattomasti. Viime vuosien kiistat, esimerkiksi rokotuksista ja ilmastosta, ovat osoittaneet, että pelkkä tiedon tarjoaminen ei riitä. Ratkaisevaa on tapa, jolla epävarmuudesta puhutaan. Kun tutkijat myöntävät rajoituksensa, tulokset voivat vaikuttaa vähemmän varmoilta, mutta pitkällä aikavälillä rehellisyys vahvistaa uskottavuutta.",
+    "vi": "Giá trị xã hội của khoa học dựa vào niềm tin: dân chỉ chấp nhận kết quả nếu tin nhà khoa học minh bạch, độc lập. Tranh cãi về vắc-xin, khí hậu cho thấy chỉ cung cấp thông tin là chưa đủ; cách nói về sự bất định mới quyết định. Thừa nhận hạn chế có thể khiến kết quả kém chắc chắn nhưng lâu dài sự trung thực củng cố uy tín.",
+    "questions": [
+     {
+      "q": "Mihin tieteen yhteiskunnallinen merkitys perustuu?",
+      "options": [
+       "Luottamukseen",
+       "Rahoitukseen",
+       "Julkisuuteen"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mitä viime vuosien kiistat ovat osoittaneet?",
+      "options": [
+       "Pelkkä tiedon tarjoaminen ei riitä",
+       "Tutkijat eivät tiedä mitään",
+       "Kiistat ovat turhia"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mikä vahvistaa uskottavuutta pitkällä aikavälillä?",
+      "options": [
+       "Rehellisyys epävarmuudesta puhuttaessa",
+       "Varmuuden korostaminen",
+       "Tulosten salaaminen"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mitä tapahtuu, kun tutkijat myöntävät rajoituksensa?",
+      "options": [
+       "Tulokset voivat vaikuttaa epävarmemmilta lyhyellä aikavälillä",
+       "Tulokset mitätöityvät",
+       "Tutkimus lopetetaan"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Khoa học và xã hội nâng cao",
+    "level": "C1"
+   }
+  ],
+  "listening": [
+   {
+    "id": "k-l-terveys",
+    "title": "Apteekissa: flunssalääke",
+    "script": "– Hei, tarvitsisin lääkettä nuhaan ja yskään.\n– Onko Teillä kuumetta?\n– On, vähän, noin 38 astetta.\n– Suosittelen tätä särkylääkettä ja nenäsumutetta. Särkylääkettä saa ottaa kolme kertaa päivässä aterian jälkeen.\n– Kuinka kauan flunssa kestää?\n– Yleensä viikon. Jos kuume jatkuu yli kolme päivää, mene lääkäriin.",
+    "vi": "Khách bị sổ mũi, ho, sốt nhẹ 38 độ. Dược sĩ gợi ý thuốc giảm đau, uống 3 lần/ngày sau bữa ăn, và thuốc xịt mũi. Cảm kéo dài khoảng một tuần; sốt quá 3 ngày thì đi khám.",
+    "questions": [
+     {
+      "q": "Mikä asiakkaalla on?",
+      "options": [
+       "Nuha, yskä ja kuumetta",
+       "Vatsakipu",
+       "Päänsärky vain"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Milloin särkylääkkeen saa ottaa?",
+      "options": [
+       "Kolme kertaa päivässä aterian jälkeen",
+       "Vain aamulla",
+       "Ennen ruokaa"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Milloin pitää mennä lääkäriin?",
+      "options": [
+       "Jos kuume jatkuu yli kolme päivää",
+       "Heti",
+       "Ei koskaan"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Sức khỏe",
+    "level": "A2"
+   },
+   {
+    "id": "k-l-asuminen",
+    "title": "Isännöitsijän ilmoitus",
+    "script": "Hyvät asukkaat, tiedotamme, että talon vesi katkaistaan tiistaina kello 9–14 putkiremontin vuoksi. Pyydämme teitä varaamaan vettä etukäteen juomiseen ja ruoanlaittoon. Pesutupa on suljettu samana päivänä. Remontti jatkuu seuraavalla viikolla, ja siitä ilmoitetaan erikseen. Lisätietoja saa isännöitsijältä sähköpostitse.",
+    "vi": "Nước toàn nhà bị cắt thứ Ba 9–14 giờ vì sửa ống, cư dân nên trữ nước uống và nấu ăn. Phòng giặt đóng cùng ngày. Việc sửa tiếp tuần sau, sẽ báo riêng; hỏi thêm qua email quản lý.",
+    "questions": [
+     {
+      "q": "Milloin vesi katkaistaan?",
+      "options": [
+       "Tiistaina kello 9–14",
+       "Maanantaina illalla",
+       "Perjantaina koko päivän"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mitä asukkaita pyydetään tekemään?",
+      "options": [
+       "Varaamaan vettä etukäteen",
+       "Muuttamaan pois",
+       "Maksamaan lisää"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mikä on suljettu samana päivänä?",
+      "options": [
+       "Pesutupa",
+       "Piha",
+       "Hissi"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Nhà ở",
+    "level": "B1"
+   },
+   {
+    "id": "k-l-kauppa",
+    "title": "Kassalla",
+    "script": "– Hei. Haluatteko pussin?\n– Kyllä, kiitos. Paljonko se maksaa?\n– Neljäkymmentä senttiä. Maksatteko kortilla vai käteisellä?\n– Kortilla. Voinko maksaa puhelimella?\n– Totta kai. Tässä kuitti. Kokonaissumma on 23,80.\n– Onko kaupassa asiakaskortti?\n– On, saatte sen ilmaiseksi infopisteestä.",
+    "vi": "Khách mua túi 0,40€, trả bằng thẻ hoặc điện thoại; tổng 23,80€. Có thẻ khách hàng miễn phí ở quầy thông tin.",
+    "questions": [
+     {
+      "q": "Paljonko pussi maksaa?",
+      "options": [
+       "40 senttiä",
+       "4 euroa",
+       "14 senttiä"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Miten asiakas maksaa?",
+      "options": [
+       "Kortilla tai puhelimella",
+       "Käteisellä",
+       "Shekillä"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mistä asiakaskortin saa?",
+      "options": [
+       "Infopisteestä",
+       "Netistä",
+       "Kassalta maksulla"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Mua sắm",
+    "level": "A2"
+   },
+   {
+    "id": "k-l-matka",
+    "title": "Lentokentällä",
+    "script": "Huomio, matkustajat. Lento AY 842 Tukholmaan on valmis lähtöön portilla 24. Portti suljetaan kello 17.10. Pyydämme matkustajia ottamaan mukaan matkustusasiakirjat ja maihinnousukortin. Käsimatkatavarat on mahdollista jättää lentokoneen ruumaan maksutta, jos matkustamo täyttyy.",
+    "vi": "Chuyến bay AY 842 đi Stockholm sẵn sàng tại cổng 24, cổng đóng lúc 17 giờ 10. Hành khách mang giấy tờ và thẻ lên máy bay. Nếu cabin đầy, hành lý xách tay được ký gửi miễn phí.",
+    "questions": [
+     {
+      "q": "Mihin lento menee?",
+      "options": [
+       "Tukholmaan",
+       "Helsinkiin",
+       "Roomaan"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Milloin portti suljetaan?",
+      "options": [
+       "Kello 17.10",
+       "Kello 24.00",
+       "Kello 8.42"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mitä matkustajien pitää ottaa mukaan?",
+      "options": [
+       "Matkustusasiakirjat ja maihinnousukortti",
+       "Passikuvat",
+       "Lahjat"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Giao thông và du lịch",
+    "level": "A2"
+   },
+   {
+    "id": "k-l-tyo",
+    "title": "Työpaikan palaveri",
+    "script": "– Aloitetaan palaveri. Ensimmäinen asia on uusi aikataulu. Projekti myöhästyy kahdella viikolla, koska toimittaja viivästytti materiaalin.\n– Voimmeko korjata aikataulun lisäämällä resursseja?\n– Se on mahdollista, mutta budjetti on tiukka. Ehdotan, että siirrämme vähemmän tärkeät tehtävät seuraavaan vaiheeseen.\n– Kuulostaa järkevältä. Kuka tekee uuden suunnitelman?\n– Minä teen sen perjantaihin mennessä ja lähetän sen kaikille.",
+    "vi": "Dự án trễ 2 tuần vì nhà cung cấp giao tài liệu chậm. Có thể thêm nhân lực nhưng ngân sách chật; đề xuất dời việc ít quan trọng sang giai đoạn sau. Người nói sẽ lập kế hoạch mới trước thứ Sáu và gửi mọi người.",
+    "questions": [
+     {
+      "q": "Miksi projekti myöhästyy?",
+      "options": [
+       "Toimittaja viivästytti materiaalin",
+       "Työntekijät sairastuivat",
+       "Budjetti loppui"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mitä ehdotetaan?",
+      "options": [
+       "Siirtämään vähemmän tärkeät tehtävät seuraavaan vaiheeseen",
+       "Peruuttamaan projekti",
+       "Palkkaamaan kymmenen uutta työntekijää"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Kuka tekee uuden suunnitelman?",
+      "options": [
+       "Puhuja itse perjantaihin mennessä",
+       "Toimittaja",
+       "Esimies maanantaina"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Việc làm",
+    "level": "B2"
+   },
+   {
+    "id": "k-l-opiskelu",
+    "title": "Opinto-ohjaajan neuvo",
+    "script": "– Mitä sinä haluaisit opiskella?\n– Kiinnostaisi hoitoala, mutta suomen kieleni ei ole vielä riittävän hyvä.\n– Se on yleistä. Sinun kannattaa ensin suorittaa kielikoulutus ja sen jälkeen hakea valmistavaan koulutukseen. Se antaa sinulle tietoa alasta ja parantaa kielitaitoa.\n– Kauanko se kestää?\n– Noin vuoden. Haku on keväällä, joten ehdit hyvin valmistautua.",
+    "vi": "Học viên muốn học ngành chăm sóc sức khỏe nhưng tiếng chưa đủ. Cố vấn khuyên học khóa ngôn ngữ trước, rồi nộp vào khóa dự bị: cung cấp kiến thức ngành và cải thiện tiếng. Mất khoảng một năm, xét tuyển vào mùa xuân.",
+    "questions": [
+     {
+      "q": "Mitä opiskelija haluaa opiskella?",
+      "options": [
+       "Hoitoalaa",
+       "Tekniikkaa",
+       "Kauppaa"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mikä neuvotaan tekemään ensin?",
+      "options": [
+       "Suorittamaan kielikoulutus",
+       "Hakemaan heti yliopistoon",
+       "Menemään töihin"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Milloin haku on?",
+      "options": [
+       "Keväällä",
+       "Syksyllä",
+       "Kesällä"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Học tập",
+    "level": "B1"
+   },
+   {
+    "id": "k-l-lapset",
+    "title": "Päiväkodin ilmoitus",
+    "script": "Hei vanhemmat! Päiväkodissa on ensi viikolla retkipäivä keskiviikkona. Lapset menevät bussilla eläintarhaan. Pukekaa lapselle sään mukaiset vaatteet ja antakaa mukaan eväät. Bussi lähtee kello yhdeksän, joten tuokaa lapset ajoissa. Lapset palaavat päiväkotiin noin kello kaksi.",
+    "vi": "Thứ Tư tuần sau nhà trẻ đi dã ngoại sở thú bằng xe buýt. Cho con mặc đồ hợp thời tiết và mang đồ ăn. Xe đi 9 giờ nên đưa con sớm; về lại khoảng 2 giờ chiều.",
+    "questions": [
+     {
+      "q": "Mihin lapset menevät?",
+      "options": [
+       "Eläintarhaan",
+       "Uimahalliin",
+       "Kirjastoon"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mitä lapselle pitää antaa mukaan?",
+      "options": [
+       "Eväät",
+       "Lelut",
+       "Rahaa"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Milloin bussi lähtee?",
+      "options": [
+       "Kello yhdeksän",
+       "Kello kaksi",
+       "Kello kymmenen"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Gia đình và trẻ em",
+    "level": "A2"
+   },
+   {
+    "id": "k-l-saa",
+    "title": "Uutinen: myrsky",
+    "script": "Voimakas myrsky iski eilen illalla Länsi-Suomeen. Tuulen nopeus nousi paikoin kolmeenkymmeneen metriin sekunnissa. Useat puut kaatuivat sähkölinjoille, ja noin kaksikymmentätuhatta kotitaloutta jäi ilman sähköä. Sähköyhtiön mukaan korjaustyöt jatkuvat vielä huomiseen. Viranomaiset kehottavat ihmisiä välttämään metsässä liikkumista ja pitämään kännykän ladattuna.",
+    "vi": "Bão mạnh tối qua đánh Tây Phần Lan, gió tới 30 m/s. Cây đổ trúng đường điện, khoảng 20.000 hộ mất điện; công ty điện nói việc sửa tiếp tục đến ngày mai. Chính quyền khuyên tránh vào rừng và giữ điện thoại đầy pin.",
+    "questions": [
+     {
+      "q": "Missä myrsky iski?",
+      "options": [
+       "Länsi-Suomessa",
+       "Lapissa",
+       "Helsingissä"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Kuinka monta kotitaloutta jäi ilman sähköä?",
+      "options": [
+       "Noin kaksikymmentätuhatta",
+       "Kaksisataa",
+       "Kaksi miljoonaa"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mitä viranomaiset kehottavat tekemään?",
+      "options": [
+       "Välttämään metsässä liikkumista",
+       "Lähtemään matkalle",
+       "Sammuttamaan puhelimet"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Thời tiết và thiên nhiên",
+    "level": "B2"
+   },
+   {
+    "id": "k-l-viranomainen",
+    "title": "Kirjastokortti",
+    "script": "– Hei, haluaisin kirjastokortin.\n– Mielellään. Tarvitsen henkilöllisyystodistuksen ja osoitteenne.\n– Tässä passi. Asun Kuusikatu 12:ssa.\n– Kiitos. Korttisi on valmis. Voit lainata kymmenen kirjaa kerrallaan. Laina-aika on neljä viikkoa.\n– Voiko lainaa pidentää?\n– Voi, netissä tai kirjastossa, jos kukaan muu ei ole varannut kirjaa.",
+    "vi": "Khách xin thẻ thư viện, cần giấy tờ tùy thân và địa chỉ. Được mượn 10 sách một lần, 4 tuần; có thể gia hạn online hoặc tại thư viện nếu không ai đặt trước.",
+    "questions": [
+     {
+      "q": "Mitä kirjastokorttiin tarvitaan?",
+      "options": [
+       "Henkilöllisyystodistus ja osoite",
+       "Raha",
+       "Työtodistus"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Kuinka monta kirjaa voi lainata?",
+      "options": [
+       "Kymmenen",
+       "Kaksi",
+       "Sata"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Kuinka pitkä laina-aika on?",
+      "options": [
+       "Neljä viikkoa",
+       "Neljä päivää",
+       "Neljä kuukautta"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Cơ quan và dịch vụ công",
+    "level": "A2"
+   },
+   {
+    "id": "k-l-ruoka",
+    "title": "Ravintolassa",
+    "script": "– Hyvää iltaa. Onko teillä pöytä kahdelle?\n– On, ikkunan vieressä. Haluatteko juomalistan?\n– Kyllä, kiitos. Ja mikä on päivän kala?\n– Se on uunilohi perunoiden kanssa. Kala on tänään tuoretta Norjasta.\n– Otan sen. Ystäväni on kasvissyöjä. Mitä suosittelette hänelle?\n– Meillä on herkullinen kasviskeitto ja uuniperuna.",
+    "vi": "Nhà hàng có bàn cho 2 người cạnh cửa sổ. Món cá hôm nay: cá hồi nướng với khoai tây, cá tươi từ Na Uy. Bạn ăn chay được gợi ý súp rau và khoai tây nướng.",
+    "questions": [
+     {
+      "q": "Missä pöytä on?",
+      "options": [
+       "Ikkunan vieressä",
+       "Terassilla",
+       "Baarin vieressä"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mikä on päivän kala?",
+      "options": [
+       "Uunilohi perunoiden kanssa",
+       "Paistettu kuha",
+       "Silakka"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mitä kasvissyöjälle suositellaan?",
+      "options": [
+       "Kasviskeittoa ja uuniperunaa",
+       "Lihakeittoa",
+       "Kalakeittoa"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Ăn uống",
+    "level": "B1"
+   },
+   {
+    "id": "k-l-juhlat",
+    "title": "Joulutori",
+    "script": "Tervetuloa joulutorille! Tori on auki joka päivä kello 10–18 jouluaattoon asti. Täältä löytyy käsitöitä, jouluherkkuja ja lahjoja. Lapsille on joulupukin tapaaminen sunnuntaisin kello 14. Muistakaa lämmin vaatetus, sillä tori on ulkona. Glögiä saa torin kahvilasta.",
+    "vi": "Chợ Giáng sinh mở hằng ngày 10–18 giờ đến đêm Giáng sinh, có đồ thủ công, món ăn, quà. Chủ nhật 14 giờ trẻ em gặp ông già Noel. Mặc ấm vì ngoài trời; có glögi ở quán cà phê.",
+    "questions": [
+     {
+      "q": "Milloin tori on auki?",
+      "options": [
+       "Joka päivä kello 10–18",
+       "Vain viikonloppuisin",
+       "Illalla"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Milloin lapset tapaavat joulupukin?",
+      "options": [
+       "Sunnuntaisin kello 14",
+       "Lauantaina aamulla",
+       "Joka päivä"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mistä glögiä saa?",
+      "options": [
+       "Torin kahvilasta",
+       "Kaupasta",
+       "Ei mistään"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Văn hóa và lễ hội",
+    "level": "A2"
+   },
+   {
+    "id": "k-l-tekniikka",
+    "title": "Puhelimen korjaus",
+    "script": "– Hei, puhelimeni näyttö on rikki. Voitteko korjata sen?\n– Katsotaanpa. Kyllä, näytön vaihto onnistuu. Se maksaa noin 120 euroa ja vie kaksi tuntia.\n– Onko korjauksella takuuta?\n– On, kolmen kuukauden takuu. Muistakaa ottaa tiedoista varmuuskopio ennen korjausta.\n– Voinko hakea sen vielä tänään?\n– Voitte, kello kuuden jälkeen.",
+    "vi": "Màn hình điện thoại vỡ; thay màn hình khoảng 120€, mất 2 giờ, bảo hành 3 tháng. Nhớ sao lưu dữ liệu trước. Có thể lấy lại hôm nay sau 6 giờ chiều.",
+    "questions": [
+     {
+      "q": "Mikä puhelimessa on rikki?",
+      "options": [
+       "Näyttö",
+       "Akku",
+       "Kamera"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Paljonko korjaus maksaa?",
+      "options": [
+       "Noin 120 euroa",
+       "Noin 12 euroa",
+       "Noin 1200 euroa"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mitä asiakkaan pitää tehdä ennen korjausta?",
+      "options": [
+       "Ottaa tiedoista varmuuskopio",
+       "Ostaa uusi akku",
+       "Soittaa pankkiin"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Công nghệ và mạng",
+    "level": "B1"
+   },
+   {
+    "id": "k-l-esittely",
+    "title": "Tutustuminen",
+    "script": "– Hei! Mikä sinun nimesi on?\n– Minun nimeni on Linh. Entä sinun?\n– Minä olen Mikko. Mistä sinä olet kotoisin?\n– Olen Vietnamista. Asun nyt Tampereella.\n– Hauska tutustua!\n– Samoin!",
+    "vi": "Hai người làm quen: Linh người Việt sống ở Tampere; Mikko hỏi tên và quê quán.",
+    "questions": [
+     {
+      "q": "Mikä on Mikon nimi?",
+      "options": [
+       "Mikko",
+       "Linh",
+       "Anna"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mistä Linh on kotoisin?",
+      "options": [
+       "Vietnamista",
+       "Suomesta",
+       "Ruotsista"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Missä Linh asuu?",
+      "options": [
+       "Tampereella",
+       "Helsingissä",
+       "Turussa"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Chào hỏi và giới thiệu",
+    "level": "A1"
+   },
+   {
+    "id": "k-l-aika",
+    "title": "Mitä kello on?",
+    "script": "– Anteeksi, paljonko kello on?\n– Kello on puoli kolme.\n– Kiitos. Milloin seuraava bussi lähtee?\n– Se lähtee kello kolme viisitoista.\n– Tänään on tiistai, eikö niin?\n– Kyllä, tänään on tiistai.",
+    "vi": "Hỏi giờ: 2 giờ 30. Xe buýt tiếp theo khởi hành 3 giờ 15. Hôm nay thứ Ba.",
+    "questions": [
+     {
+      "q": "Paljonko kello on?",
+      "options": [
+       "Puoli kolme",
+       "Kolme",
+       "Kaksi"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Milloin bussi lähtee?",
+      "options": [
+       "Kello kolme viisitoista",
+       "Kello kaksi",
+       "Kello neljä"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mikä päivä on tänään?",
+      "options": [
+       "Tiistai",
+       "Torstai",
+       "Lauantai"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Số, giờ và ngày",
+    "level": "A1"
+   },
+   {
+    "id": "k-l-yhteiskunta",
+    "title": "Keskustelu: perustulo",
+    "script": "– Perustulokokeilusta on puhuttu paljon. Mitä siitä opittiin?\n– Kokeilu osoitti, että perustulo ei vähentänyt työntekoa merkittävästi. Saajat kokivat kuitenkin vähemmän stressiä ja luottivat enemmän tulevaisuuteen.\n– Eikö se kuitenkin ole kallista?\n– Totta, kustannukset ovat suuret, ja rahoitus vaatisi veronkorotuksia. Siksi päätöksiä ei ole tehty.\n– Mitä siis tapahtuu?\n– Keskustelu jatkuu, ja tutkijat toivovat lisää tutkimusta.",
+    "vi": "Thử nghiệm thu nhập cơ bản cho thấy không giảm đáng kể việc làm; người nhận ít căng thẳng, tin tưởng tương lai hơn. Nhưng chi phí lớn và cần tăng thuế nên chưa có quyết định; thảo luận tiếp tục, nhà nghiên cứu muốn thêm nghiên cứu.",
+    "questions": [
+     {
+      "q": "Mitä kokeilu osoitti?",
+      "options": [
+       "Perustulo ei vähentänyt työntekoa merkittävästi",
+       "Kaikki lopettivat työt",
+       "Palkat nousivat"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Miten saajat kokivat tilanteensa?",
+      "options": [
+       "Vähemmän stressiä ja enemmän luottamusta",
+       "Enemmän stressiä",
+       "Ei mitään muutosta"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Miksi päätöksiä ei ole tehty?",
+      "options": [
+       "Kustannukset ovat suuret ja rahoitus vaatisi veronkorotuksia",
+       "Kokeilu epäonnistui kokonaan",
+       "Kukaan ei halunnut perustuloa"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Xã hội và ý kiến",
+    "level": "B2"
+   },
+   {
+    "id": "k-l-tiede",
+    "title": "Luento: kestävä kehitys",
+    "script": "Kestävän kehityksen käsite syntyi tilanteessa, jossa taloudellinen kasvu ja ympäristön kantokyky näyttivät olevan ristiriidassa. Nykyisin sillä tarkoitetaan kehitystä, joka tyydyttää nykyiset tarpeet vaarantamatta tulevien sukupolvien mahdollisuuksia. Käytännössä tavoitteiden yhteensovittaminen on kuitenkin vaikeaa: se, mikä on ekologisesti järkevää, voi olla sosiaalisesti epäoikeudenmukaista. Siksi tarvitaan avointa keskustelua siitä, kuka kantaa muutoksen kustannukset ja kuka hyötyy.",
+    "vi": "Phát triển bền vững ra đời khi tăng trưởng kinh tế và sức chịu đựng môi trường tưởng như mâu thuẫn; nay nghĩa là đáp ứng nhu cầu hiện tại không gây hại cho thế hệ sau. Thực tế khó dung hòa: điều hợp lý về sinh thái có thể bất công về xã hội, nên cần thảo luận mở về ai chịu chi phí và ai hưởng lợi.",
+    "questions": [
+     {
+      "q": "Mitä kestävä kehitys nykyisin tarkoittaa?",
+      "options": [
+       "Nykyiset tarpeet tyydytetään vaarantamatta tulevien sukupolvien mahdollisuuksia",
+       "Talouskasvun lopettamista",
+       "Vain ympäristönsuojelua"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mikä tekee tavoitteiden yhteensovittamisesta vaikeaa?",
+      "options": [
+       "Ekologisesti järkevä voi olla sosiaalisesti epäoikeudenmukaista",
+       "Kukaan ei välitä",
+       "Tutkimusta ei ole"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Mistä tarvitaan avointa keskustelua?",
+      "options": [
+       "Siitä, kuka kantaa kustannukset ja kuka hyötyy",
+       "Siitä, mikä on sään ennuste",
+       "Siitä, kuka on tutkija"
+      ],
+      "answer": 0
+     }
+    ],
+    "topic": "Khoa học và xã hội nâng cao",
+    "level": "C1"
+   }
+  ],
+  "speaking": [
+   {
+    "id": "k-s-terveys",
+    "prompt": "Kerro, miten pidät huolta terveydestäsi. Mitä voisit tehdä enemmän?",
+    "vi": "Bạn chăm sóc sức khỏe thế nào? Bạn có thể làm gì thêm?",
+    "prepare": 45,
+    "seconds": 90,
+    "model": "Pidän huolta terveydestäni liikkumalla ja syömällä monipuolisesti. Kävelen joka päivä noin tunnin ja käyn uimassa kerran viikossa. Yritän nukkua vähintään seitsemän tuntia. Voisin kuitenkin syödä enemmän kasviksia ja juoda vähemmän kahvia. Lisäksi minun pitäisi käydä säännöllisesti terveystarkastuksessa.",
+    "topic": "Sức khỏe",
+    "level": "B1"
+   },
+   {
+    "id": "k-s-asuminen",
+    "prompt": "Kuvaile kotiasi. Millainen asunto sinulla on ja mikä on siinä parasta?",
+    "vi": "Mô tả nhà của bạn: loại căn hộ và điều bạn thích nhất.",
+    "prepare": 30,
+    "seconds": 60,
+    "model": "Asun kolmen huoneen kerrostaloasunnossa. Siinä on olohuone, makuuhuone, keittiö ja sauna. Asunto on toisessa kerroksessa, ja parvekkeelta näkee puistoon. Parasta on valoisa olohuone. Haluaisin vain isomman keittiön.",
+    "topic": "Nhà ở",
+    "level": "A2"
+   },
+   {
+    "id": "k-s-kauppa",
+    "prompt": "Kerro, miten ostat vaatteita tai ruokaa. Käytätkö kauppoja vai verkkokauppaa ja miksi?",
+    "vi": "Bạn mua quần áo hoặc đồ ăn thế nào? Cửa hàng hay mua online, vì sao?",
+    "prepare": 45,
+    "seconds": 90,
+    "model": "Ostan ruoan yleensä lähikaupasta, koska haluan nähdä tuotteet ja ostaa tuoretta ruokaa. Vaatteet tilaan usein verkosta, koska valikoima on suurempi ja hinnat edullisempia. Toisaalta palautukset ovat vaivalloisia, joten kengät ostan kaupasta. Mielestäni paras tapa on yhdistää molemmat.",
+    "topic": "Mua sắm",
+    "level": "B1"
+   },
+   {
+    "id": "k-s-matka",
+    "prompt": "Kerro matkasta, jonka muistat hyvin. Minne menit, kenen kanssa ja mitä teitte?",
+    "vi": "Kể về một chuyến đi bạn nhớ: đi đâu, với ai, làm gì.",
+    "prepare": 45,
+    "seconds": 90,
+    "model": "Muistan hyvin matkan Lappiin viime talvena. Menin sinne ystävän kanssa junalla. Yövyimme mökissä ja kävimme sauna- ja lumikenkäretkellä. Näimme myös revontulet, mikä oli unohtumaton kokemus. Matka oli kylmä mutta rentouttava, ja haluaisin mennä uudelleen.",
+    "topic": "Giao thông và du lịch",
+    "level": "B1"
+   },
+   {
+    "id": "k-s-tyo",
+    "prompt": "Kuvaile työpaikkaa, jossa viihtyisit. Mikä tekee työstä mielekästä sinulle?",
+    "vi": "Mô tả nơi làm việc bạn sẽ thấy thoải mái và điều làm công việc có ý nghĩa.",
+    "prepare": 60,
+    "seconds": 120,
+    "model": "Viihtyisin työpaikassa, jossa ilmapiiri on avoin ja työntekijöitä arvostetaan. Minulle mielekästä työtä on se, josta näen konkreettisen hyödyn muille ihmisille. Lisäksi arvostan joustavia työaikoja ja mahdollisuutta kehittyä. Palkka on tärkeä, mutta pitkällä aikavälillä merkitys ja hyvä tiimi painavat enemmän.",
+    "topic": "Việc làm",
+    "level": "B2"
+   },
+   {
+    "id": "k-s-opiskelu",
+    "prompt": "Kerro, mitä opiskelet tai olet opiskellut. Mikä on helppoa ja mikä vaikeaa?",
+    "vi": "Bạn học gì? Điều gì dễ và điều gì khó?",
+    "prepare": 30,
+    "seconds": 60,
+    "model": "Opiskelen suomea kurssilla kolme kertaa viikossa. Pidän keskustelusta, koska saan puhua muiden kanssa. Kielioppi on vaikeaa, erityisesti sijamuodot. Teen läksyt joka ilta. Haluan oppia hyvin, jotta voin löytää työn.",
+    "topic": "Học tập",
+    "level": "A2"
+   },
+   {
+    "id": "k-s-lapset",
+    "prompt": "Kerro, millaista oli lapsuutesi. Mitä muistat parhaiten ja miten lapsuus on erilainen kuin nykylasten?",
+    "vi": "Tuổi thơ của bạn thế nào? Điều gì nhớ nhất và khác trẻ em ngày nay ra sao?",
+    "prepare": 45,
+    "seconds": 90,
+    "model": "Lapsuuteni oli rauhallinen. Leikimme ulkona koko päivän naapurin lasten kanssa, eikä meillä ollut älypuhelimia. Muistan parhaiten isoäitini keittiön ja hänen ruokansa. Nykylapset viettävät enemmän aikaa sisällä ruudun ääressä. Toisaalta heillä on enemmän mahdollisuuksia oppia uutta.",
+    "topic": "Gia đình và trẻ em",
+    "level": "B1"
+   },
+   {
+    "id": "k-s-saa",
+    "prompt": "Kerro, mistä vuodenajasta pidät eniten ja miksi.",
+    "vi": "Bạn thích mùa nào nhất và vì sao?",
+    "prepare": 30,
+    "seconds": 60,
+    "model": "Pidän kesästä eniten. Silloin on valoisaa ja lämmintä. Voin kävellä ulkona ja uida järvessä. Pidän myös marjoista ja kesäruoasta. Talvi on minulle liian pimeä ja kylmä, mutta lumi on kaunista.",
+    "topic": "Thời tiết và thiên nhiên",
+    "level": "A2"
+   },
+   {
+    "id": "k-s-viranomainen",
+    "prompt": "Kuvaile kokemustasi viranomaisasioinnista. Mikä sujui hyvin, mikä huonosti, ja miten palvelua voisi parantaa?",
+    "vi": "Mô tả trải nghiệm làm việc với cơ quan nhà nước: điều tốt, chưa tốt và cách cải thiện.",
+    "prepare": 60,
+    "seconds": 120,
+    "model": "Asioin viime vuonna maistraatissa osoitteenmuutoksen vuoksi. Verkkopalvelu oli selkeä ja nopea, mutta tunnistautuminen aiheutti ongelmia. Jouduin soittamaan neuvontaan, ja odotusaika oli pitkä. Palvelua voisi parantaa tarjoamalla selkeämmät ohjeet ja chat-palvelun. Kokonaisuutena kokemus oli kuitenkin myönteinen.",
+    "topic": "Cơ quan và dịch vụ công",
+    "level": "B2"
+   },
+   {
+    "id": "k-s-ruoka",
+    "prompt": "Kerro lempiruoastasi. Mistä se on tehty ja milloin syöt sitä?",
+    "vi": "Món ăn yêu thích: làm từ gì, bạn ăn khi nào?",
+    "prepare": 30,
+    "seconds": 60,
+    "model": "Lempiruokani on pho, vietnamilainen nuudelikeitto. Se on tehty riisinuudeleista, lihasta, yrteistä ja liemestä. Syön sitä sunnuntaisin perheen kanssa. Laitan sen itse, ja se vie kolme tuntia. Pidän siitä, koska se on lämmin ja tuoksuu hyvältä.",
+    "topic": "Ăn uống",
+    "level": "A2"
+   },
+   {
+    "id": "k-s-juhlat",
+    "prompt": "Kerro, miten vietät tärkeää juhlaa kotimaassasi. Miten se eroaa Suomen juhlista?",
+    "vi": "Bạn đón một lễ quan trọng ở quê hương thế nào? Khác lễ ở Phần Lan ra sao?",
+    "prepare": 45,
+    "seconds": 90,
+    "model": "Kotimaassani tärkein juhla on kuun uusivuosi, Tết. Perhe kokoontuu yhteen, siivoamme kodin ja valmistamme perinneruokia. Lapset saavat onnirahaa punaisissa kirjekuorissa. Suomessa uusi vuosi on rauhallisempi ja siihen kuuluvat ilotulitteet. Silti molemmissa perhe ja yhdessäolo ovat tärkeitä.",
+    "topic": "Văn hóa và lễ hội",
+    "level": "B1"
+   },
+   {
+    "id": "k-s-tekniikka",
+    "prompt": "Pohdi, miten digitalisaatio on muuttanut arkeasi. Mitkä ovat sen hyödyt ja haitat?",
+    "vi": "Số hóa đã thay đổi cuộc sống hằng ngày của bạn thế nào? Lợi và hại ra sao?",
+    "prepare": 60,
+    "seconds": 120,
+    "model": "Digitalisaatio on helpottanut arkeani monin tavoin. Hoidan pankki- ja virastoasiat verkossa enkä tarvitse jonottaa. Lisäksi pidän yhteyttä perheeseen videopuheluilla. Haittapuolena on, että asioiden hoitaminen vaatii hyvää kielitaitoa ja digitaitoja, mikä voi syrjiä vanhuksia. Siksi tarvitaan edelleen myös ihmisten palveluja.",
+    "topic": "Công nghệ và mạng",
+    "level": "B2"
+   },
+   {
+    "id": "k-s-esittely",
+    "prompt": "Esittele itsesi: nimi, ikä, kotimaa, työ ja perhe.",
+    "vi": "Tự giới thiệu: tên, tuổi, quê hương, nghề và gia đình.",
+    "prepare": 20,
+    "seconds": 45,
+    "model": "Hei! Minun nimeni on Linh. Olen 35-vuotias. Olen Vietnamista. Asun Suomessa. Olen siivooja. Minulla on mies ja kaksi lasta.",
+    "topic": "Chào hỏi và giới thiệu",
+    "level": "A1"
+   },
+   {
+    "id": "k-s-aika",
+    "prompt": "Kerro, mihin aikaan heräät, syöt ja menet nukkumaan.",
+    "vi": "Nói bạn dậy, ăn và đi ngủ lúc mấy giờ.",
+    "prepare": 20,
+    "seconds": 45,
+    "model": "Herään kello kuusi. Syön aamiaisen kello seitsemän. Syön lounaan kello kaksitoista. Menen nukkumaan kello kymmenen.",
+    "topic": "Số, giờ và ngày",
+    "level": "A1"
+   },
+   {
+    "id": "k-s-yhteiskunta",
+    "prompt": "Kerro mielipiteesi: pitäisikö kaupungeissa olla ilmainen joukkoliikenne? Perustele ja arvioi vastaväitteitä.",
+    "vi": "Ý kiến: giao thông công cộng ở thành phố có nên miễn phí? Lập luận và đánh giá phản biện.",
+    "prepare": 60,
+    "seconds": 120,
+    "model": "Kannatan ilmaista joukkoliikennettä osittain. Se lisäisi tasa-arvoa ja vähentäisi autoilua, mikä parantaisi ilmanlaatua. Vastaan voidaan esittää, että ilmaisen liikenteen kustannukset kaatuisivat veronmaksajille ja palvelun laatu voisi heiketä. Siksi ehdottaisin ensin ilmaisia matkoja lapsille ja eläkeläisille ja arvioisin vaikutukset.",
+    "topic": "Xã hội và ý kiến",
+    "level": "B2"
+   },
+   {
+    "id": "k-s-tiede",
+    "prompt": "Pohdi, kuinka vastuullista on käyttää tekoälyä päätöksenteossa. Käsittele sekä hyötyjä että riskejä ja ota kantaa.",
+    "vi": "Việc dùng AI trong ra quyết định có trách nhiệm đến đâu? Xét lợi ích, rủi ro và nêu quan điểm.",
+    "prepare": 90,
+    "seconds": 150,
+    "model": "Tekoälyn käyttö päätöksenteossa tarjoaa selviä hyötyjä: se voi käsitellä suuria tietomääriä nopeasti ja vähentää inhimillisiä virheitä. Riskinä on kuitenkin se, että algoritmit toistavat aineistossa olevia ennakkoluuloja ja päätösten perusteet jäävät läpinäkymättömiksi. Siksi mielestäni tekoäly sopii päätösten tueksi, mutta lopullisen vastuun on oltava ihmisellä, ja päätösten tulee olla perusteltavissa.",
+    "topic": "Khoa học và xã hội nâng cao",
+    "level": "C1"
+   }
+  ],
+  "writing": [
+   {
+    "id": "k-w-terveys",
+    "prompt": "Kirjoita viesti työnantajalle. Olet ollut sairaana kolme päivää ja tuot lääkärintodistuksen. Kerro tilanteesta ja milloin palaat töihin.",
+    "vi": "Viết tin cho chủ: bạn ốm 3 ngày, sẽ nộp giấy bác sĩ, nêu khi nào đi làm lại.",
+    "minWords": 80,
+    "model": "Hei,\n\nolen ollut kolme päivää sairaana, ja lääkäri kirjoitti minulle sairauslomaa maanantaihin asti. Toimitan lääkärintodistuksen heti, kun palaan töihin tiistaina. Pahoittelen poissaoloa. Jos jotain kiireellistä on jäänyt kesken, voin hoitaa sen heti palattuani.\n\nYstävällisin terveisin\nLinh Nguyen",
+    "topic": "Sức khỏe",
+    "level": "B1"
+   },
+   {
+    "id": "k-w-asuminen",
+    "prompt": "Kirjoita ilmoitus: etsit vuokra-asuntoa. Kerro, millaista asuntoa haluat ja paljonko vuokra saa olla.",
+    "vi": "Viết tin tìm thuê nhà: loại nhà và mức giá tối đa.",
+    "minWords": 40,
+    "model": "Hei!\n\nEtsin vuokra-asuntoa Tampereelta. Haluan kaksion, jossa on parveke. Vuokra saa olla enintään 800 euroa kuukaudessa. Voin muuttaa heti. Perheeseeni kuuluu kaksi aikuista ja yksi lapsi. Soita numeroon 040 123 4567.\n\nKiitos!\nLinh",
+    "topic": "Nhà ở",
+    "level": "A2"
+   },
+   {
+    "id": "k-w-kauppa",
+    "prompt": "Kirjoita palaute kauppaan. Kerro, mikä oli hyvää ja mikä huonoa palvelussa, ja anna kehitysehdotus.",
+    "vi": "Viết góp ý cho cửa hàng: điểm tốt, điểm chưa tốt và đề xuất.",
+    "minWords": 80,
+    "model": "Hei,\n\nasioin kaupassanne eilen. Henkilökunta oli ystävällistä ja löysin tarvitsemani nopeasti. Valitettavasti kassajono oli pitkä, koska vain yksi kassa oli auki. Ehdotan, että iltaisin avattaisiin toinen kassa tai lisättäisiin itsepalvelukassoja. Kiitos palvelusta!\n\nYstävällisin terveisin\nLinh Nguyen",
+    "topic": "Mua sắm",
+    "level": "B1"
+   },
+   {
+    "id": "k-w-matka",
+    "prompt": "Kirjoita sähköposti hotellille. Haluat varata huoneen kahdelle yöksi, kysyä aamiaisesta ja pysäköinnistä.",
+    "vi": "Viết email đặt phòng khách sạn 2 đêm, hỏi bữa sáng và chỗ đỗ xe.",
+    "minWords": 80,
+    "model": "Hyvä vastaanottaja,\n\nhaluaisin varata kahden hengen huoneen kahdeksi yöksi 12.–14. heinäkuuta. Kuuluuko aamiainen hintaan? Onko hotellilla maksutonta pysäköintiä, sillä tulemme omalla autolla? Pyydän vahvistusta sähköpostitse.\n\nYstävällisin terveisin\nLinh Nguyen",
+    "topic": "Giao thông và du lịch",
+    "level": "B1"
+   },
+   {
+    "id": "k-w-tyo",
+    "prompt": "Kirjoita vapaamuotoinen työhakemus: haet ravintola-alan esimiestehtävään. Kerro osaamisestasi ja motivaatiostasi.",
+    "vi": "Viết thư xin việc quản lý nhà hàng: năng lực và động lực.",
+    "minWords": 120,
+    "model": "Hyvä rekrytoija,\n\nhaen ravintolavuoropäällikön tehtävää, jonka näin ilmoituksessanne. Olen työskennellyt ravintola-alalla seitsemän vuotta tarjoilijana ja vuoroesimiehenä. Olen oppinut johtamaan tiimiä paineen alla ja huolehtimaan asiakastyytyväisyydestä. Lisäksi hallitsen kassajärjestelmät ja tilaukset.\n\nMotivaationi perustuu siihen, että nautin ihmisten kanssa työskentelystä ja haluan kehittyä esimiehenä. Uskon, että kokemukseni ja joustavuuteni sopivat tehtävään.\n\nYstävällisin terveisin\nLinh Nguyen",
+    "topic": "Việc làm",
+    "level": "B2"
+   },
+   {
+    "id": "k-w-opiskelu",
+    "prompt": "Kirjoita hakemus kurssille. Kerro taustastasi, miksi haet ja mitä odotat kurssilta.",
+    "vi": "Viết đơn đăng ký khóa học: hoàn cảnh, lý do và mong đợi.",
+    "minWords": 80,
+    "model": "Hei,\n\nhaen sähköasentajan perusteiden kurssille. Olen työskennellyt Vietnamissa sähköalalla viisi vuotta, mutta Suomessa tarvitsen suomalaisen pätevyyden. Odotan kurssilta tietoa Suomen sähkömääräyksistä ja mahdollisuutta harjoitella suomen ammattisanastoa. Olen motivoitunut ja valmis opiskelemaan ahkerasti.\n\nYstävällisin terveisin\nLinh Nguyen",
+    "topic": "Học tập",
+    "level": "B1"
+   },
+   {
+    "id": "k-w-lapset",
+    "prompt": "Kirjoita viesti lapsesi opettajalle. Lapsi on sairas eikä tule kouluun. Kerro, milloin hän palaa.",
+    "vi": "Viết tin cho giáo viên: con ốm nghỉ học, nói khi nào quay lại.",
+    "minWords": 40,
+    "model": "Hei,\n\nLapseni Minh on sairas eikä tule tänään kouluun. Hänellä on kuumetta. Hän pysyy kotona huomennakin. Hän palaa kouluun torstaina, jos kuume laskee. Pyydän, että hän saa läksyt.\n\nTerveisin\nLinh Nguyen",
+    "topic": "Gia đình và trẻ em",
+    "level": "A2"
+   },
+   {
+    "id": "k-w-saa",
+    "prompt": "Kirjoita viesti ystävälle. Kerro, millainen sää teillä on, mitä olet tehnyt ja mitä suunnittelet viikonlopuksi.",
+    "vi": "Viết cho bạn: thời tiết ở chỗ bạn, bạn đã làm gì và dự định cuối tuần.",
+    "minWords": 80,
+    "model": "Hei Pekka!\n\nTäällä on nyt kylmä ja lumista. Lämpötila on miinus kahdeksan astetta, ja aurinko paistaa vain vähän. Olen ollut paljon kotona ja leiponut pullaa. Viikonloppuna aion mennä hiihtämään lähimetsään, jos sää sallii. Mitä sinulle kuuluu? Tule käymään!\n\nTerveisin\nLinh",
+    "topic": "Thời tiết và thiên nhiên",
+    "level": "B1"
+   },
+   {
+    "id": "k-w-viranomainen",
+    "prompt": "Kirjoita asiallinen sähköposti Kelaan. Kysy, miksi asumistukihakemuksesi käsittely on kestänyt yli kaksi kuukautta, ja pyydä selvitystä.",
+    "vi": "Viết email chính thức tới Kela: vì sao hồ sơ trợ cấp nhà ở xử lý hơn 2 tháng, yêu cầu giải thích.",
+    "minWords": 100,
+    "model": "Hyvä vastaanottaja,\n\njätin asumistukihakemuksen 3. lokakuuta, mutta en ole saanut vielä päätöstä. Käsittely on kestänyt jo yli kaksi kuukautta, vaikka Kelan sivuilla mainitaan noin kuukauden käsittelyaika. Taloudellinen tilanteeni on vaikeutunut, koska vuokra erääntyy kuukausittain.\n\nPyydän selvitystä, missä vaiheessa hakemukseni on ja tarvitaanko minulta lisätietoja. Toivon vastausta viikon kuluessa.\n\nYstävällisin terveisin\nLinh Nguyen",
+    "topic": "Cơ quan và dịch vụ công",
+    "level": "B2"
+   },
+   {
+    "id": "k-w-ruoka",
+    "prompt": "Kirjoita ravintola-arvostelu. Kerro, mitä söit, millainen palvelu oli ja suosittelisitko paikkaa.",
+    "vi": "Viết đánh giá nhà hàng: bạn ăn gì, phục vụ ra sao, có giới thiệu không.",
+    "minWords": 80,
+    "model": "Kävimme eilen ystävän kanssa ravintola Aallossa. Söin paistettua kuhaa, ja se oli todella herkullista. Palvelu oli nopeaa ja ystävällistä, mutta ravintola oli melko meluisa. Hinnat olivat kohtuulliset. Suosittelen paikkaa, jos haluat hyvää ruokaa ja rennon tunnelman.",
+    "topic": "Ăn uống",
+    "level": "B1"
+   },
+   {
+    "id": "k-w-juhlat",
+    "prompt": "Kirjoita joulukortti työkaverille. Toivota hyvää joulua ja kiitä yhteistyöstä.",
+    "vi": "Viết thiệp Giáng sinh cho đồng nghiệp: chúc mừng và cảm ơn.",
+    "minWords": 40,
+    "model": "Hei Pekka!\n\nHyvää joulua sinulle ja perheellesi! Kiitos hyvästä yhteistyöstä tänä vuonna. Toivon, että saat levätä ja nauttia joulusta. Nähdään taas uuden vuoden alussa!\n\nLämpimin terveisin\nLinh",
+    "topic": "Văn hóa và lễ hội",
+    "level": "A2"
+   },
+   {
+    "id": "k-w-tekniikka",
+    "prompt": "Kirjoita mielipidekirjoitus: Pitäisikö koulussa kieltää puhelimet oppituntien aikana? Perustele kantasi.",
+    "vi": "Viết bài ý kiến: có nên cấm điện thoại trong giờ học? Lập luận.",
+    "minWords": 120,
+    "model": "Puhelinten käyttö oppitunneilla on herättänyt keskustelua. Mielestäni puhelimet pitäisi kieltää tuntien aikana, paitsi silloin, kun opettaja käyttää niitä opetuksessa.\n\nEnsinnäkin puhelin häiritsee keskittymistä. Oppilas, joka odottaa viestiä, ei kuuntele opettajaa. Toiseksi kielto parantaa sosiaalista vuorovaikutusta, kun oppilaat keskustelevat välitunnilla.\n\nToisaalta puhelin voi olla hyödyllinen tiedonhaussa, ja vanhemmat haluavat tavoittaa lapsensa. Näihin huoliin voidaan vastata sallimalla puhelimen käyttö välitunneilla.\n\nKaiken kaikkiaan kielto tukisi oppimista, jos siitä sovitaan selkeästi.",
+    "topic": "Công nghệ và mạng",
+    "level": "B2"
+   },
+   {
+    "id": "k-w-esittely",
+    "prompt": "Kirjoita lyhyt esittely itsestäsi: nimi, ikä, maa ja harrastus.",
+    "vi": "Viết giới thiệu ngắn: tên, tuổi, quê hương và sở thích.",
+    "minWords": 25,
+    "model": "Hei! Minä olen Linh. Olen 35-vuotias. Olen Vietnamista, mutta asun Suomessa. Minun harrastukseni on kävely ja kokkaus. Tykkään myös musiikista.",
+    "topic": "Chào hỏi và giới thiệu",
+    "level": "A1"
+   },
+   {
+    "id": "k-w-aika",
+    "prompt": "Kirjoita viesti ystävälle: ehdota tapaamista ja kerro päivä ja kellonaika.",
+    "vi": "Viết tin rủ bạn gặp nhau: ngày và giờ.",
+    "minWords": 25,
+    "model": "Hei Maija! Tavataanko lauantaina? Voin tulla kello 14. Mennään kahville keskustaan. Sopiiko sinulle? Terveisin Linh",
+    "topic": "Số, giờ và ngày",
+    "level": "A1"
+   },
+   {
+    "id": "k-w-yhteiskunta",
+    "prompt": "Kirjoita lukijan kirje: Pitäisikö ruokahävikistä säätää laki? Esitä perusteluja ja vastaväitteitä.",
+    "vi": "Viết thư bạn đọc: có nên ban hành luật về lãng phí thực phẩm? Nêu lập luận và phản biện.",
+    "minWords": 120,
+    "model": "Ruokahävikki on suuri ympäristöongelma. Mielestäni siitä pitäisi säätää laki, joka velvoittaa kaupat lahjoittamaan syömäkelpoisen ylijäämäruoan.\n\nEnsinnäkin hävikki kuluttaa turhaan vettä, energiaa ja rahaa. Toiseksi samaan aikaan moni ihminen tarvitsee ruoka-apua. Laki ohjaisi ruoan sinne, missä sitä tarvitaan.\n\nToisaalta kaupat voivat pelätä lisävastuuta ja byrokratiaa. Nämä huolet voidaan ottaa huomioon selkeillä ohjeilla ja vastuun rajaamisella.\n\nKokonaisuutena laki olisi askel oikeaan suuntaan, kunhan se toteutetaan järkevästi.",
+    "topic": "Xã hội và ý kiến",
+    "level": "B2"
+   },
+   {
+    "id": "k-w-tiede",
+    "prompt": "Kirjoita esseemäinen teksti aiheesta ”Onko talouskasvu välttämätöntä hyvinvoinnille?” Esitä erilaisia näkökulmia ja johda perusteltu johtopäätös.",
+    "vi": "Viết tiểu luận: Tăng trưởng kinh tế có cần thiết cho phúc lợi? Trình bày nhiều góc nhìn và kết luận có lập luận.",
+    "minWords": 200,
+    "model": "Talouskasvua pidetään usein hyvinvoinnin edellytyksenä, mutta tämä oletus on viime aikoina herättänyt kritiikkiä. Onko kasvu todella välttämätöntä?\n\nKasvun puolustajat korostavat, että se luo työpaikkoja ja verotuloja, joilla rahoitetaan koulutus ja terveydenhuolto. Historiallisesti kasvu on myös vähentänyt köyhyyttä. Ilman sitä sosiaaliturvan ylläpito voi vaikeutua väestön ikääntyessä.\n\nKriitikot huomauttavat kuitenkin, että kasvu on sidoksissa luonnonvarojen kulutukseen ja päästöihin. Lisäksi hyvinvointi ei kasva automaattisesti tulojen mukana: tutkimukset osoittavat, että tietyn tason jälkeen lisärahan vaikutus onnellisuuteen pienenee.\n\nMielestäni kasvu ei ole itseisarvo mutta voi olla väline. Olennaista on kysyä, millainen kasvu on kestävää: sellainen, joka perustuu tehokkuuteen ja innovaatioihin eikä luonnon ylikuluttamiseen. Näin hyvinvointia voidaan edistää ilman, että tulevien sukupolvien mahdollisuudet vaarantuvat.",
+    "topic": "Khoa học và xã hội nâng cao",
+    "level": "C1"
+   }
+  ]
+ }
 }
