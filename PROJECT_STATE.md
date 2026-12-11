@@ -212,3 +212,6 @@ Thêm pack `mo-rong-yki-1` (tools/wordlists/21-mo-rong-yki-1.txt, 630 từ A2–
 
 ## v0.53.0
 - Nghĩa 5 ngôn ngữ cho thêm 300 từ B2 (tâm lý, nghiên cứu, động từ trừu tượng, xã hội, pháp luật, kinh tế, chính trị). Còn 574 từ B2 thiếu nghĩa: `python3 tools/add_word_meanings.py --missing B2 300`. Chỉ push khi npm test đạt (set -e).
+
+## v0.54.0
+- Nghĩa 5 ngôn ngữ cho thêm 300 từ B2 (tôn giáo, lịch sử, địa lý, thiên nhiên, ngữ pháp, y tế, xây dựng, nấu ăn, thành ngữ công việc). Còn 274 từ B2 thiếu nghĩa: `python3 tools/add_word_meanings.py --missing B2 300`. Chỉ push khi npm test đạt (set -e).
