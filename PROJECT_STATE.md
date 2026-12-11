@@ -218,3 +218,6 @@ Thêm pack `mo-rong-yki-1` (tools/wordlists/21-mo-rong-yki-1.txt, 630 từ A2–
 
 ## v0.55.0
 - Nghĩa 5 ngôn ngữ cho 274 từ B2 cuối cùng: toàn bộ từ B2 đã đủ nghĩa en/ru/et/ar/uk. Việc tiếp theo: kiểm tra C1/C2 còn thiếu nghĩa (`python3 tools/add_word_meanings.py --missing C1 300`), rồi tiếp tục mở rộng kho đến 6000 từ. Quét lỗi lẫn chữ (Cyrillic trong et/en, Latin trong ru/uk) và chữ có dấu kiểu Việt (é, ô…) trước khi phát hành. Chỉ push khi npm test đạt (set -e).
+
+## v0.56.0
+- Nghĩa 5 ngôn ngữ cho 300 từ C1 (pháp luật, chính trị, kinh tế, tính cách, từ trừu tượng). Còn 331 từ C1 và 206 từ C2 thiếu nghĩa: `python3 tools/add_word_meanings.py --missing C1 300`. Chỉ push khi npm test đạt (set -e).
