@@ -235,3 +235,6 @@ Thêm pack `mo-rong-yki-1` (tools/wordlists/21-mo-rong-yki-1.txt, 630 từ A2–
 ## v0.60.0
 - Ngữ pháp quyển 4: thêm m4-partikkelit (-kin/-kaan/-han/-pa/-ko), m4-konjunktiot (koska/vaikka/jotta/sillä/kunnes, cặp liên từ), m4-sanajarjestys (thứ tự từ, thông tin cũ/mới); 37 chủ điểm, đủ 6 ngôn ngữ. LƯU Ý: bảng chỉ được chứa tiếng Phần Lan (kể cả cột nghĩa).
 - Còn lại quyển 4: infinitiivi 3–4 nâng cao, potentiaali, passiivi nâng cao; rồi quyển 5 (C1–C2).
+
+## v0.61.0
+- Ngữ pháp quyển 4 HOÀN THÀNH (9 chủ điểm B1.2–B2): thêm m4-nominalisaatio, m4-potentiaali, m4-passiivi-lisaa. Tổng 40 chủ điểm, đủ 6 ngôn ngữ. Việc tiếp cho ngữ pháp (nếu muốn): quyển 5 C1–C2 (cần khai báo thêm sách 5 trong tools/add_mestari.py BOOKS và tracks.js: 5 → C1).
