@@ -7946,5 +7946,1205 @@
  "päättyä": {
   "fi": "Kurssi päättyy joulukuussa.",
   "vi": "Khóa học kết thúc vào tháng Mười hai."
+ },
+ "hermostua": {
+  "fi": "Hän hermostui, kun puhelin soi kesken kokouksen.",
+  "vi": "Anh ấy trở nên căng thẳng khi điện thoại reo giữa cuộc họp."
+ },
+ "uupumus": {
+  "fi": "Pitkä työviikko aiheutti uupumusta.",
+  "vi": "Tuần làm việc dài gây ra sự kiệt sức."
+ },
+ "nyrjähdys": {
+  "fi": "Nilkan nyrjähdys paranee muutamassa viikossa.",
+  "vi": "Bong gân mắt cá chân lành sau vài tuần."
+ },
+ "mustelma": {
+  "fi": "Kaaduin, ja käteeni tuli iso mustelma.",
+  "vi": "Tôi ngã và tay tôi bị một vết bầm lớn."
+ },
+ "palovamma": {
+  "fi": "Keittiössä sain pienen palovamman.",
+  "vi": "Tôi bị một vết bỏng nhỏ trong bếp."
+ },
+ "näyte": {
+  "fi": "Laboratorio tutki verinäytteen.",
+  "vi": "Phòng xét nghiệm đã kiểm tra mẫu máu."
+ },
+ "sivuvaikutus": {
+  "fi": "Lääkkeellä voi olla sivuvaikutuksia.",
+  "vi": "Thuốc có thể có tác dụng phụ."
+ },
+ "väitöskirja": {
+  "fi": "Hän kirjoittaa väitöskirjaa ilmastonmuutoksesta.",
+  "vi": "Cô ấy đang viết luận án tiến sĩ về biến đổi khí hậu."
+ },
+ "reputtaa": {
+  "fi": "Hän reputti ajokokeen ensimmäisellä kerralla.",
+  "vi": "Anh ấy trượt kỳ thi lái xe ngay lần đầu."
+ },
+ "rekrytoida": {
+  "fi": "Yritys rekrytoi uusia myyjiä syksyllä.",
+  "vi": "Công ty tuyển dụng nhân viên bán hàng mới vào mùa thu."
+ },
+ "erota": {
+  "fi": "Ministeri erosi tehtävästään.",
+  "vi": "Bộ trưởng đã từ chức."
+ },
+ "siirtyä": {
+  "fi": "Siirrymme seuraavaan aiheeseen.",
+  "vi": "Chúng ta chuyển sang chủ đề tiếp theo."
+ },
+ "ylennys": {
+  "fi": "Sain ylennyksen keväällä.",
+  "vi": "Tôi được thăng chức vào mùa xuân."
+ },
+ "koeaika": {
+  "fi": "Koeaika kestää neljä kuukautta.",
+  "vi": "Thời gian thử việc kéo dài bốn tháng."
+ },
+ "määräaikainen": {
+  "fi": "Minulla on määräaikainen työsopimus.",
+  "vi": "Tôi có hợp đồng lao động có thời hạn."
+ },
+ "turvallisuus": {
+  "fi": "Lasten turvallisuus on tärkeintä.",
+  "vi": "An toàn của trẻ em là quan trọng nhất."
+ },
+ "mieliala": {
+  "fi": "Hänen mielialansa parani kesällä.",
+  "vi": "Tâm trạng của anh ấy tốt lên vào mùa hè."
+ },
+ "mielenterveys": {
+  "fi": "Liikunta tukee mielenterveyttä.",
+  "vi": "Vận động hỗ trợ sức khỏe tâm thần."
+ },
+ "masennus": {
+  "fi": "Masennus on yleinen sairaus.",
+  "vi": "Trầm cảm là một bệnh phổ biến."
+ },
+ "ahdistus": {
+  "fi": "Ahdistus voi tuntua rintakehässä.",
+  "vi": "Chứng lo âu có thể cảm thấy ở vùng ngực."
+ },
+ "paniikki": {
+  "fi": "Väkijoukossa hän joutui paniikkiin.",
+  "vi": "Giữa đám đông, anh ấy rơi vào hoảng loạn."
+ },
+ "trauma": {
+  "fi": "Onnettomuus jätti hänelle trauman.",
+  "vi": "Vụ tai nạn để lại cho anh ấy một chấn thương tâm lý."
+ },
+ "terapia": {
+  "fi": "Terapia auttoi häntä jaksamaan.",
+  "vi": "Liệu pháp đã giúp anh ấy có sức vượt qua."
+ },
+ "itsetunto": {
+  "fi": "Kehut vahvistavat lapsen itsetuntoa.",
+  "vi": "Lời khen củng cố lòng tự trọng của trẻ."
+ },
+ "itseluottamus": {
+  "fi": "Harjoittelu antaa itseluottamusta.",
+  "vi": "Luyện tập mang lại sự tự tin."
+ },
+ "motivaatio": {
+  "fi": "Minulta puuttuu motivaatio opiskeluun.",
+  "vi": "Tôi thiếu động lực học tập."
+ },
+ "tahto": {
+  "fi": "Hänellä on vahva tahto.",
+  "vi": "Anh ấy có ý chí mạnh mẽ."
+ },
+ "päättäväisyys": {
+  "fi": "Päättäväisyys vei hänet maaliin.",
+  "vi": "Sự quyết đoán đã đưa anh ấy về đích."
+ },
+ "sinnikkyys": {
+  "fi": "Sinnikkyys palkitaan lopulta.",
+  "vi": "Sự kiên trì cuối cùng sẽ được đền đáp."
+ },
+ "kärsivällisyys": {
+  "fi": "Kielen oppiminen vaatii kärsivällisyyttä.",
+  "vi": "Học một ngôn ngữ đòi hỏi sự kiên nhẫn."
+ },
+ "malttamaton": {
+  "fi": "Lapset olivat malttamattomia odottamaan joulua.",
+  "vi": "Bọn trẻ thiếu kiên nhẫn chờ đến Giáng sinh."
+ },
+ "itsekäs": {
+  "fi": "Itsekäs ihminen ajattelee vain itseään.",
+  "vi": "Người ích kỷ chỉ nghĩ đến bản thân."
+ },
+ "epäitsekäs": {
+  "fi": "Hän teki epäitsekkään teon.",
+  "vi": "Anh ấy đã làm một việc vị tha."
+ },
+ "avulias": {
+  "fi": "Naapurimme on aina avulias.",
+  "vi": "Hàng xóm của chúng tôi lúc nào cũng hay giúp đỡ."
+ },
+ "herkkä": {
+  "fi": "Pieni lapsi on herkkä melulle.",
+  "vi": "Đứa trẻ nhỏ nhạy cảm với tiếng ồn."
+ },
+ "tunteellinen": {
+  "fi": "Elokuva oli hyvin tunteellinen.",
+  "vi": "Bộ phim rất giàu cảm xúc."
+ },
+ "järkevä": {
+  "fi": "Se on järkevä ratkaisu.",
+  "vi": "Đó là một giải pháp hợp lý."
+ },
+ "luovuus": {
+  "fi": "Luovuus tarvitsee vapautta.",
+  "vi": "Sự sáng tạo cần tự do."
+ },
+ "mielikuvitus": {
+  "fi": "Lapsella on vilkas mielikuvitus.",
+  "vi": "Đứa trẻ có trí tưởng tượng phong phú."
+ },
+ "keskittymiskyky": {
+  "fi": "Univaje heikentää keskittymiskykyä.",
+  "vi": "Thiếu ngủ làm giảm khả năng tập trung."
+ },
+ "häiritä": {
+  "fi": "Älä häiritse minua, kun työskentelen.",
+  "vi": "Đừng làm phiền tôi khi tôi đang làm việc."
+ },
+ "häiriö": {
+  "fi": "Verkossa oli häiriö koko aamun.",
+  "vi": "Mạng bị trục trặc suốt buổi sáng."
+ },
+ "käyttäytyminen": {
+  "fi": "Hänen käyttäytymisensä muuttui äkillisesti.",
+  "vi": "Hành vi của anh ấy thay đổi đột ngột."
+ },
+ "persoonallisuus": {
+  "fi": "Hänellä on lämmin persoonallisuus.",
+  "vi": "Anh ấy có một nhân cách ấm áp."
+ },
+ "ominaisuus": {
+  "fi": "Tässä puhelimessa on monta hyvää ominaisuutta.",
+  "vi": "Chiếc điện thoại này có nhiều tính năng tốt."
+ },
+ "vahvuus": {
+  "fi": "Hänen vahvuutensa on kielitaito.",
+  "vi": "Điểm mạnh của anh ấy là năng lực ngôn ngữ."
+ },
+ "heikkous": {
+  "fi": "Tunnista omat heikkoutesi.",
+  "vi": "Hãy nhận ra những điểm yếu của mình."
+ },
+ "oivaltaa": {
+  "fi": "Hän oivalsi äkkiä, mitä opettaja tarkoitti.",
+  "vi": "Anh ấy chợt nhận ra giáo viên muốn nói gì."
+ },
+ "oivallus": {
+  "fi": "Se oli tärkeä oivallus.",
+  "vi": "Đó là một sự thấu hiểu quan trọng."
+ },
+ "tietoisuus": {
+  "fi": "Ympäristöasioiden tietoisuus on kasvanut.",
+  "vi": "Nhận thức về các vấn đề môi trường đã tăng lên."
+ },
+ "tiedostaa": {
+  "fi": "Tiedostan riskin, mutta otan sen.",
+  "vi": "Tôi nhận thức được rủi ro nhưng vẫn chấp nhận."
+ },
+ "tiedostamaton": {
+  "fi": "Tapa on usein tiedostamaton.",
+  "vi": "Thói quen thường là vô thức."
+ },
+ "painostaa": {
+  "fi": "Älä painosta häntä päätökseen.",
+  "vi": "Đừng gây áp lực để anh ấy quyết định."
+ },
+ "pakottaa": {
+  "fi": "Kukaan ei voi pakottaa sinua.",
+  "vi": "Không ai có thể ép buộc bạn."
+ },
+ "nautinto": {
+  "fi": "Hyvä ruoka on suuri nautinto.",
+  "vi": "Đồ ăn ngon là một niềm khoái cảm lớn."
+ },
+ "pettymys": {
+  "fi": "Tulos oli suuri pettymys.",
+  "vi": "Kết quả là một sự thất vọng lớn."
+ },
+ "katumus": {
+  "fi": "Hän tunsi katumusta sanoistaan.",
+  "vi": "Anh ấy cảm thấy hối hận về lời nói của mình."
+ },
+ "katua": {
+  "fi": "En kadu päätöstäni.",
+  "vi": "Tôi không hối hận về quyết định của mình."
+ },
+ "sulkeutunut": {
+  "fi": "Hän on hiljainen ja sulkeutunut.",
+  "vi": "Cô ấy trầm lặng và khép kín."
+ },
+ "pelkuri": {
+  "fi": "Älä ole pelkuri, vaan puhu totta.",
+  "vi": "Đừng là kẻ hèn nhát, hãy nói thật."
+ },
+ "itsepäinen": {
+  "fi": "Pieni poika on itsepäinen.",
+  "vi": "Cậu bé khá bướng bỉnh."
+ },
+ "nöyrä": {
+  "fi": "Voittaja pysyi nöyränä.",
+  "vi": "Người chiến thắng vẫn khiêm tốn."
+ },
+ "ylimielinen": {
+  "fi": "Ylimielinen esimies ei kuuntele muita.",
+  "vi": "Người quản lý kiêu ngạo không lắng nghe người khác."
+ },
+ "epäluuloinen": {
+  "fi": "Hän on epäluuloinen vieraita kohtaan.",
+  "vi": "Anh ấy đa nghi với người lạ."
+ },
+ "luottavainen": {
+  "fi": "Olen luottavainen tulevaisuuden suhteen.",
+  "vi": "Tôi tin tưởng vào tương lai."
+ },
+ "tutkimusmenetelmä": {
+  "fi": "Valitsimme haastattelun tutkimusmenetelmäksi.",
+  "vi": "Chúng tôi chọn phỏng vấn làm phương pháp nghiên cứu."
+ },
+ "vastaaja": {
+  "fi": "Kyselyyn osallistui sata vastaajaa.",
+  "vi": "Cuộc khảo sát có một trăm người trả lời."
+ },
+ "otos": {
+  "fi": "Otos oli liian pieni.",
+  "vi": "Mẫu thống kê quá nhỏ."
+ },
+ "lähdeviite": {
+  "fi": "Jokaisessa väitteessä pitää olla lähdeviite.",
+  "vi": "Mỗi nhận định đều phải có trích dẫn nguồn."
+ },
+ "lähdeluettelo": {
+  "fi": "Lähdeluettelo on työn lopussa.",
+  "vi": "Danh mục tài liệu tham khảo nằm ở cuối bài."
+ },
+ "näkökohta": {
+  "fi": "Tässä on vielä yksi tärkeä näkökohta.",
+  "vi": "Ở đây còn một khía cạnh quan trọng nữa."
+ },
+ "tarkastella": {
+  "fi": "Tarkastellaan asiaa toisesta suunnasta.",
+  "vi": "Hãy xem xét vấn đề từ một hướng khác."
+ },
+ "perustelu": {
+  "fi": "Anna perustelu mielipiteellesi.",
+  "vi": "Hãy đưa ra lý lẽ cho ý kiến của bạn."
+ },
+ "argumentti": {
+  "fi": "Hänen argumenttinsa oli vakuuttava.",
+  "vi": "Lập luận của anh ấy rất thuyết phục."
+ },
+ "väittämä": {
+  "fi": "Tämä väittämä ei pidä paikkaansa.",
+  "vi": "Mệnh đề này không đúng."
+ },
+ "kritiikki": {
+  "fi": "Hän otti kritiikin vastaan rauhallisesti.",
+  "vi": "Anh ấy tiếp nhận lời phê phán một cách bình tĩnh."
+ },
+ "kriittinen": {
+  "fi": "Pysy kriittisenä uutisia lukiessasi.",
+  "vi": "Hãy giữ tinh thần phê phán khi đọc tin tức."
+ },
+ "objektiivinen": {
+  "fi": "Tutkijan pitää olla objektiivinen.",
+  "vi": "Nhà nghiên cứu phải khách quan."
+ },
+ "subjektiivinen": {
+  "fi": "Kauneus on subjektiivinen kokemus.",
+  "vi": "Cái đẹp là một trải nghiệm chủ quan."
+ },
+ "yleistää": {
+  "fi": "Yhdestä tapauksesta ei voi yleistää.",
+  "vi": "Không thể khái quát hóa từ một trường hợp."
+ },
+ "yleistys": {
+  "fi": "Se on liian karkea yleistys.",
+  "vi": "Đó là một sự khái quát quá thô."
+ },
+ "poikkeus": {
+  "fi": "Jokaisessa säännössä on poikkeus.",
+  "vi": "Quy tắc nào cũng có ngoại lệ."
+ },
+ "ilmiö": {
+  "fi": "Ilmiö on tuttu monissa maissa.",
+  "vi": "Hiện tượng này quen thuộc ở nhiều nước."
+ },
+ "käsite": {
+  "fi": "Selitä tämä käsite omin sanoin.",
+  "vi": "Hãy giải thích khái niệm này bằng lời của bạn."
+ },
+ "määritelmä": {
+  "fi": "Sanakirjassa on tarkka määritelmä.",
+  "vi": "Trong từ điển có định nghĩa chính xác."
+ },
+ "määritellä": {
+  "fi": "Voitko määritellä sanan \"kestävä\"?",
+  "vi": "Bạn có thể định nghĩa từ \"bền vững\" không?"
+ },
+ "luokitella": {
+  "fi": "Aineisto luokiteltiin kolmeen ryhmään.",
+  "vi": "Tài liệu được phân loại thành ba nhóm."
+ },
+ "luokitus": {
+  "fi": "Luokitus perustuu ikään.",
+  "vi": "Sự phân loại dựa trên độ tuổi."
+ },
+ "osatekijä": {
+  "fi": "Hinta on yksi osatekijä.",
+  "vi": "Giá cả là một thành tố."
+ },
+ "seikka": {
+  "fi": "Otin huomioon kaikki olennaiset seikat.",
+  "vi": "Tôi đã xét đến mọi yếu tố thiết yếu."
+ },
+ "ristiriitainen": {
+  "fi": "Tiedot ovat ristiriitaisia.",
+  "vi": "Thông tin mâu thuẫn nhau."
+ },
+ "johdonmukainen": {
+  "fi": "Hänen toimintansa on johdonmukaista.",
+  "vi": "Cách làm của anh ấy nhất quán."
+ },
+ "looginen": {
+  "fi": "Selitys on looginen.",
+  "vi": "Lời giải thích rất hợp lý."
+ },
+ "ajankohtainen": {
+  "fi": "Aihe on edelleen ajankohtainen.",
+  "vi": "Chủ đề này vẫn còn mang tính thời sự."
+ },
+ "olennainen": {
+  "fi": "Kerro vain olennainen.",
+  "vi": "Chỉ cần nói điều cốt lõi."
+ },
+ "merkityksellinen": {
+  "fi": "Työ tuntuu merkitykselliseltä.",
+  "vi": "Công việc có cảm giác ý nghĩa."
+ },
+ "merkityksetön": {
+  "fi": "Tämä ero on lähes merkityksetön.",
+  "vi": "Sự khác biệt này gần như không đáng kể."
+ },
+ "epäolennainen": {
+  "fi": "Epäolennaiset tiedot jätettiin pois.",
+  "vi": "Những thông tin không thiết yếu đã bị bỏ đi."
+ },
+ "ilmeinen": {
+  "fi": "Virhe oli ilmeinen.",
+  "vi": "Lỗi này hiển nhiên."
+ },
+ "ilmeisesti": {
+  "fi": "Hän on ilmeisesti unohtanut kokouksen.",
+  "vi": "Có vẻ anh ấy đã quên cuộc họp."
+ },
+ "pääosin": {
+  "fi": "Kokous sujui pääosin hyvin.",
+  "vi": "Cuộc họp phần lớn diễn ra tốt đẹp."
+ },
+ "nimenomaan": {
+  "fi": "Haluan nimenomaan tämän mallin.",
+  "vi": "Tôi muốn chính mẫu này."
+ },
+ "lähinnä": {
+  "fi": "Asiakkaat ovat lähinnä nuoria.",
+  "vi": "Khách hàng chủ yếu là người trẻ."
+ },
+ "ennustaa": {
+  "fi": "Sääasema ennustaa sadetta huomiseksi.",
+  "vi": "Đài khí tượng dự đoán ngày mai có mưa."
+ },
+ "ehkäistä": {
+  "fi": "Rokotus voi ehkäistä taudin.",
+  "vi": "Tiêm chủng có thể ngăn ngừa bệnh."
+ },
+ "torjua": {
+  "fi": "Kunta yrittää torjua syrjäytymistä.",
+  "vi": "Chính quyền địa phương cố gắng chống lại tình trạng bị gạt ra ngoài xã hội."
+ },
+ "rajoittaa": {
+  "fi": "Laki rajoittaa nopeutta kaupungissa.",
+  "vi": "Luật hạn chế tốc độ trong thành phố."
+ },
+ "rajoitus": {
+  "fi": "Tilassa on voimassa kävijämäärän rajoitus.",
+  "vi": "Không gian này có giới hạn số lượng khách."
+ },
+ "laajentaa": {
+  "fi": "Yritys laajentaa toimintaansa ulkomaille.",
+  "vi": "Công ty mở rộng hoạt động ra nước ngoài."
+ },
+ "laajentua": {
+  "fi": "Kaupunki laajentuu nopeasti.",
+  "vi": "Thành phố mở rộng nhanh chóng."
+ },
+ "supistaa": {
+  "fi": "Kunta supistaa palveluita.",
+  "vi": "Địa phương cắt giảm các dịch vụ."
+ },
+ "tehostaa": {
+  "fi": "Uusi ohjelma tehostaa työtä.",
+  "vi": "Phần mềm mới giúp công việc hiệu quả hơn."
+ },
+ "nopeuttaa": {
+  "fi": "Voimme nopeuttaa prosessia.",
+  "vi": "Chúng ta có thể đẩy nhanh quy trình."
+ },
+ "hidastaa": {
+  "fi": "Liukas tie hidasti liikennettä.",
+  "vi": "Mặt đường trơn làm giao thông chậm lại."
+ },
+ "korvata": {
+  "fi": "Vakuutus korvaa vahingon.",
+  "vi": "Bảo hiểm bồi thường thiệt hại."
+ },
+ "täydentää": {
+  "fi": "Täydennä vastaustasi esimerkillä.",
+  "vi": "Hãy bổ sung ví dụ vào câu trả lời của bạn."
+ },
+ "erottaa": {
+  "fi": "Hän ei erota näitä värejä toisistaan.",
+  "vi": "Anh ấy không phân biệt được những màu này."
+ },
+ "jakautua": {
+  "fi": "Oppilaat jakautuivat kolmeen ryhmään.",
+  "vi": "Học sinh chia thành ba nhóm."
+ },
+ "vaikeuttaa": {
+  "fi": "Lumi vaikeuttaa liikkumista.",
+  "vi": "Tuyết làm việc đi lại khó khăn hơn."
+ },
+ "helpottaa": {
+  "fi": "Uusi sovellus helpottaa arkea.",
+  "vi": "Ứng dụng mới làm cuộc sống thường ngày dễ dàng hơn."
+ },
+ "edistää": {
+  "fi": "Liikunta edistää terveyttä.",
+  "vi": "Vận động thúc đẩy sức khỏe."
+ },
+ "edistys": {
+  "fi": "Hän on tehnyt suurta edistystä suomen kielessä.",
+  "vi": "Anh ấy đã tiến bộ lớn trong tiếng Phần Lan."
+ },
+ "heikentää": {
+  "fi": "Stressi heikentää vastustuskykyä.",
+  "vi": "Căng thẳng làm suy yếu sức đề kháng."
+ },
+ "vahvistaa": {
+  "fi": "Vahvista varauksesi sähköpostilla.",
+  "vi": "Hãy xác nhận đặt chỗ của bạn bằng email."
+ },
+ "korostua": {
+  "fi": "Yhteistyön merkitys korostuu kriisissä.",
+  "vi": "Tầm quan trọng của hợp tác nổi bật lên trong khủng hoảng."
+ },
+ "pienentää": {
+  "fi": "Voit pienentää kuvan kokoa.",
+  "vi": "Bạn có thể thu nhỏ kích thước ảnh."
+ },
+ "suurentaa": {
+  "fi": "Suurenna kuva, niin näet yksityiskohdat.",
+  "vi": "Hãy phóng to ảnh thì bạn sẽ thấy chi tiết."
+ },
+ "kohdistaa": {
+  "fi": "Kampanja kohdistetaan nuorille.",
+  "vi": "Chiến dịch nhắm vào giới trẻ."
+ },
+ "kohdistua": {
+  "fi": "Kritiikki kohdistui päätöksentekoon.",
+  "vi": "Lời phê phán hướng vào quá trình ra quyết định."
+ },
+ "ylläpitää": {
+  "fi": "Hän ylläpitää yhdistyksen verkkosivuja.",
+  "vi": "Anh ấy duy trì trang web của hội."
+ },
+ "ylläpito": {
+  "fi": "Sivuston ylläpito vie aikaa.",
+  "vi": "Việc duy trì trang web tốn thời gian."
+ },
+ "huoltaa": {
+  "fi": "Auto pitää huoltaa kerran vuodessa.",
+  "vi": "Xe ô tô cần được bảo dưỡng mỗi năm một lần."
+ },
+ "toimittaa": {
+  "fi": "Myyjä toimittaa tuotteen kotiin.",
+  "vi": "Người bán giao sản phẩm tận nhà."
+ },
+ "hankinta": {
+  "fi": "Uuden koneen hankinta on kallis.",
+  "vi": "Việc mua máy mới tốn kém."
+ },
+ "kerääntyä": {
+  "fi": "Ihmiset kerääntyivät torille.",
+  "vi": "Mọi người tụ tập ở quảng trường."
+ },
+ "velvoittaa": {
+  "fi": "Sopimus velvoittaa molempia osapuolia.",
+  "vi": "Hợp đồng ràng buộc cả hai bên."
+ },
+ "sitoutua": {
+  "fi": "Hän sitoutui projektiin kokonaan.",
+  "vi": "Anh ấy cam kết hoàn toàn với dự án."
+ },
+ "sitoumus": {
+  "fi": "Tämä on pitkäaikainen sitoumus.",
+  "vi": "Đây là một cam kết lâu dài."
+ },
+ "luopua": {
+  "fi": "Hän luopui tupakoinnista.",
+  "vi": "Anh ấy từ bỏ việc hút thuốc."
+ },
+ "pidättäytyä": {
+  "fi": "Pidättäydy alkoholista hoidon aikana.",
+  "vi": "Hãy kiêng rượu trong thời gian điều trị."
+ },
+ "väistää": {
+  "fi": "Kuljettaja väisti kaatuneen puun.",
+  "vi": "Tài xế né cái cây đổ."
+ },
+ "ohjaus": {
+  "fi": "Opiskelija sai hyvää ohjausta.",
+  "vi": "Sinh viên nhận được sự hướng dẫn tốt."
+ },
+ "ohjeistaa": {
+  "fi": "Esimies ohjeisti uudet työntekijät.",
+  "vi": "Quản lý đã hướng dẫn nhân viên mới."
+ },
+ "kehottaa": {
+  "fi": "Poliisi kehotti kansalaisia pysymään sisällä.",
+  "vi": "Cảnh sát kêu gọi người dân ở trong nhà."
+ },
+ "estyä": {
+  "fi": "Pääsy estyi vian vuoksi.",
+  "vi": "Việc truy cập bị chặn vì lỗi."
+ },
+ "tuomita": {
+  "fi": "Tuomioistuin tuomitsi hänet sakkoihin.",
+  "vi": "Tòa án phạt tiền anh ấy."
+ },
+ "vapauttaa": {
+  "fi": "Hänet vapautettiin kaikista syytteistä.",
+  "vi": "Anh ấy được miễn mọi cáo buộc."
+ },
+ "vahvistua": {
+  "fi": "Yhteistyö on vahvistunut vuosien aikana.",
+  "vi": "Sự hợp tác đã trở nên mạnh hơn qua nhiều năm."
+ },
+ "heikentyä": {
+  "fi": "Hänen kuntonsa heikentyi.",
+  "vi": "Thể trạng của anh ấy yếu đi."
+ },
+ "vakiintua": {
+  "fi": "Tapa on vakiintunut.",
+  "vi": "Thói quen này đã trở nên ổn định."
+ },
+ "ratketa": {
+  "fi": "Ongelma ratkesi lopulta.",
+  "vi": "Vấn đề cuối cùng đã được giải quyết."
+ },
+ "selkiintyä": {
+  "fi": "Tilanne selkiintyi illalla.",
+  "vi": "Tình hình trở nên rõ ràng vào buổi tối."
+ },
+ "syventää": {
+  "fi": "Haluan syventää osaamistani.",
+  "vi": "Tôi muốn đào sâu năng lực của mình."
+ },
+ "syventyä": {
+  "fi": "Hän syventyi kirjaan kokonaan.",
+  "vi": "Anh ấy hoàn toàn đắm chìm vào cuốn sách."
+ },
+ "paljastaa": {
+  "fi": "Tutkimus paljasti uusia tietoja.",
+  "vi": "Nghiên cứu tiết lộ thông tin mới."
+ },
+ "paljastua": {
+  "fi": "Totuus paljastui myöhemmin.",
+  "vi": "Sự thật sau đó bị lộ ra."
+ },
+ "salata": {
+  "fi": "Älä salaa totuutta minulta.",
+  "vi": "Đừng giấu tôi sự thật."
+ },
+ "seuraamus": {
+  "fi": "Päätöksellä oli vakavia seuraamuksia.",
+  "vi": "Quyết định này gây ra hậu quả nghiêm trọng."
+ },
+ "olosuhde": {
+  "fi": "Olosuhteet muuttuivat nopeasti.",
+  "vi": "Hoàn cảnh thay đổi nhanh chóng."
+ },
+ "vuorovaikutus": {
+  "fi": "Hyvä vuorovaikutus parantaa oppimista.",
+  "vi": "Tương tác tốt cải thiện việc học."
+ },
+ "riippuvuus": {
+  "fi": "Riippuvuus vaatii hoitoa.",
+  "vi": "Chứng nghiện cần được điều trị."
+ },
+ "riippumaton": {
+  "fi": "Toimittajan pitää olla riippumaton.",
+  "vi": "Nhà báo phải độc lập."
+ },
+ "etuoikeus": {
+  "fi": "Hyvä koulutus on etuoikeus.",
+  "vi": "Giáo dục tốt là một đặc quyền."
+ },
+ "epätasa-arvo": {
+  "fi": "Epätasa-arvo kasvoi kaupungissa.",
+  "vi": "Bất bình đẳng gia tăng trong thành phố."
+ },
+ "eriarvoisuus": {
+  "fi": "Eriarvoisuus vaikuttaa terveyteen.",
+  "vi": "Sự bất bình đẳng ảnh hưởng đến sức khỏe."
+ },
+ "köyhyys": {
+  "fi": "Köyhyys on edelleen ongelma.",
+  "vi": "Nghèo đói vẫn là một vấn đề."
+ },
+ "vauraus": {
+  "fi": "Maan vauraus perustuu koulutukseen.",
+  "vi": "Sự thịnh vượng của đất nước dựa trên giáo dục."
+ },
+ "hyvinvointi": {
+  "fi": "Työntekijöiden hyvinvointi on tärkeää.",
+  "vi": "Phúc lợi của người lao động rất quan trọng."
+ },
+ "hyvinvointivaltio": {
+  "fi": "Suomi on pohjoismainen hyvinvointivaltio.",
+  "vi": "Phần Lan là một nhà nước phúc lợi Bắc Âu."
+ },
+ "turva": {
+  "fi": "Lapset tarvitsevat turvaa.",
+  "vi": "Trẻ em cần sự an toàn."
+ },
+ "elintaso": {
+  "fi": "Elintaso on noussut.",
+  "vi": "Mức sống đã tăng lên."
+ },
+ "elämänlaatu": {
+  "fi": "Uni parantaa elämänlaatua.",
+  "vi": "Giấc ngủ cải thiện chất lượng cuộc sống."
+ },
+ "työelämä": {
+  "fi": "Hän siirtyi työelämään valmistuttuaan.",
+  "vi": "Anh ấy bước vào đời sống lao động sau khi tốt nghiệp."
+ },
+ "kuluttajansuoja": {
+  "fi": "Kuluttajansuoja suojaa ostajaa.",
+  "vi": "Bảo vệ người tiêu dùng che chở cho người mua."
+ },
+ "kehityssuunta": {
+  "fi": "Kehityssuunta on myönteinen.",
+  "vi": "Xu hướng phát triển là tích cực."
+ },
+ "suuntaus": {
+  "fi": "Uusi suuntaus yleistyy nuorten keskuudessa.",
+  "vi": "Xu hướng mới trở nên phổ biến trong giới trẻ."
+ },
+ "merkittävä": {
+  "fi": "Muutos on merkittävä.",
+  "vi": "Thay đổi này đáng kể."
+ },
+ "kiistaton": {
+  "fi": "Se on kiistaton tosiasia.",
+  "vi": "Đó là sự thật không thể chối cãi."
+ },
+ "kiistanalainen": {
+  "fi": "Päätös oli kiistanalainen.",
+  "vi": "Quyết định này gây tranh cãi."
+ },
+ "kestämätön": {
+  "fi": "Tilanne on kestämätön.",
+  "vi": "Tình hình không thể chịu nổi."
+ },
+ "tehoton": {
+  "fi": "Vanha järjestelmä on tehoton.",
+  "vi": "Hệ thống cũ không hiệu quả."
+ },
+ "hyödytön": {
+  "fi": "Tämä työkalu on hyödytön.",
+  "vi": "Dụng cụ này vô dụng."
+ },
+ "välitön": {
+  "fi": "Tarvitsemme välitöntä apua.",
+  "vi": "Chúng tôi cần sự giúp đỡ tức thì."
+ },
+ "tilapäinen": {
+  "fi": "Ratkaisu on vain tilapäinen.",
+  "vi": "Giải pháp này chỉ là tạm thời."
+ },
+ "pysyvä": {
+  "fi": "Hän sai pysyvän työpaikan.",
+  "vi": "Anh ấy có được công việc cố định."
+ },
+ "väliaikainen": {
+  "fi": "Väliaikainen silta avataan huomenna.",
+  "vi": "Cây cầu tạm sẽ mở vào ngày mai."
+ },
+ "toistuva": {
+  "fi": "Toistuva virhe ärsytti kaikkia.",
+  "vi": "Lỗi lặp đi lặp lại làm mọi người bực mình."
+ },
+ "satunnainen": {
+  "fi": "Satunnainen kävijä ei tunne paikkaa.",
+  "vi": "Khách thỉnh thoảng ghé không biết nơi này."
+ },
+ "epäsäännöllinen": {
+  "fi": "Hän elää epäsäännöllistä elämää.",
+  "vi": "Anh ấy sống một cuộc sống không đều đặn."
+ },
+ "odottamaton": {
+  "fi": "Se oli odottamaton yllätys.",
+  "vi": "Đó là một bất ngờ ngoài dự kiến."
+ },
+ "ennalta arvaamaton": {
+  "fi": "Sää on ennalta arvaamaton.",
+  "vi": "Thời tiết khó đoán trước."
+ },
+ "houkutteleva": {
+  "fi": "Tarjous on houkutteleva.",
+  "vi": "Lời đề nghị rất hấp dẫn."
+ },
+ "vastenmielinen": {
+  "fi": "Haju oli vastenmielinen.",
+  "vi": "Mùi đó thật đáng ghét."
+ },
+ "rasittava": {
+  "fi": "Matka oli pitkä ja rasittava.",
+  "vi": "Chuyến đi dài và mệt mỏi."
+ },
+ "väkivaltainen": {
+  "fi": "Väkivaltainen käytös ei ole sallittua.",
+  "vi": "Hành vi bạo lực không được phép."
+ },
+ "rauhanomainen": {
+  "fi": "Mielenosoitus oli rauhanomainen.",
+  "vi": "Cuộc biểu tình diễn ra hòa bình."
+ },
+ "aggressiivinen": {
+  "fi": "Koira oli aggressiivinen.",
+  "vi": "Con chó hung hăng."
+ },
+ "vaatimaton": {
+  "fi": "Hän asuu vaatimattomassa kodissa.",
+  "vi": "Anh ấy sống trong một ngôi nhà giản dị."
+ },
+ "ylellinen": {
+  "fi": "He viettivät ylellisen loman.",
+  "vi": "Họ có một kỳ nghỉ xa xỉ."
+ },
+ "niukka": {
+  "fi": "Resurssit ovat niukat.",
+  "vi": "Nguồn lực ít ỏi."
+ },
+ "runsas": {
+  "fi": "Aamiainen oli runsas.",
+  "vi": "Bữa sáng rất dồi dào."
+ },
+ "kattava": {
+  "fi": "Raportti on kattava.",
+  "vi": "Báo cáo rất toàn diện."
+ },
+ "suppea": {
+  "fi": "Selitys oli liian suppea.",
+  "vi": "Lời giải thích quá ngắn gọn."
+ },
+ "jyrkkä": {
+  "fi": "Mäki on todella jyrkkä.",
+  "vi": "Ngọn đồi rất dốc."
+ },
+ "epätasainen": {
+  "fi": "Tie oli epätasainen.",
+  "vi": "Con đường gồ ghề không bằng phẳng."
+ },
+ "sileä": {
+  "fi": "Jää on sileää.",
+  "vi": "Mặt băng nhẵn."
+ },
+ "karkea": {
+  "fi": "Kankaan pinta on karkea.",
+  "vi": "Bề mặt vải thô ráp."
+ },
+ "himmeä": {
+  "fi": "Lamppu on himmeä.",
+  "vi": "Chiếc đèn mờ."
+ },
+ "kirjava": {
+  "fi": "Hänellä on kirjava huivi.",
+  "vi": "Cô ấy có một chiếc khăn nhiều màu."
+ },
+ "läpinäkyvä": {
+  "fi": "Lasi on läpinäkyvää.",
+  "vi": "Kính trong suốt."
+ },
+ "väärennetty": {
+  "fi": "Seteli oli väärennetty.",
+  "vi": "Tờ tiền bị làm giả."
+ },
+ "epäilyttävä": {
+  "fi": "Näin epäilyttävän miehen pihalla.",
+  "vi": "Tôi thấy một người đàn ông đáng ngờ ngoài sân."
+ },
+ "epäluotettava": {
+  "fi": "Lähde on epäluotettava.",
+  "vi": "Nguồn tin không đáng tin cậy."
+ },
+ "leppä": {
+  "fi": "Joen rannalla kasvaa leppää.",
+  "vi": "Bên bờ sông mọc cây tống quán sủi."
+ },
+ "haapa": {
+  "fi": "Haavan lehdet värisevät tuulessa.",
+  "vi": "Lá cây dương run rung trong gió."
+ },
+ "vaahtera": {
+  "fi": "Vaahtera muuttuu syksyllä punaiseksi.",
+  "vi": "Cây phong chuyển đỏ vào mùa thu."
+ },
+ "kataja": {
+  "fi": "Katajan marjoja käytetään mausteena.",
+  "vi": "Quả cây bách xù được dùng làm gia vị."
+ },
+ "terälehti": {
+  "fi": "Kukalla on valkoiset terälehdet.",
+  "vi": "Bông hoa có cánh hoa màu trắng."
+ },
+ "sienestys": {
+  "fi": "Syksyllä lähdemme sienestykseen.",
+  "vi": "Mùa thu chúng tôi đi hái nấm."
+ },
+ "kanttarelli": {
+  "fi": "Kanttarelli on herkullinen sieni.",
+  "vi": "Nấm kèn vàng là loại nấm rất ngon."
+ },
+ "nokkonen": {
+  "fi": "Nokkonen polttaa ihoa.",
+  "vi": "Cây tầm ma làm bỏng rát da."
+ },
+ "siementää": {
+  "fi": "Kasvi siementää loppukesällä.",
+  "vi": "Cây ra hạt vào cuối hè."
+ },
+ "kylvää": {
+  "fi": "Kylvämme porkkanat toukokuussa.",
+  "vi": "Chúng tôi gieo cà rốt vào tháng Năm."
+ },
+ "kitkeä": {
+  "fi": "Kitkin rikkaruohot pihasta.",
+  "vi": "Tôi nhổ cỏ dại ngoài sân."
+ },
+ "kantaa hedelmää": {
+  "fi": "Omenapuu kantaa hedelmää toista vuotta.",
+  "vi": "Cây táo ra quả năm thứ hai."
+ },
+ "lannoite": {
+  "fi": "Tomaatit tarvitsevat lannoitetta.",
+  "vi": "Cà chua cần phân bón."
+ },
+ "komposti": {
+  "fi": "Ruokajätteet menevät kompostiin.",
+  "vi": "Rác thực phẩm bỏ vào thùng ủ phân."
+ },
+ "rakennusala": {
+  "fi": "Hän työskentelee rakennusalalla.",
+  "vi": "Anh ấy làm việc trong ngành xây dựng."
+ },
+ "rakennusmestari": {
+  "fi": "Rakennusmestari johtaa työmaata.",
+  "vi": "Thợ cả xây dựng quản lý công trường."
+ },
+ "perustus": {
+  "fi": "Talon perustus valettiin keväällä.",
+  "vi": "Nền móng ngôi nhà được đổ vào mùa xuân."
+ },
+ "ikkunalasi": {
+  "fi": "Ikkunalasi meni rikki.",
+  "vi": "Kính cửa sổ bị vỡ."
+ },
+ "sähköasentaja": {
+  "fi": "Sähköasentaja korjasi pistorasian.",
+  "vi": "Thợ điện sửa ổ cắm."
+ },
+ "sulake": {
+  "fi": "Sulake paloi.",
+  "vi": "Cầu chì bị cháy."
+ },
+ "teho": {
+  "fi": "Uuni toimii täydellä teholla.",
+  "vi": "Lò hoạt động hết công suất."
+ },
+ "koneisto": {
+  "fi": "Kellon koneisto on vanha.",
+  "vi": "Bộ máy của đồng hồ đã cũ."
+ },
+ "vaihde": {
+  "fi": "Auton vaihde on viallinen.",
+  "vi": "Hộp số của xe bị hỏng."
+ },
+ "polttoaine": {
+  "fi": "Polttoaine on kallista.",
+  "vi": "Nhiên liệu đắt."
+ },
+ "diesel": {
+  "fi": "Tämä auto kulkee dieselillä.",
+  "vi": "Chiếc xe này chạy bằng dầu diesel."
+ },
+ "vuotaa": {
+  "fi": "Katto vuotaa sateella.",
+  "vi": "Mái nhà dột khi mưa."
+ },
+ "mutteri": {
+  "fi": "Kiristä mutteri kunnolla.",
+  "vi": "Hãy siết chặt đai ốc."
+ },
+ "pihdit": {
+  "fi": "Tarvitsen pihdit.",
+  "vi": "Tôi cần cái kìm."
+ },
+ "ruuvimeisseli": {
+  "fi": "Ruuvimeisseli on laatikossa.",
+  "vi": "Tua vít ở trong ngăn kéo."
+ },
+ "mittanauha": {
+  "fi": "Mittanauhalla mitataan huone.",
+  "vi": "Dùng thước dây đo căn phòng."
+ },
+ "työkalupakki": {
+  "fi": "Työkalupakki on autotallissa.",
+  "vi": "Hộp đồ nghề ở trong ga-ra."
+ },
+ "alumiini": {
+  "fi": "Alumiini on kevyt metalli.",
+  "vi": "Nhôm là kim loại nhẹ."
+ },
+ "kupari": {
+  "fi": "Kupariputki on kallis.",
+  "vi": "Ống đồng đắt."
+ },
+ "betoni": {
+  "fi": "Betoni kovettuu hitaasti.",
+  "vi": "Bê tông cứng lại chậm."
+ },
+ "asfaltti": {
+  "fi": "Asfaltti on märkää.",
+  "vi": "Nhựa đường ướt."
+ },
+ "sora": {
+  "fi": "Pihatiellä on soraa.",
+  "vi": "Đường vào sân có sỏi."
+ },
+ "savi": {
+  "fi": "Savi on raskasta maata.",
+  "vi": "Đất sét là loại đất nặng."
+ },
+ "puutavara": {
+  "fi": "Puutavara tuodaan sahalta.",
+  "vi": "Gỗ xây dựng được chở từ xưởng cưa đến."
+ },
+ "hirsi": {
+  "fi": "Talo on tehty hirsistä.",
+  "vi": "Ngôi nhà được làm từ các khúc gỗ."
+ },
+ "standardi": {
+  "fi": "Tuote täyttää standardin.",
+  "vi": "Sản phẩm đạt tiêu chuẩn."
+ },
+ "rakennuslupa": {
+  "fi": "Rakennuslupa haetaan kunnalta.",
+  "vi": "Giấy phép xây dựng được xin từ chính quyền địa phương."
+ },
+ "tarkastus": {
+  "fi": "Auto meni tarkastukseen.",
+  "vi": "Xe đã đi kiểm định."
+ },
+ "latautua": {
+  "fi": "Puhelin latautuu yön yli.",
+  "vi": "Điện thoại được sạc qua đêm."
+ },
+ "raaka-aine": {
+  "fi": "Raaka-aineet tulevat Suomesta.",
+  "vi": "Nguyên liệu thô đến từ Phần Lan."
+ },
+ "kypsentää": {
+  "fi": "Kypsennä liha kunnolla.",
+  "vi": "Hãy nấu thịt cho chín kỹ."
+ },
+ "marinoida": {
+  "fi": "Marinoin kanan yön yli.",
+  "vi": "Tôi ướp thịt gà qua đêm."
+ },
+ "pilkkoa": {
+  "fi": "Pilko sipuli pieneksi.",
+  "vi": "Hãy băm hành thành miếng nhỏ."
+ },
+ "raastaa": {
+  "fi": "Raasta porkkana kulhoon.",
+  "vi": "Bào cà rốt vào tô."
+ },
+ "vaivata": {
+  "fi": "Vaivaa taikinaa kymmenen minuuttia.",
+  "vi": "Nhào bột mười phút."
+ },
+ "vatkata": {
+  "fi": "Vatkaa munat vaahdoksi.",
+  "vi": "Đánh trứng cho nổi bọt."
+ },
+ "maustaa": {
+  "fi": "Mausta keitto suolalla.",
+  "vi": "Hãy nêm súp bằng muối."
+ },
+ "leivinjauhe": {
+  "fi": "Lisää leivinjauhetta taikinaan.",
+  "vi": "Thêm bột nở vào bột."
+ },
+ "rahka": {
+  "fi": "Rahka sopii välipalaksi.",
+  "vi": "Quark hợp làm bữa ăn nhẹ."
+ },
+ "viili": {
+  "fi": "Viili on suomalainen maitotuote.",
+  "vi": "Viili là sản phẩm sữa của Phần Lan."
+ },
+ "siika": {
+  "fi": "Siika on maukas kala.",
+  "vi": "Cá trắng là loại cá ngon."
+ },
+ "kuha": {
+  "fi": "Kuha on arvostettu ruokakala.",
+  "vi": "Cá zander là loại cá ăn được rất được ưa chuộng."
+ },
+ "rapu": {
+  "fi": "Rapuja syödään elokuussa.",
+  "vi": "Người ta ăn tôm càng vào tháng Tám."
+ },
+ "linssi": {
+  "fi": "Linssit ovat proteiinipitoisia.",
+  "vi": "Đậu lăng giàu đạm."
+ },
+ "kaurahiutale": {
+  "fi": "Syön aamupuuroa kaurahiutaleista.",
+  "vi": "Tôi ăn cháo sáng làm từ yến mạch cán."
+ },
+ "kalakeitto": {
+  "fi": "Kalakeitto on lämmin ruoka.",
+  "vi": "Súp cá là món ăn ấm."
+ },
+ "hernekeitto": {
+  "fi": "Torstaina syödään hernekeittoa.",
+  "vi": "Thứ Năm người ta ăn súp đậu Hà Lan."
+ },
+ "ummetus": {
+  "fi": "Ummetus voi johtua vähäisestä kuidusta.",
+  "vi": "Táo bón có thể do ít chất xơ."
+ },
+ "venähdys": {
+  "fi": "Sain venähdyksen reiteen.",
+  "vi": "Tôi bị căng cơ ở đùi."
+ },
+ "juurihoito": {
+  "fi": "Hammas tarvitsee juurihoidon.",
+  "vi": "Chiếc răng cần điều trị tủy."
+ },
+ "burnout": {
+  "fi": "Hän sai burnoutin liiasta työstä.",
+  "vi": "Anh ấy bị kiệt sức vì làm việc quá nhiều."
+ },
+ "univaikeudet": {
+  "fi": "Univaikeudet haittaavat työtä.",
+  "vi": "Khó ngủ gây cản trở công việc."
+ },
+ "painonhallinta": {
+  "fi": "Painonhallinta on pitkä prosessi.",
+  "vi": "Kiểm soát cân nặng là một quá trình dài."
+ },
+ "kivennäisaine": {
+  "fi": "Kivennäisaineet ovat tärkeitä.",
+  "vi": "Khoáng chất rất quan trọng."
+ },
+ "ravintolisä": {
+  "fi": "Lääkäri suosittelee ravintolisää.",
+  "vi": "Bác sĩ khuyên dùng thực phẩm bổ sung."
+ },
+ "päihteet": {
+  "fi": "Päihteet vaarantavat terveyden.",
+  "vi": "Chất gây nghiện gây nguy hiểm cho sức khỏe."
+ },
+ "vuodeosasto": {
+  "fi": "Potilas siirrettiin vuodeosastolle.",
+  "vi": "Bệnh nhân được chuyển đến khoa nội trú."
+ },
+ "sairauspäiväraha": {
+  "fi": "Haen sairauspäivärahaa Kelalta.",
+  "vi": "Tôi xin trợ cấp ốm đau từ Kela."
+ },
+ "kuulolaite": {
+  "fi": "Isoisä käyttää kuulolaitetta.",
+  "vi": "Ông nội dùng máy trợ thính."
+ },
+ "kyynärsauva": {
+  "fi": "Hän kävelee kyynärsauvan avulla.",
+  "vi": "Anh ấy đi lại nhờ cây nạng."
+ },
+ "tartuntatauti": {
+  "fi": "Flunssa on tartuntatauti.",
+  "vi": "Cúm là bệnh truyền nhiễm."
+ },
+ "hoitosuunnitelma": {
+  "fi": "Lääkäri laati hoitosuunnitelman.",
+  "vi": "Bác sĩ lập kế hoạch điều trị."
+ },
+ "verenpainemittari": {
+  "fi": "Verenpainemittari on kotona.",
+  "vi": "Máy đo huyết áp ở nhà."
+ },
+ "lomauttaa": {
+  "fi": "Yritys lomautti työntekijöitä.",
+  "vi": "Công ty cho nhân viên nghỉ việc tạm thời."
+ },
+ "työnvälitys": {
+  "fi": "Työnvälitys auttaa työnhakijoita.",
+  "vi": "Dịch vụ giới thiệu việc làm giúp người tìm việc."
+ },
+ "palkanlaskenta": {
+  "fi": "Palkanlaskenta hoidetaan kuukausittain.",
+  "vi": "Việc tính lương được thực hiện hằng tháng."
+ },
+ "ennakonpidätys": {
+  "fi": "Palkasta tehdään ennakonpidätys.",
+  "vi": "Từ lương có khấu trừ thuế trước."
+ },
+ "lomaraha": {
+  "fi": "Lomaraha maksetaan kesällä.",
+  "vi": "Tiền phụ cấp nghỉ phép được trả vào mùa hè."
+ },
+ "työsuojelu": {
+  "fi": "Työsuojelu valvoo turvallisuutta.",
+  "vi": "An toàn lao động giám sát sự an toàn."
+ },
+ "alainen": {
+  "fi": "Esimiehellä on viisi alaista.",
+  "vi": "Quản lý có năm cấp dưới."
+ },
+ "suoriutuminen": {
+  "fi": "Opiskelijan suoriutuminen oli hyvä.",
+  "vi": "Kết quả thực hiện của sinh viên tốt."
+ },
+ "työnkuvaus": {
+  "fi": "Työnkuvaus on sopimuksen liitteenä.",
+  "vi": "Bản mô tả công việc đính kèm hợp đồng."
+ },
+ "logistiikka": {
+  "fi": "Logistiikka on tärkeä ala.",
+  "vi": "Hậu cần là một ngành quan trọng."
  }
 }
