@@ -9875,11 +9875,11 @@
   "fi": "He sopivat riidan nopeasti.",
   "vi": "Họ nhanh chóng làm hòa."
  },
- "Yhteenvetona": {
+ "yhteenvetona": {
   "fi": "Yhteenvetona voin sanoa, että projekti onnistui.",
   "vi": "Tóm lại, tôi có thể nói dự án đã thành công."
  },
- "Otan mielelläni yhteyttä": {
+ "otan mielelläni yhteyttä": {
   "fi": "Otan mielelläni yhteyttä huomenna.",
   "vi": "Tôi rất sẵn lòng liên hệ vào ngày mai."
  },
@@ -10047,7 +10047,7 @@
   "fi": "Saamea puhutaan Lapissa.",
   "vi": "Tiếng Sami được nói ở Lapland."
  },
- "Verohallinto": {
+ "verohallinto": {
   "fi": "Verohallinto lähettää veroehdotuksen keväällä.",
   "vi": "Cục thuế gửi đề xuất thuế vào mùa xuân."
  },
