@@ -19,6 +19,7 @@ import { radioView, initRadio } from './radio.js';
 import { initI18n, loadLang, localizeData, applyI18n, mountLangSelect, getLang } from './i18n.js';
 import { loadTracks, practiceHubView, trackView, initTracks } from './tracks.js';
 import { toggleGrammarDone, loadMestari, mestariView } from './grammar.js';
+import { classView, initClassroom } from './classroom.js';
 import {
   skillsView, ykiGuideView, readView, listenView, speakView, writeView, examListView, examView, loadExam, initSkills,
 } from './skills.js';
@@ -181,6 +182,7 @@ async function start() {
     { path: '/mixed/:scope/:dir', view: practiceView('mixed'), nav: 'study' },
     { path: '/placement', view: placementView, nav: 'study' },
     { path: '/courses', view: coursesView, nav: 'home' },
+    { path: '/class', view: view(classView), nav: 'study' },
     { path: '/radio', view: radioView, nav: 'study' },
     { path: '/practice', view: practiceHubView, nav: 'study' },
     { path: '/practice/:track', view: trackView, nav: 'study' },
@@ -212,6 +214,7 @@ async function start() {
   initI18n();
   mountLangSelect(document.querySelector('.topbar'));
   initTracks(root, () => ctx);
+  initClassroom(root, () => ctx);
   initRadio(root, () => ctx);
   router = createRouter(
     routes,

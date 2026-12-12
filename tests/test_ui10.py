@@ -20,7 +20,7 @@ with sync_playwright() as p:
     page.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
     page.on("pageerror", lambda e: errors.append(str(e)))
     page.goto(BASE + "#/mestari"); page.wait_for_selector(".list")
-    check("Danh sách ba quyển", page.locator(".list .row-card").count() == 3)
+    check("Danh sách bốn quyển", page.locator(".list .row-card").count() == 4)
     page.goto(BASE + "#/mestari/1"); page.wait_for_selector(".gram-topic")
     check("Quyển 1 có ít nhất 3 chủ điểm", page.locator(".gram-topic").count() >= 3)
     page.locator(".gram-topic summary").first.click()

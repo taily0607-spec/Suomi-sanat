@@ -238,3 +238,7 @@ Thêm pack `mo-rong-yki-1` (tools/wordlists/21-mo-rong-yki-1.txt, 630 từ A2–
 
 ## v0.61.0
 - Ngữ pháp quyển 4 HOÀN THÀNH (9 chủ điểm B1.2–B2): thêm m4-nominalisaatio, m4-potentiaali, m4-passiivi-lisaa. Tổng 40 chủ điểm, đủ 6 ngôn ngữ. Việc tiếp cho ngữ pháp (nếu muốn): quyển 5 C1–C2 (cần khai báo thêm sách 5 trong tools/add_mestari.py BOOKS và tracks.js: 5 → C1).
+
+## v0.62.0
+- LỚP HỌC (#/class, js/classroom.js, tests/test_class.mjs): học theo bài như lớp trực tuyến. Mỗi bài: ôn từ đến hạn → từ mới (cùng chủ đề) → ngữ pháp Mestari (dạy mỗi 4/3/2 bài tuỳ nhịp) → nghe → đọc (từ ngân hàng tracks) → nói/viết (đề tiếng Phần Lan theo cấp) → kiểm tra cuối bài (8 câu). Điểm ≥60% qua bài, <60% lặp lại; 2 bài liền ≥90% thì tăng nhịp (5/8/12 từ mới), 2 bài liền <60% thì giảm nhịp; nút "Kiểm tra vượt bài" cho người học nhanh (≥90% coi từ là đã biết); đủ 85% từ + hết ngữ pháp của cấp thì tự lên cấp. Trạng thái lưu ở setting "class". KHÔNG import flashcard.js/practice.js trong classroom.js (vòng phụ thuộc với views.js). Mới thêm 42 cụm giao diện 6 ngôn ngữ; test_ui10 sửa thành 4 quyển.
+- Việc tiếp cho Lớp học: nối kết quả bài kiểm tra trình độ (#/placement) sang chọn cấp lớp học, bài nghe/đọc theo cấp C1–C2 (ngân hàng còn ít), ngữ pháp quyển 5, bài kiểm tra ngữ pháp/đọc trong bài test đầu vào.

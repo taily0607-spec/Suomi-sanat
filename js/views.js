@@ -8,6 +8,7 @@ import { store } from './store.js';
 import { buildReviewQueue, summarize, streakDays, localDate } from './srs.js';
 import { pwa, isIos } from './pwa.js';
 import { courseQueue, courseCardHtml } from './courses.js';
+import { classCardHtml } from './classroom.js';
 
 // ---------- Danh sách từ tải dần (để chạy mượt với hàng chục nghìn từ) ----------
 export const PAGE = 100;
@@ -75,10 +76,12 @@ export function homeView({ data }) {
       </section>
 
       <p class="center"><a class="btn btn-ghost" href="#/placement">🎯 Kiểm tra trình độ (3 phút)</a></p>
+      ${classCardHtml()}
       ${courseCardHtml(data.words)}
       <div class="grid quick">
         <a class="card" href="#/study">🃏 Học &amp; luyện tập</a>
         <a class="card" href="#/favorites">⭐ Yêu thích (${favCount})</a>
+        <a class="card" href="#/class">🎓 Lớp học</a>
         <a class="card" href="#/courses">📘 Khoá học</a>
         <a class="card" href="#/radio">📻 Radio từ vựng</a>
         <a class="card" href="#/practice">⏱ 4 khoá luyện &amp; test 3 phút</a>
