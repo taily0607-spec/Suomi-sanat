@@ -462,7 +462,17 @@
 "Viết ra vở hoặc điện thoại, rồi đọc lại và sửa lỗi.": "Kirjuta vihikusse või telefoni, seejärel loe uuesti läbi ja paranda vead.",
 "từ mới/bài": "uut sõna õppetunnis",
 "Học tốt thì nhịp tăng, học chưa chắc thì bài được lặp lại.": "Kui läheb hästi, tempo tõuseb; kui veel kindlust pole, õppetundi korratakse.",
-"Học theo bài như ở lớp: mỗi bài có từ mới, ngữ pháp, nghe, đọc, nói hoặc viết và bài kiểm tra cuối bài. Học nhanh thì lên bài nhanh, học chậm thì lặp lại.": "Õpi õppetundide kaupa nagu klassis: igas tunnis on uued sõnad, grammatika, kuulamine, lugemine, rääkimine või kirjutamine ja lõputest. Kes õpib kiiresti, liigub kiiresti edasi; kes aeglaselt, kordab õppetunde."
+"Học theo bài như ở lớp: mỗi bài có từ mới, ngữ pháp, nghe, đọc, nói hoặc viết và bài kiểm tra cuối bài. Học nhanh thì lên bài nhanh, học chậm thì lặp lại.": "Õpi õppetundide kaupa nagu klassis: igas tunnis on uued sõnad, grammatika, kuulamine, lugemine, rääkimine või kirjutamine ja lõputest. Kes õpib kiiresti, liigub kiiresti edasi; kes aeglaselt, kordab õppetunde.",
+"📘 Ngữ pháp theo trình độ": "📘 Grammatika tasemete kaupa",
+"Nội dung do AI soạn theo từng trình độ, không sao chép bất kỳ sách nào và chưa có giáo viên kiểm duyệt. Hãy đối chiếu với giáo trình của bạn.": "Sisu on tehisintellekti kirjutatud iga taseme jaoks, see ei kopeeri ühtegi raamatut ja õpetaja pole seda üle vaadanud. Võrdle seda oma õpikuga.",
+"‹ Ngữ pháp theo trình độ": "‹ Grammatika tasemete kaupa",
+"Trình độ": "Tase",
+"Luyện 4 kỹ năng & bài luyện dạng YKI": "4 oskuse harjutamine ja YKI-laadsed harjutused",
+"Luyện kỹ năng & bài luyện dạng YKI": "Oskused ja YKI-laadsed harjutused",
+"Bài luyện trọn bộ dạng YKI": "Täielikud YKI-laadsed harjutuskomplektid",
+"📝 Bài luyện trọn bộ dạng YKI": "📝 Täielikud YKI-laadsed harjutuskomplektid",
+"Bài luyện trọn bộ": "Täielikud harjutuskomplektid",
+"Từ vựng, câu ví dụ, bài ngữ pháp và bài luyện đều do AI soạn riêng cho ứng dụng này, không sao chép từ giáo trình, từ điển hay đề thi nào, và chưa có giáo viên hay người bản ngữ rà soát. Đây là tài liệu tự học bổ trợ. Tên YKI chỉ dùng để mô tả mục tiêu luyện tập; ứng dụng không liên kết với cơ quan tổ chức kỳ thi hay nhà xuất bản nào, và bài luyện không phải đề thi chính thức. Dữ liệu học chỉ lưu trên thiết bị của bạn.": "Sõnavara, näitelaused, grammatikatunnid ja harjutused on selle rakenduse jaoks kirjutanud tehisintellekt. Need pole kopeeritud ühestki õpikust, sõnastikust ega eksamist ning ükski õpetaja ega emakeelekõneleja pole neid üle vaadanud. See on täiendav iseõppimismaterjal. Nime YKI kasutatakse ainult harjutamise eesmärgi kirjeldamiseks; rakendus ei ole seotud ühegi eksamiasutuse ega kirjastajaga ning harjutused ei ole ametlikud eksamid. Õppeandmeid hoitakse ainult sinu seadmes."
 },
 "words": {
 "lähettää": "saatma",

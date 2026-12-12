@@ -85,8 +85,8 @@ export function homeView({ data }) {
         <a class="card" href="#/courses">📘 Khoá học</a>
         <a class="card" href="#/radio">📻 Radio từ vựng</a>
         <a class="card" href="#/practice">⏱ 4 khoá luyện &amp; test 3 phút</a>
-        <a class="card" href="#/mestari">📘 Ngữ pháp theo giáo trình Suomen mestari</a>
-        <a class="card" href="#/skills">🎧 Luyện kỹ năng &amp; đề YKI</a>
+        <a class="card" href="#/mestari">📘 Ngữ pháp theo trình độ</a>
+        <a class="card" href="#/skills">🎧 Luyện kỹ năng &amp; bài luyện dạng YKI</a>
         <a class="card" href="#/stats">📊 Tiến độ</a>
       </div>
 
@@ -114,7 +114,7 @@ export function levelsView({ data }) {
         <span aria-hidden="true">›</span>
       </a></li>`
   ).join('');
-  return { title: 'Cấp độ', html: `<h1>Cấp độ</h1><p><a class="btn btn-ghost" href="#/placement">🎯 Không biết bắt đầu từ đâu? Làm bài kiểm tra trình độ</a> <a class="btn btn-ghost" href="#/mestari">📘 Ngữ pháp theo giáo trình Suomen mestari</a></p><ul class="list">${items}</ul>` };
+  return { title: 'Cấp độ', html: `<h1>Cấp độ</h1><p><a class="btn btn-ghost" href="#/placement">🎯 Không biết bắt đầu từ đâu? Làm bài kiểm tra trình độ</a> <a class="btn btn-ghost" href="#/mestari">📘 Ngữ pháp theo trình độ</a></p><ul class="list">${items}</ul>` };
 }
 
 export function levelView(ctx, { id }) {
@@ -293,7 +293,7 @@ export function settingsView({ data }) {
       </section>
       <section>
         <h2>Nguồn gốc nội dung</h2>
-        <p class="muted">Từ vựng, câu ví dụ, bài ngữ pháp và đề luyện đều do AI soạn riêng cho ứng dụng này, không sao chép từ giáo trình, từ điển hay đề thi nào, và chưa có người bản ngữ rà soát. Tên Suomen mestari và YKI chỉ dùng để chỉ phạm vi kiến thức; ứng dụng không liên kết với nhà xuất bản hay cơ quan nào. Dữ liệu học chỉ lưu trên thiết bị của bạn.</p>
+        <p class="muted">Từ vựng, câu ví dụ, bài ngữ pháp và bài luyện đều do AI soạn riêng cho ứng dụng này, không sao chép từ giáo trình, từ điển hay đề thi nào, và chưa có giáo viên hay người bản ngữ rà soát. Đây là tài liệu tự học bổ trợ. Tên YKI chỉ dùng để mô tả mục tiêu luyện tập; ứng dụng không liên kết với cơ quan tổ chức kỳ thi hay nhà xuất bản nào, và bài luyện không phải đề thi chính thức. Dữ liệu học chỉ lưu trên thiết bị của bạn.</p>
       </section>
       <section>
         <h2>Sao lưu tiến độ</h2>

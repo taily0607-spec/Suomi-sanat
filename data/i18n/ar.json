@@ -462,7 +462,17 @@
 "Viết ra vở hoặc điện thoại, rồi đọc lại và sửa lỗi.": "اكتب في دفتر أو على هاتفك ثم أعد القراءة وصحّح الأخطاء.",
 "từ mới/bài": "كلمات جديدة لكل درس",
 "Học tốt thì nhịp tăng, học chưa chắc thì bài được lặp lại.": "إذا أحسنت يرتفع الإيقاع، وإذا لم تتقن بعد يُعاد الدرس.",
-"Học theo bài như ở lớp: mỗi bài có từ mới, ngữ pháp, nghe, đọc, nói hoặc viết và bài kiểm tra cuối bài. Học nhanh thì lên bài nhanh, học chậm thì lặp lại.": "تعلّم درسًا بعد درس كما في الصف: في كل درس كلمات جديدة وقواعد واستماع وقراءة وكلام أو كتابة واختبار ختامي. من يتعلم بسرعة يتقدم بسرعة، ومن يتعلم ببطء يُعاد له الدرس."
+"Học theo bài như ở lớp: mỗi bài có từ mới, ngữ pháp, nghe, đọc, nói hoặc viết và bài kiểm tra cuối bài. Học nhanh thì lên bài nhanh, học chậm thì lặp lại.": "تعلّم درسًا بعد درس كما في الصف: في كل درس كلمات جديدة وقواعد واستماع وقراءة وكلام أو كتابة واختبار ختامي. من يتعلم بسرعة يتقدم بسرعة، ومن يتعلم ببطء يُعاد له الدرس.",
+"📘 Ngữ pháp theo trình độ": "📘 القواعد حسب المستوى",
+"Nội dung do AI soạn theo từng trình độ, không sao chép bất kỳ sách nào và chưa có giáo viên kiểm duyệt. Hãy đối chiếu với giáo trình của bạn.": "كتب الذكاء الاصطناعي المحتوى لكل مستوى، ولا ينسخ أي كتاب، ولم يراجعه معلم. قارنه بكتابك الدراسي.",
+"‹ Ngữ pháp theo trình độ": "‹ القواعد حسب المستوى",
+"Trình độ": "المستوى",
+"Luyện 4 kỹ năng & bài luyện dạng YKI": "تدريب المهارات الأربع وتمارين بنمط YKI",
+"Luyện kỹ năng & bài luyện dạng YKI": "المهارات وتمارين بنمط YKI",
+"Bài luyện trọn bộ dạng YKI": "مجموعات تدريب كاملة بنمط YKI",
+"📝 Bài luyện trọn bộ dạng YKI": "📝 مجموعات تدريب كاملة بنمط YKI",
+"Bài luyện trọn bộ": "مجموعات تدريب كاملة",
+"Từ vựng, câu ví dụ, bài ngữ pháp và bài luyện đều do AI soạn riêng cho ứng dụng này, không sao chép từ giáo trình, từ điển hay đề thi nào, và chưa có giáo viên hay người bản ngữ rà soát. Đây là tài liệu tự học bổ trợ. Tên YKI chỉ dùng để mô tả mục tiêu luyện tập; ứng dụng không liên kết với cơ quan tổ chức kỳ thi hay nhà xuất bản nào, và bài luyện không phải đề thi chính thức. Dữ liệu học chỉ lưu trên thiết bị của bạn.": "كُتبت المفردات والجمل والدروس النحوية وتمارين التدريب كلها بالذكاء الاصطناعي خصيصًا لهذا التطبيق. لم تُنسخ من أي كتاب أو قاموس أو امتحان، ولم يراجعها معلم أو ناطق أصلي. هذه مادة مساندة للتعلم الذاتي. يُستخدم اسم YKI لوصف هدف التدريب فقط؛ فالتطبيق غير تابع لأي جهة امتحانات أو ناشر، والتمارين ليست امتحانات رسمية. تُخزَّن بيانات تعلمك على جهازك فقط."
 },
 "words": {
 "lähettää": "يُرسل",

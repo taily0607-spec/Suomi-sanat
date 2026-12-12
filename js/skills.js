@@ -163,7 +163,7 @@ export function skillsView() {
     `<li><a class="card row-card" href="${href}"><span class="level-code" aria-hidden="true">${icon}</span><span class="row-text"><strong>${name}</strong><span class="muted">${text}</span></span><span aria-hidden="true">›</span></a></li>`;
   return {
     title: 'Luyện kỹ năng',
-    html: `<h1>Luyện 4 kỹ năng &amp; đề thi YKI</h1>
+    html: `<h1>Luyện 4 kỹ năng &amp; bài luyện dạng YKI</h1>
       <p class="muted">Ôn từ vựng chưa đủ để thi: cần nghe, nói, đọc, viết. Làm đều mỗi ngày một ít.</p>
       <ul class="list">
         ${card('#/listen', '🎧', 'Nghe', 'Nghe – chép từ và nghe hiểu đoạn hội thoại')}
@@ -171,7 +171,7 @@ export function skillsView() {
         ${card('#/read', '📖', 'Đọc hiểu', 'Đọc văn bản ngắn và trả lời câu hỏi')}
         ${card('#/write', '✍️', 'Viết', 'Đề viết kiểu YKI kèm bài mẫu và bảng tự chấm')}
         ${card('#/yki', '🧭', 'Hướng dẫn kỳ thi YKI', 'Cấu trúc kỳ thi, mẹo từng phần, câu mẫu và kế hoạch ôn 4 tuần')}
-        ${card('#/exam', '📝', 'Đề thi mô phỏng YKI', 'Làm trọn bộ 4 phần theo cấp A2, B1, B2, C1')}
+        ${card('#/exam', '📝', 'Bài luyện trọn bộ dạng YKI', 'Làm trọn bộ 4 phần theo cấp A2, B1, B2, C1')}
       </ul>
       <p class="muted">Đề do AI soạn theo cấu trúc YKI, không phải đề chính thức.</p>`,
   };
@@ -205,7 +205,7 @@ export function writeView(ctx) {
   return { title: 'Viết', html: `${back}<h1>✍️ Viết</h1><p class="muted">Viết xong hãy so với bài mẫu và tự chấm theo bảng.</p>${byLevel(allItems(ctx, 'writing'), (it) => writingHtml(it, ctx))}` };
 }
 export function examListView(ctx) {
-  if (!ctx.exam) return noExam('Đề thi mô phỏng');
+  if (!ctx.exam) return noExam('Bài luyện trọn bộ');
   const results = store.getSetting(EXAM_KEY, {}) || {};
   const rowOf = (s) => {
     {
@@ -219,10 +219,10 @@ export function examListView(ctx) {
   const rows = [...new Set(ctx.exam.sets.map((s) => s.level))]
     .map((lv) => `<h2>${esc(lv)}</h2><ul class="list">${ctx.exam.sets.filter((s) => s.level === lv).map(rowOf).join('')}</ul>`)
     .join('');
-  return { title: 'Đề thi mô phỏng', html: `${back}<h1>📝 Đề thi mô phỏng YKI</h1><p class="muted">${esc(ctx.exam.note)}</p><p><a class="btn btn-ghost" href="#/yki">Hướng dẫn kỳ thi YKI</a></p>${rows}` };
+  return { title: 'Bài luyện trọn bộ', html: `${back}<h1>📝 Bài luyện trọn bộ dạng YKI</h1><p class="muted">${esc(ctx.exam.note)}</p><p><a class="btn btn-ghost" href="#/yki">Hướng dẫn kỳ thi YKI</a></p>${rows}` };
 }
 export function examView(ctx, { id }) {
-  if (!ctx.exam) return noExam('Đề thi mô phỏng');
+  if (!ctx.exam) return noExam('Bài luyện trọn bộ');
   const s = ctx.exam.sets.find((x) => x.id === id);
   if (!s) return { title: 'Đề thi', html: `<a class="back" href="#/exam">‹ Đề thi</a>${emptyState('Không có đề này', 'Hãy chọn một đề trong danh sách.')}` };
   const tag = (arr) => arr.map((x) => ({ ...x, level: s.level }));

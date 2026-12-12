@@ -146,7 +146,7 @@ function mestariTopicHtml(raw, done) {
 export function mestariView(ctx, params = {}) {
   const m = ctx.mestari;
   const back = '<a class="back" href="#/study">‹ Học</a>';
-  if (!m) return { title: 'Suomen mestari', html: `${back}<h1>Suomen mestari</h1>${emptyState('Chưa tải được ngữ pháp', 'Kiểm tra kết nối rồi tải lại trang.')}` };
+  if (!m) return { title: 'Ngữ pháp theo trình độ', html: `${back}<h1>📘 Ngữ pháp theo trình độ</h1>${emptyState('Chưa tải được ngữ pháp', 'Kiểm tra kết nối rồi tải lại trang.')}` };
   const done = grammarDone();
   const code = getLang();
   const bookDesc = (b) => (code !== 'vi' && b.tr && b.tr[code] ? b.tr[code].desc : b.desc);
@@ -156,26 +156,26 @@ export function mestariView(ctx, params = {}) {
         const n = b.topics.filter((t) => done[t.id]).length;
         return `<li><a class="card row-card" href="#/mestari/${esc(b.id)}">
           <span class="level-code">${esc(b.id)}</span>
-          <span class="row-text"><strong>Suomen mestari ${esc(b.id)}</strong>
+          <span class="row-text"><strong><span>Trình độ</span> ${esc(b.level)}</strong>
             <span class="muted">${esc(b.level)} · ${esc(bookDesc(b))} · ${n}/${b.topics.length} chủ điểm đã học</span></span>
           <span aria-hidden="true">›</span></a></li>`;
       })
       .join('');
     return {
-      title: 'Suomen mestari',
-      html: `${back}<h1>📘 Suomen mestari</h1>
-        <p class="muted">Nội dung do AI soạn theo phạm vi ngữ pháp của từng quyển, không sao chép sách. Hãy đối chiếu với giáo trình của bạn.</p>
+      title: 'Ngữ pháp theo trình độ',
+      html: `${back}<h1>📘 Ngữ pháp theo trình độ</h1>
+        <p class="muted">Nội dung do AI soạn theo từng trình độ, không sao chép bất kỳ sách nào và chưa có giáo viên kiểm duyệt. Hãy đối chiếu với giáo trình của bạn.</p>
         <ul class="list">${items}</ul>`,
     };
   }
   const b = m.books.find((x) => x.id === String(params.id));
-  if (!b) return { title: 'Suomen mestari', html: `${back}${emptyState('Không có cấp độ này', 'Hãy chọn một cấp độ trong danh sách ngữ pháp.')}` };
+  if (!b) return { title: 'Ngữ pháp theo trình độ', html: `${back}${emptyState('Không có cấp độ này', 'Hãy chọn một cấp độ trong danh sách ngữ pháp.')}` };
   const n = b.topics.filter((t) => done[t.id]).length;
   const body = b.topics.length ? b.topics.map((t) => mestariTopicHtml(t, done)).join('') : '<p class="muted">Đang soạn thêm.</p>';
   return {
-    title: `Suomen mestari ${b.id}`,
-    html: `<a class="back" href="#/mestari">‹ Suomen mestari</a>
-      <h1>Suomen mestari ${esc(b.id)}</h1>
+    title: `Ngữ pháp ${b.level}`,
+    html: `<a class="back" href="#/mestari">‹ Ngữ pháp theo trình độ</a>
+      <h1>📘 <span>Ngữ pháp</span> ${esc(b.level)}</h1>
       <p class="muted">${esc(b.level)} · ${esc(bookDesc(b))} · <span class="gram-count">${n} / ${b.topics.length} chủ điểm đã học</span></p>
       ${body}`,
   };
