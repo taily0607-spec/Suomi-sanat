@@ -102,7 +102,7 @@ peruna|khoai tây|n|A1
 tomaatti|cà chua|n|A1
 sipuli|hành tây|n|A1
 porkkana|cà rốt|n|A1
-kurkku|dưa chuột|n|A1
+kurkku|dưa chuột; cổ họng|n|A1
 banaani|quả chuối|n|A1
 appelsiini|quả cam|n|A1
 mansikka|dâu tây|n|A1

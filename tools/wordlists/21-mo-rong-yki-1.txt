@@ -628,7 +628,7 @@ appi|bố chồng/vợ|n|B1
 anoppi|mẹ chồng/vợ|n|B1
 miniä|con dâu|n|B2
 vävy|con rể|n|B2
-lanko|anh rể, em rể|n|C1
+lanko|anh/em rể; anh/em của vợ hoặc chồng|n|C1
 käly|chị dâu, em dâu|n|C1
 kummi|cha/mẹ đỡ đầu|n|B1
 kummilapsi|con đỡ đầu|n|B2

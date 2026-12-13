@@ -249,3 +249,9 @@ Thêm pack `mo-rong-yki-1` (tools/wordlists/21-mo-rong-yki-1.txt, 630 từ A2–
 - Đã đổi nhãn giao diện: bỏ tên "Suomen mestari" (nay "Ngữ pháp theo trình độ", mục theo trình độ), "Đề thi mô phỏng YKI" → "Bài luyện trọn bộ dạng YKI"; viết lại mục "Nguồn gốc nội dung" (tài liệu bổ trợ, không liên kết cơ quan thi/nhà xuất bản). Tuyến #/mestari và ID dữ liệu giữ nguyên. 10 cụm UI mới đủ 5 ngôn ngữ.
 - Thêm 300 câu ví dụ B2 (data/examples.json 2287 câu). Việc tiếp: B2 còn ~792 từ, rồi B1 còn lại, C1, C2 (mỗi lô ~300).
 - Lô B2 thứ hai: thêm 300 câu (data/examples.json 2587 câu). Việc tiếp: B2 còn ~492 từ, B1 còn lại, C1, C2.
+
+## 2026-12-13 — Kiểm duyệt nội dung (AI đóng vai giáo viên; KHÔNG thay người bản ngữ)
+- Đã quét tự động toàn bộ: 2587 câu ví dụ (45 câu "không chứa gốc từ" đều chỉ do biến cách, không lỗi; 0 chữ Việt lọt vào câu fi; 0 thiếu dấu kết câu); đọc mẫu 168 từ (28/cấp) và 4/40 chủ điểm ngữ pháp (m1-astevaihtelu, m4-potentiaali, m2-imperfekti, m3-konditionaali).
+- Lỗi thật đã sửa: nghĩa puolukka (là việt quất đỏ, không phải nam việt quất = karpalo), kuha (zander, không phải "cá rô-pike"), lanko, harjanne, kurkku (thêm "cổ họng", đủ 6 ngôn ngữ); quy tắc konditionaali loại 1 (-e bỏ, -a/-ä thành -ai-/-äi-, -u/-o/-y giữ) và câu "jos" (giả định không có thật: cả hai mệnh đề ở konditionaali), đủ 6 ngôn ngữ; dịch Việt sai ý "Olisin tullut, jos olisin tiennyt" (nay "Nếu biết trước thì tôi đã đến"); tiêu đề bảng bậc phụ âm bỏ chữ "đầy đủ" vì chưa đủ (thiếu lk→lj, rk→rj...).
+- Phát hiện chưa sửa: câu ví dụ B2 quá ngắn (TB 3.8 từ/câu, tối đa 7), chưa phản ánh độ khó B2; nên viết câu dài hơn, có mệnh đề phụ cho B2–C2. Gán cấp độ từ do AI, có từ lệch (vd. "minun mielestäni" xếp B1). Tỷ lệ lỗi ở ngữ pháp mẫu khá cao (3 lỗi nội dung trong 2/4 chủ điểm) nên 36 chủ điểm còn lại CẦN rà tiếp, theo lô 4–5 chủ điểm/lượt. Chưa rà: đề YKI (data/exam.json), 4 ngôn ngữ ru/et/ar/uk ngoài phần sửa trên, nghĩa của ~4500 từ còn lại.
+

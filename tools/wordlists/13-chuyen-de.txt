@@ -33,7 +33,7 @@ kukinto|cụm hoa|n|C1
 hedelmä|quả, trái cây|n|A2
 marja|quả mọng|n|A2
 mustikka|việt quất|n|A2
-puolukka|quả nam việt|n|B1
+puolukka|việt quất đỏ|n|B1
 lakka|dâu mây|n|B1
 vadelma|mâm xôi|n|B1
 variksenmarja|quả dâu quạ (crowberry, quả đen nhỏ ở vùng lạnh)|n|C1
@@ -224,7 +224,7 @@ kala|cá|n|A1
 lohi|cá hồi|n|A2
 silakka|cá trích Baltic|n|B1
 siika|cá trắng (whitefish, cá nước ngọt)|n|B2
-kuha|cá rô-pike (zander, cá nước ngọt thịt trắng)|n|B2
+kuha|cá zander (pikeperch, cá nước ngọt thịt trắng, họ hàng cá rô)|n|B2
 ahven|cá rô|n|B2
 hauki|cá chó|n|B2
 rapu|tôm càng nước ngọt (crayfish)|n|B2

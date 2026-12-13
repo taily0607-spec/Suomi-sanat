@@ -225,7 +225,7 @@ niemimaa|bán đảo|n|C2
 saaristo|quần đảo|n|B1
 vesistö|hệ thống sông hồ|n|C2
 jääkausi|kỷ băng hà|n|C2
-harjanne|dãy đồi cát|n|C2
+harjanne|dãy đồi, gò kéo dài (thường do băng hà tạo thành)|n|C2
 suo|đầm lầy|n|C2
 tunturi|đồi núi Lapland|n|C2
 kallioperä|nền đá gốc|n|C2
