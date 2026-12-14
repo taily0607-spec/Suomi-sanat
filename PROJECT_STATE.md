@@ -264,3 +264,8 @@ Thêm pack `mo-rong-yki-1` (tools/wordlists/21-mo-rong-yki-1.txt, 630 từ A2–
 5. Mỗi đợt: python3 tools/release.py && npm test, cập nhật PROJECT_STATE, commit, push.
 Việc KHÔNG thể làm bằng AI: người bản ngữ/giáo viên duyệt, giọng đọc tiếng Phần Lan trên thiết bị, chọn giấy phép LICENSE, tài khoản Google Play.
 
+
+
+## 2026-12-14 — Viết lại/viết thêm câu ví dụ
+- Lô sent1 (322 từ: 27 B1 + 295 B2, câu dài hơn) đã ghi vào data/examples.json (tổng 2614). Còn sent2–sent8 (~2250 từ: B1, B2, C1, C2). Độ dài mục tiêu: B1 6–10 từ, B2 8–14, C1 10–16, C2 12–20.
+- Quy trình mỗi lô: viết key|fi|vi → merge.py → release.py → npm test → commit → push.
