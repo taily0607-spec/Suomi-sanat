@@ -255,3 +255,12 @@ Thêm pack `mo-rong-yki-1` (tools/wordlists/21-mo-rong-yki-1.txt, 630 từ A2–
 - Lỗi thật đã sửa: nghĩa puolukka (là việt quất đỏ, không phải nam việt quất = karpalo), kuha (zander, không phải "cá rô-pike"), lanko, harjanne, kurkku (thêm "cổ họng", đủ 6 ngôn ngữ); quy tắc konditionaali loại 1 (-e bỏ, -a/-ä thành -ai-/-äi-, -u/-o/-y giữ) và câu "jos" (giả định không có thật: cả hai mệnh đề ở konditionaali), đủ 6 ngôn ngữ; dịch Việt sai ý "Olisin tullut, jos olisin tiennyt" (nay "Nếu biết trước thì tôi đã đến"); tiêu đề bảng bậc phụ âm bỏ chữ "đầy đủ" vì chưa đủ (thiếu lk→lj, rk→rj...).
 - Phát hiện chưa sửa: câu ví dụ B2 quá ngắn (TB 3.8 từ/câu, tối đa 7), chưa phản ánh độ khó B2; nên viết câu dài hơn, có mệnh đề phụ cho B2–C2. Gán cấp độ từ do AI, có từ lệch (vd. "minun mielestäni" xếp B1). Tỷ lệ lỗi ở ngữ pháp mẫu khá cao (3 lỗi nội dung trong 2/4 chủ điểm) nên 36 chủ điểm còn lại CẦN rà tiếp, theo lô 4–5 chủ điểm/lượt. Chưa rà: đề YKI (data/exam.json), 4 ngôn ngữ ru/et/ar/uk ngoài phần sửa trên, nghĩa của ~4500 từ còn lại.
 
+## KẾ HOẠCH SAU KHI HẠN MỨC ĐẶT LẠI (ghi 2026-12-14; người dùng yêu cầu khắc phục TOÀN BỘ vấn đề đã nêu ở mục kiểm duyệt)
+Đã thử chạy 16 người rà song song nhưng bị chặn bởi hạn mức 5 giờ (Claude Free) nên CHƯA có kết quả nào; không có thay đổi nào chưa đẩy. Làm theo từng đợt NHỎ, mỗi đợt tối đa 3–4 tác vụ, không chạy hàng chục tác vụ cùng lúc:
+1. Rà ngữ pháp 36 chủ điểm còn lại (đã rà: m1-astevaihtelu, m2-imperfekti, m3-konditionaali, m4-potentiaali): mỗi lượt 4–5 chủ điểm; chỉ báo lỗi chắc chắn; lỗi ở phần giải thích tiếng Việt phải sửa cả en/ru/et/ar/uk; lỗi ở bảng/ví dụ/quiz tiếng Phần Lan sửa một lần. Dùng tools/add_mestari.py dump() để ghi lại tệp (định dạng riêng).
+2. Rà nghĩa và cấp độ ~4500 từ: chỉ báo nghĩa sai/gây hiểu nhầm, loại từ sai, cấp lệch từ 2 bậc; sửa trong tools/wordlists/*.txt (chỉ sửa trong dòng, không đổi thứ tự) rồi python3 tools/build_packs.py; nghĩa 5 ngôn ngữ sửa trong data/i18n.
+3. Rà data/exam.json (10 đề + ngân hàng): lỗi tiếng Phần Lan, đáp án sai, thông tin tổ chức thật bịa.
+4. Viết lại câu ví dụ B2 (602 câu hiện quá ngắn, TB 3,8 từ) và viết câu còn thiếu B1 ~629, B2 ~492, C1 642, C2 206. Độ dài mục tiêu: B1 6–10 từ, B2 8–14, C1 10–16, C2 12–20, có mệnh đề phụ từ B2. Khóa viết thường, chứa từ khóa dạng biến cách đúng.
+5. Mỗi đợt: python3 tools/release.py && npm test, cập nhật PROJECT_STATE, commit, push.
+Việc KHÔNG thể làm bằng AI: người bản ngữ/giáo viên duyệt, giọng đọc tiếng Phần Lan trên thiết bị, chọn giấy phép LICENSE, tài khoản Google Play.
+
