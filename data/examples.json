@@ -12218,5 +12218,1293 @@
  "kaikesta huolimatta": {
   "fi": "Kaikesta huolimatta hän jatkoi opiskelua, vaikka työ vei suurimman osan ajasta, ja lopulta hän valmistui.",
   "vi": "Bất chấp tất cả, anh vẫn tiếp tục học dù công việc chiếm phần lớn thời gian và cuối cùng anh đã tốt nghiệp."
+ },
+ "siitä huolimatta": {
+  "fi": "Sää oli kylmä ja sateinen, mutta he lähtivät siitä huolimatta retkelle koko perheen kanssa.",
+  "vi": "Thời tiết lạnh và mưa nhưng bất chấp điều đó họ vẫn đi dã ngoại cùng cả gia đình."
+ },
+ "huolimatta": {
+  "fi": "Huolimatta kovasta pakkasesta bussit kulkivat ajallaan, ja useimmat ehtivät töihin normaaliin aikaan.",
+  "vi": "Bất chấp cái rét gắt, xe buýt vẫn chạy đúng giờ và đa số mọi người đến chỗ làm như bình thường."
+ },
+ "mikäli": {
+  "fi": "Mikäli et pääse paikalle, ilmoita siitä meille viimeistään huomenna, jotta voimme järjestää sijaisen.",
+  "vi": "Nếu bạn không thể đến, hãy báo cho chúng tôi chậm nhất vào ngày mai để chúng tôi sắp xếp người thay."
+ },
+ "edellyttäen että": {
+  "fi": "Voit lainata kirjan kotiin, edellyttäen että palautat sen ajoissa ja pidät sen hyvässä kunnossa.",
+  "vi": "Bạn có thể mượn sách về nhà, với điều kiện là bạn trả đúng hạn và giữ nó trong tình trạng tốt."
+ },
+ "sillä aikaa": {
+  "fi": "Minä laitan ruokaa, ja sillä aikaa sinä voit kattaa pöydän ja kutsua lapset syömään.",
+  "vi": "Tôi nấu ăn, và trong khi đó bạn có thể dọn bàn và gọi bọn trẻ đến ăn."
+ },
+ "samalla": {
+  "fi": "Hän kävi kaupassa ja osti samalla lahjan ystävälleen, jonka syntymäpäivä oli seuraavana päivänä.",
+  "vi": "Cô ấy đi cửa hàng và nhân tiện mua một món quà cho người bạn có sinh nhật vào ngày hôm sau."
+ },
+ "samanaikaisesti": {
+  "fi": "Kaksi kokousta järjestettiin samanaikaisesti, joten esimiehen oli valittava, kumpaan hän osallistuisi.",
+  "vi": "Hai cuộc họp được tổ chức cùng một lúc nên người quản lý phải chọn tham dự cuộc nào."
+ },
+ "vähitellen": {
+  "fi": "Vähitellen hän tottui uuteen kaupunkiin, ja talvikin alkoi tuntua vähemmän raskaalta kuin ennen.",
+  "vi": "Dần dần anh quen với thành phố mới và mùa đông cũng bắt đầu nhẹ nhàng hơn trước."
+ },
+ "asteittain": {
+  "fi": "Rajoituksia purettiin asteittain, jotta tilanne ei olisi muuttunut liian nopeasti kaikille asukkaille.",
+  "vi": "Các hạn chế được dỡ bỏ từng bước để tình hình không thay đổi quá nhanh đối với mọi cư dân."
+ },
+ "äkillisesti": {
+  "fi": "Lämpötila laski äkillisesti yön aikana, ja aamulla kaikki kadut olivat jäässä ja erittäin liukkaita.",
+  "vi": "Nhiệt độ giảm đột ngột trong đêm và sáng ra mọi con đường đều đóng băng và rất trơn."
+ },
+ "äkkiä": {
+  "fi": "Äkkiä ovikello soi, ja ovella seisoi vanha ystävä, jota hän ei ollut nähnyt kymmeneen vuoteen.",
+  "vi": "Bỗng nhiên chuông cửa reo và ở cửa là một người bạn cũ mà anh đã không gặp mười năm."
+ },
+ "välittömästi": {
+  "fi": "Soita välittömästi hätänumeroon, jos huomaat tulipalon, äläkä yritä sammuttaa sitä yksin.",
+  "vi": "Hãy gọi ngay số khẩn cấp nếu bạn thấy hỏa hoạn và đừng cố tự dập lửa một mình."
+ },
+ "viipymättä": {
+  "fi": "Viranomaisten on käsiteltävä valitus viipymättä, jotta asianosainen saa päätöksen kohtuullisessa ajassa.",
+  "vi": "Cơ quan chức năng phải xử lý khiếu nại không chậm trễ để người liên quan nhận được quyết định trong thời gian hợp lý."
+ },
+ "mahdollisimman nopeasti": {
+  "fi": "Tarvitsen tämän raportin mahdollisimman nopeasti, koska johtoryhmä kokoontuu jo huomenna aamulla.",
+  "vi": "Tôi cần bản báo cáo này nhanh nhất có thể vì ban lãnh đạo họp vào sáng mai."
+ },
+ "korkeintaan": {
+  "fi": "Tähän huoneeseen mahtuu korkeintaan kolmekymmentä ihmistä, joten ilmoittautuminen on pakollista.",
+  "vi": "Phòng này chứa nhiều nhất là ba mươi người nên việc đăng ký là bắt buộc."
+ },
+ "vähintään": {
+  "fi": "Passin pitää olla voimassa vähintään kolme kuukautta matkan päättymisen jälkeen, ennen kuin voit matkustaa.",
+  "vi": "Hộ chiếu phải còn hạn ít nhất ba tháng sau khi kết thúc chuyến đi thì bạn mới được đi."
+ },
+ "enintään": {
+  "fi": "Pakkaukseen saa laittaa enintään kaksi kiloa tavaraa, muuten postimaksu nousee huomattavasti.",
+  "vi": "Chỉ được cho vào gói hàng tối đa hai ký đồ, nếu không cước bưu điện sẽ tăng đáng kể."
+ },
+ "pelkästään": {
+  "fi": "Pelkästään hinta ei ratkaise valintaa, vaan myös laatu ja toimitusaika vaikuttavat päätökseen.",
+  "vi": "Chỉ riêng giá không quyết định việc lựa chọn mà chất lượng và thời gian giao hàng cũng ảnh hưởng."
+ },
+ "kaiketi": {
+  "fi": "Hän on kaiketi unohtanut tapaamisen, koska hän ei ole vastannut yhteenkään viestiin koko päivänä.",
+  "vi": "Hẳn là anh ấy đã quên cuộc hẹn vì cả ngày không trả lời một tin nhắn nào."
+ },
+ "kenties": {
+  "fi": "Kenties voimme tavata uudelleen ensi kesänä, jos molemmilla on silloin aikaa ja mahdollisuus matkustaa.",
+  "vi": "Có lẽ chúng ta có thể gặp lại vào mùa hè năm sau nếu cả hai khi đó có thời gian và điều kiện đi lại."
+ },
+ "tuskin": {
+  "fi": "Hän ehtii tuskin ajoissa asemalle, koska liikenne on ruuhkaista ja juna lähtee viiden minuutin kuluttua.",
+  "vi": "Anh hầu như không kịp đến ga đúng giờ vì giao thông đông đúc và tàu khởi hành sau năm phút nữa."
+ },
+ "sinänsä": {
+  "fi": "Ehdotus on sinänsä hyvä, mutta sen toteuttaminen vaatisi enemmän rahaa kuin meillä nyt on käytettävissä.",
+  "vi": "Đề xuất tự nó là tốt nhưng để thực hiện cần nhiều tiền hơn số chúng ta hiện có."
+ },
+ "nimittäin": {
+  "fi": "En päässyt kokoukseen, koska juna oli nimittäin myöhässä lähes tunnin lumimyrskyn takia.",
+  "vi": "Tôi không dự được cuộc họp vì tàu bị chậm gần một tiếng do bão tuyết."
+ },
+ "toisin sanoen": {
+  "fi": "Kurssi on pakollinen, toisin sanoen kukaan ei voi valmistua ilman sen suorittamista.",
+  "vi": "Khóa học là bắt buộc, nói cách khác không ai có thể tốt nghiệp nếu chưa hoàn thành nó."
+ },
+ "eli": {
+  "fi": "Kokous alkaa kello yhdeksän, eli tasan tunnin kuluttua, joten meidän pitää lähteä heti.",
+  "vi": "Cuộc họp bắt đầu lúc chín giờ, tức là đúng một tiếng nữa, nên chúng ta phải đi ngay."
+ },
+ "muun muassa": {
+  "fi": "Kaupungissa on muun muassa kaksi museota, suuri kirjasto ja monta hyvää ravintolaa keskustassa.",
+  "vi": "Trong thành phố có hai bảo tàng, một thư viện lớn và nhiều nhà hàng ngon ở trung tâm, cùng những thứ khác."
+ },
+ "tässä yhteydessä": {
+  "fi": "Tässä yhteydessä on tärkeää muistaa, että kaikki tiedot käsitellään luottamuksellisesti ja turvallisesti.",
+  "vi": "Trong bối cảnh này điều quan trọng là phải nhớ rằng mọi thông tin được xử lý bảo mật và an toàn."
+ },
+ "yleisesti": {
+  "fi": "Yleisesti ottaen suomalaiset arvostavat punktuaalisuutta, ja kokoukset alkavat yleensä täsmälleen sovittuna aikana.",
+  "vi": "Nói chung người Phần Lan coi trọng sự đúng giờ và các cuộc họp thường bắt đầu chính xác vào giờ đã hẹn."
+ },
+ "yleisesti ottaen": {
+  "fi": "Yleisesti ottaen palvelu toimi hyvin, vaikka jonotusaika oli odotettua pidempi ja henkilökunta kiireistä.",
+  "vi": "Nhìn chung dịch vụ hoạt động tốt, dù thời gian xếp hàng lâu hơn dự kiến và nhân viên rất bận."
+ },
+ "pääsääntöisesti": {
+  "fi": "Pääsääntöisesti ruokakaupat ovat auki arkisin kello kahdeksasta kahdeksaan, mutta poikkeuksiakin löytyy pienemmistä kylistä.",
+  "vi": "Theo nguyên tắc chung các cửa hàng thực phẩm mở từ tám giờ sáng đến tám giờ tối các ngày thường, nhưng ở làng nhỏ có ngoại lệ."
+ },
+ "poikkeuksetta": {
+  "fi": "Kaikki osallistujat noudattivat sääntöjä poikkeuksetta, ja tapahtuma sujui ilman ongelmia koko illan ajan.",
+  "vi": "Tất cả người tham gia tuân thủ quy tắc không có ngoại lệ và sự kiện diễn ra suôn sẻ suốt cả buổi tối."
+ },
+ "tapauskohtaisesti": {
+  "fi": "Tuki myönnetään tapauskohtaisesti, ja hakijan tulee kuvata tilanteensa mahdollisimman tarkasti hakemuksessa.",
+  "vi": "Khoản trợ cấp được cấp tùy từng trường hợp và người nộp đơn cần mô tả hoàn cảnh của mình thật chi tiết trong đơn."
+ },
+ "tarvittaessa": {
+  "fi": "Tarvittaessa voit pyytää lisäaikaa, kunhan ilmoitat siitä meille hyvissä ajoin ennen määräpäivää.",
+  "vi": "Khi cần bạn có thể xin thêm thời gian, miễn là bạn báo cho chúng tôi sớm trước hạn chót."
+ },
+ "mahdollisuuksien mukaan": {
+  "fi": "Pyrimme mahdollisuuksien mukaan vastaamaan jokaiseen viestiin samana päivänä, mutta kiireisinä aikoina vastaus voi viivästyä.",
+  "vi": "Chúng tôi cố gắng trong chừng mực có thể trả lời mọi tin nhắn trong ngày, nhưng lúc bận có thể bị chậm."
+ },
+ "ennuste": {
+  "fi": "Lääkärin mukaan potilaan ennuste on hyvä, koska sairaus havaittiin ajoissa ja hoito aloitettiin heti.",
+  "vi": "Theo bác sĩ, tiên lượng của bệnh nhân tốt vì bệnh được phát hiện sớm và điều trị bắt đầu ngay."
+ },
+ "komplikaatio": {
+  "fi": "Leikkauksessa ei ilmennyt komplikaatioita, ja potilas pääsi kotiin jo kolmen päivän kuluttua toimenpiteestä.",
+  "vi": "Ca phẫu thuật không có biến chứng và bệnh nhân được về nhà ba ngày sau thủ thuật."
+ },
+ "rokotus": {
+  "fi": "Rokotus suojaa vakavilta taudeilta, ja neuvolassa lapset saavat tarvittavat rokotukset kansallisen ohjelman mukaan.",
+  "vi": "Tiêm chủng bảo vệ khỏi các bệnh nặng và ở trạm tư vấn trẻ em được tiêm các mũi cần thiết theo chương trình quốc gia."
+ },
+ "kasvain": {
+  "fi": "Lääkäri löysi kasvaimen kuvauksessa, ja potilas lähetettiin pikaisesti jatkotutkimuksiin yliopistosairaalaan.",
+  "vi": "Bác sĩ tìm thấy một khối u khi chụp chiếu và bệnh nhân được chuyển gấp đi xét nghiệm tiếp ở bệnh viện đại học."
+ },
+ "kolesteroli": {
+  "fi": "Korkea kolesteroli voi nostaa sydänsairauksien riskiä, joten ruokavaliota kannattaa muuttaa ja liikkua enemmän.",
+  "vi": "Cholesterol cao có thể tăng nguy cơ bệnh tim nên nên thay đổi chế độ ăn và vận động nhiều hơn."
+ },
+ "uniongelma": {
+  "fi": "Pitkittyneet uniongelmat heikentävät keskittymiskykyä, ja niiden syy kannattaa selvittää lääkärin kanssa ajoissa.",
+  "vi": "Các rối loạn giấc ngủ kéo dài làm giảm khả năng tập trung và nên tìm hiểu nguyên nhân với bác sĩ sớm."
+ },
+ "hoitotoimenpide": {
+  "fi": "Hoitotoimenpide tehdään paikallispuudutuksessa, ja sen jälkeen potilas voi palata kotiin saman päivän aikana.",
+  "vi": "Thủ thuật điều trị được thực hiện dưới gây tê tại chỗ và sau đó bệnh nhân có thể về nhà ngay trong ngày."
+ },
+ "nukutus": {
+  "fi": "Nukutus kuuluu suurimpaan osaan leikkauksista, ja anestesialääkäri seuraa potilaan vointia koko toimenpiteen ajan.",
+  "vi": "Gây mê áp dụng cho phần lớn các ca phẫu thuật và bác sĩ gây mê theo dõi tình trạng bệnh nhân suốt cả thủ thuật."
+ },
+ "puudutus": {
+  "fi": "Hammaslääkäri antoi puudutuksen ennen porausta, joten potilas ei tuntenut toimenpiteen aikana mitään kipua.",
+  "vi": "Nha sĩ gây tê trước khi khoan nên bệnh nhân không thấy đau gì trong lúc làm thủ thuật."
+ },
+ "tehohoito": {
+  "fi": "Vakavasti loukkaantunut potilas siirrettiin tehohoitoon, jossa hänen vointiaan seurattiin tarkasti ympäri vuorokauden.",
+  "vi": "Bệnh nhân bị thương nặng được chuyển vào chăm sóc đặc biệt, nơi tình trạng của anh được theo dõi sát suốt ngày đêm."
+ },
+ "perusterveydenhuolto": {
+  "fi": "Perusterveydenhuolto tarjoaa ensimmäisen hoitopaikan, ja tarvittaessa potilas ohjataan sieltä erikoissairaanhoitoon jatkotutkimuksiin.",
+  "vi": "Chăm sóc sức khỏe ban đầu là nơi điều trị đầu tiên và khi cần bệnh nhân được chuyển từ đó sang chăm sóc chuyên khoa để khám thêm."
+ },
+ "erikoissairaanhoito": {
+  "fi": "Erikoissairaanhoito vastaa vaativista tutkimuksista ja hoidoista, joihin perusterveydenhuollon resurssit eivät riitä, ja potilas tarvitsee siihen lähetteen.",
+  "vi": "Chăm sóc y tế chuyên khoa đảm nhận các xét nghiệm và điều trị phức tạp mà nguồn lực chăm sóc ban đầu không đáp ứng được và bệnh nhân cần có giấy chuyển viện."
+ },
+ "lähete": {
+  "fi": "Lääkäri kirjoitti potilaalle lähetteen erikoislääkärille, joten hän pääsi tutkimuksiin sairaalaan kahden viikon kuluessa.",
+  "vi": "Bác sĩ viết giấy chuyển viện cho bệnh nhân đến bác sĩ chuyên khoa nên anh được khám tại bệnh viện trong hai tuần."
+ },
+ "reseptilääke": {
+  "fi": "Reseptilääkkeen saa apteekista vain lääkärin kirjoittaman reseptin perusteella, ja se on otettava ohjeiden mukaan.",
+  "vi": "Thuốc kê đơn chỉ lấy được ở hiệu thuốc theo đơn do bác sĩ kê và phải uống đúng theo hướng dẫn."
+ },
+ "annostus": {
+  "fi": "Annostus määräytyy potilaan painon mukaan, ja lääkäri tarkistaa sen säännöllisesti hoidon aikana ja tarvittaessa muuttaa.",
+  "vi": "Liều dùng được xác định theo cân nặng của bệnh nhân và bác sĩ kiểm tra nó thường xuyên trong quá trình điều trị và thay đổi khi cần."
+ },
+ "lievittää": {
+  "fi": "Särkylääke lievittää kipua nopeasti, mutta sairauden syy täytyy silti selvittää lääkärin vastaanotolla mahdollisimman pian.",
+  "vi": "Thuốc giảm đau làm dịu cơn đau nhanh nhưng nguyên nhân bệnh vẫn phải được làm rõ ở phòng khám càng sớm càng tốt."
+ },
+ "uskova": {
+  "fi": "Uskova ihminen käy kirkossa sunnuntaisin ja osallistuu seurakunnan toimintaan, mutta kunnioittaa myös toisin ajattelevia.",
+  "vi": "Người có đức tin đi nhà thờ vào Chủ nhật và tham gia hoạt động của giáo xứ nhưng cũng tôn trọng những người suy nghĩ khác."
+ },
+ "piispa": {
+  "fi": "Piispa vieraili paikkakunnalla ja piti jumalanpalveluksen, johon osallistui satoja seurakuntalaisia ympäri maakuntaa.",
+  "vi": "Giám mục đến thăm địa phương và chủ trì buổi lễ, có hàng trăm giáo dân khắp vùng tham dự."
+ },
+ "raamattu": {
+  "fi": "Raamattu on käännetty satoihin kieliin, ja se on yksi maailman luetuimmista kirjoista vuosisatojen ajan.",
+  "vi": "Kinh Thánh đã được dịch ra hàng trăm ngôn ngữ và là một trong những cuốn sách được đọc nhiều nhất thế giới qua nhiều thế kỷ."
+ },
+ "enkeli": {
+  "fi": "Lapset esittivät joulunäytelmässä enkeleitä ja paimenia, ja vanhemmat katsoivat esitystä ylpeinä koulun juhlasalissa.",
+  "vi": "Bọn trẻ đóng thiên thần và người chăn cừu trong vở kịch Giáng sinh và cha mẹ tự hào xem buổi diễn ở hội trường trường."
+ },
+ "paholainen": {
+  "fi": "Vanhassa kansansadussa paholainen yrittää huijata köyhää talonpoikaa, mutta viisas mies voittaa viekkaan vastustajansa.",
+  "vi": "Trong truyện dân gian cũ, ma quỷ cố lừa người nông dân nghèo nhưng người khôn ngoan thắng đối thủ xảo quyệt của mình."
+ },
+ "helvetti": {
+  "fi": "Kirjassa kuvataan helvettiä paikkana, jossa synnintekijät kärsivät rangaistuksensa, ja kuvaus oli aikanaan hyvin pelottava.",
+  "vi": "Cuốn sách miêu tả địa ngục như nơi người có tội chịu hình phạt và hồi đó cách miêu tả rất đáng sợ."
+ },
+ "armo": {
+  "fi": "Hän pyysi armoa tuomioistuimelta ja lupasi korjata virheensä, ja tuomari päätti lieventää rangaistusta.",
+  "vi": "Anh xin tòa khoan hồng và hứa sửa sai và thẩm phán quyết định giảm nhẹ hình phạt."
+ },
+ "kaste": {
+  "fi": "Lapsen kaste pidettiin kirkossa kesäkuussa, ja sen jälkeen perhe ja ystävät kokoontuivat kotiin juhlimaan.",
+  "vi": "Lễ rửa tội của đứa trẻ được tổ chức ở nhà thờ vào tháng Sáu và sau đó gia đình, bạn bè tụ tập ăn mừng ở nhà."
+ },
+ "rippikoulu": {
+  "fi": "Nuoret käyvät rippikoulun yleensä viidentenätoista ikävuotena, ja sen aikana he tutustuvat kristinuskoon ja seurakunnan toimintaan.",
+  "vi": "Thanh thiếu niên thường học lớp xưng tội ở tuổi mười lăm và trong đó họ làm quen với Cơ Đốc giáo và hoạt động của giáo xứ."
+ },
+ "konfirmaatio": {
+  "fi": "Konfirmaatio on juhla, jossa nuori vahvistaa kasteensa ja hänestä tulee täysivaltainen seurakunnan jäsen kirkon yhteisössä.",
+  "vi": "Lễ thêm sức là buổi lễ trong đó người trẻ xác nhận phép rửa của mình và trở thành thành viên đầy đủ của giáo xứ."
+ },
+ "vihkiminen": {
+  "fi": "Vihkiminen tapahtui pienessä kappelissa, ja paikalla olivat vain lähimmät sukulaiset ja muutama hyvä ystävä.",
+  "vi": "Lễ cưới diễn ra trong một nhà nguyện nhỏ, chỉ có họ hàng gần nhất và vài người bạn thân tham dự."
+ },
+ "hautajaiset": {
+  "fi": "Hautajaiset pidettiin pienessä kirkossa, ja muistotilaisuudessa sukulaiset ja ystävät kertoivat muistoja vainajasta.",
+  "vi": "Đám tang được tổ chức ở một nhà thờ nhỏ và trong buổi tưởng niệm họ hàng, bạn bè kể lại những kỷ niệm về người đã mất."
+ },
+ "juhlapyhä": {
+  "fi": "Joulu ja pääsiäinen ovat Suomessa tärkeimmät juhlapyhät, ja silloin useimmat kaupat ja työpaikat ovat suljettuina useita päiviä.",
+  "vi": "Giáng sinh và Phục sinh là những ngày lễ tôn giáo quan trọng nhất ở Phần Lan và khi đó hầu hết cửa hàng và nơi làm việc đóng cửa nhiều ngày."
+ },
+ "luterilainen": {
+  "fi": "Suomen suurin uskontokunta on evankelis-luterilainen kirkko, vaikka sen jäsenmäärä on laskenut viime vuosikymmeninä tasaisesti.",
+  "vi": "Giáo hội lớn nhất ở Phần Lan là Giáo hội Tin Lành Luther dù số thành viên đã giảm đều trong những thập kỷ gần đây."
+ },
+ "ortodoksinen": {
+  "fi": "Ortodoksinen kirkko on Suomessa pieni mutta tärkeä uskontokunta, ja sen perinteet ovat vahvasti esillä itäisessä Suomessa.",
+  "vi": "Giáo hội Chính thống là một tôn giáo nhỏ nhưng quan trọng ở Phần Lan và truyền thống của nó nổi bật ở miền đông."
+ },
+ "katolinen": {
+  "fi": "Katolinen kirkko on maailman suurin kristillinen kirkko, ja sen johtajana toimii paavi, jonka asuinpaikka on Vatikaani.",
+  "vi": "Giáo hội Công giáo là giáo hội Cơ Đốc lớn nhất thế giới và người đứng đầu là Giáo hoàng, sống ở Vatican."
+ },
+ "muslimi": {
+  "fi": "Muslimi paastoaa ramadanin aikana päivän valoisan ajan, ja ilta päättyy yhteiseen ateriaan perheen ja ystävien kanssa.",
+  "vi": "Người Hồi giáo nhịn ăn ban ngày trong tháng Ramadan và buổi tối kết thúc bằng bữa ăn chung cùng gia đình và bạn bè."
+ },
+ "hindulaisuus": {
+  "fi": "Hindulaisuus on yksi maailman vanhimmista uskonnoista, ja sen tärkeimmät juhlat vetävät mukaan miljoonia ihmisiä Intiassa.",
+  "vi": "Ấn Độ giáo là một trong những tôn giáo lâu đời nhất thế giới và các lễ hội lớn của nó thu hút hàng triệu người ở Ấn Độ."
+ },
+ "juutalainen": {
+  "fi": "Juutalainen perhe viettää sapattia perjantai-illasta lauantai-iltaan, ja silloin ei tehdä tavallisia arkipäivän töitä.",
+  "vi": "Gia đình Do Thái nghỉ Sabbath từ tối thứ Sáu đến tối thứ Bảy và khi đó không làm những việc thường ngày."
+ },
+ "moskeija": {
+  "fi": "Helsingissä on useita moskeijoita, joissa muslimit kokoontuvat rukoilemaan perjantaisin ja viettämään uskonnollisia juhlapäiviä.",
+  "vi": "Ở Helsinki có nhiều nhà thờ Hồi giáo, nơi người Hồi giáo tụ tập cầu nguyện vào thứ Sáu và mừng các ngày lễ tôn giáo."
+ },
+ "temppeli": {
+  "fi": "Turistit vierailivat buddhalaisessa temppelissä, jossa munkit näyttivät heille, miten meditoidaan ja miten rukouksia lausutaan.",
+  "vi": "Du khách đến thăm một ngôi chùa Phật giáo, nơi các nhà sư chỉ cho họ cách thiền và cách đọc kinh."
+ },
+ "synagoga": {
+  "fi": "Synagoga on juutalaisten rukoushuone, ja siellä kokoonnutaan sapattina lukemaan pyhiä tekstejä ja rukoilemaan yhdessä.",
+  "vi": "Giáo đường Do Thái là nơi cầu nguyện của người Do Thái và vào ngày Sabbath họ tụ họp ở đó để đọc văn bản thánh và cùng cầu nguyện."
+ },
+ "uskonnonvapaus": {
+  "fi": "Uskonnonvapaus tarkoittaa, että jokaisella on oikeus valita oma uskontonsa tai olla kuulumatta mihinkään uskontokuntaan.",
+  "vi": "Tự do tôn giáo nghĩa là mọi người có quyền chọn tôn giáo của mình hoặc không thuộc về tôn giáo nào."
+ },
+ "uskonnoton": {
+  "fi": "Uskonnoton ihminen ei kuulu mihinkään uskonnolliseen yhdyskuntaan, mutta voi silti viettää joulua perinteen vuoksi perheen kanssa.",
+  "vi": "Người không theo tôn giáo không thuộc cộng đồng tôn giáo nào nhưng vẫn có thể đón Giáng sinh theo truyền thống cùng gia đình."
+ },
+ "säädös": {
+  "fi": "Uusi säädös koskee jätteiden lajittelua, ja kunnat ovat velvollisia tiedottamaan siitä asukkailleen hyvissä ajoin ennen voimaantuloa.",
+  "vi": "Văn bản quy phạm mới liên quan đến phân loại rác và các địa phương có nghĩa vụ thông báo cho cư dân trước khi có hiệu lực."
+ },
+ "direktiivi": {
+  "fi": "Euroopan unionin direktiivi velvoittaa jäsenvaltiot muuttamaan kansallista lainsäädäntöään tietyn määräajan kuluessa uusien vaatimusten mukaiseksi.",
+  "vi": "Chỉ thị của Liên minh châu Âu buộc các nước thành viên sửa luật quốc gia theo yêu cầu mới trong một thời hạn nhất định."
+ },
+ "valvontaviranomainen": {
+  "fi": "Valvontaviranomainen tarkastaa, noudattavatko yritykset tietosuojasäännöksiä, ja se voi määrätä sakon, jos säännöksiä on rikottu vakavasti.",
+  "vi": "Cơ quan giám sát kiểm tra xem doanh nghiệp có tuân thủ quy định bảo vệ dữ liệu không và có thể phạt nếu vi phạm nghiêm trọng."
+ },
+ "lupaviranomainen": {
+  "fi": "Lupaviranomainen käsittelee rakennuslupahakemukset ja voi vaatia lisäselvityksiä, ennen kuin se tekee päätöksen hankkeen aloittamisesta.",
+  "vi": "Cơ quan cấp phép xử lý hồ sơ xin giấy phép xây dựng và có thể yêu cầu giải trình thêm trước khi quyết định cho khởi công."
+ },
+ "hallintopäätös": {
+  "fi": "Hallintopäätös on perusteltava kirjallisesti, ja siitä on käytävä ilmi, millä lainkohdilla ratkaisu on tehty ja miten valittaa.",
+  "vi": "Quyết định hành chính phải được nêu lý do bằng văn bản và phải thể hiện căn cứ pháp lý của quyết định và cách khiếu nại."
+ },
+ "hallintovalitus": {
+  "fi": "Hallintovalitus tehdään hallinto-oikeuteen kolmenkymmenen päivän kuluessa päätöksen tiedoksisaannista, ja siihen liitetään tarvittavat todisteet.",
+  "vi": "Khiếu nại hành chính được gửi đến tòa hành chính trong vòng ba mươi ngày kể từ khi nhận quyết định, kèm theo các chứng cứ cần thiết."
+ },
+ "oikaisuvaatimus": {
+  "fi": "Oikaisuvaatimus tehdään ensin päätöksen tehneelle viranomaiselle, joka voi korjata virheellisen päätöksen ilman, että asiaa viedään tuomioistuimeen.",
+  "vi": "Yêu cầu đính chính trước hết gửi cho cơ quan ra quyết định, cơ quan này có thể sửa quyết định sai mà không cần ra tòa."
+ },
+ "esteellisyys": {
+  "fi": "Virkamies on esteellinen käsittelemään asiaa, jos hän on sukua hakijalle, ja esteellisyydestä on ilmoitettava esimiehelle heti.",
+  "vi": "Viên chức không đủ tư cách xử lý vụ việc nếu có quan hệ họ hàng với người nộp đơn và phải báo ngay cho cấp trên."
+ },
+ "vaitiolovelvollisuus": {
+  "fi": "Lääkärillä on vaitiolovelvollisuus potilaan tiedoista, eikä hän saa kertoa niitä kolmannelle osapuolelle ilman potilaan nimenomaista lupaa.",
+  "vi": "Bác sĩ có nghĩa vụ giữ kín thông tin của bệnh nhân và không được nói cho bên thứ ba nếu không có sự cho phép rõ ràng của họ."
+ },
+ "tekijänoikeus": {
+  "fi": "Tekijänoikeus suojaa kirjoittajan, säveltäjän ja taiteilijan teoksia, eikä niitä saa kopioida tai levittää ilman tekijän lupaa.",
+  "vi": "Bản quyền bảo vệ tác phẩm của nhà văn, nhà soạn nhạc và nghệ sĩ và không được sao chép hay phát tán nếu không có phép của tác giả."
+ },
+ "patentti": {
+  "fi": "Keksijä haki patenttia uudelle laitteelleen, jotta kukaan muu ei voisi valmistaa tai myydä samaa tuotetta ilman hänen lupaansa.",
+  "vi": "Nhà phát minh nộp đơn xin bằng sáng chế cho thiết bị mới để không ai khác sản xuất hoặc bán sản phẩm giống vậy nếu không có phép của ông."
+ },
+ "tavaramerkki": {
+  "fi": "Yritys rekisteröi tavaramerkkinsä, jotta kilpailijat eivät voisi käyttää samanlaista nimeä tai logoa ja johtaa asiakkaita harhaan.",
+  "vi": "Công ty đăng ký nhãn hiệu để các đối thủ không dùng tên hay logo tương tự và gây hiểu nhầm cho khách hàng."
+ },
+ "reklamaatio": {
+  "fi": "Asiakas teki reklamaation, koska tuote oli saapunut rikkinäisenä, ja kauppa lupasi vaihtaa sen uuteen kahden viikon kuluessa.",
+  "vi": "Khách hàng khiếu nại hàng hóa vì sản phẩm đến nơi bị hỏng và cửa hàng hứa đổi cái mới trong vòng hai tuần."
+ },
+ "palautusoikeus": {
+  "fi": "Verkkokaupassa ostetulla tuotteella on neljäntoista päivän palautusoikeus, ja rahat palautetaan, kun tuote on lähetetty takaisin myyjälle.",
+  "vi": "Sản phẩm mua trực tuyến có quyền trả hàng trong mười bốn ngày và tiền được hoàn lại khi hàng đã gửi trả cho người bán."
+ },
+ "työtaistelu": {
+  "fi": "Työtaistelu alkoi, kun neuvottelut katkesivat, ja ammattiliitto ilmoitti lakosta, joka vaikutti erityisesti liikenteeseen ja sairaaloihin.",
+  "vi": "Tranh chấp lao động bắt đầu khi đàm phán đổ vỡ và công đoàn thông báo đình công, ảnh hưởng đặc biệt đến giao thông và bệnh viện."
+ },
+ "tasa-arvolaki": {
+  "fi": "Tasa-arvolaki kieltää syrjinnän sukupuolen perusteella, ja se velvoittaa työnantajat edistämään naisten ja miesten tasa-arvoa työpaikoilla.",
+  "vi": "Luật bình đẳng cấm phân biệt đối xử dựa trên giới tính và buộc người sử dụng lao động thúc đẩy bình đẳng nam nữ ở nơi làm việc."
+ },
+ "tilinpäätös": {
+  "fi": "Yrityksen tilinpäätös kertoo, kuinka paljon voittoa tai tappiota se teki vuoden aikana, ja osakkaat hyväksyvät sen yhtiökokouksessa.",
+  "vi": "Báo cáo tài chính của công ty cho biết lãi hay lỗ bao nhiêu trong năm và các cổ đông thông qua nó tại đại hội cổ đông."
+ },
+ "kirjanpito": {
+  "fi": "Hyvä kirjanpito auttaa yrittäjää seuraamaan taloutta, ja se on myös pakollista, koska verottaja tarkastaa tiedot tarvittaessa.",
+  "vi": "Kế toán tốt giúp doanh nhân theo dõi tài chính và cũng là bắt buộc vì cơ quan thuế kiểm tra số liệu khi cần."
+ },
+ "tilintarkastaja": {
+  "fi": "Tilintarkastaja tarkistaa yrityksen kirjanpidon ja tilinpäätöksen, ja hän antaa lausunnon siitä, antavatko ne oikean kuvan yrityksen taloudesta.",
+  "vi": "Kiểm toán viên kiểm tra kế toán và báo cáo tài chính của công ty và đưa ra ý kiến liệu chúng có phản ánh đúng tình hình tài chính công ty không."
+ },
+ "ennakkovero": {
+  "fi": "Palkansaajan ennakkovero peritään suoraan palkasta, ja lopullinen vero lasketaan vuoden päätyttyä, jolloin palautuksen tai jäännösveron saa maksettavaksi.",
+  "vi": "Thuế tạm nộp của người làm công được trừ trực tiếp từ lương và thuế cuối cùng được tính khi hết năm, khi đó người ta nhận hoàn thuế hoặc nộp phần còn thiếu."
+ },
+ "verovähennys": {
+  "fi": "Työmatkakulut voi vähentää verotuksessa, kun ne ylittävät tietyn summan, ja vähennys tehdään vuosittain veroilmoituksessa.",
+  "vi": "Chi phí đi làm có thể được khấu trừ thuế khi vượt quá một số tiền nhất định và việc khấu trừ được thực hiện hằng năm trong tờ khai thuế."
+ },
+ "sosiaaliturva": {
+  "fi": "Sosiaaliturva takaa ihmisille toimeentulon sairauden, työttömyyden ja vanhuuden aikana, ja sitä rahoitetaan verovaroilla ja vakuutusmaksuilla.",
+  "vi": "An sinh xã hội bảo đảm thu nhập cho con người khi ốm đau, thất nghiệp và tuổi già và được tài trợ bằng tiền thuế và phí bảo hiểm."
+ },
+ "työttömyyskorvaus": {
+  "fi": "Työttömyyskorvausta voi hakea kassasta tai Kelalta, ja sen saaminen edellyttää, että työnhakija hakee aktiivisesti uutta työtä.",
+  "vi": "Có thể xin trợ cấp thất nghiệp ở quỹ hoặc Kela và để nhận được cần người tìm việc tích cực xin việc mới."
+ },
+ "opintolaina": {
+  "fi": "Opintolaina auttaa opiskelijaa rahoittamaan opintonsa, mutta se täytyy maksaa takaisin valmistumisen jälkeen korkoineen useiden vuosien aikana.",
+  "vi": "Khoản vay du học giúp sinh viên tài trợ việc học nhưng phải trả lại cả lãi sau khi tốt nghiệp trong nhiều năm."
+ },
+ "lyhennys": {
+  "fi": "Kuukausittainen lyhennys on sata euroa, ja sen lisäksi maksetaan korko, joten lainan kokonaiskustannus nousee huomattavasti pitkällä aikavälillä.",
+  "vi": "Khoản trả gốc hằng tháng là một trăm euro và ngoài ra phải trả lãi nên tổng chi phí khoản vay tăng đáng kể về lâu dài."
+ },
+ "korkomeno": {
+  "fi": "Korkomenot kasvoivat nopeasti, kun lainojen viitekorko nousi, ja moni kotitalous joutui karsimaan muista menoistaan selviytyäkseen kuukausittaisista maksuista.",
+  "vi": "Chi phí lãi tăng nhanh khi lãi suất tham chiếu của các khoản vay tăng và nhiều hộ phải cắt giảm chi tiêu khác để xoay xở các khoản trả hằng tháng."
+ },
+ "takaaja": {
+  "fi": "Lainanottaja tarvitsi takaajan, koska hänen tulonsa olivat vähäiset, ja isä suostui toimimaan takaajana lainan koko takaisinmaksuajan.",
+  "vi": "Người vay cần người bảo lãnh vì thu nhập thấp và cha anh đồng ý làm người bảo lãnh trong suốt thời gian trả nợ."
+ },
+ "luottotieto": {
+  "fi": "Luottotiedot tarkistetaan ennen lainan myöntämistä, ja jos hakijalla on maksuhäiriömerkintä, pankki voi hylätä hakemuksen heti ilman jatkokäsittelyä.",
+  "vi": "Thông tin tín dụng được kiểm tra trước khi cho vay và nếu người nộp đơn có ghi nhận nợ xấu thì ngân hàng có thể từ chối ngay."
+ },
+ "maksuhäiriö": {
+  "fi": "Maksuhäiriömerkintä vaikeuttaa lainan saamista ja vuokra-asunnon hankkimista, ja se pysyy luottotiedoissa useita vuosia, vaikka velka olisi maksettu.",
+  "vi": "Ghi nhận nợ xấu gây khó cho việc vay vốn và thuê nhà và nó ở lại trong thông tin tín dụng nhiều năm dù đã trả hết nợ."
+ },
+ "ulosotto": {
+  "fi": "Ulosotto tarkoittaa, että velkojan saatavat peritään velallisen palkasta tai omaisuudesta, ja menettely alkaa tuomioistuimen päätöksen jälkeen.",
+  "vi": "Cưỡng chế thi hành nghĩa là khoản nợ của chủ nợ được thu từ lương hoặc tài sản của con nợ và thủ tục bắt đầu sau quyết định của tòa."
+ },
+ "velkajärjestely": {
+  "fi": "Velkajärjestely antaa ylivelkaantuneelle mahdollisuuden aloittaa alusta, kun hän maksaa velkojaan sovitun ajan oman maksukykynsä mukaan ja loput kuoletetaan.",
+  "vi": "Tái cơ cấu nợ cho người nợ quá mức cơ hội bắt đầu lại khi trả nợ trong thời gian thỏa thuận theo khả năng và phần còn lại được xóa."
+ },
+ "tuloveroprosentti": {
+  "fi": "Tuloveroprosentti riippuu ansioista ja asuinkunnasta, ja se merkitään verokorttiin, jonka perusteella työnantaja pidättää veron palkasta joka kuukausi.",
+  "vi": "Mức thuế thu nhập phụ thuộc vào thu nhập và nơi cư trú và được ghi vào thẻ thuế, dựa vào đó người sử dụng lao động khấu trừ thuế từ lương mỗi tháng."
+ },
+ "palkkakehitys": {
+  "fi": "Palkkakehitys on ollut hitaampaa kuin hintojen nousu, minkä vuoksi monien palkansaajien ostovoima on heikentynyt useiden vuosien aikana.",
+  "vi": "Diễn biến tiền lương chậm hơn mức tăng giá nên sức mua của nhiều người làm công đã giảm trong nhiều năm."
+ },
+ "elinkustannus": {
+  "fi": "Elinkustannukset ovat nousseet erityisesti suurissa kaupungeissa, jossa asumisen hinta on kasvanut nopeammin kuin palkat, ja se pakottaa monet muuttamaan kauemmas keskustasta.",
+  "vi": "Chi phí sinh hoạt tăng, nhất là ở các thành phố lớn nơi giá nhà tăng nhanh hơn lương và buộc nhiều người chuyển xa trung tâm hơn."
+ },
+ "markkinaosuus": {
+  "fi": "Yrityksen markkinaosuus kasvoi viidestä kymmeneen prosenttiin, kun se toi markkinoille edullisen mallin, joka houkutteli erityisesti nuoria kuluttajia.",
+  "vi": "Thị phần của công ty tăng từ năm lên mười phần trăm khi nó tung ra mẫu giá rẻ, đặc biệt thu hút người tiêu dùng trẻ."
+ },
+ "toimitusketju": {
+  "fi": "Toimitusketjun katkeaminen pysäytti tuotannon, koska yhden osan toimittaja ei pystynyt lähettämään komponentteja ajallaan ulkomailta tehtaalle.",
+  "vi": "Chuỗi cung ứng bị đứt làm sản xuất dừng lại vì nhà cung cấp một bộ phận không thể gửi linh kiện từ nước ngoài đến nhà máy đúng hạn."
+ },
+ "uutistoimisto": {
+  "fi": "Uutistoimisto välitti tiedon tapahtumasta, ja pian useat sanomalehdet ja verkkomediat julkaisivat sen omilla sivuillaan eri toimittajien tekeminä versioina.",
+  "vi": "Hãng thông tấn đưa tin về sự việc và chẳng bao lâu nhiều tờ báo và trang tin mạng đăng lại trên trang của mình dưới dạng do các nhà báo khác nhau viết."
+ },
+ "päätoimittaja": {
+  "fi": "Päätoimittaja vastaa lehden sisällöstä ja päättää, mitkä uutiset julkaistaan, ja hän on viime kädessä vastuussa myös oikeudellisista seurauksista.",
+  "vi": "Tổng biên tập chịu trách nhiệm nội dung của tờ báo và quyết định tin nào được đăng và cuối cùng cũng chịu trách nhiệm về hậu quả pháp lý."
+ },
+ "pääkirjoitus": {
+  "fi": "Lehden pääkirjoituksessa otettiin kantaa hallituksen suunnitelmiin, ja kirjoittaja piti niitä liian epämääräisinä ja riittämättömästi perusteltuina kansalaisten kannalta.",
+  "vi": "Bài xã luận của tờ báo bày tỏ quan điểm về kế hoạch của chính phủ và tác giả cho rằng chúng quá mơ hồ và chưa được lý giải đủ cho người dân."
+ },
+ "mielipidekirjoitus": {
+  "fi": "Mielipidekirjoituksessa lukija arvosteli kunnan päätöstä sulkea kirjasto ja ehdotti, että säästöjä haettaisiin muualta ennen palveluiden leikkaamista.",
+  "vi": "Trong bài ý kiến một độc giả chỉ trích quyết định đóng thư viện của địa phương và đề nghị tìm khoản tiết kiệm ở nơi khác trước khi cắt dịch vụ."
+ },
+ "lehdistötiedote": {
+  "fi": "Yritys lähetti lehdistötiedotteen uudesta tuotteesta, ja useat toimittajat ottivat yhteyttä pyytääkseen haastattelua ja lisätietoja julkistamistilaisuudesta.",
+  "vi": "Công ty gửi thông cáo báo chí về sản phẩm mới và nhiều nhà báo liên hệ để xin phỏng vấn và thêm thông tin về buổi ra mắt."
+ },
+ "uutisankka": {
+  "fi": "Uutisankka levisi nopeasti sosiaalisessa mediassa, vaikka se oli täysin keksitty, ja vasta myöhemmin toimittajat kumosivat tiedon tarkistamalla alkuperäiset lähteet.",
+  "vi": "Tin vịt lan nhanh trên mạng xã hội dù hoàn toàn bịa đặt và chỉ sau đó các nhà báo mới bác bỏ bằng cách kiểm tra nguồn gốc."
+ },
+ "disinformaatio": {
+  "fi": "Disinformaatio on tarkoituksella levitettyä väärää tietoa, jonka tavoitteena on vaikuttaa ihmisten mielipiteisiin, ja sitä vastaan taistellaan mediataidon ja tarkistuksen avulla.",
+  "vi": "Thông tin sai lệch là thông tin sai được cố ý lan truyền nhằm tác động lên ý kiến mọi người và người ta chống lại nó bằng kỹ năng truyền thông và kiểm chứng."
+ },
+ "valeuutinen": {
+  "fi": "Valeuutinen näytti aidolta, ja moni jakoi sen eteenpäin ennen kuin kukaan tarkisti, oliko kyseisen lehden nimi ja kirjoittaja edes olemassa.",
+  "vi": "Tin giả trông như thật và nhiều người chia sẻ nó trước khi ai đó kiểm tra xem tên tờ báo và tác giả có tồn tại không."
+ },
+ "lähdekritiikki": {
+  "fi": "Lähdekritiikki tarkoittaa sitä, että lukija arvioi, kuka tiedon on tuottanut ja miksi, ja onko se luotettava ja ajantasainen.",
+  "vi": "Phê phán nguồn nghĩa là người đọc đánh giá ai tạo ra thông tin và vì sao, và nó có đáng tin và cập nhật không."
+ },
+ "sensuuri": {
+  "fi": "Sensuuri rajoittaa sananvapautta, ja autoritaarisissa maissa viranomaiset estävät lehtiä julkaisemasta hallitukselle epämieluisia uutisia ja mielipiteitä.",
+  "vi": "Kiểm duyệt hạn chế tự do ngôn luận và ở các nước độc tài, chính quyền ngăn báo chí đăng tin tức, ý kiến không có lợi cho chính phủ."
+ },
+ "mediataito": {
+  "fi": "Mediataito on tärkeä kansalaistaito, ja kouluissa opetetaan oppilaita tunnistamaan mainoksia, harhaanjohtavia otsikoita ja vääriä väitteitä verkossa.",
+  "vi": "Kỹ năng truyền thông là kỹ năng công dân quan trọng và ở trường dạy học sinh nhận ra quảng cáo, tiêu đề gây hiểu lầm và nhận định sai trên mạng."
+ },
+ "suoratoisto": {
+  "fi": "Suoratoisto on muuttanut tapaa katsoa televisiota, sillä ihmiset valitsevat ohjelmansa itse ja katsovat niitä silloin, kun heille sopii.",
+  "vi": "Phát trực tuyến đã thay đổi cách xem truyền hình vì mọi người tự chọn chương trình và xem khi thuận tiện."
+ },
+ "podcast": {
+  "fi": "Kuuntelen podcastia työmatkalla, ja sen avulla opin uusia sanoja, koska juontajat puhuvat selkeästi ja käsittelevät mielenkiintoisia aiheita.",
+  "vi": "Tôi nghe podcast trên đường đi làm và nhờ nó học được từ mới vì người dẫn nói rõ ràng và bàn về các chủ đề thú vị."
+ },
+ "vaikuttaja": {
+  "fi": "Tunnettu vaikuttaja mainosti tuotetta sosiaalisessa mediassa, ja seuraajat ostivat sen nopeasti, vaikka monet eivät huomanneet kyseessä olevan maksettu yhteistyö.",
+  "vi": "Một người có ảnh hưởng nổi tiếng quảng cáo sản phẩm trên mạng xã hội và người theo dõi nhanh chóng mua nó dù nhiều người không nhận ra đó là hợp tác có trả tiền."
+ },
+ "luonnonilmiö": {
+  "fi": "Revontulet ovat kaunis luonnonilmiö, joka syntyy, kun auringosta tulevat hiukkaset kohtaavat maapallon ilmakehän pohjoisilla alueilla.",
+  "vi": "Cực quang là một hiện tượng tự nhiên đẹp xảy ra khi các hạt từ mặt trời gặp khí quyển Trái Đất ở các vùng phương bắc."
+ },
+ "routa": {
+  "fi": "Routa nousi maasta kevään tullessa ja vaurioitti tien pintaa, ja kunta joutui korjaamaan kuoppia useissa paikoissa kaupungin ulkopuolella.",
+  "vi": "Đất đóng băng trồi lên khi xuân đến và làm hỏng mặt đường nên địa phương phải sửa ổ gà ở nhiều nơi ngoài thành phố."
+ },
+ "sulaminen": {
+  "fi": "Lumen sulaminen aiheutti tulvan joessa, ja asukkaat joutuivat siirtämään tavaroitaan ylempiin kerroksiin ennen kuin vesi nousi taloihin asti.",
+  "vi": "Tuyết tan gây lũ trên sông và cư dân phải chuyển đồ lên tầng trên trước khi nước dâng đến nhà."
+ },
+ "salama": {
+  "fi": "Salama iski puuhun lähellä taloa, ja ukkosmyrskyn jälkeen sähköt olivat poikki koko kylässä lähes kolmen tunnin ajan.",
+  "vi": "Sét đánh vào cây gần nhà và sau cơn giông cả làng mất điện gần ba tiếng."
+ },
+ "räntä": {
+  "fi": "Räntä peitti tien, ja autot liikkuivat hitaasti, koska pinta oli märkä ja liukas, ja näkyvyys heikkeni sateen takia huomattavasti.",
+  "vi": "Mưa tuyết phủ mặt đường và xe chạy chậm vì mặt đường ướt và trơn và tầm nhìn giảm đáng kể do mưa."
+ },
+ "lumipyry": {
+  "fi": "Lumipyry yllätti vaeltajat vuorella, ja he joutuivat etsimään suojaa kallion alta, kunnes myrsky tyyntyi ja näkyvyys parani riittävästi.",
+  "vi": "Bão tuyết bất ngờ ập đến những người đi bộ đường dài trên núi và họ phải tìm chỗ trú dưới vách đá cho đến khi bão lặng và tầm nhìn đủ tốt."
+ },
+ "huurre": {
+  "fi": "Aamulla ikkunoissa oli paksu huurre, ja piti raaputtaa autonkin tuulilasia useita minuutteja, ennen kuin voi lähteä liikkeelle työmatkalle.",
+  "vi": "Sáng ra trên cửa sổ có lớp sương muối dày và phải cạo kính chắn gió ô tô vài phút trước khi xuất phát đi làm."
+ },
+ "kuura": {
+  "fi": "Kuura peitti puiden oksat valkoiseksi, ja koko metsä näytti taianomaiselta pakkasaamun valossa, kun aurinko alkoi nousta horisontin yläpuolelle.",
+  "vi": "Sương giá phủ trắng cành cây và cả khu rừng trông như phép màu trong ánh sáng buổi sáng giá rét khi mặt trời bắt đầu lên khỏi đường chân trời."
+ },
+ "rantaviiva": {
+  "fi": "Suomen rantaviiva on pitkä ja mutkainen, ja siellä on tuhansia saaria, jotka tekevät merenkulusta haastavaa mutta maisemista erittäin kauniita.",
+  "vi": "Đường bờ biển Phần Lan dài và quanh co và có hàng nghìn đảo khiến hàng hải khó khăn nhưng phong cảnh rất đẹp."
+ },
+ "virtaama": {
+  "fi": "Joen virtaama kasvoi kevättulvan aikana moninkertaiseksi, ja viranomaiset seurasivat tilannetta tarkasti ja varoittivat asukkaita mahdollisesta tulvavaarasta.",
+  "vi": "Lưu lượng nước sông tăng gấp nhiều lần trong đợt lũ mùa xuân và cơ quan chức năng theo dõi sát và cảnh báo cư dân về nguy cơ lũ."
+ },
+ "vedenpinta": {
+  "fi": "Vedenpinta nousi usealla sentillä yhden yön aikana, ja järven rannalla asuvat ihmiset varautuivat siirtämään veneensä ja pihakalusteensa turvaan.",
+  "vi": "Mực nước dâng lên vài phân trong một đêm và người dân sống ven hồ chuẩn bị chuyển thuyền và đồ ngoài sân đến nơi an toàn."
+ },
+ "filosofia": {
+  "fi": "Filosofia pohtii kysymyksiä tiedosta, olemassaolosta ja moraalista, ja sen opiskelu kehittää kykyä ajatella kriittisesti ja perustella omia näkemyksiä.",
+  "vi": "Triết học suy ngẫm về các câu hỏi của tri thức, sự tồn tại và đạo đức và học nó phát triển khả năng tư duy phê phán và lý giải quan điểm."
+ },
+ "filosofi": {
+  "fi": "Antiikin filosofi kysyi, mitä on hyvä elämä, ja hänen ajatuksiaan luetaan edelleen yliopistoissa, koska ne ovat vaikuttaneet länsimaiseen ajatteluun syvästi.",
+  "vi": "Nhà triết học cổ đại hỏi thế nào là cuộc sống tốt đẹp và các tư tưởng của ông vẫn được đọc ở đại học vì chúng ảnh hưởng sâu sắc đến tư duy phương Tây."
+ },
+ "etiikka": {
+  "fi": "Lääketieteen etiikka asettaa rajoja sille, miten potilaita saa hoitaa, ja jokaisen lääkärin on noudatettava sitä riippumatta omista mielipiteistään.",
+  "vi": "Đạo đức y học đặt ra giới hạn cho cách điều trị bệnh nhân và mọi bác sĩ phải tuân theo bất kể ý kiến riêng."
+ },
+ "eettinen": {
+  "fi": "Eettinen kysymys nousi esiin, kun tutkijat halusivat käyttää henkilötietoja, ja heidän oli pyydettävä lupa jokaiselta tutkimukseen osallistuvalta ihmiseltä erikseen.",
+  "vi": "Một câu hỏi đạo đức nảy sinh khi các nhà nghiên cứu muốn dùng dữ liệu cá nhân và họ phải xin phép riêng từng người tham gia nghiên cứu."
+ },
+ "moraali": {
+  "fi": "Joukkueen moraali romahti tappion jälkeen, mutta valmentaja puhui pelaajille rauhallisesti ja sai heidät uskomaan, että seuraava peli voidaan voittaa.",
+  "vi": "Tinh thần của đội sụp đổ sau thất bại nhưng huấn luyện viên nói chuyện bình tĩnh với cầu thủ và khiến họ tin trận sau có thể thắng."
+ },
+ "moraalinen": {
+  "fi": "Moraalinen velvollisuus auttaa hädässä olevaa ei ole aina lakiin kirjattu, mutta useimmat ihmiset kokevat sen silti tärkeäksi osaksi hyvää elämää.",
+  "vi": "Nghĩa vụ đạo đức giúp người gặp nạn không phải lúc nào cũng được ghi trong luật nhưng đa số người vẫn coi nó là phần quan trọng của cuộc sống tốt đẹp."
+ },
+ "omatunto": {
+  "fi": "Hänen omatuntonsa soimasi, kun hän muisti valehdelleensa ystävälleen, ja lopulta hän päätti kertoa totuuden ja pyytää anteeksi suoraan kasvotusten.",
+  "vi": "Lương tâm cắn rứt khi anh nhớ mình đã nói dối bạn và cuối cùng anh quyết định nói sự thật và xin lỗi trực tiếp."
+ },
+ "hyve": {
+  "fi": "Kärsivällisyys on hyve, jota arvostetaan kaikissa kulttuureissa, ja monet vanhat sananlaskut muistuttavat siitä, että hyvää kannattaa odottaa ja tehdä työtä sen eteen.",
+  "vi": "Kiên nhẫn là đức tính được coi trọng ở mọi nền văn hóa và nhiều tục ngữ cũ nhắc rằng điều tốt đẹp đáng chờ đợi và đáng nỗ lực vì nó."
+ },
+ "paheksua": {
+  "fi": "Naapurit paheksuivat nuorten äänekästä käytöstä pihalla, ja yksi heistä marssi paikalle pyytämään heitä hiljentymään, koska lapset nukkuivat jo.",
+  "vi": "Hàng xóm không tán thành hành vi ồn ào của thanh niên ngoài sân và một người đến yêu cầu họ im lặng vì bọn trẻ đã ngủ."
+ },
+ "paheksunta": {
+  "fi": "Päätös herätti laajaa paheksuntaa kaupunkilaisten keskuudessa, ja sanomalehtiin kirjoitettiin kymmeniä vihaisia lukijakirjeitä sen jälkeen, kun asia oli tullut julki.",
+  "vi": "Quyết định gây phản đối rộng rãi trong dân thành phố và hàng chục lá thư độc giả giận dữ được viết lên báo sau khi sự việc lộ ra."
+ },
+ "ihanteellinen": {
+  "fi": "Ihanteellinen tilanne olisi se, että kaikki saavat tarvitsemansa avun nopeasti, mutta todellisuudessa resurssit ovat rajalliset ja joudutaan tekemään vaikeita valintoja.",
+  "vi": "Tình huống lý tưởng là mọi người nhận được sự giúp đỡ cần thiết nhanh chóng nhưng thực tế nguồn lực có hạn và phải đưa ra những lựa chọn khó."
+ },
+ "järki": {
+  "fi": "Käytä järkeä, kun teet suuria päätöksiä, äläkä anna tunteiden sokaista, vaan punnitse hyvät ja huonot puolet rauhassa ennen kuin sitoudut mihinkään.",
+  "vi": "Hãy dùng lý trí khi đưa ra quyết định lớn và đừng để cảm xúc làm mù quáng mà hãy cân nhắc ưu nhược điểm bình tĩnh trước khi cam kết điều gì."
+ },
+ "tahdonvapaus": {
+  "fi": "Filosofit ovat kiistelleet vuosisatoja siitä, onko ihmisellä tahdonvapaus vai ovatko hänen valintansa ennalta määrättyjä, ja kysymykseen ei ole löytynyt yhtä vastausta.",
+  "vi": "Các triết gia tranh luận hàng thế kỷ về việc con người có tự do ý chí hay lựa chọn của họ đã được định sẵn và chưa tìm được một câu trả lời duy nhất."
+ },
+ "kohtalo": {
+  "fi": "Hän uskoi kohtaloon ja ajatteli, että kaikella on tarkoituksensa, vaikka vaikeina aikoina oli vaikea ymmärtää, miksi jotkin asiat tapahtuvat juuri hänelle.",
+  "vi": "Anh tin vào số phận và nghĩ rằng mọi chuyện đều có mục đích dù những lúc khó khăn thật khó hiểu vì sao có những việc xảy ra đúng với mình."
+ },
+ "sattuma": {
+  "fi": "Löysimme toisemme sattumalta, kun molemmat olimme lähteneet samalle kävelylle samaan aikaan, ja siitä alkoi ystävyys, joka on kestänyt jo vuosikymmeniä.",
+  "vi": "Chúng tôi tìm thấy nhau tình cờ khi cả hai cùng đi dạo cùng lúc và từ đó bắt đầu tình bạn kéo dài hàng chục năm."
+ },
+ "sattumanvarainen": {
+  "fi": "Tutkimuksessa käytettiin sattumanvaraista otosta, jotta jokaisella väestön jäsenellä oli yhtä suuri mahdollisuus tulla valituksi mukaan tutkimukseen.",
+  "vi": "Nghiên cứu dùng mẫu ngẫu nhiên để mọi thành viên của dân cư có cơ hội được chọn tham gia như nhau."
+ },
+ "välttämättömyys": {
+  "fi": "Veden saanti on välttämättömyys, ja sen puuttuminen aiheuttaa nopeasti vakavia terveysongelmia, minkä vuoksi sen turvaaminen on yksi tärkeimmistä tehtävistä.",
+  "vi": "Tiếp cận nước là điều thiết yếu và thiếu nó gây ra vấn đề sức khỏe nghiêm trọng nhanh chóng nên đảm bảo nó là một trong những nhiệm vụ quan trọng nhất."
+ },
+ "olemassaolo": {
+  "fi": "Tutkijat todistivat uuden hiukkasen olemassaolon kokeilla, jotka kestivät vuosia ja vaativat satojen asiantuntijoiden yhteistyötä eri puolilta maailmaa.",
+  "vi": "Các nhà nghiên cứu chứng minh sự tồn tại của hạt mới bằng thí nghiệm kéo dài nhiều năm và cần sự hợp tác của hàng trăm chuyên gia khắp thế giới."
+ },
+ "olemus": {
+  "fi": "Taiteilija yritti kuvata kaupungin olemusta maalauksessaan, ja hän halusi välittää katsojalle sen tunnelman, joka ei ole mitattavissa tai selitettävissä pelkillä sanoilla.",
+  "vi": "Nghệ sĩ cố gắng miêu tả bản chất của thành phố trong bức tranh và muốn truyền đến người xem bầu không khí không thể đo hay giải thích chỉ bằng lời."
+ },
+ "todellisuus": {
+  "fi": "Todellisuus osoittautui odotuksia vaikeammaksi, mutta hän ei antanut periksi, vaan sopeutti suunnitelmansa tilanteeseen ja jatkoi työtä sinnikkäästi eteenpäin.",
+  "vi": "Thực tế hóa ra khó hơn kỳ vọng nhưng anh không bỏ cuộc mà điều chỉnh kế hoạch theo tình hình và kiên trì tiếp tục làm việc."
+ },
+ "näennäinen": {
+  "fi": "Näennäinen rauha kätki alleen jännitteitä, jotka purkautuivat avoimeksi riidaksi, kun kokouksessa otettiin esille asia, josta kukaan ei ollut aiemmin halunnut puhua.",
+  "vi": "Sự bình yên bề ngoài che giấu những căng thẳng bùng nổ thành cãi vã công khai khi cuộc họp nêu ra điều mà trước đó không ai muốn nói."
+ },
+ "harha": {
+  "fi": "Hän eli pitkään siinä harhassa, että kaikki ymmärsivät hänen tarkoituksensa, mutta kun palaute tuli, hän huomasi, että moni oli tulkinnut hänen sanansa väärin.",
+  "vi": "Anh sống lâu trong ảo tưởng rằng mọi người hiểu ý mình nhưng khi phản hồi đến anh nhận ra nhiều người đã hiểu sai lời anh."
+ },
+ "illuusio": {
+  "fi": "Peili loi illuusion suuremmasta tilasta, ja pieni huone tuntui paljon avarammalta kuin se todellisuudessa oli, vaikka neliöitä oli vain kaksikymmentä.",
+  "vi": "Chiếc gương tạo ảo giác về không gian rộng hơn và căn phòng nhỏ có vẻ rộng hơn nhiều so với thực tế dù chỉ có hai mươi mét vuông."
+ },
+ "uskonnollinen": {
+  "fi": "Uskonnollinen yhteisö järjestää kerran viikossa yhteisen aterian ja keskustelutilaisuuden, johon kaikki ovat tervetulleita uskonnosta riippumatta.",
+  "vi": "Cộng đồng tôn giáo tổ chức bữa ăn chung và buổi trao đổi mỗi tuần một lần, nơi mọi người đều được chào đón bất kể tôn giáo."
+ },
+ "hengellinen": {
+  "fi": "Hengellinen elämä merkitsee monelle yhteyttä johonkin itseään suurempaan, ja se voi ilmetä rukouksena, meditaationa tai hiljaisena kävelynä luonnossa.",
+  "vi": "Đời sống tâm linh với nhiều người nghĩa là sự kết nối với điều gì đó lớn hơn bản thân và có thể thể hiện qua cầu nguyện, thiền hoặc đi dạo yên lặng trong thiên nhiên."
+ },
+ "henki": {
+  "fi": "Joukkueessa vallitsi hyvä henki, ja jokainen auttoi toista, vaikka kilpailu oli kovaa ja paine voittaa oli suuri koko kauden ajan.",
+  "vi": "Đội có tinh thần tốt và ai cũng giúp đỡ nhau dù cạnh tranh khốc liệt và áp lực chiến thắng lớn suốt cả mùa."
+ },
+ "sielu": {
+  "fi": "Kuuluisa kirjailija sanoi, että kirja on kirjoittajansa sielun peili, ja lukija voi tuntea tekstistä sen, millainen ihminen sen on kirjoittanut.",
+  "vi": "Nhà văn nổi tiếng nói rằng cuốn sách là tấm gương của tâm hồn tác giả và người đọc có thể cảm nhận từ văn bản người viết là người thế nào."
+ },
+ "kuolemattomuus": {
+  "fi": "Muinaiset kulttuurit uskoivat sielun kuolemattomuuteen, ja hautaustavat sekä uskonnolliset rituaalit kertovat siitä, miten tärkeäksi he kokivat elämän jatkumisen kuoleman jälkeen.",
+  "vi": "Các nền văn hóa cổ tin vào sự bất tử của linh hồn và cách chôn cất cùng nghi lễ tôn giáo cho thấy họ coi trọng sự tiếp tục của sự sống sau cái chết."
+ },
+ "ikuisuus": {
+  "fi": "Odotus tuntui ikuisuudelta, kun hän istui sairaalan käytävällä ja yritti rauhoittua, kunnes lääkäri vihdoin tuli kertomaan tutkimusten tuloksista.",
+  "vi": "Việc chờ đợi dài như vô tận khi anh ngồi ở hành lang bệnh viện cố gắng bình tĩnh cho đến khi bác sĩ cuối cùng đến báo kết quả."
+ },
+ "ikuinen": {
+  "fi": "Ikuinen rakkaus on suosittu aihe lauluissa ja runoissa, mutta todellisessa elämässä suhteet vaativat jatkuvaa huolenpitoa ja ymmärrystä molemmilta puolilta.",
+  "vi": "Tình yêu vĩnh cửu là chủ đề phổ biến trong bài hát và thơ nhưng trong đời thực các mối quan hệ cần sự chăm sóc và thấu hiểu liên tục từ cả hai phía."
+ },
+ "rukous": {
+  "fi": "Hän lausui hiljaisen rukouksen ennen ateriaa, ja koko perhe odotti rauhallisesti hänen päättävän sen.",
+  "vi": "Ông đọc một lời cầu nguyện khẽ trước bữa ăn và cả gia đình bình tĩnh chờ ông đọc xong."
+ },
+ "rukoilla": {
+  "fi": "Monet ihmiset rukoilevat vaikeina aikoina, vaikka eivät muuten kävisi kirkossa kovin usein.",
+  "vi": "Nhiều người cầu nguyện trong lúc khó khăn dù bình thường họ không đến nhà thờ thường xuyên."
+ },
+ "siunaus": {
+  "fi": "Pappi antoi siunauksen häiden päätteeksi, ja vieraat lähtivät juhlimaan hääparin kanssa läheiseen ravintolaan.",
+  "vi": "Linh mục ban phước lành khi kết thúc đám cưới và khách cùng cô dâu chú rể đến nhà hàng gần đó ăn mừng."
+ },
+ "siunata": {
+  "fi": "Isoäiti siunasi lapsenlapsensa ennen pitkää matkaa ja toivotti heille turvallista perillepääsyä sekä onnea.",
+  "vi": "Bà ban phước cho các cháu trước chuyến đi dài và chúc chúng đến nơi bình an và may mắn."
+ },
+ "synti": {
+  "fi": "Hänen mielestään valehteleminen oli suuri synti, ja siksi hän pyrki kertomaan aina totuuden.",
+  "vi": "Theo anh, nói dối là một tội lớn nên anh luôn cố gắng nói sự thật."
+ },
+ "pappi": {
+  "fi": "Pappi vieraili sairaalassa tapaamassa potilaita ja keskusteli heidän kanssaan heidän huolistaan ja peloistaan.",
+  "vi": "Linh mục đến bệnh viện thăm bệnh nhân và trò chuyện với họ về những lo lắng và nỗi sợ của họ."
+ },
+ "seurakunta": {
+  "fi": "Seurakunta järjestää joka viikko kerhoja lapsille ja nuorille sekä ruokailun vähävaraisille asukkaille.",
+  "vi": "Giáo xứ mỗi tuần tổ chức các câu lạc bộ cho trẻ em, thanh thiếu niên và bữa ăn cho cư dân khó khăn."
+ },
+ "kristinusko": {
+  "fi": "Kristinusko levisi Suomeen keskiajalla, ja sen perinteet näkyvät edelleen juhlapyhissä ja monissa kansantavoissa.",
+  "vi": "Cơ Đốc giáo lan đến Phần Lan vào thời Trung cổ và truyền thống của nó vẫn thấy trong các ngày lễ và nhiều phong tục dân gian."
+ },
+ "buddhalaisuus": {
+  "fi": "Buddhalaisuus korostaa mielenrauhaa ja myötätuntoa, ja sen opit ovat kiinnostaneet monia länsimaalaisiakin.",
+  "vi": "Phật giáo nhấn mạnh sự bình an trong tâm và lòng từ bi và giáo lý của nó cũng thu hút nhiều người phương Tây."
+ },
+ "islam": {
+  "fi": "Islam on maailman toiseksi suurin uskonto, ja sen kannattajat elävät sekä Aasiassa, Afrikassa että Euroopassa.",
+  "vi": "Hồi giáo là tôn giáo lớn thứ hai thế giới và tín đồ của nó sống ở châu Á, châu Phi cũng như châu Âu."
+ },
+ "juutalaisuus": {
+  "fi": "Juutalaisuus on yksi vanhimmista monijumalaisuuden jälkeen syntyneistä uskonnoista, ja sen perinteet ovat vaikuttaneet muihinkin uskontoihin.",
+  "vi": "Do Thái giáo là một trong những tôn giáo xuất hiện sớm nhất sau thời đa thần và truyền thống của nó ảnh hưởng đến các tôn giáo khác."
+ },
+ "ateisti": {
+  "fi": "Ateisti ei usko jumalan olemassaoloon, mutta hän voi silti kunnioittaa muiden uskonnollisia vakaumuksia ja tapoja.",
+  "vi": "Người vô thần không tin vào sự tồn tại của thần linh nhưng vẫn có thể tôn trọng đức tin và phong tục của người khác."
+ },
+ "agnostikko": {
+  "fi": "Agnostikko ei väitä tietävänsä, onko jumalaa olemassa, vaan pitää kysymystä mahdottomana ratkaista varmasti.",
+  "vi": "Người theo thuyết bất khả tri không khẳng định mình biết có thần linh hay không mà coi câu hỏi đó không thể giải quyết chắc chắn."
+ },
+ "hartaus": {
+  "fi": "Hartaus täytti kirkon, kun urut alkoivat soida ja kuoro lauloi vanhan virren ilman säestystä.",
+  "vi": "Sự trang nghiêm tràn ngập nhà thờ khi đàn organ vang lên và dàn hợp xướng hát một bài thánh ca cổ không nhạc đệm."
+ },
+ "juhlallinen": {
+  "fi": "Juhlallinen tunnelma vallitsi salissa, kun presidentti saapui paikalle ja kaikki nousivat seisomaan.",
+  "vi": "Một bầu không khí trang trọng bao trùm hội trường khi tổng thống đến và mọi người đứng dậy."
+ },
+ "pyhä": {
+  "fi": "Monille ihmisille metsä on pyhä paikka, jossa voi rauhoittua ja ajatella elämän tärkeitä asioita.",
+  "vi": "Với nhiều người, rừng là nơi thiêng liêng, nơi có thể bình tâm và suy nghĩ về những điều quan trọng của cuộc sống."
+ },
+ "aikakausi": {
+  "fi": "Teollinen vallankumous aloitti uuden aikakauden, jolloin koneet muuttivat tuotantoa ja ihmisten arkea perusteellisesti.",
+  "vi": "Cuộc cách mạng công nghiệp mở ra một thời đại mới, khi máy móc thay đổi sản xuất và đời sống con người một cách căn bản."
+ },
+ "keskiaika": {
+  "fi": "Keskiajalla suurin osa ihmisistä eli maaseudulla ja viljeli maata, ja kaupungit olivat vielä pieniä.",
+  "vi": "Vào thời Trung cổ phần lớn người dân sống ở nông thôn và trồng trọt, còn các thành phố vẫn nhỏ."
+ },
+ "esihistoria": {
+  "fi": "Esihistoriasta tiedetään vähän, koska kirjallisia lähteitä ei ole, ja tutkijat joutuvat tulkitsemaan arkeologisia löytöjä.",
+  "vi": "Về thời tiền sử người ta biết rất ít vì không có nguồn văn bản và các nhà nghiên cứu phải diễn giải các phát hiện khảo cổ."
+ },
+ "muinainen": {
+  "fi": "Muinainen kaupunki oli rakennettu kukkulalle, ja sen rauniot houkuttelevat nykyäänkin tuhansia turisteja joka vuosi.",
+  "vi": "Thành phố cổ được xây trên một ngọn đồi và tàn tích của nó ngày nay vẫn thu hút hàng nghìn du khách mỗi năm."
+ },
+ "antiikki": {
+  "fi": "Antiikin Kreikassa kehitettiin demokratia ja filosofia, ja niiden vaikutus näkyy yhä länsimaisessa ajattelussa.",
+  "vi": "Ở Hy Lạp cổ đại người ta phát triển dân chủ và triết học và ảnh hưởng của chúng vẫn thấy trong tư duy phương Tây."
+ },
+ "valtakunta": {
+  "fi": "Roomalaisten valtakunta ulottui aikoinaan Britanniasta Lähi-itään, ja sen tiet ja lait vaikuttivat Euroopan kehitykseen pitkään.",
+  "vi": "Đế quốc La Mã từng trải dài từ nước Anh đến Trung Đông và đường sá, luật pháp của nó ảnh hưởng đến sự phát triển của châu Âu rất lâu."
+ },
+ "keisari": {
+  "fi": "Keisari hallitsi valtakuntaa yksin, mutta hänen neuvonantajansa ja virkamiehensä hoitivat suurimman osan päivittäisistä tehtävistä.",
+  "vi": "Hoàng đế cai trị đế quốc một mình nhưng các cố vấn và quan chức của ông lo phần lớn công việc hằng ngày."
+ },
+ "ruhtinas": {
+  "fi": "Ruhtinas hallitsi pientä aluetta ja vaati talonpojilta veroja, mutta velvollisuutena oli myös suojella heitä vihollisilta.",
+  "vi": "Lãnh chúa cai trị một vùng nhỏ và đòi nông dân nộp thuế nhưng cũng có nghĩa vụ bảo vệ họ khỏi kẻ thù."
+ },
+ "aatelinen": {
+  "fi": "Aatelinen omisti suuria maa-alueita ja eli yltäkylläisesti, kun taas tavallinen kansa teki raskasta työtä pelloilla.",
+  "vi": "Người quý tộc sở hữu những vùng đất rộng và sống xa hoa trong khi dân thường làm việc nặng nhọc trên đồng."
+ },
+ "talonpoika": {
+  "fi": "Talonpoika nousi aamuvarhain, hoiti eläimet ja teki pellolla töitä auringonlaskuun asti, ja talvella hän korjasi työkaluja.",
+  "vi": "Người nông dân dậy sớm, chăm sóc gia súc và làm việc trên đồng đến lúc mặt trời lặn còn mùa đông thì sửa dụng cụ."
+ },
+ "rahvas": {
+  "fi": "Rahvas kerääntyi torille kuuntelemaan kuninkaan julistusta, vaikka kaikki eivät ymmärtäneet kirjakielen sanoja täysin.",
+  "vi": "Dân thường tụ tập ở quảng trường nghe tuyên bố của nhà vua dù không phải ai cũng hiểu hết lời trong ngôn ngữ văn viết."
+ },
+ "kansakunta": {
+  "fi": "Kansakunta juhli itsenäisyyspäivää, ja ihmiset sytyttivät kynttilät ikkunoihinsa muistaakseen niitä, jotka olivat taistelleet vapauden puolesta.",
+  "vi": "Cả quốc gia kỷ niệm ngày độc lập và mọi người thắp nến trên cửa sổ để tưởng nhớ những người đã chiến đấu vì tự do."
+ },
+ "kansallisuus": {
+  "fi": "Passissa lukee henkilön kansallisuus, ja se ratkaisee, tarvitaanko matkustamiseen viisumia tietyissä maissa vai ei.",
+  "vi": "Trong hộ chiếu ghi quốc tịch của người đó và nó quyết định có cần thị thực khi đi một số nước hay không."
+ },
+ "siirtomaa": {
+  "fi": "Siirtomaa oli vieraan valtion hallinnassa, ja sen luonnonvaroja käytettiin siirtomaavallan hyväksi usein paikallisen väestön kustannuksella.",
+  "vi": "Thuộc địa nằm dưới sự kiểm soát của một nước ngoài và tài nguyên của nó được dùng vì lợi ích của chủ thuộc địa, thường gây hại cho dân địa phương."
+ },
+ "itsenäistyä": {
+  "fi": "Maa itsenäistyi pitkän vapaustaistelun jälkeen, ja kansa juhli kaduilla ensimmäistä kertaa vapaana vuosikymmeniin.",
+  "vi": "Đất nước giành độc lập sau cuộc đấu tranh giải phóng dài và người dân lần đầu tiên ăn mừng trên phố sau nhiều thập kỷ."
+ },
+ "miehitys": {
+  "fi": "Miehitys kesti viisi vuotta, ja sen aikana asukkaat kärsivät pulasta, pelosta ja rajoituksista arjessaan.",
+  "vi": "Cuộc chiếm đóng kéo dài năm năm và trong thời gian đó người dân chịu thiếu thốn, sợ hãi và nhiều hạn chế trong đời sống."
+ },
+ "miehittää": {
+  "fi": "Armeija miehitti kaupungin muutamassa päivässä, ja siviilit joutuivat noudattamaan uusia määräyksiä ja ulkonaliikkumiskieltoa.",
+  "vi": "Quân đội chiếm đóng thành phố trong vài ngày và thường dân phải tuân theo quy định mới và lệnh giới nghiêm."
+ },
+ "vapautus": {
+  "fi": "Kaupungin vapautus oli suuri juhlan hetki, ja ihmiset halasivat toisiaan ja itkivät ilosta kaduilla.",
+  "vi": "Việc giải phóng thành phố là khoảnh khắc ăn mừng lớn và mọi người ôm nhau và khóc vì vui trên đường phố."
+ },
+ "sisällissota": {
+  "fi": "Sisällissota jakoi maan kahtia, ja monissa perheissä veljet taistelivat toisiaan vastaan eri puolilla rintamaa.",
+  "vi": "Cuộc nội chiến chia đôi đất nước và trong nhiều gia đình anh em đã chiến đấu chống lại nhau ở hai phía chiến tuyến."
+ },
+ "maailmansota": {
+  "fi": "Toinen maailmansota vaikutti lähes jokaiseen Euroopan maahan, ja sen jäljet näkyvät kaupungeissa ja ihmisten muistoissa yhä.",
+  "vi": "Chiến tranh thế giới thứ hai ảnh hưởng gần như mọi nước châu Âu và dấu vết của nó vẫn thấy trong các thành phố và ký ức người dân."
+ },
+ "talvisota": {
+  "fi": "Talvisota alkoi marraskuussa 1939, ja suomalaiset puolustivat maataan kovassa pakkasessa, vaikka vihollinen oli selvästi suurempi.",
+  "vi": "Chiến tranh Mùa đông bắt đầu tháng Mười một năm 1939 và người Phần Lan bảo vệ đất nước trong giá rét dù kẻ thù đông hơn hẳn."
+ },
+ "jatkosota": {
+  "fi": "Jatkosota kesti vuoteen 1944, ja sen päätyttyä Suomen oli luovutettava alueita sekä maksettava suuret sotakorvaukset.",
+  "vi": "Chiến tranh Tiếp nối kéo dài đến năm 1944 và khi kết thúc Phần Lan phải nhượng lãnh thổ và trả khoản bồi thường chiến tranh lớn."
+ },
+ "rauhansopimus": {
+  "fi": "Rauhansopimus allekirjoitettiin Pariisissa, ja siinä määrättiin rajoista, korvauksista ja armeijan koosta tulevina vuosina.",
+  "vi": "Hiệp ước hòa bình được ký ở Paris và trong đó quy định biên giới, bồi thường và quy mô quân đội những năm sau."
+ },
+ "aselepo": {
+  "fi": "Aselepo astui voimaan keskiyöllä, ja ihmiset toivoivat sen johtavan pysyvään rauhaan, vaikka tilanne oli vielä epävarma.",
+  "vi": "Lệnh đình chiến có hiệu lực vào nửa đêm và mọi người hy vọng nó dẫn đến hòa bình lâu dài dù tình hình vẫn bấp bênh."
+ },
+ "evakko": {
+  "fi": "Evakko jätti kotinsa Karjalaan ja muutti perheensä kanssa uudelle paikkakunnalle, jossa hänet otettiin vastaan ystävällisesti.",
+  "vi": "Người sơ tán rời nhà ở Karelia và cùng gia đình chuyển đến một địa phương mới nơi anh được tiếp đón thân thiện."
+ },
+ "sotakorvaus": {
+  "fi": "Sotakorvaukset maksettiin tavaroina, kuten koneina ja laivoina, ja ne vauhdittivat Suomen teollisuuden kehitystä sodan jälkeen.",
+  "vi": "Bồi thường chiến tranh được trả bằng hàng hóa như máy móc và tàu và chúng thúc đẩy công nghiệp Phần Lan phát triển sau chiến tranh."
+ },
+ "rintama": {
+  "fi": "Rintama kulki metsien ja jokien halki, ja sotilaat viettivät kuukausia juoksuhaudoissa odottaen käskyä hyökätä tai perääntyä.",
+  "vi": "Mặt trận chạy xuyên qua rừng và sông và binh lính ở trong chiến hào nhiều tháng chờ lệnh tấn công hoặc rút lui."
+ },
+ "taistelu": {
+  "fi": "Taistelu kesti kolme päivää, ja molemmat osapuolet kärsivät suuria tappioita ennen kuin hyökkäys lopulta pysäytettiin.",
+  "vi": "Trận chiến kéo dài ba ngày và cả hai bên chịu tổn thất lớn trước khi cuộc tấn công cuối cùng bị chặn lại."
+ },
+ "taistella": {
+  "fi": "Ihmiset taistelivat vapautensa puolesta rohkeasti, vaikka vastassa oli moninkertainen ylivoima ja varusteet olivat huonot.",
+  "vi": "Mọi người dũng cảm chiến đấu vì tự do của mình dù đối mặt với lực lượng đông gấp nhiều lần và trang bị nghèo nàn."
+ },
+ "antautua": {
+  "fi": "Vihollinen antautui, kun ruoka ja ammukset olivat loppuneet, eikä kenelläkään ollut enää voimia jatkaa taistelua.",
+  "vi": "Kẻ địch đầu hàng khi lương thực và đạn dược cạn và không ai còn sức tiếp tục chiến đấu."
+ },
+ "vallata": {
+  "fi": "Joukot vallattivat sillan yöllä yllättäen, ja aamulla vihollinen huomasi menettäneensä tärkeän yhteyden.",
+  "vi": "Quân đội bất ngờ chiếm cây cầu trong đêm và sáng ra kẻ địch nhận ra họ đã mất một tuyến liên lạc quan trọng."
+ },
+ "valloittaa": {
+  "fi": "Armeija valloitti koko alueen kuukaudessa, mutta asukkaat vastustivat uutta hallintoa vielä vuosia sen jälkeen.",
+  "vi": "Quân đội chinh phục cả vùng trong một tháng nhưng người dân còn chống lại chính quyền mới nhiều năm sau đó."
+ },
+ "perustaja": {
+  "fi": "Yrityksen perustaja aloitti toiminnan autotallista, ja nykyään sen palveluksessa on tuhansia työntekijöitä ympäri maailmaa.",
+  "vi": "Người sáng lập công ty bắt đầu hoạt động từ một nhà để xe và ngày nay có hàng nghìn nhân viên làm việc khắp thế giới."
+ },
+ "perustaminen": {
+  "fi": "Yhdistyksen perustaminen vaatii vähintään kolme jäsentä, säännöt ja ilmoituksen yhdistysrekisteriin, ja se on melko helppoa.",
+  "vi": "Việc thành lập một hội cần ít nhất ba thành viên, điều lệ và thông báo lên cơ quan đăng ký và khá dễ làm."
+ },
+ "muistomerkki": {
+  "fi": "Kaupungin keskustaan pystytettiin muistomerkki sodassa kaatuneille, ja sen juurelle tuodaan kukkia joka vuosi itsenäisyyspäivänä.",
+  "vi": "Ở trung tâm thành phố dựng một đài tưởng niệm những người ngã xuống trong chiến tranh và hoa được đặt dưới chân nó mỗi năm vào ngày độc lập."
+ },
+ "muistopäivä": {
+  "fi": "Muistopäivänä järjestetään seppeleenlasku, ja koulut kertovat oppilaille, miksi päivää vietetään ja ketä sen aikana muistetaan.",
+  "vi": "Vào ngày tưởng niệm có lễ đặt vòng hoa và các trường kể cho học sinh vì sao có ngày này và những ai được tưởng nhớ."
+ },
+ "kulttuuriperintö": {
+  "fi": "Kulttuuriperintöä on suojeltava, koska vanhat rakennukset ja perinteet kertovat menneistä sukupolvista ja auttavat ymmärtämään nykyisyyttä.",
+  "vi": "Di sản văn hóa cần được bảo vệ vì các tòa nhà và truyền thống cũ kể về những thế hệ trước và giúp hiểu hiện tại."
+ },
+ "arkeologia": {
+  "fi": "Arkeologia tutkii menneiden aikojen ihmisten elämää esineiden ja rakennusten jäännösten kautta, ja se vaatii kärsivällisyyttä ja tarkkuutta.",
+  "vi": "Khảo cổ học nghiên cứu đời sống người xưa qua hiện vật và di tích công trình và đòi hỏi sự kiên nhẫn và chính xác."
+ },
+ "arkisto": {
+  "fi": "Arkistossa säilytetään vanhoja asiakirjoja, ja tutkijat voivat tilata niitä luettavaksi lukusaliin ilmoittautumisen jälkeen.",
+  "vi": "Kho lưu trữ giữ các tài liệu cũ và các nhà nghiên cứu có thể đặt chúng để đọc tại phòng đọc sau khi đăng ký."
+ },
+ "asiakirja": {
+  "fi": "Asiakirja on allekirjoitettava ja toimitettava viranomaiselle ennen määräaikaa, jotta hakemuksen käsittely voi alkaa ajallaan.",
+  "vi": "Tài liệu phải được ký và nộp cho cơ quan chức năng trước hạn để việc xử lý đơn có thể bắt đầu đúng lúc."
+ },
+ "käsikirjoitus": {
+  "fi": "Kirjailija lähetti käsikirjoituksensa kustantajalle, joka luki sen huolellisesti ja ehdotti muutamia muutoksia ennen julkaisua.",
+  "vi": "Nhà văn gửi bản thảo cho nhà xuất bản, người đọc kỹ và đề xuất vài thay đổi trước khi xuất bản."
+ },
+ "kronikka": {
+  "fi": "Keskiaikainen kronikka kertoo kuninkaiden teoista ja sodista, mutta sen kirjoittajat painottivat usein hallitsijan näkökulmaa ja ihannoivat tämän tekoja.",
+  "vi": "Biên niên sử thời Trung cổ kể về việc làm và chiến tranh của các vị vua nhưng tác giả thường nhấn mạnh góc nhìn của người cai trị và tô vẽ hành động của họ."
+ },
+ "aikalainen": {
+  "fi": "Aikalaisten kuvaukset tapahtumista ovat tärkeitä lähteitä, vaikka ne ovat usein värittyneitä ja kertovat enemmän kirjoittajasta kuin tapahtumista.",
+  "vi": "Lời mô tả của người đương thời về sự kiện là nguồn quan trọng dù chúng thường bị tô màu và nói về người viết nhiều hơn sự kiện."
+ },
+ "vuosituhat": {
+  "fi": "Ensimmäinen vuosituhat jaettiin vanhaan ja uuteen aikaan, ja sen aikana ihmiskunta kehitti kirjoitustaitoa ja kaupankäyntiä merkittävästi.",
+  "vi": "Thiên niên kỷ đầu tiên được chia thành thời cổ và thời mới và trong đó loài người phát triển chữ viết và thương mại đáng kể."
+ },
+ "ajanlasku": {
+  "fi": "Eri kulttuureilla on ollut omat ajanlaskunsa, ja nykyisin useimmat maat käyttävät kristillistä kalenteria, vaikka uskonnolliset juhlapäivät noudattavat toisenlaista laskentaa.",
+  "vi": "Các nền văn hóa khác nhau có cách tính niên đại riêng và ngày nay đa số nước dùng lịch Cơ Đốc dù ngày lễ tôn giáo theo cách tính khác."
+ },
+ "aikajana": {
+  "fi": "Opettaja piirsi taululle aikajanan, jonka avulla oppilaat hahmottivat, missä järjestyksessä tärkeimmät tapahtumat olivat tapahtuneet.",
+  "vi": "Giáo viên vẽ lên bảng một dòng thời gian giúp học sinh hình dung các sự kiện quan trọng xảy ra theo thứ tự nào."
+ },
+ "niemimaa": {
+  "fi": "Skandinavian niemimaa ulottuu pohjoisesta etelään, ja sen rannikoilla on lukuisia vuonoja, saaria ja kapeita lahtia.",
+  "vi": "Bán đảo Scandinavia trải dài từ bắc xuống nam và bờ biển của nó có vô số vịnh hẹp, hòn đảo và vịnh nhỏ."
+ },
+ "vuoristo": {
+  "fi": "Alppien vuoristo erottaa Keski-Euroopan Välimeren alueesta, ja sen rinteillä harrastetaan hiihtoa ja vaellusta vuoden ympäri.",
+  "vi": "Dãy Alps ngăn cách Trung Âu với vùng Địa Trung Hải và trên sườn núi người ta trượt tuyết và đi bộ đường dài quanh năm."
+ },
+ "harju": {
+  "fi": "Harjun päältä avautui huikea näkymä järvelle, ja vaeltajat pysähtyivät sinne syömään eväitä ja ottamaan valokuvia.",
+  "vi": "Từ trên dãy đồi mở ra tầm nhìn tuyệt đẹp ra hồ và những người đi bộ dừng lại ở đó ăn đồ mang theo và chụp ảnh."
+ },
+ "rinne": {
+  "fi": "Rinne oli niin jyrkkä, että laskijat joutuivat tekemään pitkiä kaaria, jotta nopeus pysyi hallinnassa koko matkan ajan.",
+  "vi": "Sườn dốc dốc đến mức người trượt phải làm những đường cua dài để giữ tốc độ trong tầm kiểm soát suốt đường đi."
+ },
+ "kosteikko": {
+  "fi": "Kosteikko on tärkeä elinympäristö monille linnuille, ja siksi suuri osa alueesta on rauhoitettu rakentamiselta ja metsästykseltä.",
+  "vi": "Vùng đất ngập nước là môi trường sống quan trọng của nhiều loài chim nên phần lớn khu vực được bảo vệ khỏi xây dựng và săn bắn."
+ },
+ "niitty": {
+  "fi": "Niityllä kasvoi villikukkia, ja perhoset lentelivät niiden ympärillä, kun lapset juoksivat nauraen pitkässä heinikossa.",
+  "vi": "Trên đồng cỏ mọc hoa dại và bươm bướm bay quanh chúng khi bọn trẻ vừa cười vừa chạy trong đám cỏ cao."
+ },
+ "paju": {
+  "fi": "Pajun oksat heiluivat tuulessa joen rannalla, ja keväällä puu on täynnä pehmeitä, harmaita kissankäpäliä.",
+  "vi": "Cành liễu đung đưa trong gió bên bờ sông và vào mùa xuân cây đầy những bông mềm màu xám."
+ },
+ "pihlaja": {
+  "fi": "Pihlaja kasvaa pihalla, ja syksyllä sen punaiset marjat houkuttelevat laulurastaita ja muita lintuja syömään.",
+  "vi": "Cây thanh lương trà mọc trong sân và mùa thu những quả mọng đỏ của nó thu hút chim hét và các loài chim khác đến ăn."
+ },
+ "saniainen": {
+  "fi": "Saniainen viihtyy varjoisassa metsässä, ja sen suuret, höyhenmäiset lehdet kasvavat nopeasti kostealla paikalla kesän alussa.",
+  "vi": "Cây dương xỉ ưa rừng râm và những chiếc lá lớn hình lông chim của nó mọc nhanh ở chỗ ẩm vào đầu hè."
+ },
+ "sudenkorento": {
+  "fi": "Sudenkorento lensi järven yli ja laskeutui ruokoon, jossa se istui hetken paikallaan sinisenä ja kiiltävänä auringossa.",
+  "vi": "Con chuồn chuồn bay qua hồ và đậu xuống đám sậy, nơi nó đậu yên một lúc, xanh và lấp lánh dưới nắng."
+ },
+ "ylevä": {
+  "fi": "Ylevä musiikki täytti katedraalin, ja kuulijat tunsivat, että hetki oli suurempi kuin arkiset huolet ja päivittäiset murheet.",
+  "vi": "Âm nhạc cao quý tràn ngập nhà thờ lớn và người nghe cảm thấy khoảnh khắc ấy lớn hơn những lo toan thường ngày."
+ },
+ "kaino": {
+  "fi": "Kaino lapsi seisoi oven vieressä eikä uskaltanut mennä mukaan leikkiin, ennen kuin toinen tyttö kutsui hänet ystävällisesti.",
+  "vi": "Đứa trẻ rụt rè đứng cạnh cửa và không dám tham gia trò chơi cho đến khi một cô bé khác mời cháu thân thiện."
+ },
+ "jalo": {
+  "fi": "Jalo teko, kuten vieraan auttaminen ilman palkkiota, kertoo ihmisen luonteesta enemmän kuin kauniit sanat tai lupaukset.",
+  "vi": "Một việc làm cao quý, như giúp người lạ mà không đòi đền đáp, nói về tính cách một người nhiều hơn những lời đẹp đẽ hay hứa hẹn."
+ },
+ "mahtipontinen": {
+  "fi": "Mahtipontinen puhe ei vakuuttanut kuulijoita, koska sen suuret sanat eivät perustuneet mihinkään konkreettiseen suunnitelmaan tai tekoihin.",
+  "vi": "Bài diễn văn hoa mỹ không thuyết phục được người nghe vì những lời lớn lao không dựa trên kế hoạch hay hành động cụ thể nào."
+ },
+ "mauton": {
+  "fi": "Mauton sisustus sai vieraat vaikenemaan, sillä huoneessa oli liikaa värejä, koristeita ja erilaisia tyylejä sekaisin.",
+  "vi": "Nội thất thiếu thẩm mỹ khiến khách im lặng vì căn phòng có quá nhiều màu sắc, đồ trang trí và phong cách khác nhau lẫn lộn."
+ },
+ "hienostunut": {
+  "fi": "Hienostunut ravintola tarjosi huolellisesti valmistettuja annoksia, ja tarjoilijat palvelivat vieraita hiljaisesti ja ystävällisesti koko illan ajan.",
+  "vi": "Nhà hàng tinh tế phục vụ các món ăn chế biến cẩn thận và nhân viên phục vụ khách nhẹ nhàng, thân thiện suốt buổi tối."
+ },
+ "karu": {
+  "fi": "Karu maisema oli kauniimpi kuin hän oli odottanut, vaikka siellä kasvoi vain sammalta ja matalia kasveja kivien välissä.",
+  "vi": "Phong cảnh khắc nghiệt đẹp hơn anh mong đợi dù ở đó chỉ mọc rêu và cây thấp giữa các tảng đá."
+ },
+ "autio": {
+  "fi": "Autio talo seisoi tien varrella vuosikausia, ja sen ikkunat olivat rikki ja pihalla kasvoi korkeaa heinää ja pensaita.",
+  "vi": "Căn nhà hoang đứng bên đường nhiều năm với cửa sổ vỡ và trong sân mọc cỏ cao và bụi rậm."
+ },
+ "ikävystyttävä": {
+  "fi": "Ikävystyttävä luento sai monet opiskelijat katsomaan kelloa, koska luennoitsija luki diansa ääneen eikä kysynyt mitään yleisöltä.",
+  "vi": "Bài giảng nhàm chán khiến nhiều sinh viên nhìn đồng hồ vì giảng viên đọc to slide và không hỏi khán giả điều gì."
+ },
+ "haikea": {
+  "fi": "Haikea tunne valtasi hänet, kun hän käveli lapsuudenkotinsa ohi ja muisti kesät, jotka hän oli viettänyt siellä.",
+  "vi": "Một nỗi buồn man mác bao trùm anh khi anh đi ngang qua ngôi nhà thời thơ ấu và nhớ những mùa hè đã trải qua ở đó."
+ },
+ "nostalginen": {
+  "fi": "Nostalginen elokuva palautti katsojat lapsuuden kesiin, ja moni nauroi ja itki samaan aikaan muistellessaan menneitä.",
+  "vi": "Bộ phim hoài niệm đưa khán giả trở về những mùa hè thơ ấu và nhiều người vừa cười vừa khóc khi nhớ chuyện cũ."
+ },
+ "nostalgia": {
+  "fi": "Nostalgia valtasi hänet, kun hän kuuli vanhan laulun radiosta, ja hän muisti ystävänsä sekä nuoruutensa kesäillat.",
+  "vi": "Nỗi hoài niệm chiếm lấy anh khi nghe một bài hát cũ trên radio và anh nhớ bạn bè và những buổi tối mùa hè thời trẻ."
+ },
+ "melankolinen": {
+  "fi": "Melankolinen sävel sopi syksyiseen iltaan, ja hän istui ikkunan ääressä katsellen sadetta ja ajatellen menneitä aikoja.",
+  "vi": "Giai điệu u sầu hợp với buổi tối mùa thu và anh ngồi bên cửa sổ nhìn mưa và nghĩ về những ngày đã qua."
+ },
+ "synkkä": {
+  "fi": "Synkkä taivas ennusti myrskyä, ja ihmiset kiirehtivät kotiin ennen kuin ensimmäiset sadepisarat osuivat katuun.",
+  "vi": "Bầu trời ảm đạm báo hiệu bão và mọi người vội về nhà trước khi những giọt mưa đầu tiên rơi xuống đường."
+ },
+ "kaamea": {
+  "fi": "Kaamea hiljaisuus vallitsi talossa onnettomuuden jälkeen, ja kukaan ei uskaltanut sanoa mitään ensimmäisen tunnin aikana.",
+  "vi": "Sự im lặng ảm đạm bao trùm căn nhà sau tai nạn và không ai dám nói gì trong giờ đầu tiên."
+ },
+ "kimmeltävä": {
+  "fi": "Kimmeltävä lumi peitti pellot, ja pakkasaamun auringonvalo sai koko maiseman näyttämään kuin timanttipölyn peittämältä.",
+  "vi": "Tuyết lấp lánh phủ các cánh đồng và ánh nắng buổi sáng giá rét khiến cả phong cảnh trông như phủ bụi kim cương."
+ },
+ "kimallus": {
+  "fi": "Joulukuusen koristeiden kimallus heijastui lasten silmissä, kun he odottivat jännittyneinä lahjojen avaamista.",
+  "vi": "Ánh lấp lánh của đồ trang trí cây thông phản chiếu trong mắt bọn trẻ khi chúng hồi hộp chờ mở quà."
+ },
+ "hämärä": {
+  "fi": "Hämärässä metsässä oli vaikea nähdä polkua, joten he sytyttivät otsalamput ja jatkoivat varovasti kohti majaa.",
+  "vi": "Trong khu rừng chạng vạng thật khó nhìn thấy đường mòn nên họ bật đèn đeo trán và thận trọng đi tiếp về phía chòi."
+ },
+ "hämärtyä": {
+  "fi": "Ilta alkoi hämärtyä, ja kadunvarsilla syttyivät valot, kun ihmiset kävelivät kiireettömästi kotiin töistä.",
+  "vi": "Buổi tối bắt đầu nhá nhem và đèn bên đường bật lên khi mọi người thong thả đi bộ từ chỗ làm về nhà."
+ },
+ "kajastaa": {
+  "fi": "Idässä kajastaa aamu, ja ensimmäiset linnut aloittavat laulunsa, kun yön pimeys väistyy hitaasti metsän yltä.",
+  "vi": "Phía đông le lói bình minh và những chú chim đầu tiên bắt đầu hót khi bóng tối đêm dần lùi khỏi khu rừng."
+ },
+ "hehkua": {
+  "fi": "Hiillos hehkui takassa vielä pitkään sen jälkeen, kun liekit olivat sammuneet, ja huone pysyi lämpimänä myöhäiseen iltaan.",
+  "vi": "Than hồng còn rực trong lò sưởi rất lâu sau khi ngọn lửa tắt và căn phòng vẫn ấm đến tận khuya."
+ },
+ "loistaa": {
+  "fi": "Aurinko loistaa kirkkaasti, ja jää järvellä kiiltää niin, että silmiä on suojattava aurinkolaseilla koko retken ajan.",
+  "vi": "Mặt trời chiếu sáng rực rỡ và băng trên hồ lấp lánh đến mức phải che mắt bằng kính râm suốt cả chuyến đi."
+ },
+ "kiiltää": {
+  "fi": "Lattia kiilsi puhtaana siivouksen jälkeen, ja vieraat ihastelivat, miten hyvin koti oli pidetty ja hoidettu vuosien ajan.",
+  "vi": "Sàn nhà bóng loáng sạch sẽ sau khi dọn dẹp và khách thán phục ngôi nhà được giữ gìn, chăm sóc tốt suốt nhiều năm."
+ },
+ "kuiskata": {
+  "fi": "Hän kuiskasi ystävänsä korvaan salaisuuden, jota kukaan muu ei saanut kuulla, ja molemmat hymyilivät ja katsoivat toisiaan.",
+  "vi": "Cô thì thầm vào tai bạn một bí mật mà không ai khác được nghe và cả hai mỉm cười nhìn nhau."
+ },
+ "kuiskaus": {
+  "fi": "Huoneessa kuului vain hiljainen kuiskaus, kun lapset nukkuivat ja vanhemmat keskustelivat illan tapahtumista sohvalla sammutetun television vieressä.",
+  "vi": "Trong phòng chỉ nghe thấy tiếng thì thầm khẽ khi bọn trẻ ngủ và cha mẹ trò chuyện về sự việc buổi tối trên sofa cạnh chiếc tivi đã tắt."
+ },
+ "huokaista": {
+  "fi": "Hän huokaisi syvään ja istuutui tuolille, kun pitkä ja raskas työpäivä viimein päättyi ja kotimatka saattoi alkaa.",
+  "vi": "Anh thở dài thật sâu và ngồi xuống ghế khi ngày làm việc dài và nặng nề cuối cùng kết thúc và có thể bắt đầu về nhà."
+ },
+ "huokaus": {
+  "fi": "Helpottunut huokaus kuului koko huoneessa, kun tulokset julkistettiin ja kaikki saivat tietää läpäisseensä kokeen onnistuneesti.",
+  "vi": "Tiếng thở phào nhẹ nhõm vang lên khắp phòng khi kết quả được công bố và mọi người biết mình đã đỗ kỳ thi."
+ },
+ "nyökätä": {
+  "fi": "Opettaja nyökkäsi hyväksyvästi oppilaan vastaukselle ja pyysi tätä jatkamaan, koska vastaus oli osunut juuri oikeaan suuntaan.",
+  "vi": "Giáo viên gật đầu tán thành câu trả lời của học sinh và bảo em tiếp tục vì câu trả lời đã đi đúng hướng."
+ },
+ "vavista": {
+  "fi": "Hänen kätensä vavisivat jännityksestä, kun hän avasi kirjeen, josta riippui, pääsisikö hän opiskelemaan haluamaansa yliopistoon.",
+  "vi": "Tay anh run lên vì hồi hộp khi mở bức thư quyết định liệu anh có được vào học trường đại học mình mong muốn không."
+ },
+ "vapista": {
+  "fi": "Lapsi vapisi kylmästä ja pelosta, kun hän odotti pysäkillä, ja ohikulkija tarjosi hänelle lämpimän takkinsa suojaksi.",
+  "vi": "Đứa trẻ run lên vì lạnh và sợ khi đứng chờ ở trạm và một người qua đường đưa cho cháu chiếc áo ấm để che."
+ },
+ "säikähtää": {
+  "fi": "Kissa säikähti kovaa ääntä ja juoksi sohvan alle piiloon, eikä tullut ulos ennen kuin vieraat olivat lähteneet.",
+  "vi": "Con mèo giật mình vì tiếng động lớn và chạy trốn dưới sofa và không ra cho đến khi khách đã đi."
+ },
+ "hätkähtää": {
+  "fi": "Hän hätkähti, kun joku kosketti hänen olkapäätään, sillä hän oli ollut syvällä ajatuksissaan eikä ollut kuullut kenenkään tulevan.",
+  "vi": "Anh giật mình khi có ai đó chạm vào vai vì anh đang chìm sâu trong suy nghĩ và không nghe thấy ai đến."
+ },
+ "jähmettyä": {
+  "fi": "Hän jähmettyi paikoilleen, kun kuuli askelia pimeässä, ja yritti pidättää hengitystään, kunnes ääni vihdoin loittoni.",
+  "vi": "Anh đứng cứng lại khi nghe tiếng bước chân trong bóng tối và cố nín thở cho đến khi âm thanh cuối cùng xa dần."
+ },
+ "kangistua": {
+  "fi": "Hänen kasvonsa kangistuivat kauhusta, kun hän näki tuntemattoman hahmon pimeässä käytävässä, ja hän ei pystynyt liikkumaan tai huutamaan apua.",
+  "vi": "Gương mặt cô cứng đờ vì kinh hoàng khi thấy một hình bóng lạ trong hành lang tối và cô không thể cử động hay kêu cứu."
+ },
+ "horjahtaa": {
+  "fi": "Hän horjahti liukkaalla jäällä, mutta sai tasapainonsa takaisin ennen kuin ehti kaatua keskelle kadun ylitystä.",
+  "vi": "Anh loạng choạng trên băng trơn nhưng lấy lại thăng bằng trước khi ngã giữa lúc băng qua đường."
+ },
+ "rämpiä": {
+  "fi": "Vaeltajat ramppivat märässä suossa polvia myöten, ja jokainen askel vei voimia, mutta he pääsivät lopulta kuivalle maalle.",
+  "vi": "Những người đi bộ đường dài lội trong đầm lầy ướt đến đầu gối và mỗi bước đi tốn sức nhưng cuối cùng họ cũng lên được đất khô."
+ },
+ "kahlata": {
+  "fi": "Kahlasimme joen yli, vaikka vesi oli kylmää ja virta voimakas, koska silta oli useiden kilometrien päässä emmekä halunneet kiertää.",
+  "vi": "Chúng tôi lội qua sông dù nước lạnh và dòng chảy mạnh vì cây cầu cách vài cây số và chúng tôi không muốn đi vòng."
+ },
+ "ryömiä": {
+  "fi": "Vauva alkoi ryömiä kahdeksan kuukauden ikäisenä ja tutki kaikki huoneen nurkat uteliaana ja innokkaana.",
+  "vi": "Em bé bắt đầu bò khi tám tháng tuổi và khám phá mọi góc phòng một cách tò mò và hào hứng."
+ },
+ "kellua": {
+  "fi": "Lapsi kelluu selällään vedessä, ja vanhempi pitää kättä hänen alaselkänsä alla, kunnes hän oppii luottamaan veteen ja rentoutumaan.",
+  "vi": "Đứa trẻ nổi ngửa trên nước và cha mẹ giữ tay dưới lưng cháu cho đến khi cháu học cách tin nước và thư giãn."
+ },
+ "upota": {
+  "fi": "Vene alkoi upota, kun vettä pääsi sisään rikkinäisestä pohjasta, ja kaikki matkustajat pelastettiin ajoissa rannalle.",
+  "vi": "Chiếc thuyền bắt đầu chìm khi nước vào qua đáy bị hỏng và mọi hành khách được cứu kịp thời đưa vào bờ."
+ },
+ "liukua": {
+  "fi": "Luistelija liukui jäällä sulavasti, ja katsojat ihailivat hänen liikkeitään ja ääneen taputtaen kiittivät esitystä.",
+  "vi": "Vận động viên trượt băng lướt mượt mà trên băng và khán giả thán phục động tác của cô và vỗ tay khen buổi biểu diễn."
+ },
+ "singota": {
+  "fi": "Hän sinkosi kiven järveen niin kauas kuin jaksoi, ja se jätti veteen pitkän renkaiden sarjan, joka levisi hitaasti.",
+  "vi": "Anh ném hòn đá xuống hồ xa hết mức có thể và nó để lại một chuỗi vòng sóng dài lan chậm trên mặt nước."
+ },
+ "solmia": {
+  "fi": "Hän solmi kengännauhansa tiukasti ennen lenkkiä, ja yritykset solmivat sopimuksen, joka sitoi molempia osapuolia kolmeksi vuodeksi.",
+  "vi": "Anh buộc chặt dây giày trước khi chạy bộ và các công ty ký một thỏa thuận ràng buộc cả hai bên trong ba năm."
+ },
+ "solmu": {
+  "fi": "Köyteen oli tehty tiukka solmu, joka oli vaikea avata, ja hän joutui käyttämään veistä, kun mikään muu ei auttanut.",
+  "vi": "Sợi dây bị thắt một nút chặt rất khó mở và anh phải dùng dao khi không còn cách nào khác."
+ },
+ "punoa": {
+  "fi": "Isoäiti punoi korin pajun oksista, ja lapsenlapsi katseli hänen nopeita käsiään ja kuunteli vanhoja tarinoita.",
+  "vi": "Bà đan một cái giỏ bằng cành liễu và đứa cháu nhìn đôi tay nhanh nhẹn của bà và nghe những câu chuyện xưa."
+ },
+ "kutoa": {
+  "fi": "Hän kutoo villasukkia ystävilleen joululahjaksi, ja jokainen pari valmistuu viikossa, kun hän työskentelee iltaisin television ääressä.",
+  "vi": "Cô dệt tất len làm quà Giáng sinh cho bạn bè và mỗi đôi xong trong một tuần khi cô làm vào buổi tối bên tivi."
+ },
+ "ommel": {
+  "fi": "Hän huomasi, että takin ommel oli purkautunut, ja ompeli sen takaisin ennen kuin repeämä ehti kasvaa suuremmaksi.",
+  "vi": "Cô nhận thấy đường may của áo khoác đã bung và may lại trước khi chỗ rách kịp rộng ra."
+ },
+ "pellava": {
+  "fi": "Pellava on vanha kasvi, josta valmistetaan kangasta, ja pellavavaatteet ovat kesällä viileitä ja miellyttäviä ihoa vasten.",
+  "vi": "Cây lanh là loại cây xưa từ đó người ta làm vải và quần áo lanh mát và dễ chịu trên da vào mùa hè."
+ },
+ "kielitiede": {
+  "fi": "Kielitiede tutkii kielten rakennetta, historiaa ja käyttöä, ja se auttaa ymmärtämään, miten ihmiset oppivat ja muuttavat kieltä ajan kuluessa.",
+  "vi": "Ngôn ngữ học nghiên cứu cấu trúc, lịch sử và cách dùng của ngôn ngữ và giúp hiểu cách con người học và thay đổi ngôn ngữ theo thời gian."
+ },
+ "kielenkäyttö": {
+  "fi": "Kielenkäyttö vaihtelee tilanteen mukaan, ja virallisessa kirjeessä käytetään eri sanoja kuin ystävän kanssa tehdyssä keskustelussa.",
+  "vi": "Cách sử dụng ngôn ngữ thay đổi theo tình huống và trong thư chính thức người ta dùng từ khác với khi trò chuyện với bạn."
+ },
+ "murre": {
+  "fi": "Savon murre erottuu selvästi kirjakielestä, ja sen puhujat huomaavat heti, kun joku vieras yrittää jäljitellä heidän puhetapaansa.",
+  "vi": "Phương ngữ Savo khác rõ với ngôn ngữ văn viết và người nói nó nhận ra ngay khi người lạ cố bắt chước cách nói của họ."
+ },
+ "slangi": {
+  "fi": "Slangi muuttuu nopeasti, ja nuorten käyttämät sanat voivat kuulostaa vanhemmista oudoilta, vaikka ne tulevat tutuiksi muutaman vuoden kuluessa.",
+  "vi": "Tiếng lóng thay đổi nhanh và những từ giới trẻ dùng có thể nghe lạ với cha mẹ dù chúng quen thuộc sau vài năm."
+ },
+ "sanonta": {
+  "fi": "Suomessa on paljon sanontoja, joiden merkitystä on vaikea arvata, mutta ne tekevät kielestä värikkään ja usein hyvin huvittavan.",
+  "vi": "Ở Phần Lan có nhiều thành ngữ khó đoán nghĩa nhưng chúng làm ngôn ngữ nhiều màu sắc và thường rất buồn cười."
+ },
+ "sananlasku": {
+  "fi": "Vanha sananlasku sanoo, että kell' onni on, se onnen kätkeköön, ja monet ovat samaa mieltä sen viisaudesta ja totuudesta.",
+  "vi": "Một câu tục ngữ cũ nói rằng ai có hạnh phúc hãy giữ nó kín và nhiều người đồng ý với sự khôn ngoan và đúng đắn của nó."
+ },
+ "vertauskuva": {
+  "fi": "Runossa sade on vertauskuva surulle, ja lukija ymmärtää, että kirjoittaja ei puhu pelkästä säästä vaan tunteistaan.",
+  "vi": "Trong bài thơ mưa là ẩn dụ cho nỗi buồn và người đọc hiểu rằng tác giả không chỉ nói về thời tiết mà về cảm xúc của mình."
+ },
+ "vertaus": {
+  "fi": "Opettaja käytti vertausta selittääkseen vaikean asian, ja oppilaat ymmärsivät sen paremmin, kun he saivat kuvitella tutun tilanteen.",
+  "vi": "Giáo viên dùng một phép so sánh để giải thích việc khó và học sinh hiểu tốt hơn khi được hình dung một tình huống quen thuộc."
+ },
+ "kielikuva": {
+  "fi": "Kielikuva, kuten aika on rahaa, tekee tekstistä elävämmän, mutta liian monta kuvaa peräkkäin voi tehdä siitä vaikeasti ymmärrettävän.",
+  "vi": "Hình ảnh tu từ như thời gian là tiền bạc làm bài viết sinh động hơn nhưng quá nhiều hình ảnh liên tiếp có thể khiến nó khó hiểu."
+ },
+ "sävy": {
+  "fi": "Hänen puheensa sävy oli ystävällinen, mutta sanat olivat tiukkoja, ja kuulijat ymmärsivät, että asia oli todella vakava.",
+  "vi": "Giọng điệu bài nói của anh thân thiện nhưng lời lẽ nghiêm khắc và người nghe hiểu rằng vấn đề thực sự nghiêm trọng."
+ },
+ "vivahde": {
+  "fi": "Sanoilla voi olla hienoja vivahde-eroja, ja vain kokenut kielenkäyttäjä tuntee, milloin kannattaa valita toinen toisen sijasta.",
+  "vi": "Từ ngữ có thể có những khác biệt sắc thái tinh tế và chỉ người dùng ngôn ngữ giàu kinh nghiệm biết khi nào nên chọn từ này thay từ kia."
+ },
+ "vivahteikas": {
+  "fi": "Vivahteikas kuvaus sai kuvatun henkilön tuntumaan eläväiseltä, koska kirjailija oli valinnut jokaisen sanan huolella ja harkiten.",
+  "vi": "Mô tả giàu sắc thái khiến nhân vật được tả như sống động vì nhà văn chọn từng từ một cách cẩn thận và có suy nghĩ."
+ },
+ "kieliopillinen": {
+  "fi": "Kieliopillinen virhe voi muuttaa lauseen merkityksen, ja siksi kirjoittajan kannattaa tarkistaa taivutukset ja sijamuodot ennen tekstin lähettämistä.",
+  "vi": "Một lỗi ngữ pháp có thể đổi nghĩa câu và vì vậy người viết nên kiểm tra biến cách và cách trước khi gửi văn bản."
+ },
+ "taivutus": {
+  "fi": "Verbien ja substantiivien taivutus on suomen kielessä monimutkaista, mutta säännöt oppii, kun harjoittelee riittävästi ja lukee paljon.",
+  "vi": "Biến cách động từ và danh từ trong tiếng Phần Lan phức tạp nhưng ta học được quy tắc khi luyện tập đủ và đọc nhiều."
+ },
+ "taivuttaa": {
+  "fi": "Sana kannattaa taivuttaa oikeaan muotoon, ennen kuin sen käyttää lauseessa, koska väärä pääte voi muuttaa merkityksen kokonaan.",
+  "vi": "Nên chia từ về đúng dạng trước khi dùng trong câu vì đuôi sai có thể đổi hẳn nghĩa."
+ },
+ "sijamuoto": {
+  "fi": "Suomessa on viisitoista sijamuotoa, ja jokaisella on oma tehtävänsä, joka voi vastata esimerkiksi paikkaa tai omistajaa.",
+  "vi": "Tiếng Phần Lan có mười lăm cách và mỗi cách có chức năng riêng có thể chỉ chẳng hạn nơi chốn hay chủ sở hữu."
+ },
+ "partikkeli": {
+  "fi": "Partikkeli on sana, jota ei taivuteta, mutta se voi muuttaa lauseen sävyä tai korostaa jotakin tiettyä asiaa puheessa.",
+  "vi": "Tiểu từ là từ không biến cách nhưng nó có thể đổi sắc thái câu hoặc nhấn mạnh một điều cụ thể trong lời nói."
+ },
+ "johdin": {
+  "fi": "Johdin on pääte, jonka avulla sanasta muodostetaan uusi sana, esimerkiksi verbistä nimisana tai adjektiivista adverbi.",
+  "vi": "Hậu tố phái sinh là đuôi dùng để tạo từ mới từ một từ, chẳng hạn danh từ từ động từ hoặc trạng từ từ tính từ."
+ },
+ "yhdyssana": {
+  "fi": "Suomessa kirjoitetaan yhdyssana yhteen, kuten kirjahylly tai työpaikka, ja virheellinen erillään kirjoittaminen on yleinen virhe oppijoilla.",
+  "vi": "Ở Phần Lan từ ghép được viết liền, như kệ sách hay nơi làm việc và viết rời ra là lỗi phổ biến của người học."
+ },
+ "virke": {
+  "fi": "Hyvä virke on selkeä ja sopivan pituinen, eikä siinä ole liikaa sivulauseita, jotka vaikeuttaisivat tekstin ymmärtämistä lukijalle.",
+  "vi": "Một câu tốt rõ ràng và có độ dài phù hợp và không có quá nhiều mệnh đề phụ gây khó cho người đọc hiểu bài."
+ },
+ "lausuma": {
+  "fi": "Ministerin lausuma herätti keskustelua, koska hän kertoi, ettei hallitus aio muuttaa linjaansa, vaikka kansalaiset vaativat toimia.",
+  "vi": "Tuyên bố của bộ trưởng gây tranh luận vì ông nói rằng chính phủ không định đổi đường lối dù người dân đòi hành động."
+ },
+ "kielenhuolto": {
+  "fi": "Kielenhuolto auttaa pitämään yleiskielen selkeänä ja yhtenäisenä, ja Kotimaisten kielten keskus antaa suosituksia sanojen oikeinkirjoituksesta ja käytöstä.",
+  "vi": "Việc chuẩn hóa ngôn ngữ giúp giữ ngôn ngữ chuẩn rõ ràng và thống nhất và Trung tâm ngôn ngữ trong nước đưa ra khuyến nghị về chính tả và cách dùng từ."
+ },
+ "yleiskieli": {
+  "fi": "Yleiskieli on neutraali kieli, jota käytetään lehdissä ja virallisissa teksteissä, ja se eroaa murteista sekä arkipuheesta.",
+  "vi": "Ngôn ngữ chuẩn là ngôn ngữ trung tính dùng trên báo và văn bản chính thức và nó khác với phương ngữ và khẩu ngữ."
+ },
+ "murteellinen": {
+  "fi": "Murteellinen ilmaisu on tavallista puheessa, mutta kirjoituksessa ja virallisissa tilanteissa suositaan yleensä yleiskielen muotoja.",
+  "vi": "Cách diễn đạt mang tính phương ngữ phổ biến trong lời nói nhưng trong văn viết và tình huống chính thức người ta thường ưu tiên dạng ngôn ngữ chuẩn."
+ },
+ "äidinkielinen": {
+  "fi": "Äidinkielinen puhuja huomaa heti, jos lause kuulostaa luonnottomalta, vaikka hän ei osaisi selittää kielioppisääntöä sen taustalla.",
+  "vi": "Người bản ngữ nhận ra ngay nếu một câu nghe không tự nhiên dù họ không giải thích được quy tắc ngữ pháp đằng sau."
+ },
+ "monikielinen": {
+  "fi": "Monikielinen perhe puhuu kotona kolmea kieltä, ja lapset vaihtavat niiden välillä sujuvasti riippuen siitä, kenelle he puhuvat.",
+  "vi": "Gia đình đa ngôn ngữ nói ba thứ tiếng ở nhà và trẻ em chuyển đổi giữa chúng trôi chảy tùy vào người mà chúng nói chuyện."
+ },
+ "kielikylpy": {
+  "fi": "Kielikylpyopetuksessa lapset opiskelevat tavallisia aineita vieraalla kielellä, ja he oppivat kielen luonnollisesti arjen toiminnoissa ja leikissä.",
+  "vi": "Trong phương pháp nhúng ngôn ngữ trẻ học các môn bình thường bằng ngoại ngữ và học ngôn ngữ một cách tự nhiên qua sinh hoạt và trò chơi."
+ },
+ "intonaatio": {
+  "fi": "Intonaatio kertoo, onko lause kysymys vai väite, ja väärä intonaatio voi saada puhujan kuulostamaan epäystävälliseltä, vaikka sanat olisivatkin kohteliaita.",
+  "vi": "Ngữ điệu cho biết câu là câu hỏi hay câu khẳng định và ngữ điệu sai có thể làm người nói nghe thiếu thân thiện dù lời lẽ lịch sự."
+ },
+ "sointi": {
+  "fi": "Hänen äänensä sointi oli lämmin ja pehmeä, ja kuulijat rauhoittuivat heti, kun hän alkoi lukea kirjaa ääneen.",
+  "vi": "Âm sắc giọng cô ấm và dịu và người nghe thấy dễ chịu ngay khi cô bắt đầu đọc to cuốn sách."
+ },
+ "äänne": {
+  "fi": "Suomessa jokaista kirjainta vastaa yleensä yksi äänne, mikä tekee oikeinkirjoituksesta helpompaa verrattuna moniin muihin kieliin.",
+  "vi": "Ở Phần Lan thường mỗi chữ cái ứng với một âm vị, điều đó làm chính tả dễ hơn so với nhiều ngôn ngữ khác."
+ },
+ "astevaihtelu": {
+  "fi": "Astevaihtelu muuttaa sanan vartaloa, esimerkiksi kk muuttuu k:ksi, ja se on yksi suomen kielen vaikeimmista mutta tärkeimmistä ilmiöistä.",
+  "vi": "Luân phiên phụ âm làm thay đổi thân từ, chẳng hạn kk đổi thành k và đó là một trong những hiện tượng khó nhưng quan trọng nhất của tiếng Phần Lan."
+ },
+ "vokaalisointu": {
+  "fi": "Vokaalisointu tarkoittaa, että sanassa on joko etuvokaaleja tai takavokaaleja, ja se vaikuttaa siihen, millaisen päätteen sana saa.",
+  "vi": "Hòa âm nguyên âm nghĩa là trong một từ chỉ có nguyên âm trước hoặc nguyên âm sau và nó ảnh hưởng đến loại hậu tố mà từ nhận."
+ },
+ "pääte": {
+  "fi": "Sijamuodon pääte liitetään sanan vartaloon, ja vokaalisointu ratkaisee, kirjoitetaanko päätteeseen a vai ä loppupäässä.",
+  "vi": "Đuôi của cách được gắn vào thân từ và hòa âm nguyên âm quyết định cuối đuôi viết là a hay ä."
+ },
+ "vartalo": {
+  "fi": "Sanan vartalo muuttuu taivutuksessa, joten oppijan on tunnettava perusmuodon lisäksi myös vartalo, jotta hän voi muodostaa oikeita muotoja.",
+  "vi": "Thân từ thay đổi khi biến cách nên người học ngoài dạng gốc còn phải biết thân từ để tạo được các dạng đúng."
+ },
+ "kantasana": {
+  "fi": "Kantasana on sanan perusosa, johon liitetään johtimia, ja sen tunteminen auttaa ymmärtämään uusia, aiemmin vieraita sanoja nopeammin.",
+  "vi": "Từ gốc là phần cơ bản của từ để gắn hậu tố phái sinh vào và biết nó giúp hiểu nhanh hơn các từ mới, trước đây lạ."
+ },
+ "diagnoosi": {
+  "fi": "Lääkäri kertoi diagnoosin rauhallisesti ja selitti, millaista hoitoa tarvitaan, ja potilas sai esittää kaikki kysymyksensä ennen kotiin lähtöä.",
+  "vi": "Bác sĩ nói chẩn đoán một cách bình tĩnh và giải thích cần điều trị thế nào và bệnh nhân được hỏi mọi câu hỏi trước khi về nhà."
+ },
+ "diagnosoida": {
+  "fi": "Lääkärin on joskus vaikea diagnosoida sairaus heti, koska oireet voivat muistuttaa monia eri tauteja, ja lisätutkimuksia tarvitaan.",
+  "vi": "Đôi khi bác sĩ khó chẩn đoán bệnh ngay vì triệu chứng có thể giống nhiều bệnh khác nhau và cần xét nghiệm thêm."
  }
 }
