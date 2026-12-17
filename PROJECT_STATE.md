@@ -273,3 +273,4 @@ Việc KHÔNG thể làm bằng AI: người bản ngữ/giáo viên duyệt, gi
 
 - 2026-12-17: Trang Khoá học có thêm mục tự chọn cấp bắt đầu A1–C2 (buildManualCourse, action course-create), đủ 6 ngôn ngữ.
 - 2026-12-17: Màn Ôn tập (#/review) có chọn cấp A1–C2 (levelPickerHtml); chọn lại cấp đã tạo thì dùng lại khoá tự chọn cũ.
+- 2026-12-17: Màn Ôn tập có bộ lọc khoảng cấp (từ–đến, setting levelRange); nút "Theo khoá học" để quay về khoá.

@@ -188,15 +188,36 @@ export function studyView({ data, topicsById }, { scope, dir }) {
 }
 
 /** Ôn tập ngắt quãng: từ đến hạn trước, sau đó từ mới. */
+export function getRange() {
+  const r = store.getSetting('levelRange', null);
+  if (!r || !LEVELS.includes(r.from) || !LEVELS.includes(r.to)) return null;
+  return LEVELS.indexOf(r.from) <= LEVELS.indexOf(r.to) ? r : { from: r.to, to: r.from };
+}
+
+/** Lọc từ theo khoảng cấp [from, to] và xếp từ cấp thấp trước. */
+export function wordsInRange(words, r) {
+  const i = LEVELS.indexOf(r.from);
+  const j = LEVELS.indexOf(r.to);
+  return words.filter((w) => { const k = LEVELS.indexOf(w.level); return k >= i && k <= j; })
+    .sort((x, y) => LEVELS.indexOf(x.level) - LEVELS.indexOf(y.level));
+}
+
 export function levelPickerHtml() {
-  const cur = store.activeCourse?.()?.startLevel;
-  const chips = LEVELS.map((lv) => `<button type="button" class="seg${lv === cur ? ' active' : ''}" data-action="course-create" data-level="${lv}" aria-pressed="${lv === cur}">${lv}</button>`).join(' ');
-  return `<div class="card"><p><strong>Luyện từ vựng từ cấp:</strong></p><div class="segmented">${chips}</div></div>`;
+  const r = getRange();
+  const from = r?.from || store.activeCourse?.()?.startLevel || 'A1';
+  const to = r?.to || 'C2';
+  const opts = (sel) => LEVELS.map((lv) => `<option value="${lv}"${lv === sel ? ' selected' : ''}>${lv}</option>`).join('');
+  return `<div class="card"><p><strong>Luyện từ vựng từ cấp:</strong>
+    <select data-range="from" aria-label="Từ cấp">${opts(from)}</select>
+    đến <select data-range="to" aria-label="Đến cấp">${opts(to)}</select>
+    ${r ? '<button type="button" class="btn btn-ghost" data-action="range-clear">Theo khoá học</button>' : ''}</p>
+    <p class="muted">${r ? 'Đang luyện theo khoảng cấp bạn chọn.' : 'Đang theo khoá học. Chọn cấp để đặt khoảng riêng.'}</p></div>`;
 }
 
 export function reviewView({ data }, { dir = 'fi-vi' } = {}) {
   if (!DIRS[dir]) return notFoundView();
-  const q = courseQueue(data.words, store.progress) || buildReviewQueue(data.words, store.progress, Date.now(), { newLimit: store.getSetting('newPerSession', 10) });
+  const rg = getRange();
+  const q = (rg && buildReviewQueue(wordsInRange(data.words, rg), store.progress, Date.now(), { newLimit: store.getSetting('newPerSession', 10) })) || courseQueue(data.words, store.progress) || buildReviewQueue(data.words, store.progress, Date.now(), { newLimit: store.getSetting('newPerSession', 10) });
   if (!q.all.length) {
     return {
       title: 'Ôn tập',

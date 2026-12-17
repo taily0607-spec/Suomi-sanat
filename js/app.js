@@ -391,6 +391,10 @@ async function start() {
         store.setActiveCourse(btn.dataset.id);
         router.resolve();
         return;
+      case 'range-clear':
+        store.setSetting('levelRange', null);
+        router.resolve();
+        return;
       case 'course-create':
         {
           const same = store.getCourses().find((c) => c.manual && c.startLevel === btn.dataset.level);
@@ -434,6 +438,11 @@ async function start() {
     if (t.matches('[data-setting]')) store.setSetting(t.dataset.setting, Number(t.value));
     else if (t.matches('[data-plan]')) {
       if (placementSetPlan(t.dataset.plan, Number(t.value))) refreshPlacement();
+    }
+    else if (t.matches('[data-range]')) {
+      const sel = (k) => root.querySelector(`[data-range="${k}"]`).value;
+      store.setSetting('levelRange', { from: sel('from'), to: sel('to') });
+      router.resolve();
     }
     else if (t.id === 'vocab-file' && t.files[0]) importVocab(t.files[0]).finally(() => (t.value = ''));
     else if (t.id === 'backup-file' && t.files[0]) importBackupFile(t.files[0]).finally(() => (t.value = ''));
