@@ -14,7 +14,7 @@ import {
   studyChooserView, studyView, reviewView, studyAreaHtml, studyAction, studyKeyToAction, _session as _studySession,
 } from './flashcard.js';
 import { placementView, placementAction, placementAreaHtml, placementSetPlan, _placementSession } from './placement.js';
-import { coursesView } from './courses.js';
+import { coursesView, buildManualCourse } from './courses.js';
 import { radioView, initRadio } from './radio.js';
 import { initI18n, loadLang, localizeData, applyI18n, mountLangSelect, getLang } from './i18n.js';
 import { loadTracks, practiceHubView, trackView, initTracks } from './tracks.js';
@@ -389,6 +389,10 @@ async function start() {
         return;
       case 'course-activate':
         store.setActiveCourse(btn.dataset.id);
+        router.resolve();
+        return;
+      case 'course-create':
+        store.addCourse(buildManualCourse(ctx.data.words, store.progress, btn.dataset.level), true);
         router.resolve();
         return;
       case 'course-delete':

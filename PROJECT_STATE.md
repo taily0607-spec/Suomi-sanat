@@ -270,3 +270,5 @@ Việc KHÔNG thể làm bằng AI: người bản ngữ/giáo viên duyệt, gi
 - Lô sent1 (322 từ: 27 B1 + 295 B2, câu dài hơn) đã ghi vào data/examples.json (tổng 2614). Còn sent2–sent8 (~2250 từ: B1, B2, C1, C2). Độ dài mục tiêu: B1 6–10 từ, B2 8–14, C1 10–16, C2 12–20.
 - Lô sent2–sent5 (mỗi lô 322 từ) đã ghi (tổng 3655). Còn sent6–sent8.
 - Quy trình mỗi lô: viết key|fi|vi → merge.py → release.py → npm test → commit → push.
+
+- 2026-12-17: Trang Khoá học có thêm mục tự chọn cấp bắt đầu A1–C2 (buildManualCourse, action course-create), đủ 6 ngôn ngữ.

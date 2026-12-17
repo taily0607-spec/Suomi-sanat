@@ -48,12 +48,20 @@ export function buildCourse(words, progress, result, { perSession = 8, sessionsP
     createdAt: now,
     startLevel: start,
     reached: result.reached,
-    perLevel: Object.fromEntries(LEVELS.map((lv) => [lv, `${result.per[lv].correct}/${result.per[lv].asked}`])),
+    perLevel: result.per ? Object.fromEntries(LEVELS.map((lv) => [lv, `${result.per[lv].correct}/${result.per[lv].asked}`])) : {},
     perSession,
     sessionsPerDay,
     targetIds,
     baseline: { learned, mastered },
   };
+}
+
+/** Khoá do người dùng tự chọn cấp bắt đầu (không qua bài kiểm tra). */
+export function buildManualCourse(words, progress, level, opts, now = Date.now()) {
+  const c = buildCourse(words, progress, { startLevel: level, reached: null, per: null }, opts, now);
+  c.name = `Khoá ${level} (tự chọn) · ${c.name.split(' · ')[1]}`;
+  c.manual = true;
+  return c;
 }
 
 export function courseStats(course, progress) {
@@ -93,7 +101,10 @@ export function coursesView({ data }) {
   const activeId = store.getSetting('activeCourse', null);
   const head = `<a class="back" href="#/">‹ Trang chủ</a><h1>Khoá học</h1>
     <p class="muted">Mỗi bài kiểm tra trình độ tạo một khoá mới. Từ đã học được giữ khi bạn đổi hoặc xóa khoá.</p>
-    <p><a class="btn" href="#/placement">🎯 Làm bài kiểm tra mới (thêm khoá)</a></p>`;
+    <p><a class="btn" href="#/placement">🎯 Làm bài kiểm tra mới (thêm khoá)</a></p>
+    <section class="card"><p><strong>Hoặc tự chọn cấp bắt đầu học:</strong></p>
+      <div class="segmented">${LEVELS.map((lv) => `<button type="button" class="seg" data-action="course-create" data-level="${lv}" title="${esc(LEVEL_INFO[lv])}">${lv}</button>`).join(' ')}</div>
+      <p class="muted">Bấm một cấp để tạo khoá học từ cấp đó, không cần làm bài kiểm tra.</p></section>`;
   if (!courses.length) return { title: 'Khoá học', html: head + emptyState('Chưa có khoá học', 'Làm bài kiểm tra trình độ để nhận lộ trình học 10 phút mỗi phiên.') };
   const cards = courses
     .map((c) => {
