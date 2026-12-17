@@ -272,3 +272,4 @@ Việc KHÔNG thể làm bằng AI: người bản ngữ/giáo viên duyệt, gi
 - Quy trình mỗi lô: viết key|fi|vi → merge.py → release.py → npm test → commit → push.
 
 - 2026-12-17: Trang Khoá học có thêm mục tự chọn cấp bắt đầu A1–C2 (buildManualCourse, action course-create), đủ 6 ngôn ngữ.
+- 2026-12-17: Màn Ôn tập (#/review) có chọn cấp A1–C2 (levelPickerHtml); chọn lại cấp đã tạo thì dùng lại khoá tự chọn cũ.

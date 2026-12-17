@@ -392,7 +392,11 @@ async function start() {
         router.resolve();
         return;
       case 'course-create':
-        store.addCourse(buildManualCourse(ctx.data.words, store.progress, btn.dataset.level), true);
+        {
+          const same = store.getCourses().find((c) => c.manual && c.startLevel === btn.dataset.level);
+          if (same) store.setActiveCourse(same.id);
+          else store.addCourse(buildManualCourse(ctx.data.words, store.progress, btn.dataset.level), true);
+        }
         router.resolve();
         return;
       case 'course-delete':

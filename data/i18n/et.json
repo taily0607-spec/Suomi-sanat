@@ -474,7 +474,8 @@
 "Bài luyện trọn bộ": "Täielikud harjutuskomplektid",
 "Từ vựng, câu ví dụ, bài ngữ pháp và bài luyện đều do AI soạn riêng cho ứng dụng này, không sao chép từ giáo trình, từ điển hay đề thi nào, và chưa có giáo viên hay người bản ngữ rà soát. Đây là tài liệu tự học bổ trợ. Tên YKI chỉ dùng để mô tả mục tiêu luyện tập; ứng dụng không liên kết với cơ quan tổ chức kỳ thi hay nhà xuất bản nào, và bài luyện không phải đề thi chính thức. Dữ liệu học chỉ lưu trên thiết bị của bạn.": "Sõnavara, näitelaused, grammatikatunnid ja harjutused on selle rakenduse jaoks kirjutanud tehisintellekt. Need pole kopeeritud ühestki õpikust, sõnastikust ega eksamist ning ükski õpetaja ega emakeelekõneleja pole neid üle vaadanud. See on täiendav iseõppimismaterjal. Nime YKI kasutatakse ainult harjutamise eesmärgi kirjeldamiseks; rakendus ei ole seotud ühegi eksamiasutuse ega kirjastajaga ning harjutused ei ole ametlikud eksamid. Õppeandmeid hoitakse ainult sinu seadmes.",
 "Hoặc tự chọn cấp bắt đầu học:": "Või vali ise alustustase:",
-"Bấm một cấp để tạo khoá học từ cấp đó, không cần làm bài kiểm tra.": "Puuduta taset, et luua kursus sellelt tasemelt, testi pole vaja."
+"Bấm một cấp để tạo khoá học từ cấp đó, không cần làm bài kiểm tra.": "Puuduta taset, et luua kursus sellelt tasemelt, testi pole vaja.",
+"Luyện từ vựng từ cấp:": "Harjoittele sõnavara alates tasemest:"
 },
 "words": {
 "lähettää": "saatma",

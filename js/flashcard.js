@@ -188,13 +188,19 @@ export function studyView({ data, topicsById }, { scope, dir }) {
 }
 
 /** Ôn tập ngắt quãng: từ đến hạn trước, sau đó từ mới. */
+export function levelPickerHtml() {
+  const cur = store.activeCourse?.()?.startLevel;
+  const chips = LEVELS.map((lv) => `<button type="button" class="seg${lv === cur ? ' active' : ''}" data-action="course-create" data-level="${lv}" aria-pressed="${lv === cur}">${lv}</button>`).join(' ');
+  return `<div class="card"><p><strong>Luyện từ vựng từ cấp:</strong></p><div class="segmented">${chips}</div></div>`;
+}
+
 export function reviewView({ data }, { dir = 'fi-vi' } = {}) {
   if (!DIRS[dir]) return notFoundView();
   const q = courseQueue(data.words, store.progress) || buildReviewQueue(data.words, store.progress, Date.now(), { newLimit: store.getSetting('newPerSession', 10) });
   if (!q.all.length) {
     return {
       title: 'Ôn tập',
-      html: `<a class="back" href="#/">‹ Trang chủ</a>${emptyState('Không còn từ cần ôn 🎉', 'Hãy quay lại sau, hoặc học thêm từ mới ở mục Học.')}`,
+      html: `<a class="back" href="#/">‹ Trang chủ</a>${levelPickerHtml()}${emptyState('Không còn từ cần ôn 🎉', 'Hãy quay lại sau, hoặc học thêm từ mới ở mục Học.')}`,
     };
   }
   startSession(q.all, dir, Math.random, 'review');
@@ -202,6 +208,7 @@ export function reviewView({ data }, { dir = 'fi-vi' } = {}) {
     title: 'Ôn tập',
     html: `<a class="back" href="#/">‹ Trang chủ</a>
       <h1>🔁 Ôn tập</h1>
+      ${levelPickerHtml()}
       <p class="muted">${q.due.length} từ đến hạn · ${q.fresh.length} từ mới · lật thẻ rồi chọn mức nhớ</p>
       <div id="study-area">${studyAreaHtml()}</div>`,
   };
