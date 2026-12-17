@@ -1,5 +1,5 @@
 // Kiểm thử logic Radio từ vựng: lọc theo cấp, chọn ngẫu nhiên tránh lặp.
-import { radioPool, nextWord, GUESS_CHOICES, radioGloss } from '../js/radio.js';
+import { radioPool, radioPoolRange, nextWord, GUESS_CHOICES, radioGloss } from '../js/radio.js';
 import { voiceScore } from '../js/speech.js';
 let fail = 0;
 const check = (ok, msg) => { if (!ok) { fail++; console.error('LỖI:', msg); } };
@@ -9,6 +9,7 @@ words.push({ id: 'bad', fi: 'abc', vi: '', level: 'A1' });
 check(radioPool(words, 'A2', true).length === 20, 'A2 tích lũy phải có 20 từ');
 check(radioPool(words, 'A2', false).length === 10 && radioPool(words, 'A2', false).every((w) => w.level === 'A2'), 'chỉ A2');
 check(!radioPool(words, 'B1', true).some((w) => w.id === 'bad'), 'bỏ từ thiếu nghĩa');
+check(radioPoolRange(words, 'A1', 'A2').length === 20 && radioPoolRange(words, 'A2', 'A2').length === 10, 'khoảng cấp A1–A2 / A2');
 const pool = radioPool(words, 'A1', false);
 const recent = [];
 let repeat = 0;

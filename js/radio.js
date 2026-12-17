@@ -28,6 +28,9 @@ export function radioSettings() {
   if (!LEVELS.includes(s.level)) s.level = DEFAULTS.level;
   if (!GUESS_CHOICES.includes(s.guess)) s.guess = DEFAULTS.guess;
   s.cumulative = Boolean(s.cumulative);
+  // Khoảng cấp tuỳ chọn; dữ liệu cũ (level + cumulative) tự chuyển thành from/to.
+  if (!LEVELS.includes(v?.from) || !LEVELS.includes(v?.to)) { s.from = s.cumulative ? 'A1' : s.level; s.to = s.level; }
+  if (LEVELS.indexOf(s.from) > LEVELS.indexOf(s.to)) [s.from, s.to] = [s.to, s.from];
   if (!SPEEDS[s.speed]) s.speed = DEFAULTS.speed;
   return s;
 }
@@ -42,6 +45,13 @@ export function radioPool(words, level, cumulative) {
   });
 }
 
+/** Tập từ phát theo khoảng cấp [from, to]. */
+export function radioPoolRange(words, from, to) {
+  const a = LEVELS.indexOf(from);
+  const b = LEVELS.indexOf(to);
+  return words.filter((w) => { const i = LEVELS.indexOf(w.level); return w.fi && w.vi && i >= a && i <= b; });
+}
+
 /** Chọn ngẫu nhiên một từ, tránh các từ vừa phát (recent là mảng id, tối đa ~half pool). */
 export function nextWord(pool, recent, rnd = Math.random) {
   if (!pool.length) return null;
@@ -53,9 +63,9 @@ export function nextWord(pool, recent, rnd = Math.random) {
 
 export function radioView(ctx) {
   const s = radioSettings();
-  const levelOpts = LEVELS.map((l) => `<option value="${l}"${l === s.level ? ' selected' : ''}>${l} · ${esc(LEVEL_INFO[l])}</option>`).join('');
+  const optsFor = (cur) => LEVELS.map((l) => `<option value="${l}"${l === cur ? ' selected' : ''}>${l} · ${esc(LEVEL_INFO[l])}</option>`).join('');
   const guessOpts = GUESS_CHOICES.map((g) => `<option value="${g}"${g === s.guess ? ' selected' : ''}>${g} giây</option>`).join('');
-  const count = radioPool(ctx.data.words, s.level, s.cumulative).length;
+  const count = radioPoolRange(ctx.data.words, s.from, s.to).length;
   const warn = isSpeechSupported() ? '' : '<p class="card">Thiết bị này không hỗ trợ giọng đọc, nên không phát được radio.</p>';
   return {
     title: 'Radio từ vựng',
@@ -71,10 +81,8 @@ export function radioView(ctx) {
         </p>
       </div>
       <div class="card">
-        <div class="field"><label for="radio-level">Cấp độ</label><select class="select" id="radio-level" data-radio="level">${levelOpts}</select></div>
-        <div class="field"><label for="radio-cum">Phạm vi</label><select class="select" id="radio-cum" data-radio="cum">
-          <option value="1"${s.cumulative ? ' selected' : ''}>Từ A1 đến cấp này</option>
-          <option value="0"${s.cumulative ? '' : ' selected'}>Chỉ riêng cấp này</option></select></div>
+        <div class="field"><label for="radio-from">Từ cấp</label><select class="select" id="radio-from" data-radio="from">${optsFor(s.from)}</select></div>
+        <div class="field"><label for="radio-to">Đến cấp</label><select class="select" id="radio-to" data-radio="to">${optsFor(s.to)}</select></div>
         <div class="field"><label for="radio-guess">Thời gian chờ để đoán</label><select class="select" id="radio-guess" data-radio="guess">${guessOpts}</select></div>
         <div class="field"><label for="radio-speed">Tốc độ giọng đọc</label><select class="select" id="radio-speed" data-radio="speed">${Object.entries(SPEEDS).map(([k, v]) => `<option value="${k}"${k === s.speed ? ' selected' : ''}>${v.label}</option>`).join('')}</select></div>
         <p class="muted" id="radio-count">${count} từ trong phạm vi này.</p>
@@ -109,7 +117,7 @@ async function loop(root, ctx, my) {
   while (token === my) {
     const s = radioSettings();
     setSpeechRates({ fi: SPEEDS[s.speed].fi, vi: SPEEDS[s.speed].vi });
-    const pool = radioPool(ctx.data.words, s.level, s.cumulative);
+    const pool = radioPoolRange(ctx.data.words, s.from, s.to);
     const el = root.querySelector('#radio-word');
     if (!el) return stopRadio(null); // đã rời trang
     const w = nextWord(pool, recent);
@@ -151,14 +159,20 @@ export function initRadio(root, getCtx) {
     const b = e.target.closest('select[data-radio]');
     if (!b) return;
     const k = b.dataset.radio;
-    if (k === 'level') saveSettings({ level: b.value });
-    else if (k === 'cum') saveSettings({ cumulative: b.value === '1' });
+    if (k === 'from' || k === 'to') {
+      let f = root.querySelector('#radio-from').value;
+      let t = root.querySelector('#radio-to').value;
+      if (LEVELS.indexOf(f) > LEVELS.indexOf(t)) { if (k === 'from') t = f; else f = t; }
+      saveSettings({ from: f, to: t });
+      root.querySelector('#radio-from').value = f;
+      root.querySelector('#radio-to').value = t;
+    }
     else if (k === 'guess') saveSettings({ guess: Number(b.value) });
     else if (k === 'speed') saveSettings({ speed: b.value });
     const ctx = getCtx();
     const s = radioSettings();
     const c = root.querySelector('#radio-count');
-    if (c && ctx) c.textContent = `${radioPool(ctx.data.words, s.level, s.cumulative).length} từ trong phạm vi này.`;
+    if (c && ctx) c.textContent = `${radioPoolRange(ctx.data.words, s.from, s.to).length} từ trong phạm vi này.`;
   });
   window.addEventListener('hashchange', () => { if (!location.hash.startsWith('#/radio')) stopRadio(null); });
   document.addEventListener('visibilitychange', () => { /* giữ phát; một số thiết bị tự dừng giọng */ });
